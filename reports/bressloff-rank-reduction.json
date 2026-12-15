@@ -1,0 +1,74 @@
+{
+  "format": "bressloff-rank-reduction-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "rights_status": "generated summary metrics only",
+  "implementation_status": "rational bounds for the complementary compression",
+  "public_claim_level": "conditional analytic rank bound per shift",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "mu_upper": 0.995394,
+  "q_lower": 1.0036,
+  "bias": 0.01,
+  "inverse_slope_floor": 0.9999,
+  "local_normalized_intervals": [
+    [
+      0.2217314574672874,
+      0.22173149269989717
+    ],
+    [
+      1.0,
+      1.0
+    ],
+    [
+      0.6634343616732215,
+      0.6634347848867095
+    ],
+    [
+      0.16853569290648282,
+      0.16853619637939052
+    ]
+  ],
+  "absolute_harmonic_bound_from_four": 0.633,
+  "mask_amplitude_interval": [
+    0.1378321593099215,
+    0.1382277045891918
+  ],
+  "inner_complement_margin": 0.139879584,
+  "uniform_margin": 5e-05,
+  "blocks": [
+    {
+      "radius": 20,
+      "mass_upper": 0.007995711572228222,
+      "first_harmonic_upper": 0.004325679960581468,
+      "diagonal_lower": [
+        0.00020024412131697,
+        0.33099950067527345
+      ],
+      "cross_upper": 0.0039794416623632695,
+      "shifted_determinant_lower": 3.38872609850939e-05
+    },
+    {
+      "radius": 29,
+      "mass_upper": 0.005508240295949982,
+      "first_harmonic_upper": 0.0044341334382457355,
+      "diagonal_lower": [
+        9.229018037082433e-05,
+        0.33347551465885317
+      ],
+      "cross_upper": 0.002741434670573418,
+      "shifted_determinant_lower": 6.5851611021358435e-06
+    }
+  ],
+  "disk_upper_counts": [
+    1525,
+    3151
+  ],
+  "dimension_limit": 4676,
+  "scope": "Every shift separately. Exact aperture integral. Ideal axial Fourier operator or its degree-truncated axial grids with M>=48 divisible by three.",
+  "limits": [
+    "No sign assertion on the finite Schur complement.",
+    "No stationary root or floating-point implementation error certificate."
+  ],
+  "reproducible_cli": "python tools/bressloff_rank_reduction.py --out replay/rank-reduction.json"
+}

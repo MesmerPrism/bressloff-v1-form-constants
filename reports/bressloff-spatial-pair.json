@@ -1,0 +1,243 @@
+{
+  "format": "bressloff-spatial-pair-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "assembled verified N315 pair",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "status": "assembled",
+  "n": 315,
+  "m": 96,
+  "p": 945,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "aperture_nodes": 2962,
+  "first": {
+    "format": "bressloff-spatial-pair-v1",
+    "model_family": "bressloff_orientation_hypercolumn",
+    "source_key": "bressloff-2001",
+    "implementation_status": "N315 M96 warm-started eigenpair refinement",
+    "public_claim_level": "conditional numerical diagnostic",
+    "rights_status": "generated summary metrics only",
+    "calibration_claim_allowed": false,
+    "stability_claim_allowed": false,
+    "status": "converged",
+    "input": {
+      "file": "m96-315.npy",
+      "sha256": "c995a7a2c041a803d6498fbff36e0e34d2d3e3a69b54a22bd2bf6b1440d5a537",
+      "shape": [
+        315,
+        315,
+        96
+      ],
+      "dtype": "float64"
+    },
+    "warm_start": {
+      "file": "tight-279.npy",
+      "sha256": "bdef38ad11891bb7877854c19addb73d0fca7db00d6dd7d39a3eb799ec8e2316",
+      "shape": [
+        279,
+        279,
+        96
+      ],
+      "source_n": 279
+    },
+    "n": 315,
+    "m": 96,
+    "p": 945,
+    "q": 1.0036017573926368,
+    "mu": 0.9953930048807454,
+    "bias": 0.01,
+    "shift": [
+      0.009003755154396532,
+      0.004017676080134898
+    ],
+    "aperture_nodes": 2962,
+    "response_grid": "3N",
+    "operator": "real Fourier Toeplitz sectors.Field.symbol/multiply; 2I+J",
+    "centered_zero_padding": true,
+    "target_residual": 1e-11,
+    "eigenpair": {
+      "eigenvalue_two_I_plus_J": [
+        1.9999996125115902,
+        0.0
+      ],
+      "shifted_rate": -3.874884098031828e-07,
+      "eigen_residual": 3.2580498192631863e-12,
+      "vector_norm": 1.0,
+      "warm_overlap": 0.9997815035587335,
+      "independent_check": {
+        "physical_residual": 3.2581106271463952e-12,
+        "metric_residual": 3.1264039632962267e-12,
+        "metric_quotient": [
+          -3.8748842985941594e-07,
+          -4.503349054112323e-17
+        ]
+      },
+      "vector_sha256": "066ceee76701e0ad35a5cb05f743cba2117aeefe68a3106a1fce837d3ec79adb"
+    },
+    "output_written": true,
+    "evidence": [
+      "Finite float64 field and warm-start shapes were checked.",
+      "The WIDER diagonal uses c.schedule(Q,315).",
+      "Independent physical and response-slope-metric residuals are required before output."
+    ],
+    "unresolved_limits": [
+      "This resolves the targeted warm-start mode, not the full spectrum.",
+      "No stability, continuum, or calibration claim follows."
+    ],
+    "reproducible_cli": "python tools/bressloff_spatial_pair.py --first --input Figure38-117/spatial_field/m96-315.npy --warm Figure38-116/angular_polish/tight-279.npy --out Figure38-117/spatial_pair/first-315.npy --report Figure38-117/spatial_pair/first-315.json --max-seconds 3600"
+  },
+  "neighbor": {
+    "format": "bressloff-spatial-pair-v1",
+    "model_family": "bressloff_orientation_hypercolumn",
+    "source_key": "bressloff-2001",
+    "implementation_status": "N315 M96 neighboring-mode refinement with D deflation",
+    "public_claim_level": "conditional numerical diagnostic",
+    "rights_status": "generated summary metrics only",
+    "calibration_claim_allowed": false,
+    "stability_claim_allowed": false,
+    "status": "converged",
+    "input": {
+      "file": "m96-315.npy",
+      "sha256": "c995a7a2c041a803d6498fbff36e0e34d2d3e3a69b54a22bd2bf6b1440d5a537",
+      "shape": [
+        315,
+        315,
+        96
+      ],
+      "dtype": "float64"
+    },
+    "saved_mode": {
+      "file": "first-315.npy",
+      "sha256": "066ceee76701e0ad35a5cb05f743cba2117aeefe68a3106a1fce837d3ec79adb"
+    },
+    "warm_start": {
+      "file": "neighbor-279.npy",
+      "sha256": "27b65afd5ab9cf78969f2294242e765ec5fe9d1ab2d0a268ca0941715b86317b",
+      "source_n": 279,
+      "centered_zero_padding": true
+    },
+    "n": 315,
+    "m": 96,
+    "p": 945,
+    "q": 1.0036017573926368,
+    "mu": 0.9953930048807454,
+    "bias": 0.01,
+    "shift": [
+      0.009003755154396532,
+      0.004017676080134898
+    ],
+    "aperture_nodes": 2962,
+    "response_grid": "3N",
+    "target_residual": 1e-11,
+    "deflation_metric": "D = retained 3N response slope; real D-inner product",
+    "eigenpair": {
+      "eigenvalue_two_I_plus_J": [
+        1.999997872970743,
+        0.0
+      ],
+      "shifted_rate": -2.1270292569486315e-06,
+      "projected_residual": 2.4720267715675733e-12,
+      "deflation_residual": 2.4720267715675733e-12,
+      "original_full_unprojected_residual": 2.472034298225846e-12,
+      "original_physical_residual": 2.472034298225846e-12,
+      "d_weighted_orthogonality": 6.563312044538595e-17,
+      "saved_mode_d_norm": 0.9361523273037844,
+      "warm_overlap": 0.999776456258525,
+      "independent_check": {
+        "physical_residual": 2.472059983769176e-12,
+        "metric_residual": 2.3879472246447725e-12,
+        "metric_quotient": [
+          -2.1270292615413916e-06,
+          -7.465834391050301e-17
+        ]
+      },
+      "vector_sha256": "e8ec25526b15c91ab238d7a44230ce46d19ab550dc665dccafd119cefc0c5f7c"
+    },
+    "output_written": true,
+    "evidence": [
+      "The verified first mode is removed with the retained response-slope metric.",
+      "Original unprojected and independent physical residuals are checked."
+    ],
+    "unresolved_limits": [
+      "One deflated Ritz solve is not a full spectral certificate.",
+      "No continuum or calibration claim follows."
+    ],
+    "reproducible_cli": "python tools/bressloff_spatial_pair.py --neighbor --input Figure38-117/spatial_field/m96-315.npy --saved Figure38-117/spatial_pair/first-315.npy --warm Figure38-116/angular_neighbor/neighbor-279.npy --out Figure38-117/spatial_pair/neighbor-315.npy --report Figure38-117/spatial_pair/neighbor-315.json --max-seconds 3600"
+  },
+  "overlaps": {
+    "first_279_to_315": 0.9997815035587336,
+    "neighbor_279_to_315": 0.999776456258525
+  },
+  "relative_rate_differences": {
+    "first_279_to_315": {
+      "relative": 0.0010946513305427018,
+      "relative_interval": [
+        0.0010858327264804506,
+        0.0011034700769098087
+      ],
+      "classification": "above"
+    },
+    "neighbor_279_to_315": {
+      "relative": 0.0014180930524630092,
+      "relative_interval": [
+        0.0,
+        0.014140666769174316
+      ],
+      "classification": "unresolved"
+    }
+  },
+  "unresolved_limits": [
+    "Observed pair is not a full spectral certificate.",
+    "No continuum or calibration claim follows."
+  ],
+  "reproducible_cli": "python tools/bressloff_spatial_pair.py --assemble Figure38-117/spatial_pair --report reports/bressloff-spatial-pair.json",
+  "observed_pair": {
+    "first_rate": -3.874884098031828e-07,
+    "neighbor_rate": -2.1270292569486315e-06,
+    "gap": 1.7395408471454488e-06
+  },
+  "neighbor_residuals": {
+    "deflation": 2.4720267715675733e-12,
+    "original_physical": 2.472034298225846e-12,
+    "independent_physical": 2.472059983769176e-12,
+    "independent_metric": 2.3879472246447725e-12
+  },
+  "stability_claim_allowed": false,
+  "continuous_integrals": {
+    "n": 315,
+    "m": 96,
+    "aperture_nodes": 2962,
+    "min_strip_width": 0.017400000000000002,
+    "max_imaginary_bound": 1.3995691729693447,
+    "max_field_l1": 2.1705263875546508,
+    "slope_floor": 0.049785705586511735,
+    "slope_ceiling": 1.000100010001,
+    "metric_norm_sq": 0.9361523273037886,
+    "alias_10n": 3.179835175400898e-16,
+    "slope_operator_difference_3n_10n": 2.743478694399731e-10,
+    "slope_vector_difference_3n_10n": 4.4582108174698366e-13,
+    "aperture_operator_bound": 8.58405161601353e-09,
+    "aperture_vector_bound": 2.0052672157838836e-12,
+    "connectivity_norm_bound": 1.2,
+    "integration_radius_only": 2.6138770849989803e-12,
+    "original_metric_residual": 3.1264039632962267e-12,
+    "transferred_radius": 5.740281065523511e-12,
+    "comparison": {
+      "relative": 0.0010946513305427018,
+      "relative_interval": [
+        0.0010710897823054597,
+        0.001118213576875213
+      ],
+      "classification": "above"
+    },
+    "reference_radius": 3.383397437029598e-12
+  }
+}

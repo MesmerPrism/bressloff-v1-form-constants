@@ -1,0 +1,140 @@
+{
+  "format": "bressloff-tail-convolution-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "rights_status": "generated summary metrics only",
+  "implementation_status": "independent full linear convolution bridge",
+  "public_claim_level": "conditional numerical diagnostic for frozen fields and shifts",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "rows": [
+    {
+      "format": "bressloff-tail-convolution-v1",
+      "model_family": "bressloff_orientation_hypercolumn",
+      "source_key": "bressloff-2001",
+      "rights_status": "generated summary metrics only",
+      "implementation_status": "independent full linear Fourier convolution bridge",
+      "public_claim_level": "conditional numerical diagnostic for one frozen field and shift",
+      "calibration_claim_allowed": false,
+      "stability_claim_allowed": false,
+      "n": 243,
+      "m": 96,
+      "p": 1945,
+      "mu": 0.9953930048807454,
+      "bias": 0.01,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "field": {
+        "path": "Figure38-115/m96-243.npy",
+        "sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0"
+      },
+      "vector": {
+        "path": "Figure38-116/angular_polish/tight-243.npy",
+        "sha256": "fc13eb940003ea68b6364042a77f7db3f9f1c32d206c3be29048d6b3f5fc2d53",
+        "norm": 1.0
+      },
+      "strip": {
+        "min_width": 0.0216,
+        "max_imaginary_bound": 1.3995925740164394,
+        "s_max": 1.000100010001
+      },
+      "old_sampled": {
+        "high_norm": 0.0019112594500883494,
+        "first_norm": 0.0016028590985173092,
+        "tile_allowance": 1.9559999937015686e-05
+      },
+      "full_linear": {
+        "high_norm": 0.0019112594500883518,
+        "first_norm": 0.0016028590985173246,
+        "tail_l1_bound": 0.00044531284945006607,
+        "truncated_grid_alias_allowance": 0.0008906256989001321
+      },
+      "comparison": {
+        "high_absolute_difference": 2.3852447794681098e-18,
+        "first_absolute_difference": 1.5395670849294163e-17,
+        "combined_allowance": 0.0009101856988371479,
+        "high_within_combined_allowance": true,
+        "first_within_combined_allowance": true
+      },
+      "scope": "N243 only; M96; one frozen field, one tight vector and one oblique shift.",
+      "limits": [
+        "Full convolution uses floating-point FFT coefficients without directed rounding.",
+        "The strip tail is an analytic bound, not an interval-arithmetic certificate.",
+        "No equilibrium correction, stability, spectral ordering or continuum claim."
+      ],
+      "reproducible_cli": "python tools/bressloff_tail_convolution.py --fields Figure38-115 --vectors Figure38-116/angular_polish --out reports/bressloff-tail-convolution.json",
+      "next_discriminating_step": "Repeat the same full-convolution comparison at N279 and add directed-rounding or interval bounds if a formal certificate is required.",
+      "reused_existing": true
+    },
+    {
+      "format": "bressloff-tail-convolution-v1",
+      "model_family": "bressloff_orientation_hypercolumn",
+      "source_key": "bressloff-2001",
+      "rights_status": "generated summary metrics only",
+      "implementation_status": "independent full linear Fourier convolution bridge",
+      "public_claim_level": "conditional numerical diagnostic for one frozen field and shift",
+      "calibration_claim_allowed": false,
+      "stability_claim_allowed": false,
+      "n": 279,
+      "m": 96,
+      "p": 2233,
+      "mu": 0.9953930048807454,
+      "bias": 0.01,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "field": {
+        "path": "Figure38-115/m96-279.npy",
+        "sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd"
+      },
+      "vector": {
+        "path": "Figure38-116/angular_polish/tight-279.npy",
+        "sha256": "bdef38ad11891bb7877854c19addb73d0fca7db00d6dd7d39a3eb799ec8e2316",
+        "norm": 0.9999999999999999
+      },
+      "strip": {
+        "min_width": 0.019200000000000002,
+        "max_imaginary_bound": 1.3999101582540048,
+        "s_max": 1.000100010001
+      },
+      "old_sampled": {
+        "high_norm": 0.001612273105459951,
+        "first_norm": 0.0013558887716822344,
+        "tile_allowance": 1.4233008333962334e-05
+      },
+      "full_linear": {
+        "high_norm": 0.0016122731054599541,
+        "first_norm": 0.0013558887716822396,
+        "tail_l1_bound": 0.0003676811912548785,
+        "truncated_grid_alias_allowance": 0.000735362382509757
+      },
+      "comparison": {
+        "high_absolute_difference": 3.0357660829594124e-18,
+        "first_absolute_difference": 5.204170427930421e-18,
+        "combined_allowance": 0.0007495953908437193,
+        "high_within_combined_allowance": true,
+        "first_within_combined_allowance": true
+      },
+      "scope": "N279; M96; one frozen field, one tight vector and one oblique shift.",
+      "limits": [
+        "Full convolution uses floating-point FFT coefficients without directed rounding.",
+        "The strip tail is an analytic bound, not an interval-arithmetic certificate.",
+        "No equilibrium correction, stability, spectral ordering or continuum claim."
+      ],
+      "reproducible_cli": "python tools/bressloff_tail_convolution.py --fields Figure38-115 --vectors Figure38-116/angular_polish --out reports/bressloff-tail-convolution.json",
+      "next_discriminating_step": "Repeat on another independently generated field/vector pair; directed-rounding or interval bounds remain necessary for a formal certificate.",
+      "reused_existing": true
+    }
+  ],
+  "scope": "N243 and N279; M96; one frozen field, one tight vector and one oblique shift per grid.",
+  "reproducible_cli": "python tools/bressloff_tail_convolution.py --fields Figure38-115 --vectors Figure38-116/angular_polish --out reports/bressloff-tail-convolution.json",
+  "limits": [
+    "Full convolution uses floating-point FFT coefficients without directed rounding.",
+    "The strip tail is an analytic bound, not an interval-arithmetic certificate.",
+    "No equilibrium correction, stability, spectral ordering or continuum claim."
+  ],
+  "next_discriminating_step": "Repeat on another independently generated field/vector pair; directed-rounding or interval bounds remain necessary for a formal certificate."
+}

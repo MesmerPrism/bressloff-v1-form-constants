@@ -1,0 +1,297 @@
+{
+  "format": "bressloff-mixed-plane-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "frequency-dependent streamed 2D complex response-form Schur bound",
+  "public_claim_level": "finite-band conditional diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "cutoff": 99,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "rows": [
+    {
+      "n": 243,
+      "p": 729,
+      "m": 96,
+      "field_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+      "rates": [
+        -3.8847411731879333e-07,
+        -2.1339897824379506e-06
+      ],
+      "metric_residuals": [
+        1.9139854145256473e-13,
+        2.5086529644659333e-08
+      ],
+      "vector_sha256": [
+        "fc13eb940003ea68b6364042a77f7db3f9f1c32d206c3be29048d6b3f5fc2d53",
+        "ae997216fa698d48d3fd0b0575b525fa5ecdb216f6fd0627b260b976d8098a47"
+      ],
+      "response_gram_real": [
+        [
+          0.9359919040951004,
+          -2.9438387670325703e-06
+        ],
+        [
+          -2.9438387670325703e-06,
+          0.9360883835841564
+        ]
+      ],
+      "response_gram_imag": [
+        [
+          0.0,
+          5.449407764429878e-19
+        ],
+        [
+          -5.449407764429878e-19,
+          0.0
+        ]
+      ],
+      "response_gram_diagonal": [
+        0.9359919040951004,
+        0.9360883835841564
+      ],
+      "high_z_gram": [
+        [
+          0.0011422532541273413,
+          0.00024015397241499556
+        ],
+        [
+          0.00024015397241499556,
+          0.0011288189982894851
+        ]
+      ],
+      "high_weighted_gram_real": [
+        [
+          0.3666716792074099,
+          0.07139127913962745
+        ],
+        [
+          0.07139127913962745,
+          0.38183438241444717
+        ]
+      ],
+      "high_weighted_gram_imag": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "slope_floor": 0.052909740278616786,
+      "schedule_error": 9.971349009969747e-09,
+      "high_margin": {
+        "min": 0.002671453272452884,
+        "max": 0.0037512522496103706
+      },
+      "gram_real": [
+        [
+          0.9359919040951004,
+          -2.9438387670325703e-06
+        ],
+        [
+          -2.9438387670325703e-06,
+          0.9360883835841564
+        ]
+      ],
+      "gram_imag": [
+        [
+          0.0,
+          5.449407764429878e-19
+        ],
+        [
+          -5.449407764429878e-19,
+          0.0
+        ]
+      ],
+      "nominal_form_real": [
+        [
+          3.6360862876088076e-07,
+          -3.712863508272031e-12
+        ],
+        [
+          -3.712863508272031e-12,
+          1.997603046027447e-06
+        ]
+      ],
+      "nominal_form_imag": [
+        [
+          -0.0,
+          6.872967180414235e-25
+        ],
+        [
+          -6.872967180414235e-25,
+          -0.0
+        ]
+      ],
+      "high_column_bounds": [
+        2.3524994282817153e-07,
+        3.360188672463921e-06
+      ],
+      "residual_bound": 2.3483210111129455e-08,
+      "penalty_scalar": 1.1346210450155505e-11,
+      "generalized_lower": 3.6337287849069753e-07,
+      "generalized_upper": 2.1590884341655776e-06,
+      "cross_term": [
+        -2.9438387670325703e-06,
+        5.449407764429878e-19
+      ]
+    },
+    {
+      "n": 279,
+      "p": 837,
+      "m": 96,
+      "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+      "rates": [
+        -3.879125745065437e-07,
+        -2.130045582360296e-06
+      ],
+      "metric_residuals": [
+        2.873081497297861e-13,
+        2.705886480474003e-08
+      ],
+      "vector_sha256": [
+        "bdef38ad11891bb7877854c19addb73d0fca7db00d6dd7d39a3eb799ec8e2316",
+        "27b65afd5ab9cf78969f2294242e765ec5fe9d1ab2d0a268ca0941715b86317b"
+      ],
+      "response_gram_real": [
+        [
+          0.9360832369911515,
+          -2.807814162677606e-06
+        ],
+        [
+          -2.807814162677606e-06,
+          0.9362029464280336
+        ]
+      ],
+      "response_gram_imag": [
+        [
+          0.0,
+          5.581992454819323e-20
+        ],
+        [
+          -5.581992454819323e-20,
+          0.0
+        ]
+      ],
+      "response_gram_diagonal": [
+        0.9360832369911515,
+        0.9362029464280336
+      ],
+      "high_z_gram": [
+        [
+          0.0021450398996723935,
+          0.00040814059041652386
+        ],
+        [
+          0.00040814059041652386,
+          0.0022065346788091283
+        ]
+      ],
+      "high_weighted_gram_real": [
+        [
+          0.6768900009261327,
+          0.11806414473831106
+        ],
+        [
+          0.11806414473831106,
+          0.7313416109866349
+        ]
+      ],
+      "high_weighted_gram_imag": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "slope_floor": 0.05118504751266542,
+      "schedule_error": 9.993806944069527e-09,
+      "high_margin": {
+        "min": 0.0026714532500983212,
+        "max": 0.003849229272621102
+      },
+      "gram_real": [
+        [
+          0.9360832369911515,
+          -2.807814162677606e-06
+        ],
+        [
+          -2.807814162677606e-06,
+          0.9362029464280336
+        ]
+      ],
+      "gram_imag": [
+        [
+          0.0,
+          5.581992454819323e-20
+        ],
+        [
+          -5.581992454819323e-20,
+          0.0
+        ]
+      ],
+      "nominal_form_real": [
+        [
+          3.6311845841365664e-07,
+          -3.5349792869401566e-12
+        ],
+        [
+          -3.5349792869401566e-12,
+          1.994154950231726e-06
+        ]
+      ],
+      "nominal_form_imag": [
+        [
+          -0.0,
+          7.027611716590734e-26
+        ],
+        [
+          -7.027611716590734e-26,
+          -0.0
+        ]
+      ],
+      "high_column_bounds": [
+        3.19172344881194e-07,
+        4.06055823945656e-06
+      ],
+      "residual_bound": 2.5332589849154514e-08,
+      "penalty_scalar": 1.6590004201755513e-11,
+      "generalized_lower": 3.6083252557976746e-07,
+      "generalized_upper": 2.1571221686431877e-06,
+      "cross_term": [
+        -2.807814162677606e-06,
+        5.581992454819323e-20
+      ]
+    }
+  ],
+  "manufactured_exact_schur": {
+    "bound_lower": 0.48957854396364436,
+    "exact_lower": 0.5068756900004229
+  },
+  "scope": "Two-dimensional complex span of the polished and neighboring M96 responses; all retained high completions in the 3N response calculation.",
+  "evidence": [
+    "3N response Gram and high Gram are streamed orientation by orientation.",
+    "Frequency-dependent high margins are applied before the 2x2 Schur penalty.",
+    "Verified 1.16 metric residuals are included in each high-residual column bound."
+  ],
+  "unresolved": [
+    "Complementary low space is not bounded and no spectral ordering follows.",
+    "The response uses a 3N grid and the aperture uses finite quadrature.",
+    "Floating point inequalities are not directed-rounded."
+  ],
+  "extension_thresholds": {
+    "sufficient_condition": "lambda_min(L_low)-||C||_2^2/gamma_high > 0, with the same response metric and residual allowance"
+  },
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:PYTHONPATH='tools'; python tools/bressloff_mixed_plane.py --fields Figure38-115 --archive Figure38-116.zip --out Figure38-117/mixed_plane/report.json",
+  "next_discriminating_step": "Measure a certified low-complement block norm/margin on the same 3N aperture; do not extend this plane result to the remaining low space."
+}

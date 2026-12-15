@@ -1,0 +1,163 @@
+{
+  "format": "bressloff-field-recheck-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "independent frozen-field stationary residual check",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "continuum_inference": false,
+  "orientations": 96,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "symbol": "full unshifted make_diagonal(n,96,Q,(0.,0.),schedule(Q,n)['nodes'])",
+  "response_grids": "3N for both fields; 5N diagnostic on corrected fine field",
+  "rows": [
+    {
+      "comparison": "interpolated N243 on N279",
+      "n": 279,
+      "m": 96,
+      "response_grid": 837,
+      "aperture_nodes": 2617,
+      "residual_max_abs": 0.00033127448202137366,
+      "residual_rms": 6.772367946883424e-06,
+      "relative_rms": 1.5250601820725622e-05,
+      "field_rms": 0.4440721767241836,
+      "imaginary_leakage_max": 4.677251973711734e-16,
+      "finite": true,
+      "zero_shift": true,
+      "modal_action": "MU*(diag*z + z@physical_local)"
+    },
+    {
+      "comparison": "corrected N279 on N279",
+      "n": 279,
+      "m": 96,
+      "response_grid": 837,
+      "aperture_nodes": 2617,
+      "residual_max_abs": 5.057898544436057e-13,
+      "residual_rms": 6.312180672233207e-14,
+      "relative_rms": 1.4214308341553713e-13,
+      "field_rms": 0.444072305212372,
+      "imaginary_leakage_max": 5.222780060535806e-16,
+      "finite": true,
+      "zero_shift": true,
+      "modal_action": "MU*(diag*z + z@physical_local)"
+    },
+    {
+      "comparison": "corrected N279 on N279, 5N diagnostic",
+      "n": 279,
+      "m": 96,
+      "response_grid": 1395,
+      "aperture_nodes": 2617,
+      "residual_max_abs": 5.176969963827105e-13,
+      "residual_rms": 6.312475013801301e-14,
+      "relative_rms": 1.4214971165072857e-13,
+      "field_rms": 0.444072305212372,
+      "imaginary_leakage_max": 5.37678744043998e-16,
+      "finite": true,
+      "zero_shift": true,
+      "modal_action": "MU*(diag*z + z@physical_local)"
+    },
+    {
+      "comparison": "interpolated N279 on N315",
+      "n": 315,
+      "m": 96,
+      "response_grid": 945,
+      "aperture_nodes": 2962,
+      "residual_max_abs": 0.00026221939313106346,
+      "residual_rms": 4.961234690549056e-06,
+      "relative_rms": 1.1172132628663718e-05,
+      "field_rms": 0.4440723052123721,
+      "imaginary_leakage_max": 5.464723747977018e-16,
+      "finite": true,
+      "zero_shift": true,
+      "modal_action": "MU*(diag*z + z@physical_local)"
+    },
+    {
+      "comparison": "corrected N315 on N315",
+      "n": 315,
+      "m": 96,
+      "response_grid": 945,
+      "aperture_nodes": 2962,
+      "residual_max_abs": 9.712786130933182e-13,
+      "residual_rms": 7.333755670791339e-14,
+      "relative_rms": 1.651477547307456e-13,
+      "field_rms": 0.44407238128960236,
+      "imaginary_leakage_max": 5.441804055428736e-16,
+      "finite": true,
+      "zero_shift": true,
+      "modal_action": "MU*(diag*z + z@physical_local)"
+    },
+    {
+      "comparison": "corrected N315 on N315, 5N diagnostic",
+      "n": 315,
+      "m": 96,
+      "response_grid": 1575,
+      "aperture_nodes": 2962,
+      "residual_max_abs": 9.684197888049084e-13,
+      "residual_rms": 7.333093182561742e-14,
+      "relative_rms": 1.65132836256697e-13,
+      "field_rms": 0.44407238128960236,
+      "imaginary_leakage_max": 5.333546715555477e-16,
+      "finite": true,
+      "zero_shift": true,
+      "modal_action": "MU*(diag*z + z@physical_local)"
+    }
+  ],
+  "field_drifts": {
+    "N243_to_N279": {
+      "rms": 0.00010966094698792996,
+      "fine_rms": 0.444072305212372,
+      "relative_rms": 0.0002469439001278992
+    },
+    "N279_to_N315": {
+      "rms": 8.101216212058108e-05,
+      "fine_rms": 0.44407238128960236,
+      "relative_rms": 0.00018243008467520275
+    }
+  },
+  "unresolved_limits": [
+    "Finite-grid stationary-map residuals do not establish a continuum result.",
+    "This check does not compute a spectrum, stability certificate, or calibration."
+  ],
+  "reproducible_cli": "python tools/bressloff_field_recheck.py --n243 Figure38-115/m96-243.npy --n279 Figure38-115/m96-279.npy --n315 Figure38-117/spatial_field/m96-315.npy --n315-result Figure38-117/spatial_field/result.json --work Figure38-117/field_recheck --report Figure38-117/field_recheck/result.json",
+  "next_discriminating_step": "Test the same stationary fields under angular refinement.",
+  "inputs": {
+    "243": {
+      "file": "m96-243.npy",
+      "sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0"
+    },
+    "279": {
+      "file": "m96-279.npy",
+      "sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd"
+    },
+    "315": {
+      "file": "m96-315.npy",
+      "sha256": "c995a7a2c041a803d6498fbff36e0e34d2d3e3a69b54a22bd2bf6b1440d5a537",
+      "producer_result": "result.json"
+    }
+  },
+  "thresholds": {
+    "N279_3N_corrected_max_abs": 5e-11,
+    "N315_3N_corrected_max_abs": 2e-12,
+    "imaginary_leakage_max": 2e-12
+  },
+  "threshold_checks": {
+    "N279_3N_corrected": true,
+    "N315_3N_corrected": true
+  },
+  "difference_evidence": {
+    "lifting_vs_correction": "The lifted coarse field retains a finite stationary residual, while the corrected fine field passes the same-grid residual threshold.",
+    "comparison_rows": [
+      "interpolated N243 on N279",
+      "corrected N279 on N279",
+      "corrected N279 on N279, 5N diagnostic",
+      "interpolated N279 on N315",
+      "corrected N315 on N315",
+      "corrected N315 on N315, 5N diagnostic"
+    ]
+  },
+  "status": "verified_N279_and_N315"
+}

@@ -1,0 +1,64 @@
+{
+  "format": "bressloff-frozen-transfer-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "rights_status": "generated summary metrics only",
+  "implementation_status": "comparison on a shared response grid",
+  "public_claim_level": "finite-band conditional diagnostic",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "eigenpair_claim_allowed": false,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "orientations": 96,
+  "inputs": {
+    "m96-243.npy": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+    "tight-243.npy": "fc13eb940003ea68b6364042a77f7db3f9f1c32d206c3be29048d6b3f5fc2d53",
+    "m96-279.npy": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+    "tight-279.npy": "bdef38ad11891bb7877854c19addb73d0fca7db00d6dd7d39a3eb799ec8e2316"
+  },
+  "response_grid": 837,
+  "aperture_nodes": 2617,
+  "rows": {
+    "a_original_n243_restricted": {
+      "local": 0.9316366070860247,
+      "lateral": 0.06836300443985466,
+      "quotient": -3.884741206494624e-07,
+      "denominator": 0.9359919040950822
+    },
+    "b_lifted_n243_all_n279": {
+      "local": 0.931638875602792,
+      "lateral": 0.06836300693867858,
+      "quotient": 1.882541470599186e-06,
+      "denominator": 0.9359919040950822
+    },
+    "c_corrected_n279_all_n279": {
+      "local": 0.9316056077094719,
+      "lateral": 0.06836432706414132,
+      "quotient": -3.0065226386807864e-05,
+      "denominator": 0.9359619112400996
+    },
+    "d_corrected_n279_own_vector": {
+      "local": 0.9317340452806697,
+      "lateral": 0.0682655668067632,
+      "quotient": -3.8791256708192723e-07,
+      "denominator": 0.9360832369911426
+    }
+  },
+  "differences_b_minus_a": {
+    "local": 2.268516767323092e-06,
+    "lateral": 2.498823925556337e-09,
+    "quotient": 2.2710155912486485e-06
+  },
+  "limits": [
+    "Only one trial direction at each step.",
+    "The lifted N243 field is held fixed.",
+    "No continuum limit or stability claim."
+  ],
+  "reproducible_cli": "python tools/bressloff_frozen_transfer.py --fields Figure38-115 --vector Figure38-116/angular_polish/tight-243.npy --out replay/frozen-transfer.json"
+}

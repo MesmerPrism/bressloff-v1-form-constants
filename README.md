@@ -1,6 +1,10 @@
 # Bressloff V1 Form Constants Lab
 
-The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_116.md) compare the
+The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_117.md) extend the
+equal-gain comparisons and examine how restoring spatial frequencies
+changes the stability calculation for a fixed field.
+
+The [1.16 results](docs/BRESSLOFF_FIGURE38_116.md) compare the
 two pattern families over every translation and lattice symmetry. They also
 separate two weak decay rates and test how much the retained spatial band
 changes the slower rate.

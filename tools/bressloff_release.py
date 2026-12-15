@@ -7,7 +7,7 @@ import re
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 ROOT=Path(__file__).resolve().parents[1]
-NAME="Bressloff-reproduction-1.16"
+NAME="Bressloff-reproduction-1.17"
 ATLAS=("emergence","late","registration","domains","sidebands","relaxation","bridge","transients","match",
        "period","episode-grid","detuning","competition","oblique","alignment","third","retinal","editions","exchange","hexagon","rectangle",
        "center","basin","multicell","bias","continuation","angular","periodic","first","curvature","beyond","roll-limit")
@@ -27,7 +27,10 @@ NEW_115_STUDIES=("angular-fields","angular-waves","angular-sampling","angular-ra
 NEW_116_STUDIES=("angular-polish","angular-neighbor","switched-forward","switched-modes",
                  "matched-extension","schur-positive","schur-modes","mode-transfer",
                  "rate-budget","mode-bridge","orbit-distance","matched-forward")
-STUDIES += NEW_114_STUDIES + NEW_115_STUDIES + NEW_116_STUDIES
+NEW_117_STUDIES=("branch-tangents","positive-match","secondary-modes","spatial-field",
+                 "spatial-pair","rank-reduction","mixed-plane","omitted-modes","frozen-transfer",
+                 "tail-convolution","field-recheck","neighbor-budget")
+STUDIES += NEW_114_STUDIES + NEW_115_STUDIES + NEW_116_STUDIES + NEW_117_STUDIES
 
 
 def study_files(studies):
@@ -56,8 +59,12 @@ def required_116_files():
     return ("docs/BRESSLOFF_FIGURE38_116.md","reports/bressloff-angular-neighbor-fine.json") + study_files(NEW_116_STUDIES)
 
 
+def required_117_files():
+    return ("docs/BRESSLOFF_FIGURE38_117.md",) + study_files(NEW_117_STUDIES)
+
+
 def missing_required_files():
-    required = required_114_files()+required_115_files()+required_116_files()
+    required = required_114_files()+required_115_files()+required_116_files()+required_117_files()
     return tuple(name for name in required if not (ROOT/name).is_file())
 
 
@@ -117,6 +124,7 @@ def sources():
     files.extend(required_114_files())
     files.extend(required_115_files())
     files.extend(required_116_files())
+    files.extend(required_117_files())
     files.extend(f"reports/bressloff-{s}.json" for s in STUDIES)
     files.extend("viewer/orientation-gpu/"+name for name in (
         "index.html","style.css","app.js","gpu.js","model.js","README.md",
@@ -144,11 +152,13 @@ def release(out):
     files=sources()
     html=bundle()
     files[NAME+".html"]=html
-    lab_name="Bressloff-orientation-lab-1.16.html"
+    lab_name="Bressloff-orientation-lab-1.17.html"
     files[lab_name]=orientation_lab()
-    files["README.md"]=("""# Bressloff reproduction package 1.16
+    files["README.md"]=("""# Bressloff reproduction package 1.17
 
-Start with the [branch and stability results](docs/BRESSLOFF_FIGURE38_116.md).
+Start with [the matched branches and spatial stability tests](docs/BRESSLOFF_FIGURE38_117.md).
+The [1.16 comparison](docs/BRESSLOFF_FIGURE38_116.md) establishes the
+starting fields and error estimates for these calculations.
 The [previous comparison](docs/BRESSLOFF_FIGURE38_115.md) describes the
 finite-grid instability and the first pair of 96-orientation fields.
 The [previous Figure 38 study](docs/BRESSLOFF_FIGURE38_114.md) summarizes the
@@ -202,7 +212,7 @@ The [previous Figure 38 study](docs/BRESSLOFF_FIGURE38_FOLLOWUP.md) covers the
 and [tail trial](docs/BRESSLOFF_TAIL_TRIAL.md). The global branch connection
 and stability in the continuum remain open questions.
 The interactive atlas remains at version 1.6.
-Open **Bressloff-reproduction-1.16.html** in a browser. It works offline.
+Open **Bressloff-reproduction-1.17.html** in a browser. It works offline.
 See Robustness for the domain and branch tests. Human images compares
 fixed model patterns with aggregate measurements of archived recreations.
 The [reproduction report](docs/BRESSLOFF_REPRODUCTION.md) describes the
