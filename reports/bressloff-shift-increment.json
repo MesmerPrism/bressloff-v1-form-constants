@@ -1,0 +1,428 @@
+{
+  "format": "bressloff-shift-increment-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "independent report-only translation increment",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "input_translation_report_format": "bressloff-translation-form-v2",
+  "shift_source": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "shift_source_units": "native WIDER coordinate; verbatim, never rescaled",
+  "units": "finite-cell translation-form units; generalized values are form units per Gram unit",
+  "method": "same-field shift_source minus q0 matrices; symmetric 2x2 forms and Loewner remainder enclosures",
+  "evidence": "frozen-field translation trial increment only; no field recomputation",
+  "rows": [
+    {
+      "n": 243,
+      "p": 729,
+      "source": "corrected-243.npy",
+      "source_sha256": "8beb6f0dca5637ea3ba913ab4580ed3bab932095fed5807d24a2488cec2f7edb",
+      "gram": [
+        [
+          0.14846498756244894,
+          0.12546810911373327
+        ],
+        [
+          0.12546810911373327,
+          0.2512978590493637
+        ]
+      ],
+      "compressed_delta": [
+        [
+          3.677175945682176e-07,
+          3.683399579235136e-07
+        ],
+        [
+          3.683399579235136e-07,
+          5.158118666637179e-07
+        ]
+      ],
+      "lifted_delta": [
+        [
+          3.677175945682176e-07,
+          3.683399579235136e-07
+        ],
+        [
+          3.683399579235136e-07,
+          5.158118666637179e-07
+        ]
+      ],
+      "lifted_forms_by_shift": {
+        "q0": {
+          "nominal": [
+            [
+              -5.423997333655863e-07,
+              -4.3569194693947645e-07
+            ],
+            [
+              -4.3569194693947645e-07,
+              -7.714728167619282e-07
+            ]
+          ],
+          "lower": [
+            [
+              -5.448773755657706e-07,
+              -4.377492491452833e-07
+            ],
+            [
+              -4.377492491452833e-07,
+              -7.753839703767971e-07
+            ]
+          ],
+          "upper": [
+            [
+              -5.399220911654019e-07,
+              -4.336346447336697e-07
+            ],
+            [
+              -4.336346447336697e-07,
+              -7.675616631470592e-07
+            ]
+          ],
+          "minimums": [
+            -1.112798020689344e-06,
+            -1.1074316601811726e-06,
+            -1.1020653639336845e-06
+          ]
+        },
+        "shift_source": {
+          "nominal": [
+            [
+              -1.7468213879736865e-07,
+              -6.735198901596288e-08
+            ],
+            [
+              -6.735198901596288e-08,
+              -2.5566095009821025e-07
+            ]
+          ],
+          "lower": [
+            [
+              -1.77159780997553e-07,
+              -6.94092912217697e-08
+            ],
+            [
+              -6.94092912217697e-08,
+              -2.5957210371307913e-07
+            ]
+          ],
+          "upper": [
+            [
+              -1.722044965971843e-07,
+              -6.529468681015607e-08
+            ],
+            [
+              -6.529468681015607e-08,
+              -2.5174979648334137e-07
+            ]
+          ],
+          "minimums": [
+            -2.9908519310599166e-07,
+            -2.9375705452649743e-07,
+            -2.8843144536728126e-07
+          ]
+        }
+      },
+      "lifted_delta_minus_compressed_delta_max_abs": 0.0,
+      "compressed_delta_eigenvalues": [
+        6.605566370385589e-08,
+        8.174737975280797e-07
+      ],
+      "lifted_delta_eigenvalues": [
+        6.605566370385589e-08,
+        8.174737975280797e-07
+      ],
+      "compressed_delta_generalized_eigenvalues": [
+        9.70886611404902e-07,
+        2.578884855659853e-06
+      ],
+      "lifted_delta_generalized_eigenvalues": [
+        9.70886611404902e-07,
+        2.578884855659853e-06
+      ],
+      "delta_lower_generalized_eigenvalues": [
+        9.401132775633608e-07,
+        2.5459447490192214e-06
+      ],
+      "delta_upper_generalized_eigenvalues": [
+        1.0016582252090702e-06,
+        2.611826682337856e-06
+      ],
+      "whole_span_stiffens": true,
+      "interval_proves_whole_span_stiffens": true,
+      "delta_lower": [
+        [
+          3.627623101678489e-07,
+          3.642253535119e-07
+        ],
+        [
+          3.642253535119e-07,
+          5.079895594339801e-07
+        ]
+      ],
+      "delta_upper": [
+        [
+          3.7267287896858633e-07,
+          3.724545623351272e-07
+        ],
+        [
+          3.724545623351272e-07,
+          5.236341738934558e-07
+        ]
+      ],
+      "enclosure_checks": {
+        "q0": {
+          "lower_psd": true,
+          "upper_psd": true,
+          "entrywise_bound": true,
+          "lower_gap_min_eigenvalue": 1.0158132499965707e-09,
+          "upper_gap_min_eigenvalue": 1.0158132499966704e-09
+        },
+        "shift_source": {
+          "lower_psd": true,
+          "upper_psd": true,
+          "entrywise_bound": true,
+          "lower_gap_min_eigenvalue": 1.0158132499965778e-09,
+          "upper_gap_min_eigenvalue": 1.0158132499965778e-09
+        }
+      },
+      "radius_by_shift": {
+        "q0": {
+          "cutoff": 121.0,
+          "global_integer_radius": 106.03564329653712,
+          "finite_radius": 106.03564329653712,
+          "n": 729.0
+        },
+        "shift_source": {
+          "cutoff": 121.0,
+          "global_integer_radius": 106.02781773232383,
+          "finite_radius": 106.02781773232383,
+          "n": 729.0
+        }
+      },
+      "tau_by_shift": {
+        "q0": 0.0015092480262468633,
+        "shift_source": 0.0015093600558997338
+      },
+      "stored_tau": 0.0015093600558997338,
+      "tau_bound_verified": true,
+      "zero_shift_radius_not_smaller": true,
+      "rounding_complex_component_max": 0.0,
+      "coarse_0_1_percent_benchmark": {
+        "value": 0.001,
+        "label": "non-equivalent scale reference, not a stability threshold",
+        "generalized_delta_min_over_benchmark": 0.000970886611404902
+      }
+    },
+    {
+      "n": 279,
+      "p": 837,
+      "source": "corrected-279.npy",
+      "source_sha256": "0532d64a92f788f26bf9c977f123ddbed7ce68a03f0b48fe1cb2f1895b87eb64",
+      "gram": [
+        [
+          0.14874103368135547,
+          0.1256894235451553
+        ],
+        [
+          0.1256894235451553,
+          0.251683253154759
+        ]
+      ],
+      "compressed_delta": [
+        [
+          3.6771764985732425e-07,
+          3.683400174731011e-07
+        ],
+        [
+          3.683400174731011e-07,
+          5.158119222858915e-07
+        ]
+      ],
+      "lifted_delta": [
+        [
+          3.6771764985732425e-07,
+          3.683400174731011e-07
+        ],
+        [
+          3.683400174731011e-07,
+          5.158119222858915e-07
+        ]
+      ],
+      "lifted_forms_by_shift": {
+        "q0": {
+          "nominal": [
+            [
+              -3.919645524566968e-07,
+              -3.176194366407833e-07
+            ],
+            [
+              -3.176194366407833e-07,
+              -5.595709297095096e-07
+            ]
+          ],
+          "lower": [
+            [
+              -3.9404027300332385e-07,
+              -3.193527578594654e-07
+            ],
+            [
+              -3.193527578594654e-07,
+              -5.629057755498233e-07
+            ]
+          ],
+          "upper": [
+            [
+              -3.898888319100697e-07,
+              -3.1588611542210113e-07
+            ],
+            [
+              -3.1588611542210113e-07,
+              -5.56236083869196e-07
+            ]
+          ],
+          "minimums": [
+            -8.087987323890618e-07,
+            -8.042568291149001e-07,
+            -7.997150102676194e-07
+          ]
+        },
+        "shift_source": {
+          "nominal": [
+            [
+              -2.4246902599372538e-08,
+              5.0720580832317794e-08
+            ],
+            [
+              5.0720580832317794e-08,
+              -4.3759007423618184e-08
+            ]
+          ],
+          "lower": [
+            [
+              -2.632262314599961e-08,
+              4.898725961363566e-08
+            ],
+            [
+              4.898725961363566e-08,
+              -4.7093853263931834e-08
+            ]
+          ],
+          "upper": [
+            [
+              -2.2171182052745465e-08,
+              5.245390205099993e-08
+            ],
+            [
+              5.245390205099993e-08,
+              -4.0424161583304534e-08
+            ]
+          ],
+          "minimums": [
+            -8.678430638734964e-08,
+            -8.565329749473327e-08,
+            -8.453961633371344e-08
+          ]
+        }
+      },
+      "lifted_delta_minus_compressed_delta_max_abs": 0.0,
+      "compressed_delta_eigenvalues": [
+        6.60556607450847e-08,
+        8.17473911398131e-07
+      ],
+      "lifted_delta_eigenvalues": [
+        6.60556607450847e-08,
+        8.17473911398131e-07
+      ],
+      "compressed_delta_generalized_eigenvalues": [
+        9.694305929060997e-07,
+        2.5742706131240066e-06
+      ],
+      "lifted_delta_generalized_eigenvalues": [
+        9.694305929060997e-07,
+        2.5742706131240066e-06
+      ],
+      "delta_lower_generalized_eigenvalues": [
+        9.432163649957086e-07,
+        2.546622402686899e-06
+      ],
+      "delta_upper_generalized_eigenvalues": [
+        9.956441680688642e-07,
+        2.601919476308741e-06
+      ],
+      "whole_span_stiffens": true,
+      "interval_proves_whole_span_stiffens": true,
+      "delta_lower": [
+        [
+          3.635662087640701e-07,
+          3.6487337503573677e-07
+        ],
+        [
+          3.6487337503573677e-07,
+          5.091422306052641e-07
+        ]
+      ],
+      "delta_upper": [
+        [
+          3.7186909095057837e-07,
+          3.7180665991046533e-07
+        ],
+        [
+          3.7180665991046533e-07,
+          5.224816139665188e-07
+        ]
+      ],
+      "enclosure_checks": {
+        "q0": {
+          "lower_psd": true,
+          "upper_psd": true,
+          "entrywise_bound": true,
+          "lower_gap_min_eigenvalue": 8.611705143116687e-10,
+          "upper_gap_min_eigenvalue": 8.611705143115692e-10
+        },
+        "shift_source": {
+          "lower_psd": true,
+          "upper_psd": true,
+          "entrywise_bound": true,
+          "lower_gap_min_eigenvalue": 8.61170514311615e-10,
+          "upper_gap_min_eigenvalue": 8.61170514311615e-10
+        }
+      },
+      "radius_by_shift": {
+        "q0": {
+          "cutoff": 139.0,
+          "global_integer_radius": 121.68024640586226,
+          "finite_radius": 121.68024640586226,
+          "n": 837.0
+        },
+        "shift_source": {
+          "cutoff": 139.0,
+          "global_integer_radius": 121.67242084150578,
+          "finite_radius": 121.67242084150578,
+          "n": 837.0
+        }
+      },
+      "tau_by_shift": {
+        "q0": 0.0013142982899797624,
+        "shift_source": 0.0013143831876296572
+      },
+      "stored_tau": 0.0013143831876296572,
+      "tau_bound_verified": true,
+      "zero_shift_radius_not_smaller": true,
+      "rounding_complex_component_max": 0.0,
+      "coarse_0_1_percent_benchmark": {
+        "value": 0.001,
+        "label": "non-equivalent scale reference, not a stability threshold",
+        "generalized_delta_min_over_benchmark": 0.0009694305929060997
+      }
+    }
+  ],
+  "coarse_benchmark_note": "0.1% is shown only as a clearly labeled non-equivalent scale reference, not as a stability criterion",
+  "interpretation_limit": "does not determine the sign of the full spectrum and does not establish automatic translation neutrality",
+  "exact_next_discriminating_step": "repeat the increment with an aperture-resolved lifted residual and an independently assembled full Jacobian spectral test",
+  "reproducible_cli": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python tools/bressloff_shift_increment.py --input reports/bressloff-translation-form.json --out reports/bressloff-shift-increment.json"
+}

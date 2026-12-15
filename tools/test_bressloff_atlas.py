@@ -3,7 +3,8 @@ import json
 import re
 import unittest
 
-from bressloff_release import bundle, ROOT, STUDIES, sources
+from bressloff_release import (bundle, ROOT, STUDIES, NEW_114_STUDIES,
+                               missing_required_files, sources, required_114_files)
 
 
 def load(stem):
@@ -62,10 +63,88 @@ class AtlasTest(unittest.TestCase):
             self.assertTrue(report.is_file())
             self.assertFalse(json.loads(report.read_bytes()).get("calibration_claim_allowed",False))
             self.assertIn(report.relative_to(ROOT).as_posix(), archive)
-        for study in ("odd-trace", "translation-form", "phase-path"):
-            self.assertNotIn(study,STUDIES)
-            for prefix in ("", "test_"):
-                self.assertNotIn(f"tools/{prefix}bressloff_{study.replace('-', '_')}.py", archive)
+
+    def test_114_completed_reports_metadata(self):
+        for study in NEW_114_STUDIES:
+            path=ROOT/"reports"/f"bressloff-{study}.json"
+            self.assertTrue(path.is_file(), path.as_posix())
+            report=json.loads(path.read_bytes())
+            for key in ("model_family","source_key","implementation_status",
+                        "public_claim_level","rights_status"):
+                self.assertIsInstance(report.get(key),str)
+                self.assertTrue(report[key])
+            self.assertEqual(report["model_family"],"bressloff_orientation_hypercolumn")
+            self.assertEqual(report["source_key"],"bressloff-2001")
+            self.assertFalse(report["calibration_claim_allowed"])
+            self.assertRegex(report["public_claim_level"].lower(),
+                             r"bounded|conditional|finite|sampled")
+
+    def test_114_required_files_exist_and_are_in_source_set(self):
+        self.assertEqual(missing_required_files(), (),
+                         "pending 1.14 files: " + ", ".join(missing_required_files()))
+        archive=set(sources())
+        for name in required_114_files():
+            self.assertIn(name, archive)
+        readme=(ROOT/"tools"/"bressloff_release.py").read_text(encoding="utf-8")
+        self.assertIn("docs/BRESSLOFF_FIGURE38_114.md", readme)
+        self.assertNotIn("Bressloff-reproduction-1.13.html", readme)
+        self.assertNotRegex(readme, r"[A-Za-z]:[\\/]|/Users/|/home/|private/")
+
+    def test_114_summary_links_resolve_in_archive(self):
+        import posixpath
+        files=sources()
+        overview=files["docs/BRESSLOFF_FIGURE38_114.md"].decode()
+        links=re.findall(r"\]\(([^)]+)\)",overview)
+        self.assertGreater(len(links),20)
+        for link in links:
+            if not link.startswith(("https://","#")):
+                self.assertIn(posixpath.normpath("docs/"+link.split("#")[0]),files)
+
+    def test_114_endpoint_keeps_all_three_waves_under_refinement(self):
+        data=load("odd-endpoint")
+        for row in [data["endpoint"],data["n39_dealiased_check"]]:
+            self.assertEqual(row["excess"],0.10)
+            self.assertEqual(row["status"],"converged")
+            for key in ("residual_p5n","independent_residual_p5n","residual_7n","translation_residual"):
+                self.assertLessEqual(row[key],1.e-10)
+            self.assertGreater(min(row["amplitude_magnitudes"]),0.1)
+            self.assertAlmostEqual(row["invariant_product_phase"],-1.5783,delta=0.0002)
+
+    def test_114_modal_distance_normalization(self):
+        import numpy as np
+        from bressloff_oversample import b
+        h=b.Hexagon("even",45,48)
+        waves=np.vstack([h.waves,h.waves.conj()])
+        gram=waves @ waves.conj().T / waves.shape[1]
+        np.testing.assert_allclose(gram,np.eye(6),atol=1.e-12,rtol=0.)
+
+    def test_114_matched_states_remain_distinct(self):
+        import math
+        comparison=load("odd-compare")
+        self.assertEqual(comparison["retained_grid"],45)
+        self.assertEqual(sorted(row["target_excess"] for row in comparison["rows"]),[.06,.08,.10])
+        for row in comparison["rows"]:
+            self.assertTrue(row["same_gain"] and row["same_resolution"])
+            self.assertEqual(row["target_excess"],row["attained_excess"])
+            self.assertTrue(row["branch_identity_guard"]["passed"])
+            previous=row["seed_gain"]
+            for step in row["gain_history"]:
+                self.assertLessEqual(abs(previous-step["requested_excess"]),.001000001)
+                self.assertGreater(step["branch_min_magnitude"],.05)
+                self.assertLess(abs(step["branch_invariant_phase"]+1.578),.01)
+                self.assertLessEqual(step["residual_5n"],1.e-10)
+                previous=step["requested_excess"]
+            self.assertEqual(previous,row["target_excess"])
+            ref=row["reverse_loaded_metrics"]
+            odd=row["odd_metrics"]
+            self.assertLess(abs(ref["invariant_product_phase"]),1.e-10)
+            for metric in (ref,odd):
+                for key in ("residual_3n","residual_5n","independent_residual_3n"):
+                    self.assertLessEqual(metric[key],1.e-10)
+            bound=math.sqrt(2)*math.dist(odd["amplitude_magnitudes_sorted"],
+                                         ref["amplitude_magnitudes_sorted"])/ref["rms"]
+            self.assertAlmostEqual(bound,odd["projector_relative_lower_bound"],places=12)
+            self.assertGreater(bound,.48)
 
     def test_followup_doc_is_relative_and_scope_limited(self):
         doc=(ROOT/"docs"/"BRESSLOFF_FIGURE38_FOLLOWUP.md").read_text(encoding="utf-8")

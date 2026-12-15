@@ -1,0 +1,1866 @@
+{
+  "format": "bressloff-phase-path-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "bounded square bordered-GMRES invariant-phase continuation from odd-switch seed",
+  "public_claim_level": "sampled finite-grid connection diagnostic; no global branch claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "kernel": "finite",
+  "bias": 0.01,
+  "orientations": 48,
+  "continuation_parameter": "unwrapped invariant triad phase in radians; conjugate seed selected when useful",
+  "constraints": [
+    "Im(A2)=0",
+    "Im(A3)=0",
+    "Im(exp(-i target_phase) A1)=0"
+  ],
+  "n19": {
+    "rows": [
+      {
+        "target_phase": -3.106745134932468,
+        "status": "seed",
+        "iterations": 3,
+        "metrics": {
+          "target_phase": -3.106745134932468,
+          "recovered_phase": -3.106745134932468,
+          "gain_excess": 0.0012746341599220703,
+          "amplitudes_complex": [
+            [
+              -0.024644539792124318,
+              -0.0008591488573760364
+            ],
+            [
+              0.011457825571341602,
+              -5.1256834008548315e-20
+            ],
+            [
+              0.011457825571194218,
+              4.100546720683865e-19
+            ]
+          ],
+          "amplitude_moduli": [
+            0.0246595109100876,
+            0.011457825571341602,
+            0.011457825571194218
+          ],
+          "product_modulus": 3.237344161232842e-06,
+          "phase_error": 0.0,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 1.0961717644697444e-14,
+          "residual_5n": 1.0966921815125374e-14,
+          "independent_residual": 1.0965187091649398e-14,
+          "rotated_first_amplitude_sign": 0.0246595109100876,
+          "distance_to_base_mod_translation": 0.009104889958123176,
+          "inversion_odd_distance": 0.029129546669903545
+        }
+      },
+      {
+        "target_phase": -3.101745134932,
+        "status": "converged",
+        "history": [
+          0.004999979167160881,
+          3.463226700908775e-07,
+          2.608520598139896e-12
+        ],
+        "gmres_codes": [
+          0,
+          0
+        ],
+        "linear_residuals": [
+          3.1322592304735243e-16,
+          3.705630232952399e-15
+        ],
+        "phase_translation_rank_min": 0.25330414123764666,
+        "residual_5n": 2.38073449843057e-14,
+        "independent_residual": 2.38073449843057e-14,
+        "gauge_residual_inf": 2.608520598139896e-12,
+        "amplitude_min": 0.011458475663157322,
+        "recovered_phase": -3.1017451349293848,
+        "phase_error": 2.6152413568070187e-12,
+        "rotated_first_amplitude_sign": 0.02466134178402064,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -3.101745134932,
+          "recovered_phase": -3.1017451349293848,
+          "gain_excess": 0.0012748061236739084,
+          "amplitudes_complex": [
+            [
+              -0.0246417654301996,
+              -0.000982433240124765
+            ],
+            [
+              0.011458475663157322,
+              4.1184866125868574e-17
+            ],
+            [
+              0.01145847566317724,
+              3.339382735656923e-17
+            ]
+          ],
+          "amplitude_moduli": [
+            0.02466134178402064,
+            0.011458475663157322,
+            0.01145847566317724
+          ],
+          "product_modulus": 3.2379519189133866e-06,
+          "phase_error": 2.6152413568070187e-12,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 2.3821222772113515e-14,
+          "residual_5n": 2.38073449843057e-14,
+          "independent_residual": 2.38073449843057e-14,
+          "rotated_first_amplitude_sign": 0.02466134178402064,
+          "distance_to_base_mod_translation": 0.010412450468567955,
+          "inversion_odd_distance": 0.033311559106764234,
+          "phase_translation_rank_min": 0.25330414123764666,
+          "linear_residuals": [
+            3.1322592304735243e-16,
+            3.705630232952399e-15
+          ]
+        }
+      },
+      {
+        "target_phase": -3.0,
+        "status": "converged",
+        "history": [
+          0.0005342454617980817,
+          1.7124799790043802e-06,
+          3.529328218565553e-11,
+          1.4497264753572138e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          1.6580440278029937e-15,
+          1.1137073931289491e-15,
+          1.5413749417666236e-15
+        ],
+        "phase_translation_rank_min": 0.25170179639267837,
+        "residual_5n": 3.0704605524789486e-16,
+        "independent_residual": 3.191891195797325e-16,
+        "gauge_residual_inf": 1.4497264753572138e-15,
+        "amplitude_min": 0.011490768317959943,
+        "recovered_phase": -2.999999999999996,
+        "phase_error": 3.9968028886505635e-15,
+        "rotated_first_amplitude_sign": 0.024752238558466467,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -3.0,
+          "recovered_phase": -2.999999999999996,
+          "gain_excess": 0.001283358724366627,
+          "amplitudes_complex": [
+            [
+              -0.024504530446946025,
+              -0.0034930361048705716
+            ],
+            [
+              0.011490768317959943,
+              1.5940875376658525e-17
+            ],
+            [
+              0.011490768317984632,
+              1.66584710527782e-17
+            ]
+          ],
+          "amplitude_moduli": [
+            0.024752238558466467,
+            0.011490768317959943,
+            0.011490768317984632
+          ],
+          "product_modulus": 3.268230048536353e-06,
+          "phase_error": 3.9968028886505635e-15,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 3.0834709785487746e-16,
+          "residual_5n": 3.0704605524789486e-16,
+          "independent_residual": 3.191891195797325e-16,
+          "rotated_first_amplitude_sign": 0.024752238558466467,
+          "distance_to_base_mod_translation": 0.03722178971763775,
+          "inversion_odd_distance": 0.11879769615609678,
+          "phase_translation_rank_min": 0.25170179639267837,
+          "linear_residuals": [
+            1.6580440278029937e-15,
+            1.1137073931289491e-15,
+            1.5413749417666236e-15
+          ]
+        }
+      },
+      {
+        "target_phase": -2.8,
+        "status": "converged",
+        "history": [
+          0.006906066131722278,
+          0.0001371956275007183,
+          4.784892637493153e-07,
+          1.1532287147692298e-10,
+          1.5598923826400094e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          1.9414073576757442e-15,
+          3.939456434140725e-15,
+          8.172939073890862e-16,
+          1.5814591826561515e-15
+        ],
+        "phase_translation_rank_min": 0.24416036029835597,
+        "residual_5n": 2.0816681711721685e-16,
+        "independent_residual": 2.3592239273284576e-16,
+        "gauge_residual_inf": 1.5598923826400094e-15,
+        "amplitude_min": 0.011665020148530304,
+        "recovered_phase": -2.7999999999999954,
+        "phase_error": 4.440892098500626e-15,
+        "rotated_first_amplitude_sign": 0.025241250670892425,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -2.8,
+          "recovered_phase": -2.7999999999999954,
+          "gain_excess": 0.0013298759361204996,
+          "amplitudes_complex": [
+            [
+              -0.023782870288532584,
+              -0.008455519869863787
+            ],
+            [
+              0.011665020148530304,
+              1.819617607303465e-17
+            ],
+            [
+              0.011665020148542574,
+              1.574866224912647e-17
+            ]
+          ],
+          "amplitude_moduli": [
+            0.025241250670892425,
+            0.011665020148530304,
+            0.011665020148542574
+          ],
+          "product_modulus": 3.4346450056187828e-06,
+          "phase_error": 4.440892098500626e-15,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 2.0816681711721685e-16,
+          "residual_5n": 2.0816681711721685e-16,
+          "independent_residual": 2.3592239273284576e-16,
+          "rotated_first_amplitude_sign": 0.025241250670892425,
+          "distance_to_base_mod_translation": 0.09271184162508998,
+          "inversion_odd_distance": 0.2921125639788452,
+          "phase_translation_rank_min": 0.24416036029835597,
+          "linear_residuals": [
+            1.9414073576757442e-15,
+            3.939456434140725e-15,
+            8.172939073890862e-16,
+            1.5814591826561515e-15
+          ]
+        }
+      },
+      {
+        "target_phase": -2.6,
+        "status": "converged",
+        "history": [
+          0.014630364650912397,
+          0.0004072902871607464,
+          4.024461311710677e-06,
+          3.402975092551417e-09,
+          4.5689186436453566e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          2.3576447402774204e-16,
+          1.176901458233015e-15,
+          4.4165757188421913e-16,
+          7.825136021549802e-16
+        ],
+        "phase_translation_rank_min": 0.23509159282915065,
+        "residual_5n": 2.400857290751901e-15,
+        "independent_residual": 2.400857290751901e-15,
+        "gauge_residual_inf": 4.5689186436453566e-15,
+        "amplitude_min": 0.012008337106430862,
+        "recovered_phase": -2.599999999999994,
+        "phase_error": 6.217248937900877e-15,
+        "rotated_first_amplitude_sign": 0.02619786631764122,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -2.6,
+          "recovered_phase": -2.599999999999994,
+          "gain_excess": 0.001423331800443128,
+          "amplitudes_complex": [
+            [
+              -0.022448657009849854,
+              -0.01350503602553948
+            ],
+            [
+              0.012008337106430862,
+              9.405629040568616e-18
+            ],
+            [
+              0.012008337106448835,
+              8.63677653044039e-18
+            ]
+          ],
+          "amplitude_moduli": [
+            0.026197866317641216,
+            0.012008337106430862,
+            0.012008337106448835
+          ],
+          "product_modulus": 3.777736516284126e-06,
+          "phase_error": 6.217248937900877e-15,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 2.400857290751901e-15,
+          "residual_5n": 2.400857290751901e-15,
+          "independent_residual": 2.400857290751901e-15,
+          "rotated_first_amplitude_sign": 0.02619786631764122,
+          "distance_to_base_mod_translation": 0.15612777239084405,
+          "inversion_odd_distance": 0.47967880510509747,
+          "phase_translation_rank_min": 0.23509159282915065,
+          "linear_residuals": [
+            2.3576447402774204e-16,
+            1.176901458233015e-15,
+            4.4165757188421913e-16,
+            7.825136021549802e-16
+          ]
+        }
+      },
+      {
+        "target_phase": -2.4,
+        "status": "converged",
+        "history": [
+          0.020634964821497556,
+          0.0005388855022945842,
+          7.60073781119086e-06,
+          8.316505291408724e-09,
+          1.3185052425037342e-14
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          2.42861286636753e-16,
+          1.2763227974499358e-15,
+          6.735589432141548e-16,
+          2.6589102845288213e-15
+        ],
+        "phase_translation_rank_min": 0.22330839390310558,
+        "residual_5n": 8.03523914072457e-15,
+        "independent_residual": 8.076872504148014e-15,
+        "gauge_residual_inf": 1.3185052425037342e-14,
+        "amplitude_min": 0.012575649984974803,
+        "recovered_phase": -2.3999999999999915,
+        "phase_error": 8.43769498715119e-15,
+        "rotated_first_amplitude_sign": 0.027760727954031603,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -2.4,
+          "recovered_phase": -2.3999999999999915,
+          "gain_excess": 0.0015829762844030673,
+          "amplitudes_complex": [
+            [
+              -0.020470586332152835,
+              -0.018751349598245703
+            ],
+            [
+              0.012575649984974803,
+              -3.408579461568463e-17
+            ],
+            [
+              0.012575649984987992,
+              -2.596158642532972e-17
+            ]
+          ],
+          "amplitude_moduli": [
+            0.027760727954031606,
+            0.012575649984974803,
+            0.012575649984987992
+          ],
+          "product_modulus": 4.39027508156886e-06,
+          "phase_error": 8.43769498715119e-15,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 8.049116928532385e-15,
+          "residual_5n": 8.03523914072457e-15,
+          "independent_residual": 8.076872504148014e-15,
+          "rotated_first_amplitude_sign": 0.027760727954031603,
+          "distance_to_base_mod_translation": 0.23458820543665357,
+          "inversion_odd_distance": 0.6911526944408458,
+          "phase_translation_rank_min": 0.22330839390310558,
+          "linear_residuals": [
+            2.42861286636753e-16,
+            1.2763227974499358e-15,
+            6.735589432141548e-16,
+            2.6589102845288213e-15
+          ]
+        }
+      },
+      {
+        "target_phase": -2.2,
+        "status": "converged",
+        "history": [
+          0.02734601229373478,
+          0.0006163702970627642,
+          1.3022815263172465e-05,
+          2.2707430255592136e-08,
+          1.2327494476254333e-13
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          5.169475958410885e-16,
+          7.549042963955029e-16,
+          2.721975447953706e-16,
+          8.66061147123713e-16
+        ],
+        "phase_translation_rank_min": 0.2055400879109156,
+        "residual_5n": 5.19306819768417e-14,
+        "independent_residual": 5.1986193128072955e-14,
+        "gauge_residual_inf": 1.2327494476254333e-13,
+        "amplitude_min": 0.013485051692816337,
+        "recovered_phase": -2.1999999999998754,
+        "phase_error": 1.247890679678676e-13,
+        "rotated_first_amplitude_sign": 0.03022662904920133,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -2.2,
+          "recovered_phase": -2.1999999999998754,
+          "gain_excess": 0.0018522845618515413,
+          "amplitudes_complex": [
+            [
+              -0.017788404966314862,
+              -0.024438120885870225
+            ],
+            [
+              0.013485051692816337,
+              4.7668855627949934e-18
+            ],
+            [
+              0.013485051692845832,
+              1.3019235838171271e-17
+            ]
+          ],
+          "amplitude_moduli": [
+            0.030226629049201332,
+            0.013485051692816337,
+            0.013485051692845832
+          ],
+          "product_modulus": 5.496610301150123e-06,
+          "phase_error": 1.247890679678676e-13,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 5.194455976464951e-14,
+          "residual_5n": 5.19306819768417e-14,
+          "independent_residual": 5.1986193128072955e-14,
+          "rotated_first_amplitude_sign": 0.03022662904920133,
+          "distance_to_base_mod_translation": 0.3407229806560476,
+          "inversion_odd_distance": 0.9360278321061271,
+          "phase_translation_rank_min": 0.2055400879109156,
+          "linear_residuals": [
+            5.169475958410885e-16,
+            7.549042963955029e-16,
+            2.721975447953706e-16,
+            8.66061147123713e-16
+          ]
+        }
+      },
+      {
+        "target_phase": -2.0,
+        "status": "converged",
+        "history": [
+          0.0355982975529497,
+          0.000522082891499846,
+          1.8313021686903276e-05,
+          6.884600170379255e-08,
+          1.9919198817406037e-12,
+          3.1251214127325246e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          7.619836877308561e-16,
+          1.6305593263541795e-15,
+          1.2856469361333112e-15,
+          1.077352214991378e-15,
+          2.9261673023975274e-15
+        ],
+        "phase_translation_rank_min": 0.18102746149768126,
+        "residual_5n": 4.0245584642661925e-16,
+        "independent_residual": 4.163336342344337e-16,
+        "gauge_residual_inf": 3.1251214127325246e-15,
+        "amplitude_min": 0.01502381947803343,
+        "recovered_phase": -2.000000000000008,
+        "phase_error": -7.993605777301127e-15,
+        "rotated_first_amplitude_sign": 0.03431267771327187,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -2.0,
+          "recovered_phase": -2.000000000000008,
+          "gain_excess": 0.002344897818880512,
+          "amplitudes_complex": [
+            [
+              -0.01427911228383981,
+              -0.031200429552176986
+            ],
+            [
+              0.01502381947803343,
+              -4.6951259951830254e-17
+            ],
+            [
+              0.0150238194780919,
+              -3.398328094766753e-17
+            ]
+          ],
+          "amplitude_moduli": [
+            0.03431267771327187,
+            0.01502381947803343,
+            0.0150238194780919
+          ],
+          "product_modulus": 7.744891255607426e-06,
+          "phase_error": -7.993605777301127e-15,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 3.95516952522712e-16,
+          "residual_5n": 4.0245584642661925e-16,
+          "independent_residual": 4.163336342344337e-16,
+          "rotated_first_amplitude_sign": 0.03431267771327187,
+          "distance_to_base_mod_translation": 0.5029637484056442,
+          "inversion_odd_distance": 1.2156225075492275,
+          "phase_translation_rank_min": 0.18102746149768126,
+          "linear_residuals": [
+            7.619836877308561e-16,
+            1.6305593263541795e-15,
+            1.2856469361333112e-15,
+            1.077352214991378e-15,
+            2.9261673023975274e-15
+          ]
+        }
+      },
+      {
+        "target_phase": -1.9391180944,
+        "status": "converged",
+        "history": [
+          0.009778691587860851,
+          6.460322467237507e-05,
+          1.944598346972248e-07,
+          4.75641616034397e-12,
+          1.1411800810018249e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          1.5439038936193583e-16,
+          3.4123107357131756e-16,
+          1.0010744297798454e-15,
+          1.060957044594231e-15
+        ],
+        "phase_translation_rank_min": 0.17353691287623987,
+        "residual_5n": 4.718447854656915e-16,
+        "independent_residual": 4.718447854656915e-16,
+        "gauge_residual_inf": 1.1411800810018249e-15,
+        "amplitude_min": 0.015720474096641037,
+        "recovered_phase": -1.9391180944000022,
+        "phase_error": -2.220446049250313e-15,
+        "rotated_first_amplitude_sign": 0.03613423575302958,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -1.9391180944,
+          "recovered_phase": -1.9391180944000022,
+          "gain_excess": 0.0025829283638924834,
+          "amplitudes_complex": [
+            [
+              -0.013010141032237105,
+              -0.033710817607658546
+            ],
+            [
+              0.015720474096641037,
+              -1.793989190299191e-17
+            ],
+            [
+              0.015720474096752722,
+              -9.610656376602809e-18
+            ]
+          ],
+          "amplitude_moduli": [
+            0.03613423575302958,
+            0.015720474096641037,
+            0.015720474096752722
+          ],
+          "product_modulus": 8.929973135103128e-06,
+          "phase_error": -2.220446049250313e-15,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 4.996003610813204e-16,
+          "residual_5n": 4.718447854656915e-16,
+          "independent_residual": 4.718447854656915e-16,
+          "rotated_first_amplitude_sign": 0.03613423575302958,
+          "distance_to_base_mod_translation": 0.5734828957785726,
+          "inversion_odd_distance": 1.304200459322467,
+          "phase_translation_rank_min": 0.17353691287623987,
+          "linear_residuals": [
+            1.5439038936193583e-16,
+            3.4123107357131756e-16,
+            1.0010744297798454e-15,
+            1.060957044594231e-15
+          ]
+        }
+      },
+      {
+        "target_phase": -1.8,
+        "status": "converged",
+        "history": [
+          0.021697881545787855,
+          0.0005036050506597426,
+          8.948177333420226e-06,
+          6.649617933591673e-09,
+          8.423725254889008e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          4.978306912222385e-15,
+          2.0861238644812713e-15,
+          3.416628802917527e-16,
+          8.58194513081543e-16
+        ],
+        "phase_translation_rank_min": 0.14771049428217548,
+        "residual_5n": 2.609024107869118e-15,
+        "independent_residual": 2.581268532253489e-15,
+        "gauge_residual_inf": 8.423725254889008e-15,
+        "amplitude_min": 0.018165432744738735,
+        "recovered_phase": -1.8000000000000076,
+        "phase_error": -7.549516567451064e-15,
+        "rotated_first_amplitude_sign": 0.04242220932405407,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -1.8,
+          "recovered_phase": -1.8000000000000076,
+          "gain_excess": 0.003490696340586346,
+          "amplitudes_complex": [
+            [
+              -0.009638414819934046,
+              -0.04131276804684886
+            ],
+            [
+              0.018165432744738735,
+              1.4864481862479012e-17
+            ],
+            [
+              0.018165432745838303,
+              -7.175956761196764e-19
+            ]
+          ],
+          "amplitude_moduli": [
+            0.04242220932405407,
+            0.018165432744738735,
+            0.018165432745838303
+          ],
+          "product_modulus": 1.3998605643518979e-05,
+          "phase_error": -7.549516567451064e-15,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 2.581268532253489e-15,
+          "residual_5n": 2.609024107869118e-15,
+          "independent_residual": 2.581268532253489e-15,
+          "rotated_first_amplitude_sign": 0.04242220932405407,
+          "distance_to_base_mod_translation": 0.8151832057159805,
+          "inversion_odd_distance": 1.4953352969355174,
+          "phase_translation_rank_min": 0.14771049428217548,
+          "linear_residuals": [
+            4.978306912222385e-15,
+            2.0861238644812713e-15,
+            3.416628802917527e-16,
+            8.58194513081543e-16
+          ]
+        }
+      },
+      {
+        "target_phase": -1.5,
+        "status": "unresolved",
+        "history": [
+          0.1115672997722794,
+          0.018747319183187266,
+          0.016128318152010313,
+          0.005233058240755537,
+          0.0016258711933763903,
+          0.0005172535780345999,
+          0.00016853061972812544,
+          5.5605113978946846e-05,
+          2.3624996044146335e-05,
+          1.854141615824221e-05
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          2.9004576518332215e-14,
+          4.342696264667148e-15,
+          2.2346024401422364e-15,
+          3.4312311335449135e-16,
+          3.1887910552103743e-16,
+          7.097959503138528e-16,
+          9.28727580951083e-16,
+          3.8902402491452857e-16,
+          4.2082666333109867e-16,
+          1.9466202609925008e-16
+        ],
+        "phase_translation_rank_min": 0.08900345224315111,
+        "residual_5n": 1.0633973655041484e-06,
+        "independent_residual": 1.0633973655076179e-06,
+        "gauge_residual_inf": 1.849476926150674e-05,
+        "amplitude_min": 0.0006368736954934314,
+        "recovered_phase": -1.4999815052307357,
+        "phase_error": 1.8494769264520983e-05,
+        "rotated_first_amplitude_sign": 0.0015281458945084082,
+        "all_amplitudes_nonzero": true,
+        "converged": false,
+        "failure": "residual_or_gauge_or_sign_check",
+        "metrics": {
+          "target_phase": -1.5,
+          "recovered_phase": -1.4999815052307357,
+          "gain_excess": -0.000137080877083688,
+          "amplitudes_complex": [
+            [
+              0.00010812495622477874,
+              -0.001524315869346991
+            ],
+            [
+              0.0006368736954934314,
+              4.565061778886334e-19
+            ],
+            [
+              0.0006368738045505003,
+              6.6954239423666235e-19
+            ]
+          ],
+          "amplitude_moduli": [
+            0.0015281458947697642,
+            0.0006368736954934314,
+            0.0006368738045505003
+          ],
+          "product_modulus": 6.198284651687171e-10,
+          "phase_error": 1.8494769264520983e-05,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 1.063397365503281e-06,
+          "residual_5n": 1.0633973655041484e-06,
+          "independent_residual": 1.0633973655076179e-06,
+          "rotated_first_amplitude_sign": 0.0015281458945084082,
+          "distance_to_base_mod_translation": 0.9452293098752625,
+          "inversion_odd_distance": 1.6803479831884058,
+          "phase_translation_rank_min": 0.08900345224315111,
+          "linear_residuals": [
+            2.9004576518332215e-14,
+            4.342696264667148e-15,
+            2.2346024401422364e-15,
+            3.4312311335449135e-16,
+            3.1887910552103743e-16,
+            7.097959503138528e-16,
+            9.28727580951083e-16,
+            3.8902402491452857e-16,
+            4.2082666333109867e-16,
+            1.9466202609925008e-16
+          ]
+        }
+      }
+    ],
+    "successful_rows": 10
+  },
+  "n25": {
+    "target_phase": -1.5,
+    "status": "unresolved",
+    "info": {
+      "history": [
+        0.11156729980922592,
+        0.018747319882660273,
+        0.016128327380631587,
+        0.0052330594696499595,
+        0.0016258714718882577,
+        0.0005172536982627144,
+        0.0001685306691928862,
+        5.5605132493679155e-05,
+        2.4367952180363167e-05,
+        1.85414220861881e-05
+      ],
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "linear_residuals": [
+        4.15698794274747e-14,
+        2.4781318973497693e-15,
+        2.8753314456476452e-15,
+        7.22167534355937e-16,
+        5.819997261902188e-16,
+        1.5556670313460663e-15,
+        2.9704563834460986e-16,
+        5.722314543004827e-16,
+        5.879658845235497e-16,
+        4.1753980915132383e-16
+      ],
+      "phase_translation_rank_min": 0.06764262318284889,
+      "residual_5n": 1.083677546308802e-06,
+      "independent_residual": 1.0836775463061998e-06,
+      "gauge_residual_inf": 1.8494775144735572e-05,
+      "amplitude_min": 0.0006368735939059187,
+      "recovered_phase": -1.499981505224852,
+      "phase_error": 1.8494775147814835e-05,
+      "rotated_first_amplitude_sign": 0.001528145401133418,
+      "all_amplitudes_nonzero": true,
+      "converged": false,
+      "failure": "residual_or_gauge_or_sign_check"
+    },
+    "metrics": {
+      "target_phase": -1.5,
+      "recovered_phase": -1.499981505224852,
+      "gain_excess": -0.0001370808834484297,
+      "amplitudes_complex": [
+        [
+          0.0001081249213246785,
+          -0.0015243153772079214
+        ],
+        [
+          0.0006368735939059187,
+          5.893433889051873e-19
+        ],
+        [
+          0.0006368735967931094,
+          7.975102060224042e-19
+        ]
+      ],
+      "amplitude_moduli": [
+        0.0015281454013947743,
+        0.0006368735939059187,
+        0.0006368735967931094
+      ],
+      "product_modulus": 6.198279639863285e-10,
+      "phase_error": 1.8494775147814835e-05,
+      "all_amplitudes_nonzero": true,
+      "residual_3n": 1.0836775463122714e-06,
+      "residual_5n": 1.083677546308802e-06,
+      "independent_residual": 1.0836775463061998e-06,
+      "rotated_first_amplitude_sign": 0.001528145401133418,
+      "distance_to_base_mod_translation": 0.9452293264988735,
+      "inversion_odd_distance": 1.6803478506748475,
+      "phase_translation_rank_min": 0.06764262318284889,
+      "linear_residuals": [
+        4.15698794274747e-14,
+        2.4781318973497693e-15,
+        2.8753314456476452e-15,
+        7.22167534355937e-16,
+        5.819997261902188e-16,
+        1.5556670313460663e-15,
+        2.9704563834460986e-16,
+        5.722314543004827e-16,
+        5.879658845235497e-16,
+        4.1753980915132383e-16
+      ]
+    },
+    "rows": [
+      {
+        "target_phase": -3.1151068190685094,
+        "metrics": {
+          "target_phase": -3.1151068190685094,
+          "recovered_phase": -3.1151068190685094,
+          "gain_excess": 0.0012743980866562,
+          "amplitudes_complex": [
+            [
+              -0.02464834937416727,
+              -0.0006529847993764911
+            ],
+            [
+              0.011456933026033178,
+              -2.4276876805136756e-18
+            ],
+            [
+              0.011456933026437912,
+              6.513308411134252e-19
+            ]
+          ],
+          "amplitude_moduli": [
+            0.0246569973033869,
+            0.011456933026033178,
+            0.011456933026437912
+          ],
+          "product_modulus": 3.2365098744020864e-06,
+          "phase_error": 0.0,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 1.1313866510320736e-14,
+          "residual_5n": 1.1324274851176597e-14,
+          "independent_residual": 1.132774429812855e-14,
+          "rotated_first_amplitude_sign": 0.0246569973033869,
+          "distance_to_base_mod_translation": 0.006919208573450412,
+          "inversion_odd_distance": 0.022137666914355716
+        },
+        "status": "seed",
+        "iterations": 3
+      },
+      {
+        "target_phase": -3.101745134932,
+        "status": "converged",
+        "history": [
+          0.013361286552896217,
+          1.879289330259986e-06,
+          1.0092046701893169e-10,
+          4.314878638734553e-16
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          1.757833832282494e-16,
+          3.810921931892081e-16,
+          4.75041653842944e-16
+        ],
+        "phase_translation_rank_min": 0.19249798192659792,
+        "residual_5n": 2.0816681711721685e-16,
+        "independent_residual": 2.3592239273284576e-16,
+        "gauge_residual_inf": 4.314878638734553e-16,
+        "amplitude_min": 0.011458475699902828,
+        "recovered_phase": -3.101745134931999,
+        "phase_error": 8.881784197001252e-16,
+        "rotated_first_amplitude_sign": 0.0246613417764565,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -3.101745134932,
+          "recovered_phase": -3.101745134931999,
+          "gain_excess": 0.0012748061256709464,
+          "amplitudes_complex": [
+            [
+              -0.02464176542264403,
+              -0.0009824332397591626
+            ],
+            [
+              0.011458475699902828,
+              3.641531520770514e-18
+            ],
+            [
+              0.011458475699903749,
+              4.944193202997364e-18
+            ]
+          ],
+          "amplitude_moduli": [
+            0.0246613417764565,
+            0.011458475699902828,
+            0.011458475699903749
+          ],
+          "product_modulus": 3.237951938682064e-06,
+          "phase_error": 8.881784197001252e-16,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 2.0816681711721685e-16,
+          "residual_5n": 2.0816681711721685e-16,
+          "independent_residual": 2.3592239273284576e-16,
+          "rotated_first_amplitude_sign": 0.0246613417764565,
+          "distance_to_base_mod_translation": 0.010412450505612559,
+          "inversion_odd_distance": 0.03331155906931239,
+          "phase_translation_rank_min": 0.19249798192659792,
+          "linear_residuals": [
+            1.757833832282494e-16,
+            3.810921931892081e-16,
+            4.75041653842944e-16
+          ]
+        }
+      },
+      {
+        "target_phase": -3.0,
+        "status": "converged",
+        "history": [
+          0.0005727411943054885,
+          1.9792785518590215e-06,
+          4.732061964496381e-11,
+          3.6793836757169574e-16
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          1.1984476221944525e-15,
+          2.473654343522915e-16,
+          2.96516427409907e-16
+        ],
+        "phase_translation_rank_min": 0.19125209090709974,
+        "residual_5n": 1.8041124150158794e-16,
+        "independent_residual": 1.8041124150158794e-16,
+        "gauge_residual_inf": 3.6793836757169574e-16,
+        "amplitude_min": 0.011490768317903412,
+        "recovered_phase": -2.999999999999999,
+        "phase_error": 8.881784197001252e-16,
+        "rotated_first_amplitude_sign": 0.02475223855827867,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -3.0,
+          "recovered_phase": -2.999999999999999,
+          "gain_excess": 0.0012833587243489702,
+          "amplitudes_complex": [
+            [
+              -0.024504530446760108,
+              -0.003493036104844051
+            ],
+            [
+              0.011490768317903412,
+              3.582319626123838e-18
+            ],
+            [
+              0.011490768317912329,
+              1.8355687340469255e-18
+            ]
+          ],
+          "amplitude_moduli": [
+            0.02475223855827867,
+            0.011490768317903412,
+            0.011490768317912329
+          ],
+          "product_modulus": 3.268230048474913e-06,
+          "phase_error": 8.881784197001252e-16,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 1.8041124150158794e-16,
+          "residual_5n": 1.8041124150158794e-16,
+          "independent_residual": 1.8041124150158794e-16,
+          "rotated_first_amplitude_sign": 0.02475223855827867,
+          "distance_to_base_mod_translation": 0.0372217897172501,
+          "inversion_odd_distance": 0.1187976961560242,
+          "phase_translation_rank_min": 0.19125209090709974,
+          "linear_residuals": [
+            1.1984476221944525e-15,
+            2.473654343522915e-16,
+            2.96516427409907e-16
+          ]
+        }
+      },
+      {
+        "target_phase": -2.8,
+        "status": "converged",
+        "history": [
+          0.006906066291232247,
+          0.00013719562666623358,
+          4.784891091455137e-07,
+          1.1532252784864304e-10,
+          2.3603500602792826e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          2.6502119321198217e-15,
+          4.475828051376045e-16,
+          3.827234875106206e-16,
+          2.267322388925377e-15
+        ],
+        "phase_translation_rank_min": 0.18556187384432887,
+        "residual_5n": 2.220446049250313e-16,
+        "independent_residual": 2.498001805406602e-16,
+        "gauge_residual_inf": 2.3603500602792826e-15,
+        "amplitude_min": 0.011665020148513922,
+        "recovered_phase": -2.799999999999993,
+        "phase_error": 6.661338147750939e-15,
+        "rotated_first_amplitude_sign": 0.025241250670786933,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -2.8,
+          "recovered_phase": -2.799999999999993,
+          "gain_excess": 0.0013298759361115517,
+          "amplitudes_complex": [
+            [
+              -0.023782870288433185,
+              -0.008455519869828464
+            ],
+            [
+              0.011665020148513922,
+              2.7533531010703882e-17
+            ],
+            [
+              0.011665020148522054,
+              2.460254222569347e-17
+            ]
+          ],
+          "amplitude_moduli": [
+            0.025241250670786936,
+            0.011665020148513922,
+            0.011665020148522054
+          ],
+          "product_modulus": 3.434645005593563e-06,
+          "phase_error": 6.661338147750939e-15,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 2.220446049250313e-16,
+          "residual_5n": 2.220446049250313e-16,
+          "independent_residual": 2.498001805406602e-16,
+          "rotated_first_amplitude_sign": 0.025241250670786933,
+          "distance_to_base_mod_translation": 0.09271184162521588,
+          "inversion_odd_distance": 0.2921125639786,
+          "phase_translation_rank_min": 0.18556187384432887,
+          "linear_residuals": [
+            2.6502119321198217e-15,
+            4.475828051376045e-16,
+            3.827234875106206e-16,
+            2.267322388925377e-15
+          ]
+        }
+      },
+      {
+        "target_phase": -2.6,
+        "status": "converged",
+        "history": [
+          0.01463036465209846,
+          0.0004072902872387673,
+          4.0244613133771e-06,
+          3.4029744966142477e-09,
+          2.8155431966654224e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          2.368636713303719e-16,
+          1.9349214071262555e-15,
+          7.351912145146399e-16,
+          2.791353001204543e-15
+        ],
+        "phase_translation_rank_min": 0.17866961055031808,
+        "residual_5n": 2.525757381022231e-15,
+        "independent_residual": 2.4980018054066022e-15,
+        "gauge_residual_inf": 2.8155431966654224e-15,
+        "amplitude_min": 0.01200833710642201,
+        "recovered_phase": -2.6000000000000036,
+        "phase_error": -3.552713678800501e-15,
+        "rotated_first_amplitude_sign": 0.026197866317561214,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -2.6,
+          "recovered_phase": -2.6000000000000036,
+          "gain_excess": 0.0014233318004357968,
+          "amplitudes_complex": [
+            [
+              -0.022448657009781343,
+              -0.013505036025498166
+            ],
+            [
+              0.01200833710642201,
+              -3.380999184325143e-17
+            ],
+            [
+              0.01200833710642965,
+              -2.6793382327620446e-17
+            ]
+          ],
+          "amplitude_moduli": [
+            0.026197866317561214,
+            0.01200833710642201,
+            0.01200833710642965
+          ],
+          "product_modulus": 3.7777365162637696e-06,
+          "phase_error": -3.552713678800501e-15,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 2.4980018054066022e-15,
+          "residual_5n": 2.525757381022231e-15,
+          "independent_residual": 2.4980018054066022e-15,
+          "rotated_first_amplitude_sign": 0.026197866317561214,
+          "distance_to_base_mod_translation": 0.15612777239143655,
+          "inversion_odd_distance": 0.47967880510476685,
+          "phase_translation_rank_min": 0.17866961055031808,
+          "linear_residuals": [
+            2.368636713303719e-16,
+            1.9349214071262555e-15,
+            7.351912145146399e-16,
+            2.791353001204543e-15
+          ]
+        }
+      },
+      {
+        "target_phase": -2.4,
+        "status": "converged",
+        "history": [
+          0.020634964821878248,
+          0.0005388855023023845,
+          7.600737811326295e-06,
+          8.316505166452842e-09,
+          1.4872239228274332e-14
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          3.8163916471489756e-16,
+          1.744372875311928e-15,
+          9.092820557647043e-16,
+          6.560000671504958e-16
+        ],
+        "phase_translation_rank_min": 0.16971437936669764,
+        "residual_5n": 8.007483565108942e-15,
+        "independent_residual": 8.007483565108942e-15,
+        "gauge_residual_inf": 1.4872239228274332e-14,
+        "amplitude_min": 0.012575649984982451,
+        "recovered_phase": -2.3999999999999857,
+        "phase_error": 1.4210854715202004e-14,
+        "rotated_first_amplitude_sign": 0.027760727953969708,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -2.4,
+          "recovered_phase": -2.3999999999999857,
+          "gain_excess": 0.0015829762843981238,
+          "amplitudes_complex": [
+            [
+              -0.02047058633210716,
+              -0.018751349598203928
+            ],
+            [
+              0.012575649984982451,
+              2.0724163126336255e-19
+            ],
+            [
+              0.01257564998498306,
+              -7.342274936187702e-18
+            ]
+          ],
+          "amplitude_moduli": [
+            0.027760727953969708,
+            0.012575649984982451,
+            0.01257564998498306
+          ],
+          "product_modulus": 4.390275081560019e-06,
+          "phase_error": 1.4210854715202004e-14,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 7.993605777301127e-15,
+          "residual_5n": 8.007483565108942e-15,
+          "independent_residual": 8.007483565108942e-15,
+          "rotated_first_amplitude_sign": 0.027760727953969708,
+          "distance_to_base_mod_translation": 0.23458820543809059,
+          "inversion_odd_distance": 0.6911526944401568,
+          "phase_translation_rank_min": 0.16971437936669764,
+          "linear_residuals": [
+            3.8163916471489756e-16,
+            1.744372875311928e-15,
+            9.092820557647043e-16,
+            6.560000671504958e-16
+          ]
+        }
+      },
+      {
+        "target_phase": -2.2,
+        "status": "converged",
+        "history": [
+          0.027346012293988326,
+          0.0006163702970531786,
+          1.3022815263349382e-05,
+          2.2707430198240515e-08,
+          1.2304538248188196e-13
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          7.771561172376096e-16,
+          6.822444813022115e-16,
+          4.311176078948479e-16,
+          1.144406815103987e-15
+        ],
+        "phase_translation_rank_min": 0.15621046681240286,
+        "residual_5n": 5.229150445984487e-14,
+        "independent_residual": 5.2263748884229244e-14,
+        "gauge_residual_inf": 1.2304538248188196e-13,
+        "amplitude_min": 0.013485051692841187,
+        "recovered_phase": -2.199999999999876,
+        "phase_error": 1.2434497875801753e-13,
+        "rotated_first_amplitude_sign": 0.03022662904917965,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -2.2,
+          "recovered_phase": -2.199999999999876,
+          "gain_excess": 0.0018522845618503014,
+          "amplitudes_complex": [
+            [
+              -0.01778840496630211,
+              -0.02443812088585269
+            ],
+            [
+              0.013485051692841187,
+              1.450691418843538e-18
+            ],
+            [
+              0.013485051692841709,
+              1.5039821240255455e-17
+            ]
+          ],
+          "amplitude_moduli": [
+            0.030226629049179648,
+            0.013485051692841187,
+            0.013485051692841709
+          ],
+          "product_modulus": 5.496610301154628e-06,
+          "phase_error": 1.2434497875801753e-13,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 5.23192600354605e-14,
+          "residual_5n": 5.229150445984487e-14,
+          "independent_residual": 5.2263748884229244e-14,
+          "rotated_first_amplitude_sign": 0.03022662904917965,
+          "distance_to_base_mod_translation": 0.3407229806589497,
+          "inversion_odd_distance": 0.9360278321053886,
+          "phase_translation_rank_min": 0.15621046681240286,
+          "linear_residuals": [
+            7.771561172376096e-16,
+            6.822444813022115e-16,
+            4.311176078948479e-16,
+            1.144406815103987e-15
+          ]
+        }
+      },
+      {
+        "target_phase": -2.0,
+        "status": "converged",
+        "history": [
+          0.03559829755339477,
+          0.0005220828914706438,
+          1.831302168681028e-05,
+          6.884600220920103e-08,
+          1.9913132056300604e-12,
+          8.217404403611713e-16
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          1.1915683313857551e-15,
+          2.2340019731925943e-15,
+          1.869001915039137e-15,
+          1.7848978247070587e-15,
+          7.41313309635771e-16
+        ],
+        "phase_translation_rank_min": 0.13758087073794992,
+        "residual_5n": 1.8041124150158794e-16,
+        "independent_residual": 1.942890293094024e-16,
+        "gauge_residual_inf": 8.217404403611713e-16,
+        "amplitude_min": 0.015023819478089175,
+        "recovered_phase": -2.0000000000000018,
+        "phase_error": -1.7763568394002505e-15,
+        "rotated_first_amplitude_sign": 0.03431267771334687,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -2.0,
+          "recovered_phase": -2.0000000000000018,
+          "gain_excess": 0.00234489781888824,
+          "amplitudes_complex": [
+            [
+              -0.014279112283870942,
+              -0.031200429552245217
+            ],
+            [
+              0.015023819478089175,
+              -1.2345680033831742e-17
+            ],
+            [
+              0.015023819478092533,
+              -8.881784197001253e-18
+            ]
+          ],
+          "amplitude_moduli": [
+            0.03431267771334687,
+            0.015023819478089175,
+            0.015023819478092533
+          ],
+          "product_modulus": 7.744891255653418e-06,
+          "phase_error": -1.7763568394002505e-15,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 1.8041124150158794e-16,
+          "residual_5n": 1.8041124150158794e-16,
+          "independent_residual": 1.942890293094024e-16,
+          "rotated_first_amplitude_sign": 0.03431267771334687,
+          "distance_to_base_mod_translation": 0.5029637484119965,
+          "inversion_odd_distance": 1.2156225075494784,
+          "phase_translation_rank_min": 0.13758087073794992,
+          "linear_residuals": [
+            1.1915683313857551e-15,
+            2.2340019731925943e-15,
+            1.869001915039137e-15,
+            1.7848978247070587e-15,
+            7.41313309635771e-16
+          ]
+        }
+      },
+      {
+        "target_phase": -1.9391180944,
+        "status": "converged",
+        "history": [
+          0.009778691588043557,
+          6.460322469917323e-05,
+          1.9445983474403026e-07,
+          4.75632014480753e-12,
+          1.249000902703301e-16
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          1.9949319973733282e-16,
+          4.4397333886043706e-16,
+          1.4470216959604643e-15,
+          4.2311999357826524e-17
+        ],
+        "phase_translation_rank_min": 0.13188805378510043,
+        "residual_5n": 1.3877787807814457e-16,
+        "independent_residual": 1.3877787807814457e-16,
+        "gauge_residual_inf": 4.8007753306922166e-17,
+        "amplitude_min": 0.015720474096779864,
+        "recovered_phase": -1.9391180944000002,
+        "phase_error": 0.0,
+        "rotated_first_amplitude_sign": 0.03613423575326279,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -1.9391180944,
+          "recovered_phase": -1.9391180944000002,
+          "gain_excess": 0.0025829283639190724,
+          "amplitudes_complex": [
+            [
+              -0.01301014103232106,
+              -0.03371081760787613
+            ],
+            [
+              0.0157204740967825,
+              -3.552713678800501e-19
+            ],
+            [
+              0.015720474096779864,
+              -3.552713678800501e-19
+            ]
+          ],
+          "amplitude_moduli": [
+            0.0361342357532628,
+            0.0157204740967825,
+            0.015720474096779864
+          ],
+          "product_modulus": 8.92997313525654e-06,
+          "phase_error": 0.0,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 1.249000902703301e-16,
+          "residual_5n": 1.3877787807814457e-16,
+          "independent_residual": 1.3877787807814457e-16,
+          "rotated_first_amplitude_sign": 0.03613423575326279,
+          "distance_to_base_mod_translation": 0.5734828957904561,
+          "inversion_odd_distance": 1.3042004593234615,
+          "phase_translation_rank_min": 0.13188805378510043,
+          "linear_residuals": [
+            1.9949319973733282e-16,
+            4.4397333886043706e-16,
+            1.4470216959604643e-15,
+            4.2311999357826524e-17
+          ]
+        }
+      },
+      {
+        "target_phase": -1.8,
+        "status": "converged",
+        "history": [
+          0.021697881547248,
+          0.0005036050514642449,
+          8.948177367428483e-06,
+          6.6496178511963445e-09,
+          8.464617124278235e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          6.0686892796817614e-15,
+          1.5442851024947495e-15,
+          3.06911237434652e-16,
+          1.4188463412924753e-15
+        ],
+        "phase_translation_rank_min": 0.11225997564455789,
+        "residual_5n": 2.6367796834847468e-15,
+        "independent_residual": 2.581268532253489e-15,
+        "gauge_residual_inf": 8.464617124278235e-15,
+        "amplitude_min": 0.018165432746692724,
+        "recovered_phase": -1.8000000000000071,
+        "phase_error": -7.105427357601002e-15,
+        "rotated_first_amplitude_sign": 0.042422209327963895,
+        "all_amplitudes_nonzero": true,
+        "converged": true,
+        "failure": null,
+        "metrics": {
+          "target_phase": -1.8,
+          "recovered_phase": -1.8000000000000071,
+          "gain_excess": 0.0034906963411190694,
+          "amplitudes_complex": [
+            [
+              -0.009638414820822366,
+              -0.04131276805065643
+            ],
+            [
+              0.018165432746692724,
+              2.2145248597856457e-17
+            ],
+            [
+              0.01816543274669872,
+              2.4276876805136756e-18
+            ]
+          ],
+          "amplitude_moduli": [
+            0.042422209327963895,
+            0.018165432746692724,
+            0.01816543274669872
+          ],
+          "product_modulus": 1.3998605646977986e-05,
+          "phase_error": -7.105427357601002e-15,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 2.609024107869118e-15,
+          "residual_5n": 2.6367796834847468e-15,
+          "independent_residual": 2.581268532253489e-15,
+          "rotated_first_amplitude_sign": 0.042422209327963895,
+          "distance_to_base_mod_translation": 0.8151832058582257,
+          "inversion_odd_distance": 1.4953352969524532,
+          "phase_translation_rank_min": 0.11225997564455789,
+          "linear_residuals": [
+            6.0686892796817614e-15,
+            1.5442851024947495e-15,
+            3.06911237434652e-16,
+            1.4188463412924753e-15
+          ]
+        }
+      },
+      {
+        "target_phase": -1.5,
+        "status": "unresolved",
+        "history": [
+          0.11156729980922592,
+          0.018747319882660273,
+          0.016128327380631587,
+          0.0052330594696499595,
+          0.0016258714718882577,
+          0.0005172536982627144,
+          0.0001685306691928862,
+          5.5605132493679155e-05,
+          2.4367952180363167e-05,
+          1.85414220861881e-05
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "linear_residuals": [
+          4.15698794274747e-14,
+          2.4781318973497693e-15,
+          2.8753314456476452e-15,
+          7.22167534355937e-16,
+          5.819997261902188e-16,
+          1.5556670313460663e-15,
+          2.9704563834460986e-16,
+          5.722314543004827e-16,
+          5.879658845235497e-16,
+          4.1753980915132383e-16
+        ],
+        "phase_translation_rank_min": 0.06764262318284889,
+        "residual_5n": 1.083677546308802e-06,
+        "independent_residual": 1.0836775463061998e-06,
+        "gauge_residual_inf": 1.8494775144735572e-05,
+        "amplitude_min": 0.0006368735939059187,
+        "recovered_phase": -1.499981505224852,
+        "phase_error": 1.8494775147814835e-05,
+        "rotated_first_amplitude_sign": 0.001528145401133418,
+        "all_amplitudes_nonzero": true,
+        "converged": false,
+        "failure": "residual_or_gauge_or_sign_check",
+        "metrics": {
+          "target_phase": -1.5,
+          "recovered_phase": -1.499981505224852,
+          "gain_excess": -0.0001370808834484297,
+          "amplitudes_complex": [
+            [
+              0.0001081249213246785,
+              -0.0015243153772079214
+            ],
+            [
+              0.0006368735939059187,
+              5.893433889051873e-19
+            ],
+            [
+              0.0006368735967931094,
+              7.975102060224042e-19
+            ]
+          ],
+          "amplitude_moduli": [
+            0.0015281454013947743,
+            0.0006368735939059187,
+            0.0006368735967931094
+          ],
+          "product_modulus": 6.198279639863285e-10,
+          "phase_error": 1.8494775147814835e-05,
+          "all_amplitudes_nonzero": true,
+          "residual_3n": 1.0836775463122714e-06,
+          "residual_5n": 1.083677546308802e-06,
+          "independent_residual": 1.0836775463061998e-06,
+          "rotated_first_amplitude_sign": 0.001528145401133418,
+          "distance_to_base_mod_translation": 0.9452293264988735,
+          "inversion_odd_distance": 1.6803478506748475,
+          "phase_translation_rank_min": 0.06764262318284889,
+          "linear_residuals": [
+            4.15698794274747e-14,
+            2.4781318973497693e-15,
+            2.8753314456476452e-15,
+            7.22167534355937e-16,
+            5.819997261902188e-16,
+            1.5556670313460663e-15,
+            2.9704563834460986e-16,
+            5.722314543004827e-16,
+            5.879658845235497e-16,
+            4.1753980915132383e-16
+          ]
+        }
+      }
+    ]
+  },
+  "endpoint_verification": {
+    "phase_zero_reached": false,
+    "endpoint": {
+      "target_phase": -1.8,
+      "recovered_phase": -1.8000000000000076,
+      "gain_excess": 0.003490696340586346,
+      "amplitudes_complex": [
+        [
+          -0.009638414819934046,
+          -0.04131276804684886
+        ],
+        [
+          0.018165432744738735,
+          1.4864481862479012e-17
+        ],
+        [
+          0.018165432745838303,
+          -7.175956761196764e-19
+        ]
+      ],
+      "amplitude_moduli": [
+        0.04242220932405407,
+        0.018165432744738735,
+        0.018165432745838303
+      ],
+      "product_modulus": 1.3998605643518979e-05,
+      "phase_error": -7.549516567451064e-15,
+      "all_amplitudes_nonzero": true,
+      "residual_3n": 2.581268532253489e-15,
+      "residual_5n": 2.609024107869118e-15,
+      "independent_residual": 2.581268532253489e-15,
+      "rotated_first_amplitude_sign": 0.04242220932405407,
+      "distance_to_base_mod_translation": 0.8151832057159805,
+      "inversion_odd_distance": 1.4953352969355174,
+      "phase_translation_rank_min": 0.14771049428217548,
+      "linear_residuals": [
+        4.978306912222385e-15,
+        2.0861238644812713e-15,
+        3.416628802917527e-16,
+        8.58194513081543e-16
+      ]
+    },
+    "connection_equal_gain_check": {
+      "reference": "reports/bressloff-connection.json junction.hexagon",
+      "reference_gain_excess": 0.0007097290827631816,
+      "endpoint_gain_difference": 0.0027809672578231644,
+      "equal_gain_match_within_1e-8": false,
+      "independent_equal_gain_field_check": "not available from the connection report; gain-only comparison"
+    }
+  },
+  "odd_arc_comparison": {
+    "reference": "reports/bressloff-odd-arc.json",
+    "target_phase": -1.9391180944,
+    "odd_arc_phase": -1.9391180944074697,
+    "odd_arc_gain_excess": 0.002582928363861863,
+    "odd_arc_amplitude_magnitudes": [
+      0.036134235752806616,
+      0.0157204740965468,
+      0.01572047409666155
+    ],
+    "n19_match": {
+      "target_phase": -1.9391180944,
+      "recovered_phase": -1.9391180944000022,
+      "gain_excess": 0.0025829283638924834,
+      "amplitudes_complex": [
+        [
+          -0.013010141032237105,
+          -0.033710817607658546
+        ],
+        [
+          0.015720474096641037,
+          -1.793989190299191e-17
+        ],
+        [
+          0.015720474096752722,
+          -9.610656376602809e-18
+        ]
+      ],
+      "amplitude_moduli": [
+        0.03613423575302958,
+        0.015720474096641037,
+        0.015720474096752722
+      ],
+      "product_modulus": 8.929973135103128e-06,
+      "phase_error": -2.220446049250313e-15,
+      "all_amplitudes_nonzero": true,
+      "residual_3n": 4.996003610813204e-16,
+      "residual_5n": 4.718447854656915e-16,
+      "independent_residual": 4.718447854656915e-16,
+      "rotated_first_amplitude_sign": 0.03613423575302958,
+      "distance_to_base_mod_translation": 0.5734828957785726,
+      "inversion_odd_distance": 1.304200459322467,
+      "phase_translation_rank_min": 0.17353691287623987,
+      "linear_residuals": [
+        1.5439038936193583e-16,
+        3.4123107357131756e-16,
+        1.0010744297798454e-15,
+        1.060957044594231e-15
+      ]
+    },
+    "n25_match": {
+      "target_phase": -1.9391180944,
+      "recovered_phase": -1.9391180944000002,
+      "gain_excess": 0.0025829283639190724,
+      "amplitudes_complex": [
+        [
+          -0.01301014103232106,
+          -0.03371081760787613
+        ],
+        [
+          0.0157204740967825,
+          -3.552713678800501e-19
+        ],
+        [
+          0.015720474096779864,
+          -3.552713678800501e-19
+        ]
+      ],
+      "amplitude_moduli": [
+        0.0361342357532628,
+        0.0157204740967825,
+        0.015720474096779864
+      ],
+      "product_modulus": 8.92997313525654e-06,
+      "phase_error": 0.0,
+      "all_amplitudes_nonzero": true,
+      "residual_3n": 1.249000902703301e-16,
+      "residual_5n": 1.3877787807814457e-16,
+      "independent_residual": 1.3877787807814457e-16,
+      "rotated_first_amplitude_sign": 0.03613423575326279,
+      "distance_to_base_mod_translation": 0.5734828957904561,
+      "inversion_odd_distance": 1.3042004593234615,
+      "phase_translation_rank_min": 0.13188805378510043,
+      "linear_residuals": [
+        1.9949319973733282e-16,
+        4.4397333886043706e-16,
+        1.4470216959604643e-15,
+        4.2311999357826524e-17
+      ]
+    },
+    "n19_gain_difference": 3.062047143620461e-14,
+    "n25_gain_difference": 5.720944551423912e-14
+  },
+  "historical_lsmr_context": "The prior draft stopped at LSMR code 7; that result is retained only as historical context and is not primary evidence here.",
+  "conclusion": "Square bordered GMRES continuation is the primary route; any unresolved row is a numerical boundary, not a nonexistence result.",
+  "next_discriminating_step": "Continue from the highest converged phase with adaptive <=0.005 rad steps, then compare N19/N25 full fields at equal gain against the CONNECTION hexagon junction.",
+  "limits": [
+    "A failed corrector is a numerical boundary, not branch exclusion",
+    "The phase path stops before singular phase-zero or vanishing-amplitude states",
+    "No continuum, global connectivity, or uniqueness claim"
+  ]
+}

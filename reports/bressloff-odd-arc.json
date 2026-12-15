@@ -1,0 +1,1035 @@
+{
+  "format": "bressloff-odd-arc-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "finite-amplitude odd bordered-GMRES continuation",
+  "public_claim_level": "bounded finite-grid numerical investigation; no global connection claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "kernel": "finite",
+  "bias": 0.01,
+  "orientations": 48,
+  "continuation_parameter": "normalized signed odd amplitude with translation quotient",
+  "normalized_targets": [
+    0.04,
+    0.08,
+    0.16,
+    0.32,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0
+  ],
+  "rows": [
+    {
+      "n": 19,
+      "alpha": 0.0304,
+      "normalized_alpha": 0.04,
+      "scaled_amplitude": 0.0304,
+      "excess": 0.0012742818810260114,
+      "iterations": 3,
+      "residual_history": [
+        8.053644591499154e-09,
+        3.3135300059328188e-12,
+        7.4593109467002705e-16
+      ],
+      "residual_p3n": 8.326672684688674e-17,
+      "residual_p5n": 8.326672684688674e-17,
+      "independent_residual_p3n": 1.1102230246251565e-16,
+      "gauge_residual_inf": 7.4593109467002705e-16,
+      "translation_residual": 5.8756028573070645e-18,
+      "amplitudes_complex": [
+        [
+          -0.024655707225057447,
+          -5.0969046240404056e-05
+        ],
+        [
+          0.011455970016932026,
+          0.00010953453691233913
+        ],
+        [
+          0.01145597001696303,
+          0.00010953453691214835
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.02465575990740145,
+        0.011456493653977301,
+        0.0114564936540083
+      ],
+      "product_magnitude": 3.2360992297321866e-06,
+      "invariant_product_phase": -3.1204033084222726,
+      "inversion_odd_magnitude": 0.03040000000157784,
+      "inversion_odd_relative": 0.005532362345722191,
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.0012742818810260114,
+      "invariant_product_phase_unwrapped": -3.1204033084222726
+    },
+    {
+      "n": 19,
+      "alpha": 0.0608,
+      "normalized_alpha": 0.08,
+      "scaled_amplitude": 0.0608,
+      "excess": 0.0012749016942630892,
+      "iterations": 3,
+      "residual_history": [
+        1.6302904158604914e-08,
+        5.1784271315469255e-12,
+        9.367506770274758e-16
+      ],
+      "residual_p3n": 2.5673907444456745e-16,
+      "residual_p5n": 2.5673907444456745e-16,
+      "independent_residual_p3n": 2.706168622523819e-16,
+      "gauge_residual_inf": 9.367506770274758e-16,
+      "translation_residual": 9.205871708114956e-18,
+      "amplitudes_complex": [
+        [
+          -0.024662148537435008,
+          -0.00010193800829679798
+        ],
+        [
+          0.011456742731902942,
+          0.00021906877846724065
+        ],
+        [
+          0.011456742731914184,
+          0.00021906877846686407
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.02466235921074955,
+        0.011458836989621156,
+        0.011458836989632388
+      ],
+      "product_magnitude": 3.238289723556401e-06,
+      "invariant_product_phase": -3.0992211896883712,
+      "inversion_odd_magnitude": 0.06080000003874511,
+      "inversion_odd_relative": 0.011061970407106037,
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.0012749016942630892,
+      "invariant_product_phase_unwrapped": -3.0992211896883712
+    },
+    {
+      "n": 19,
+      "alpha": 0.1216,
+      "normalized_alpha": 0.16,
+      "scaled_amplitude": 0.1216,
+      "excess": 0.0012773821471633807,
+      "iterations": 3,
+      "residual_history": [
+        4.9861122085326226e-08,
+        6.713500588784171e-11,
+        1.790234627208065e-15
+      ],
+      "residual_p3n": 2.0816681711721685e-16,
+      "residual_p5n": 2.3592239273284576e-16,
+      "independent_residual_p3n": 2.498001805406602e-16,
+      "gauge_residual_inf": 1.790234627208065e-15,
+      "translation_residual": 1.4854416795998665e-17,
+      "amplitudes_complex": [
+        [
+          -0.02468791085921585,
+          -0.00020387534303207126
+        ],
+        [
+          0.011459838241333743,
+          0.0004381351936635454
+        ],
+        [
+          0.011459838241357425,
+          0.0004381351936627927
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.02468875265678857,
+        0.011468210626137884,
+        0.01146821062616152
+      ],
+      "product_magnitude": 3.247061168705685e-06,
+      "invariant_product_phase": -3.0569074965992975,
+      "inversion_odd_magnitude": 0.12160000115461055,
+      "inversion_odd_relative": 0.022101935992313988,
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.0012773821471633807,
+      "invariant_product_phase_unwrapped": -3.0569074965992975
+    },
+    {
+      "n": 19,
+      "alpha": 0.2432,
+      "normalized_alpha": 0.32,
+      "scaled_amplitude": 0.2432,
+      "excess": 0.0012873230781680464,
+      "iterations": 3,
+      "residual_history": [
+        2.0675173044437667e-07,
+        1.075898883873272e-09,
+        6.904199434387692e-15
+      ],
+      "residual_p3n": 6.904199434387692e-15,
+      "residual_p5n": 6.9111383282915995e-15,
+      "independent_residual_p3n": 6.931955010003321e-15,
+      "gauge_residual_inf": 1.310786662249582e-16,
+      "translation_residual": 1.310786662249582e-16,
+      "amplitudes_complex": [
+        [
+          -0.024790912756962838,
+          -0.00040774529474931143
+        ],
+        [
+          0.011472294292360671,
+          0.0008762514682116809
+        ],
+        [
+          0.011472294292388852,
+          0.0008762514682101781
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.024794265698921857,
+        0.011505709581163362,
+        0.011505709581191344
+      ],
+      "product_magnitude": 3.282298439031588e-06,
+      "invariant_product_phase": -2.972683204898431,
+      "inversion_odd_magnitude": 0.24320003631709192,
+      "inversion_odd_relative": 0.044028771662149836,
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.0012873230781680464,
+      "invariant_product_phase_unwrapped": -2.972683204898431
+    },
+    {
+      "n": 19,
+      "alpha": 0.38,
+      "normalized_alpha": 0.5,
+      "scaled_amplitude": 0.38,
+      "excess": 0.0013065133380002192,
+      "iterations": 4,
+      "residual_history": [
+        3.4955202068975844e-07,
+        2.731817314027829e-09,
+        4.3728909382423353e-14,
+        2.914335439641036e-16
+      ],
+      "residual_p3n": 2.914335439641036e-16,
+      "residual_p5n": 2.914335439641036e-16,
+      "independent_residual_p3n": 2.7755575615628914e-16,
+      "gauge_residual_inf": 5.551115123125783e-17,
+      "translation_residual": 5.0757602331266694e-17,
+      "amplitudes_complex": [
+        [
+          -0.024988650875230462,
+          -0.0006370858141832483
+        ],
+        [
+          0.011496561646534422,
+          0.0013690860190820671
+        ],
+        [
+          0.011496561646549852,
+          0.0013690860190797237
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.024996770809422357,
+        0.011577794531784204,
+        0.01157779453179925
+      ],
+      "product_magnitude": 3.350700297605253e-06,
+      "invariant_product_phase": -2.8790464503887727,
+      "inversion_odd_magnitude": 0.38000033764891156,
+      "inversion_odd_relative": 0.06827565620682473,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.0013065133380002192,
+      "invariant_product_phase_unwrapped": -2.8790464503887727
+    },
+    {
+      "n": 19,
+      "alpha": 0.57,
+      "normalized_alpha": 0.7499999999999999,
+      "scaled_amplitude": 0.57,
+      "excess": 0.0013475040647410535,
+      "iterations": 4,
+      "residual_history": [
+        6.760958279269924e-07,
+        8.421168665173617e-09,
+        3.871694631563116e-13,
+        9.992007221626409e-16
+      ],
+      "residual_p3n": 2.498001805406602e-16,
+      "residual_p5n": 2.675810961694225e-16,
+      "independent_residual_p3n": 2.445960101127298e-16,
+      "gauge_residual_inf": 9.992007221626409e-16,
+      "translation_residual": 6.250764337557835e-17,
+      "amplitudes_complex": [
+        [
+          -0.0254063010215643,
+          -0.0009555771302563836
+        ],
+        [
+          0.011549327051691606,
+          0.002053447808777184
+        ],
+        [
+          0.011549327051706646,
+          0.002053447808773673
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.02542426516637616,
+        0.011730456225156264,
+        0.011730456225170457
+      ],
+      "product_magnitude": 3.4984704968888672e-06,
+      "invariant_product_phase": -2.752080008217569,
+      "inversion_odd_magnitude": 0.5700025698786152,
+      "inversion_odd_relative": 0.10080569763607423,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.0013475040647410535,
+      "invariant_product_phase_unwrapped": -2.752080008217569
+    },
+    {
+      "n": 19,
+      "alpha": 0.76,
+      "normalized_alpha": 1.0,
+      "scaled_amplitude": 0.76,
+      "excess": 0.0014056840998772921,
+      "iterations": 4,
+      "residual_history": [
+        9.106162251332206e-07,
+        1.1306478919781426e-08,
+        6.683056885670169e-13,
+        1.887379141862766e-15
+      ],
+      "residual_p3n": 3.469446951953614e-16,
+      "residual_p5n": 3.469446951953614e-16,
+      "independent_residual_p3n": 3.3306690738754696e-16,
+      "gauge_residual_inf": 1.887379141862766e-15,
+      "translation_residual": 1.1964848599735345e-16,
+      "amplitudes_complex": [
+        [
+          -0.02598853300118379,
+          -0.0012740062367891333
+        ],
+        [
+          0.011626215348044996,
+          0.0027375908198519396
+        ],
+        [
+          0.01162621534805574,
+          0.002737590819847261
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.026019741340854958,
+        0.011944173760292281,
+        0.011944173760301666
+      ],
+      "product_magnitude": 3.712061821792862e-06,
+      "invariant_product_phase": -2.630100931937473,
+      "inversion_odd_magnitude": 0.7600108722128547,
+      "inversion_odd_relative": 0.13152742174763182,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.0014056840998772921,
+      "invariant_product_phase_unwrapped": -2.630100931937473
+    },
+    {
+      "n": 19,
+      "alpha": 1.14,
+      "normalized_alpha": 1.4999999999999998,
+      "scaled_amplitude": 1.14,
+      "excess": 0.0015765895550054398,
+      "iterations": 4,
+      "residual_history": [
+        3.472183508546056e-06,
+        1.0389506721608655e-07,
+        7.312514482826771e-11,
+        6.38378239159465e-16
+      ],
+      "residual_p3n": 6.38378239159465e-16,
+      "residual_p5n": 6.800116025829084e-16,
+      "independent_residual_p3n": 6.800116025829084e-16,
+      "gauge_residual_inf": 7.53791560420547e-17,
+      "translation_residual": 7.53791560420547e-17,
+      "amplitudes_complex": [
+        [
+          -0.027633811728024947,
+          -0.0019105934299819677
+        ],
+        [
+          0.01186326789636007,
+          0.004104923253021736
+        ],
+        [
+          0.011863267896371732,
+          0.004104923253014719
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.02769978191023567,
+        0.01255338679775327,
+        0.012553386797761993
+      ],
+      "product_magnitude": 4.365139938381883e-06,
+      "invariant_product_phase": -2.406313973812541,
+      "inversion_odd_magnitude": 1.1400832287619709,
+      "inversion_odd_relative": 0.1860144365319638,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.0015765895550054398,
+      "invariant_product_phase_unwrapped": -2.406313973812541
+    },
+    {
+      "n": 19,
+      "alpha": 1.52,
+      "normalized_alpha": 2.0,
+      "scaled_amplitude": 1.52,
+      "excess": 0.0018258504300788837,
+      "iterations": 4,
+      "residual_history": [
+        6.388627442122097e-06,
+        1.8186246869555944e-07,
+        5.660545920882498e-10,
+        1.3600232051658168e-15
+      ],
+      "residual_p3n": 1.3600232051658168e-15,
+      "residual_p5n": 1.3739009929736312e-15,
+      "independent_residual_p3n": 1.4155343563970746e-15,
+      "gauge_residual_inf": 1.1880416355553036e-15,
+      "translation_residual": 1.1880416355553036e-15,
+      "amplitudes_complex": [
+        [
+          -0.029884598057086747,
+          -0.0025466801646335238
+        ],
+        [
+          0.012230484335455323,
+          0.005470500048908226
+        ],
+        [
+          0.012230484335478091,
+          0.0054705000488988525
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.029992912177622413,
+        0.013398175915583543,
+        0.013398175915600498
+      ],
+      "product_magnitude": 5.384061193036273e-06,
+      "invariant_product_phase": -2.215394873303093,
+      "inversion_odd_magnitude": 1.520351588735435,
+      "inversion_odd_relative": 0.23000480790274264,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.0018258504300788837,
+      "invariant_product_phase_unwrapped": -2.215394873303093
+    },
+    {
+      "n": 19,
+      "alpha": 1.9,
+      "normalized_alpha": 2.5,
+      "scaled_amplitude": 1.9,
+      "excess": 0.002159789994129004,
+      "iterations": 4,
+      "residual_history": [
+        9.247359294042856e-06,
+        1.5434373010214664e-07,
+        1.2972672658317919e-09,
+        4.2049697057677804e-15
+      ],
+      "residual_p3n": 4.2049697057677804e-15,
+      "residual_p5n": 4.2049697057677804e-15,
+      "independent_residual_p3n": 4.232725281383409e-15,
+      "gauge_residual_inf": 1.6394763151239555e-15,
+      "translation_residual": 1.6394763151239555e-15,
+      "amplitudes_complex": [
+        [
+          -0.03267771863348094,
+          -0.0031821105982433847
+        ],
+        [
+          0.01274579229776511,
+          0.006833799597150761
+        ],
+        [
+          0.012745792297814265,
+          0.006833799597138987
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.032832287811671,
+        0.014462227982983336,
+        0.014462227983021094
+      ],
+      "product_magnitude": 6.8670712447928e-06,
+      "invariant_product_phase": -2.0602073405874326,
+      "inversion_odd_magnitude": 1.9010630740695331,
+      "inversion_odd_relative": 0.26370149823836647,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.002159789994129004,
+      "invariant_product_phase_unwrapped": -2.0602073405874326
+    },
+    {
+      "n": 19,
+      "alpha": 2.28,
+      "normalized_alpha": 2.9999999999999996,
+      "scaled_amplitude": 2.28,
+      "excess": 0.002582928363861863,
+      "iterations": 5,
+      "residual_history": [
+        1.237286733141163e-05,
+        1.0837522770867913e-07,
+        1.8122786604735097e-09,
+        2.1149748619109232e-14,
+        1.6739539442089946e-15
+      ],
+      "residual_p3n": 4.544975507059235e-16,
+      "residual_p5n": 4.544975507059235e-16,
+      "independent_residual_p3n": 4.562322741819003e-16,
+      "gauge_residual_inf": 1.6739539442089946e-15,
+      "translation_residual": 1.6739539442089946e-15,
+      "amplitudes_complex": [
+        [
+          -0.03593209387067264,
+          -0.003816755625996683
+        ],
+        [
+          0.013415834065261374,
+          0.008194431167175144
+        ],
+        [
+          0.013415834065404681,
+          0.008194431167160659
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.036134235752806616,
+        0.0157204740965468,
+        0.01572047409666155
+      ],
+      "product_magnitude": 8.929973134942705e-06,
+      "invariant_product_phase": -1.9391180944074697,
+      "inversion_odd_magnitude": 2.2825792040152697,
+      "inversion_odd_relative": 0.28857495913665926,
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.002582928363861863,
+      "invariant_product_phase_unwrapped": -1.9391180944074697
+    },
+    {
+      "n": 19,
+      "alpha": 3.04,
+      "normalized_alpha": 4.0,
+      "scaled_amplitude": 3.04,
+      "excess": 0.0037031969290008122,
+      "iterations": 5,
+      "residual_history": [
+        4.9921387441420606e-05,
+        1.0768342076916682e-06,
+        1.4666577927147095e-07,
+        1.296238394399296e-10,
+        2.220446049250313e-15
+      ],
+      "residual_p3n": 2.7755575615628914e-16,
+      "residual_p5n": 3.0531133177191805e-16,
+      "independent_residual_p3n": 2.914335439641036e-16,
+      "gauge_residual_inf": 2.220446049250313e-15,
+      "translation_residual": 1.4917537691228056e-15,
+      "amplitudes_complex": [
+        [
+          -0.04347828342584897,
+          -0.005083378313983659
+        ],
+        [
+          0.015187397911256617,
+          0.01090703874437953
+        ],
+        [
+          0.015187397913390292,
+          0.010907038744348129
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.04377444305461272,
+        0.01869814294218113,
+        0.018698142943895876
+      ],
+      "product_magnitude": 1.5304444835611256e-05,
+      "invariant_product_phase": -1.7795780859030657,
+      "inversion_odd_magnitude": 3.0497928093924362,
+      "inversion_odd_relative": 0.3195221172120946,
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.0037031969290008122,
+      "invariant_product_phase_unwrapped": -1.7795780859030657
+    },
+    {
+      "n": 19,
+      "alpha": 3.8,
+      "normalized_alpha": 5.0,
+      "scaled_amplitude": 3.8,
+      "excess": 0.005181742934195187,
+      "iterations": 5,
+      "residual_history": [
+        8.819423562569928e-05,
+        1.1223770001143885e-06,
+        1.501472956522143e-07,
+        1.2876574806419683e-10,
+        1.5486743831782945e-15
+      ],
+      "residual_p3n": 3.608224830031759e-16,
+      "residual_p5n": 3.3306690738754696e-16,
+      "independent_residual_p3n": 3.3306690738754696e-16,
+      "gauge_residual_inf": 1.5486743831782945e-15,
+      "translation_residual": 1.5486743831782945e-15,
+      "amplitudes_complex": [
+        [
+          -0.05191165159006905,
+          -0.006346358761128068
+        ],
+        [
+          0.017413831547915468,
+          0.01360871204851018
+        ],
+        [
+          0.01741383157429625,
+          0.013608712048242776
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.05229814375609966,
+        0.02210064643394944,
+        0.022100646454571077
+      ],
+      "product_magnitude": 2.5544430720072034e-05,
+      "invariant_product_phase": -1.6932408674097263,
+      "inversion_odd_magnitude": 3.8252754016971156,
+      "inversion_odd_relative": 0.33591074697325274,
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.005181742934195187,
+      "invariant_product_phase_unwrapped": -1.6932408674097263
+    },
+    {
+      "n": 19,
+      "alpha": 4.56,
+      "normalized_alpha": 5.999999999999999,
+      "scaled_amplitude": 4.56,
+      "excess": 0.00699825334115341,
+      "iterations": 5,
+      "residual_history": [
+        0.00011258140682315898,
+        6.253604760558806e-07,
+        2.4733310233227e-08,
+        3.3252289810548064e-12,
+        4.9103516391868496e-15
+      ],
+      "residual_p3n": 2.983724378680108e-16,
+      "residual_p5n": 3.885780586188048e-16,
+      "independent_residual_p3n": 4.163336342344337e-16,
+      "gauge_residual_inf": 4.9103516391868496e-15,
+      "translation_residual": 4.9103516391868496e-15,
+      "amplitudes_complex": [
+        [
+          -0.060814362373042025,
+          -0.007606032831884624
+        ],
+        [
+          0.019941309682037563,
+          0.016301575047913158
+        ],
+        [
+          0.01994130991561009,
+          0.01630157504476247
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.061288158777037645,
+        0.025756497837976147,
+        0.025756498016819597
+      ],
+      "product_magnitude": 4.0658392036186394e-05,
+      "invariant_product_phase": -1.64655393014701,
+      "inversion_odd_magnitude": 4.610942626026398,
+      "inversion_odd_relative": 0.3453970650762539,
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.00699825334115341,
+      "invariant_product_phase_unwrapped": -1.64655393014701
+    },
+    {
+      "n": 19,
+      "alpha": 6.08,
+      "normalized_alpha": 8.0,
+      "scaled_amplitude": 6.08,
+      "excess": 0.01155372879149405,
+      "iterations": 5,
+      "residual_history": [
+        0.00042031347987100953,
+        3.8488351320822844e-06,
+        1.4386722108072902e-07,
+        6.931852314373543e-11,
+        7.662924114693048e-15
+      ],
+      "residual_p3n": 3.3306690738754696e-16,
+      "residual_p5n": 3.608224830031759e-16,
+      "independent_residual_p3n": 2.7755575615628914e-16,
+      "gauge_residual_inf": 7.662924114693048e-15,
+      "translation_residual": 7.662924114693048e-15,
+      "amplitudes_complex": [
+        [
+          -0.07915222266781508,
+          -0.010117673010167878
+        ],
+        [
+          0.02547835510939502,
+          0.02167042046547258
+        ],
+        [
+          0.025478362700247136,
+          0.021670420293642436
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.07979625091692003,
+        0.033447775744147895,
+        0.03344778141504238
+      ],
+      "product_magnitude": 8.927236627310045e-05,
+      "invariant_product_phase": -1.6048390423158718,
+      "inversion_odd_magnitude": 6.213213969329911,
+      "inversion_odd_relative": 0.35628215407672237,
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.01155372879149405,
+      "invariant_product_phase_unwrapped": -1.6048390423158718
+    },
+    {
+      "n": 19,
+      "alpha": 7.6,
+      "normalized_alpha": 10.0,
+      "scaled_amplitude": 7.6,
+      "excess": 0.01719946137415188,
+      "iterations": 5,
+      "residual_history": [
+        0.0006286683525111858,
+        4.0018259615665075e-06,
+        3.350203164886878e-08,
+        1.281252881568662e-12,
+        5.329070518200751e-15
+      ],
+      "residual_p3n": 4.996003610813204e-16,
+      "residual_p5n": 5.551115123125783e-16,
+      "independent_residual_p3n": 4.996003610813204e-16,
+      "gauge_residual_inf": 5.329070518200751e-15,
+      "translation_residual": 4.7661527502462775e-15,
+      "amplitudes_complex": [
+        [
+          -0.09752223238060719,
+          -0.01262223360538976
+        ],
+        [
+          0.03131041198571418,
+          0.02702813214570477
+        ],
+        [
+          0.03131052154092567,
+          0.027028129105594656
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.09833568319631576,
+        0.0413625655152196,
+        0.04136264645925674
+      ],
+      "product_magnitude": 0.00016823909574737128,
+      "invariant_product_phase": -1.5886294565068142,
+      "inversion_odd_magnitude": 7.851730157871788,
+      "inversion_odd_relative": 0.3635248982088879,
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.01719946137415188,
+      "invariant_product_phase_unwrapped": -1.5886294565068142
+    },
+    {
+      "n": 19,
+      "alpha": 9.12,
+      "normalized_alpha": 11.999999999999998,
+      "scaled_amplitude": 9.12,
+      "excess": 0.023756705547854473,
+      "iterations": 5,
+      "residual_history": [
+        0.0006429048793711312,
+        3.9570653080911455e-06,
+        2.100894153089783e-08,
+        1.156852391659413e-13,
+        2.278125604826542e-15
+      ],
+      "residual_p3n": 4.440892098500626e-16,
+      "residual_p5n": 4.996003610813204e-16,
+      "independent_residual_p3n": 3.885780586188048e-16,
+      "gauge_residual_inf": 2.278125604826542e-15,
+      "translation_residual": 2.278125604826542e-15,
+      "amplitudes_complex": [
+        [
+          -0.11544199917254593,
+          -0.01512224663582125
+        ],
+        [
+          0.03727620782274323,
+          0.03238278564844418
+        ],
+        [
+          0.03727716090751819,
+          0.032382764016445985
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.11642825050763538,
+        0.04937773259271254,
+        0.04937843791241103
+      ],
+      "product_magnitude": 0.00028387481353410763,
+      "invariant_product_phase": -1.580822704893624,
+      "inversion_odd_magnitude": 9.520105267953307,
+      "inversion_odd_relative": 0.3699803036882784,
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.023756705547854473,
+      "invariant_product_phase_unwrapped": -1.580822704893624
+    }
+  ],
+  "independent_grids": [
+    {
+      "n": 25,
+      "alpha": 12.0,
+      "normalized_alpha": 12.0,
+      "scaled_amplitude": 12.0,
+      "excess": 0.023756713940595173,
+      "iterations": 4,
+      "residual_history": [
+        5.505990762391666e-05,
+        2.3470152488158647e-08,
+        3.0531133177191805e-14,
+        8.684025720739896e-15
+      ],
+      "residual_p3n": 3.885780586188048e-16,
+      "residual_p5n": 3.3306690738754696e-16,
+      "independent_residual_p3n": 4.996003610813204e-16,
+      "gauge_residual_inf": 8.684025720739896e-15,
+      "translation_residual": 8.684025720739896e-15,
+      "amplitudes_complex": [
+        [
+          -0.11544313959391746,
+          -0.015122236148026349
+        ],
+        [
+          0.03727667454260108,
+          0.03238277457356047
+        ],
+        [
+          0.03727677734367161,
+          0.032382771565004846
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.11642937990652268,
+        0.049378077666481085,
+        0.049378153300431916
+      ],
+      "product_magnitude": 0.0002838779148420359,
+      "invariant_product_phase": -1.580825224861033,
+      "inversion_odd_magnitude": 12.52654123380442,
+      "inversion_odd_relative": 0.3699795107224984,
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.023756713940595173,
+      "prolongated_from_n": 19,
+      "matched_normalized_alpha": 12.0
+    },
+    {
+      "n": 31,
+      "alpha": 14.88,
+      "normalized_alpha": 12.0,
+      "scaled_amplitude": 14.88,
+      "excess": 0.023756705449629992,
+      "iterations": 7,
+      "residual_history": [
+        6.365821663421867e-05,
+        3.1725046645281196e-08,
+        4.010680676458378e-14,
+        1.8248857286407016e-14,
+        9.448605092776674e-15,
+        8.934693263018545e-15,
+        4.277828091758806e-15
+      ],
+      "residual_p3n": 4.440892098500626e-16,
+      "residual_p5n": 3.885780586188048e-16,
+      "independent_residual_p3n": 4.440892098500626e-16,
+      "gauge_residual_inf": 4.277828091758806e-15,
+      "translation_residual": 4.277828091758806e-15,
+      "amplitudes_complex": [
+        [
+          -0.11544321572322137,
+          -0.015122235632664177
+        ],
+        [
+          0.03727673285083612,
+          0.03238277378292533
+        ],
+        [
+          0.03727674093569776,
+          0.0323827736177591
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.11642945532402033,
+        0.049378121166248526,
+        0.04937812716138755
+      ],
+      "product_magnitude": 0.0002838781985329856,
+      "invariant_product_phase": -1.5808255857481226,
+      "inversion_odd_magnitude": 15.532918061318034,
+      "inversion_odd_relative": 0.36997943327440513,
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "admissible_tight": true,
+      "status": "converged",
+      "gain": 0.023756705449629992,
+      "prolongated_from_n": 19,
+      "matched_normalized_alpha": 12.0
+    }
+  ],
+  "endpoint_assessment": {
+    "last_converged_normalized_alpha": 11.999999999999998,
+    "product_magnitude": 0.00028387481353410763,
+    "product_phase_unwrapped": -1.580822704893624,
+    "status": "finite endpoint reached",
+    "interpretation": "The finite endpoint has nonzero waves and a non-real invariant product phase; no roll or real-branch connection is inferred."
+  },
+  "criterion": "A meaningful endpoint requires converged 3N, 5N, independent and translation-gauge residuals; phase continuity alone is insufficient.",
+  "next_discriminating_step": "If the endpoint remains resolved, continue from its highest converged normalized alpha at N25 with adaptive secant steps toward the 10% gain limit, then repeat at N31.",
+  "limits": [
+    "5N is an oversampled finite check, not continuum convergence.",
+    "Adaptive midpoint insertion is a rescue step, not a proof of a turning point.",
+    "Failure is inconclusive rather than branch exclusion."
+  ]
+}

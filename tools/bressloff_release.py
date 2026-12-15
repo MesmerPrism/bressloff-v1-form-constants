@@ -7,7 +7,7 @@ import re
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 ROOT=Path(__file__).resolve().parents[1]
-NAME="Bressloff-reproduction-1.13"
+NAME="Bressloff-reproduction-1.14"
 ATLAS=("emergence","late","registration","domains","sidebands","relaxation","bridge","transients","match",
        "period","episode-grid","detuning","competition","oblique","alignment","third","retinal","editions","exchange","hexagon","rectangle",
        "center","basin","multicell","bias","continuation","angular","periodic","first","curvature","beyond","roll-limit")
@@ -18,12 +18,26 @@ STUDIES=ATLAS+("selection","twomode","stencil","concordance","holdout","refineme
                "spatial-rates","figure38","filter","annulus","closure","connection","guard","continuum","joint",
                "crosscheck","aperture","aperture-runs","triad","scaling","wider",
                "phase-bridge","roll-bridge","odd-switch","tail-control","resolvent","tail-trial")
-# Keep local continuation experiments outside the 1.13 source archive.
-UNRELEASED_TOOLS = {
-    f"tools/{prefix}bressloff_{study}.py"
-    for study in ("odd_trace", "translation_form", "phase_path")
-    for prefix in ("", "test_")
-}
+NEW_114_STUDIES=("odd-trace","switch-stability","phase-path","odd-arc","odd-endpoint",
+                 "positive-extension","tail-envelope","translation-form","shift-increment",
+                 "angular-defect","angular-correct","angular-pair","phase-turn","odd-compare")
+STUDIES += NEW_114_STUDIES
+
+
+def required_114_files():
+    files=["docs/BRESSLOFF_FIGURE38_114.md","docs/BRESSLOFF_PHASE_PLOT.svg",
+           "tools/bressloff_phase_plot.py","tools/test_bressloff_phase_plot.py"]
+    for study in NEW_114_STUDIES:
+        stem=study.replace("-","_")
+        files.extend((f"reports/bressloff-{study}.json",
+                      f"tools/bressloff_{stem}.py",
+                      f"tools/test_bressloff_{stem}.py",
+                      f"docs/BRESSLOFF_{stem.upper()}.md"))
+    return tuple(files)
+
+
+def missing_required_files():
+    return tuple(name for name in required_114_files() if not (ROOT/name).is_file())
 
 
 def bundle():
@@ -70,12 +84,16 @@ def orientation_lab():
 
 
 def sources():
+    missing=missing_required_files()
+    if missing:
+        raise FileNotFoundError("Required 1.14 files missing: "+", ".join(missing))
     files=["NOTICE.md","LICENSE","rust-v1-sim/Cargo.toml","rust-v1-sim/Cargo.lock",
            "tools/recreations.py","reports/recreation-checks.json",
            "tools/stability_targets.py","tools/test_emergence.py","tools/test_stencil.py",
            "reports/paper-calibration.json","reports/figure-targets/bressloff-generated-stills.json",
            "reports/figure-targets/README.md","docs/stability.md",
            "viewer/index.html","viewer/app.js","viewer/styles.css","viewer/experiments.js"]
+    files.extend(required_114_files())
     files.extend(f"reports/bressloff-{s}.json" for s in STUDIES)
     files.extend("viewer/orientation-gpu/"+name for name in (
         "index.html","style.css","app.js","gpu.js","model.js","README.md",
@@ -88,7 +106,7 @@ def sources():
                  "tools/bressloff_*.py","tools/test_bressloff_*.py","docs/BRESSLOFF_*.md"]:
         files.extend(p.relative_to(ROOT).as_posix() for p in ROOT.glob(glob))
     result={}
-    for name in sorted(set(files) - UNRELEASED_TOOLS):
+    for name in sorted(set(files)):
         path=ROOT/name
         if not path.resolve().is_relative_to(ROOT.resolve()) or "private" in path.parts:
             raise ValueError(name)
@@ -103,9 +121,14 @@ def release(out):
     files=sources()
     html=bundle()
     files[NAME+".html"]=html
-    lab_name="Bressloff-orientation-lab-1.13.html"
+    lab_name="Bressloff-orientation-lab-1.14.html"
     files[lab_name]=orientation_lab()
-    files["README.md"]=("""# Bressloff reproduction package 1.13
+    files["README.md"]=("""# Bressloff reproduction package 1.14
+
+The [Figure 38 study](docs/BRESSLOFF_FIGURE38_114.md) summarizes the new
+branch and stability checks. See the [phase plot](docs/BRESSLOFF_PHASE_PLOT.svg)
+for the turn along the switched branch. Replaying the larger field checks
+requires the separate generated field archives described in the study.
 
 Open [Orientation field](viewer/orientation-gpu/index.html) to run the
 interactive GPU experiment. See [the draft manuscript](manuscript/README.md)
@@ -146,14 +169,14 @@ same pattern when the response is sampled twice as densely on each axis.
 The [earlier turn](docs/BRESSLOFF_ARC_TURN99.md) and
 [growth measurements](docs/BRESSLOFF_ARC_STABILITY.md) remain available
 for comparison. The spatial limit is open.
-The [Figure 38 follow-up](docs/BRESSLOFF_FIGURE38_FOLLOWUP.md) indexes the six
-completed 1.13 standalone studies: [phase bridge](docs/BRESSLOFF_PHASE_BRIDGE.md),
+The [previous Figure 38 study](docs/BRESSLOFF_FIGURE38_FOLLOWUP.md) covers the
+[phase bridge](docs/BRESSLOFF_PHASE_BRIDGE.md),
 [roll bridge](docs/BRESSLOFF_ROLL_BRIDGE.md), [odd switch](docs/BRESSLOFF_ODD_SWITCH.md),
 [tail control](docs/BRESSLOFF_TAIL_CONTROL.md), [resolvent](docs/BRESSLOFF_RESOLVENT.md),
 and [tail trial](docs/BRESSLOFF_TAIL_TRIAL.md). The global branch connection
 and stability in the continuum remain open questions.
 The interactive atlas remains at version 1.6.
-Open **Bressloff-reproduction-1.13.html** in a browser. It works offline.
+Open **Bressloff-reproduction-1.14.html** in a browser. It works offline.
 See Robustness for the domain and branch tests. Human images compares
 fixed model patterns with aggregate measurements of archived recreations.
 The [reproduction report](docs/BRESSLOFF_REPRODUCTION.md) describes the
@@ -180,7 +203,7 @@ authorized inputs. See LICENSE and NOTICE.md for attribution.
     (out/lab_name).write_bytes(files[lab_name])
     with ZipFile(out/(NAME+".zip"),"w") as archive:
         for name,value in sorted(files.items()):
-            entry=ZipInfo(NAME+"/"+name,(2026,12,12,0,0,0))
+            entry=ZipInfo(NAME+"/"+name,(2026,12,15,0,0,0))
             entry.create_system=3
             entry.external_attr=0o100644<<16
             archive.writestr(entry,value,compress_type=ZIP_DEFLATED,compresslevel=9)

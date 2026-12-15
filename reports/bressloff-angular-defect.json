@@ -1,0 +1,78 @@
+{
+  "format": "bressloff-angular-defect-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "fixed-field angular discretization diagnostic",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stationary_solve_performed": false,
+  "stability_claim_allowed": false,
+  "archive_sha256": "02f2e2023bad290866121a4016abe1ab3a4ad2259a0d3f511b77783782a994fe",
+  "source_field_sha256": "c4d0ba00c0dd0a397744ccbd5380c078e4bd5a84b31d100df2f8fdc7feb62129",
+  "orientation_baseline": 48,
+  "orientations": [
+    48,
+    96
+  ],
+  "response_grid": "3N oversampled nonlinear response",
+  "residual": "mu times projected local-plus-WIDER-lateral response minus interpolated field",
+  "rows": [
+    {
+      "n": 243,
+      "source_sha256": "8beb6f0dca5637ea3ba913ab4580ed3bab932095fed5807d24a2488cec2f7edb",
+      "q": 1.0036017573926368,
+      "mu": 0.9953930048807454,
+      "wider_aperture_nodes": 2273,
+      "measurement": {
+        "m": 96,
+        "residual_max": 1.0752138821068513e-05,
+        "residual_rms": 1.0956667971997574e-06,
+        "baseline_48_max": 5.581472783955377e-15,
+        "baseline_48_rms": 2.8723378104815884e-16,
+        "coarse_rms": 2.9977231294053233e-12,
+        "interlaced_rms": 1.5495068444388886e-06,
+        "angular_tail_rms": 1.0720143360003343e-07,
+        "field_rms": 0.4440721763398288,
+        "interpolation_coarse_max": 5.551115123125783e-16,
+        "symbol_inversion_max": 0.0,
+        "translation_phase_error": 1.1107649934270853e-16,
+        "units": {
+          "q": 1.0036017573926368,
+          "gain": 0.9953930048807454,
+          "bias": 0.01,
+          "response_grid": 729
+        }
+      },
+      "archived_stationary_residual": 5.568462357885551e-15
+    },
+    {
+      "n": 279,
+      "source_sha256": "0532d64a92f788f26bf9c977f123ddbed7ce68a03f0b48fe1cb2f1895b87eb64",
+      "q": 1.0036017573926368,
+      "mu": 0.9953930048807454,
+      "wider_aperture_nodes": 2617,
+      "measurement": {
+        "m": 96,
+        "residual_max": 1.0818748608226736e-05,
+        "residual_rms": 1.095947659706072e-06,
+        "baseline_48_max": 4.7878367936959876e-14,
+        "baseline_48_rms": 4.01105624506351e-16,
+        "coarse_rms": 2.9980864110854777e-12,
+        "interlaced_rms": 1.5499040440044808e-06,
+        "angular_tail_rms": 1.0723050256498282e-07,
+        "field_rms": 0.4440723048277511,
+        "interpolation_coarse_max": 5.551115123125783e-16,
+        "symbol_inversion_max": 0.0,
+        "translation_phase_error": 1.1114420827879992e-16,
+        "units": {
+          "q": 1.0036017573926368,
+          "gain": 0.9953930048807454,
+          "bias": 0.01,
+          "response_grid": 837
+        }
+      },
+      "archived_stationary_residual": 4.776734563449736e-14
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "format": "bressloff-switch-stability-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "bounded response-metric Ritz and derivative diagnostic",
+  "public_claim_level": "finite-grid stability diagnostic; no true-spectrum claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "kernel": "finite",
+  "bias": 0.01,
+  "orientations": 48,
+  "normalized_alphas": [
+    0.04,
+    0.08
+  ],
+  "grids": [
+    19,
+    25
+  ],
+  "rows": [
+    {
+      "n": 19,
+      "normalized_alpha": 0.04,
+      "physical_alpha": 0.0304,
+      "status": "diagnostic_candidate",
+      "common_excess_gain": 0.0012742818812226018,
+      "parent": {
+        "ritz_values_response_metric": [
+          -0.032224021792845524,
+          -0.015460378303276767,
+          -0.002570654560871302,
+          -9.659177177177551e-05,
+          -3.9624259127181035e-05,
+          1.7262954178836088e-06
+        ],
+        "ritz_max_is_witness_only": true,
+        "ritz_positive_witness": true,
+        "switching_trial_quotient": -8.932918151707336e-09,
+        "other_critical_quadrature_ritz_max": 1.7262954178865533e-06,
+        "switching_trial_ritz_coordinates_norm": 0.9987099695403242,
+        "switching_trial_ritz_outside_norm": 0.050777915876536864,
+        "ritz_nullspace_orthogonality_inf": 3.7084152287924965e-17,
+        "self_adjoint_form_asymmetry": 2.5153490401663703e-17,
+        "translation_jacobian_norms": [
+          2.454978681450151e-15,
+          3.0848808350136426e-15
+        ],
+        "nonlinear_derivative_check_inf": 2.2410295841268635e-11,
+        "unbordered_residual_3n": 3.191891195797325e-16,
+        "unbordered_residual_5n": 3.469446951953614e-16,
+        "independent_residual_3n": 3.469446951953614e-16,
+        "translation_residual_inf": 3.0848808350136426e-15,
+        "response_metric": "sum(slope*lift(v)*lift(w))/p^2; translations projected in this metric",
+        "field_treatment": "general switched field; no inversion-even/odd decomposition",
+        "tolerance": 1.5e-14
+      },
+      "switched": {
+        "ritz_values_response_metric": [
+          -0.03222526057177556,
+          -0.015459486476776882,
+          -0.0025706536419868543,
+          -9.65945512205802e-05,
+          -3.961479672770615e-05,
+          1.7273256068863953e-06
+        ],
+        "ritz_max_is_witness_only": true,
+        "ritz_positive_witness": true,
+        "switching_trial_quotient": -8.271418874406371e-08,
+        "other_critical_quadrature_ritz_max": 1.7273256068904956e-06,
+        "switching_trial_ritz_coordinates_norm": 0.9987099788348303,
+        "switching_trial_ritz_outside_norm": 0.05077773307004676,
+        "ritz_nullspace_orthogonality_inf": 2.1337098754844843e-16,
+        "self_adjoint_form_asymmetry": 2.47198095326695e-17,
+        "translation_jacobian_norms": [
+          8.376190807915539e-14,
+          7.280655476746149e-14
+        ],
+        "nonlinear_derivative_check_inf": 2.6795232699328153e-11,
+        "unbordered_residual_3n": 6.1803860640363695e-15,
+        "unbordered_residual_5n": 6.1803860640363695e-15,
+        "independent_residual_3n": 6.1868912770712825e-15,
+        "translation_residual_inf": 8.376190807915539e-14,
+        "response_metric": "sum(slope*lift(v)*lift(w))/p^2; translations projected in this metric",
+        "field_treatment": "general switched field; no inversion-even/odd decomposition",
+        "tolerance": 1.5e-14
+      },
+      "parent_soft_eigenpair": null,
+      "switched_positive_eigenpair": null,
+      "switch_solver": {
+        "alpha": 0.0304,
+        "excess": 0.0012742818812226018,
+        "iterations": 3,
+        "residual_history": [
+          8.053644591499154e-09,
+          3.3061470228190615e-12,
+          6.1803860640363695e-15
+        ],
+        "unbordered_residual_3n": 6.1803860640363695e-15,
+        "unbordered_residual_5n": 6.1803860640363695e-15,
+        "independent_residual": 6.1868912770712825e-15,
+        "gauge_residual_inf": 4.744815651491763e-14,
+        "inversion_odd_distance": 0.005532447011833004,
+        "relative_inversion_odd_distance": 0.0010068257080244661,
+        "distance_to_translated_base": 0.005533734803402785,
+        "product_phase": 3.1204033084240064,
+        "product_modulus": 3.2360992305255524e-06,
+        "invariant_phase": 3.1204033084240064,
+        "integration_dimensions": {
+          "retained_n": 19,
+          "angular_modes": 48,
+          "response_3n": 57,
+          "response_5n": 95
+        },
+        "gmres_codes": [
+          0,
+          0
+        ],
+        "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+        "dropped_translation_rows": [],
+        "translation_gauge_rank": 2,
+        "status": "nontrivial_stationary_candidate"
+      },
+      "comparison": {
+        "parent_switching_trial_quotient": -8.932918151707336e-09,
+        "switched_switching_trial_quotient": -8.271418874406371e-08,
+        "parent_ritz_max": 1.7262954178836088e-06,
+        "switched_ritz_max": 1.7273256068863953e-06,
+        "other_ritz_max_parent": 1.7262954178865533e-06,
+        "other_ritz_max_switched": 1.7273256068904956e-06,
+        "growth_direction_claim": "positive local eigenpair resolved; dominance unresolved"
+      }
+    },
+    {
+      "n": 19,
+      "normalized_alpha": 0.08,
+      "physical_alpha": 0.0608,
+      "status": "diagnostic_candidate",
+      "common_excess_gain": 0.0012749016944774007,
+      "parent": {
+        "ritz_values_response_metric": [
+          -0.032224570019011224,
+          -0.01546165694971307,
+          -0.002571917150501856,
+          -9.667982364309539e-05,
+          -3.968597719090694e-05,
+          1.710246767922545e-06
+        ],
+        "ritz_max_is_witness_only": true,
+        "ritz_positive_witness": true,
+        "switching_trial_quotient": -3.574756353753786e-08,
+        "other_critical_quadrature_ritz_max": 1.7102467679239714e-06,
+        "switching_trial_ritz_coordinates_norm": 0.9987089525815883,
+        "switching_trial_ritz_outside_norm": 0.05079791367159444,
+        "ritz_nullspace_orthogonality_inf": 5.4643789493269423e-17,
+        "self_adjoint_form_asymmetry": 3.469446951953614e-17,
+        "translation_jacobian_norms": [
+          1.9971613867410863e-15,
+          2.548361227571119e-15
+        ],
+        "nonlinear_derivative_check_inf": 2.539168875159703e-11,
+        "unbordered_residual_3n": 1.5265566588595902e-16,
+        "unbordered_residual_5n": 1.6653345369377348e-16,
+        "independent_residual_3n": 1.6653345369377348e-16,
+        "translation_residual_inf": 2.548361227571119e-15,
+        "response_metric": "sum(slope*lift(v)*lift(w))/p^2; translations projected in this metric",
+        "field_treatment": "general switched field; no inversion-even/odd decomposition",
+        "tolerance": 1.5e-14
+      },
+      "switched": {
+        "ritz_values_response_metric": [
+          -0.032229523048689854,
+          -0.015458091750941583,
+          -0.002571913472209587,
+          -9.669094242637046e-05,
+          -3.9648113052342055e-05,
+          1.7143678068573946e-06
+        ],
+        "ritz_max_is_witness_only": true,
+        "ritz_positive_witness": true,
+        "switching_trial_quotient": -3.308633596569734e-07,
+        "other_critical_quadrature_ritz_max": 1.7143678068552817e-06,
+        "switching_trial_ritz_coordinates_norm": 0.9987089897413268,
+        "switching_trial_ritz_outside_norm": 0.05079718308979669,
+        "ritz_nullspace_orthogonality_inf": 1.8648277371426346e-16,
+        "self_adjoint_form_asymmetry": 4.228388472693467e-17,
+        "translation_jacobian_norms": [
+          1.5893297686452406e-13,
+          1.665122309020918e-13
+        ],
+        "nonlinear_derivative_check_inf": 2.779509955530557e-11,
+        "unbordered_residual_3n": 1.2939302407311004e-14,
+        "unbordered_residual_5n": 1.2939302407311004e-14,
+        "independent_residual_3n": 1.2946241301214911e-14,
+        "translation_residual_inf": 1.665122309020918e-13,
+        "response_metric": "sum(slope*lift(v)*lift(w))/p^2; translations projected in this metric",
+        "field_treatment": "general switched field; no inversion-even/odd decomposition",
+        "tolerance": 1.5e-14
+      },
+      "parent_soft_eigenpair": {
+        "status": "resolved_eigenpair",
+        "eigenvalue": -3.574756353753786e-08,
+        "rayleigh_quotient": -3.574756353753786e-08,
+        "unbordered_eigen_residual_inf": 1.1050598161811597e-15,
+        "translation_leakage_inf": 6.834244534473109e-19,
+        "overlap_with_parent_odd_trial": 0.99938166980701,
+        "overlap_with_starting_trial": 0.99938166980701,
+        "overlap_with_reference_trial": null,
+        "centered_fd_rayleigh": -3.574747731794782e-08,
+        "centered_fd_sign": "negative",
+        "centered_fd_jacobian_error_inf": 1.753673942173073e-11,
+        "gmres_codes": [],
+        "newton_residual_history": [
+          1.1050598161811597e-15
+        ],
+        "normalization_metric": 1.0000000000000002,
+        "eigenpair_scope": "full physical Jacobian at the parent; no parity restriction"
+      },
+      "switched_positive_eigenpair": {
+        "status": "resolved_eigenpair",
+        "eigenvalue": 0.00011884359971832762,
+        "rayleigh_quotient": 0.00011884359971838076,
+        "unbordered_eigen_residual_inf": 3.1722315610915527e-15,
+        "translation_leakage_inf": 2.1869582510313948e-18,
+        "overlap_with_parent_odd_trial": 0.9938819314497815,
+        "overlap_with_starting_trial": 0.9938819314497815,
+        "overlap_with_reference_trial": -1.0222785991066496e-13,
+        "centered_fd_rayleigh": 0.00011884360131960789,
+        "centered_fd_sign": "positive",
+        "centered_fd_jacobian_error_inf": 2.160008283347281e-11,
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "newton_residual_history": [
+          0.0009213380965075121,
+          5.090333260390616e-06,
+          7.571666614868909e-10,
+          3.1722315610915527e-15
+        ],
+        "normalization_metric": 1.0000000000000002,
+      "eigenpair_scope": "full physical Jacobian at the supplied state; no parity restriction",
+        "starting_ritz_quotient": 1.7143678068573946e-06
+      },
+      "switch_solver": {
+        "alpha": 0.0608,
+        "excess": 0.0012749016944774007,
+        "iterations": 3,
+        "residual_history": [
+          3.235077484370352e-08,
+          3.506149537368941e-11,
+          1.2939302407311004e-14
+        ],
+        "unbordered_residual_3n": 1.2939302407311004e-14,
+        "unbordered_residual_5n": 1.2939302407311004e-14,
+        "independent_residual": 1.2946241301214911e-14,
+        "gauge_residual_inf": 4.653916141350578e-14,
+        "inversion_odd_distance": 0.011062647279372017,
+        "relative_inversion_odd_distance": 0.002012741393751038,
+        "distance_to_translated_base": 0.011070373095039072,
+        "product_phase": 3.099221189691184,
+        "product_modulus": 3.2382897242708748e-06,
+        "invariant_phase": 3.099221189691184,
+        "integration_dimensions": {
+          "retained_n": 19,
+          "angular_modes": 48,
+          "response_3n": 57,
+          "response_5n": 95
+        },
+        "gmres_codes": [
+          0,
+          0
+        ],
+        "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+        "dropped_translation_rows": [],
+        "translation_gauge_rank": 2,
+        "status": "nontrivial_stationary_candidate"
+      },
+      "comparison": {
+        "parent_switching_trial_quotient": -3.574756353753786e-08,
+        "switched_switching_trial_quotient": -3.308633596569734e-07,
+        "parent_ritz_max": 1.710246767922545e-06,
+        "switched_ritz_max": 1.7143678068573946e-06,
+        "other_ritz_max_parent": 1.7102467679239714e-06,
+        "other_ritz_max_switched": 1.7143678068552817e-06,
+        "growth_direction_claim": "positive local eigenpair resolved; dominance unresolved"
+      }
+    },
+    {
+      "n": 25,
+      "normalized_alpha": 0.04,
+      "physical_alpha": 0.04,
+      "status": "diagnostic_candidate",
+      "common_excess_gain": 0.001274281880380694,
+      "parent": {
+        "ritz_values_response_metric": [
+          -0.03222402179202797,
+          -0.015460378301578622,
+          -0.002570654559156362,
+          -9.659177165200767e-05,
+          -3.9624259043256435e-05,
+          1.7262954397846498e-06
+        ],
+        "ritz_max_is_witness_only": true,
+        "ritz_positive_witness": true,
+        "switching_trial_quotient": -8.932881745012582e-09,
+        "other_critical_quadrature_ritz_max": 1.7262954397882437e-06,
+        "switching_trial_ritz_coordinates_norm": 0.9987099695417117,
+        "switching_trial_ritz_outside_norm": 0.050777915849249136,
+        "ritz_nullspace_orthogonality_inf": 1.196959198423997e-16,
+        "self_adjoint_form_asymmetry": 2.0534191631011505e-17,
+        "translation_jacobian_norms": [
+          9.672833825297495e-15,
+          1.5812336647039116e-14
+        ],
+        "nonlinear_derivative_check_inf": 2.1225909918598518e-11,
+        "unbordered_residual_3n": 3.7470027081099033e-16,
+        "unbordered_residual_5n": 3.7470027081099033e-16,
+        "independent_residual_3n": 3.885780586188048e-16,
+        "translation_residual_inf": 1.5812336647039116e-14,
+        "response_metric": "sum(slope*lift(v)*lift(w))/p^2; translations projected in this metric",
+        "field_treatment": "general switched field; no inversion-even/odd decomposition",
+        "tolerance": 1.5e-14
+      },
+      "switched": {
+        "ritz_values_response_metric": [
+          -0.032225260571052246,
+          -0.0154594864753564,
+          -0.002570653640269433,
+          -9.659455109933505e-05,
+          -3.9614796643733555e-05,
+          1.7273256290662613e-06
+        ],
+        "ritz_max_is_witness_only": true,
+        "ritz_positive_witness": true,
+        "switching_trial_quotient": -8.271415295464256e-08,
+        "other_critical_quadrature_ritz_max": 1.7273256290612084e-06,
+        "switching_trial_ritz_coordinates_norm": 0.9987099788362137,
+        "switching_trial_ritz_outside_norm": 0.05077773304283656,
+        "ritz_nullspace_orthogonality_inf": 1.5085363210644505e-16,
+        "self_adjoint_form_asymmetry": 2.7321894746634712e-17,
+        "translation_jacobian_norms": [
+          3.271680124759548e-13,
+          3.0437623016555784e-13
+        ],
+        "nonlinear_derivative_check_inf": 2.3493762491000325e-11,
+        "unbordered_residual_3n": 2.8344947916592034e-14,
+        "unbordered_residual_5n": 2.834364687398505e-14,
+        "independent_residual_3n": 2.8333672213998184e-14,
+        "translation_residual_inf": 3.271680124759548e-13,
+        "response_metric": "sum(slope*lift(v)*lift(w))/p^2; translations projected in this metric",
+        "field_treatment": "general switched field; no inversion-even/odd decomposition",
+        "tolerance": 1.5e-14
+      },
+      "parent_soft_eigenpair": null,
+      "switched_positive_eigenpair": null,
+      "switch_solver": {
+        "alpha": 0.04,
+        "excess": 0.001274281880380694,
+        "iterations": 3,
+        "residual_history": [
+          8.2418071534196e-09,
+          3.305869467062905e-12,
+          2.8344947916592034e-14
+        ],
+        "unbordered_residual_3n": 2.8344947916592034e-14,
+        "unbordered_residual_5n": 2.834364687398505e-14,
+        "independent_residual": 2.8333672213998184e-14,
+        "gauge_residual_inf": 5.479713904854577e-13,
+        "inversion_odd_distance": 0.00553244701378778,
+        "relative_inversion_odd_distance": 0.0007651875386300246,
+        "distance_to_translated_base": 0.005533734797841815,
+        "product_phase": -3.1204033084159994,
+        "product_modulus": 3.2360992270811636e-06,
+        "invariant_phase": -3.1204033084159994,
+        "integration_dimensions": {
+          "retained_n": 25,
+          "angular_modes": 48,
+          "response_3n": 75,
+          "response_5n": 125
+        },
+        "gmres_codes": [
+          0,
+          0
+        ],
+        "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+        "dropped_translation_rows": [],
+        "translation_gauge_rank": 2,
+        "status": "nontrivial_stationary_candidate"
+      },
+      "comparison": {
+        "parent_switching_trial_quotient": -8.932881745012582e-09,
+        "switched_switching_trial_quotient": -8.271415295464256e-08,
+        "parent_ritz_max": 1.7262954397846498e-06,
+        "switched_ritz_max": 1.7273256290662613e-06,
+        "other_ritz_max_parent": 1.7262954397882437e-06,
+        "other_ritz_max_switched": 1.7273256290612084e-06,
+        "growth_direction_claim": "positive local eigenpair resolved; dominance unresolved"
+      }
+    },
+    {
+      "n": 25,
+      "normalized_alpha": 0.08,
+      "physical_alpha": 0.08,
+      "status": "diagnostic_candidate",
+      "common_excess_gain": 0.0012749016944131537,
+      "parent": {
+        "ritz_values_response_metric": [
+          -0.032224570018874424,
+          -0.015461656949631655,
+          -0.002571917150371546,
+          -9.667982363377417e-05,
+          -3.968597718450039e-05,
+          1.7102467697086643e-06
+        ],
+        "ritz_max_is_witness_only": true,
+        "ritz_positive_witness": true,
+        "switching_trial_quotient": -3.574756098172952e-08,
+        "other_critical_quadrature_ritz_max": 1.710246769703769e-06,
+        "switching_trial_ritz_coordinates_norm": 0.9987089525817037,
+        "switching_trial_ritz_outside_norm": 0.05079791366932691,
+        "ritz_nullspace_orthogonality_inf": 1.474514954580286e-17,
+        "self_adjoint_form_asymmetry": 1.5503647748321077e-17,
+        "translation_jacobian_norms": [
+          6.494175642154773e-15,
+          1.0038683877751932e-14
+        ],
+        "nonlinear_derivative_check_inf": 2.5302177020236627e-11,
+        "unbordered_residual_3n": 2.229119666630197e-16,
+        "unbordered_residual_5n": 2.229119666630197e-16,
+        "independent_residual_3n": 2.2985086056692694e-16,
+        "translation_residual_inf": 1.0038683877751932e-14,
+        "response_metric": "sum(slope*lift(v)*lift(w))/p^2; translations projected in this metric",
+        "field_treatment": "general switched field; no inversion-even/odd decomposition",
+        "tolerance": 1.5e-14
+      },
+      "switched": {
+        "ritz_values_response_metric": [
+          -0.03222952304855683,
+          -0.015458091750850599,
+          -0.00257191347207948,
+          -9.66909424171739e-05,
+          -3.964811304598586e-05,
+          1.714367808539569e-06
+        ],
+        "ritz_max_is_witness_only": true,
+        "ritz_positive_witness": true,
+        "switching_trial_quotient": -3.308633570423473e-07,
+        "other_critical_quadrature_ritz_max": 1.714367808535437e-06,
+        "switching_trial_ritz_coordinates_norm": 0.9987089897414423,
+        "switching_trial_ritz_outside_norm": 0.05079718308752695,
+        "ritz_nullspace_orthogonality_inf": 3.6082352552296254e-16,
+        "self_adjoint_form_asymmetry": 4.5536491244391186e-17,
+        "translation_jacobian_norms": [
+          1.6034172818398545e-13,
+          1.671945677942273e-13
+        ],
+        "nonlinear_derivative_check_inf": 2.755151662370281e-11,
+        "unbordered_residual_3n": 1.319170467306563e-14,
+        "unbordered_residual_5n": 1.3189969949589653e-14,
+        "independent_residual_3n": 1.3194306758279595e-14,
+        "translation_residual_inf": 1.671945677942273e-13,
+        "response_metric": "sum(slope*lift(v)*lift(w))/p^2; translations projected in this metric",
+        "field_treatment": "general switched field; no inversion-even/odd decomposition",
+        "tolerance": 1.5e-14
+      },
+      "parent_soft_eigenpair": {
+        "status": "resolved_eigenpair",
+        "eigenvalue": -3.574756098172952e-08,
+        "rayleigh_quotient": -3.574756098172952e-08,
+        "unbordered_eigen_residual_inf": 9.41355492235885e-16,
+        "translation_leakage_inf": 4.736951571734001e-19,
+        "overlap_with_parent_odd_trial": 0.9993816698070418,
+        "overlap_with_starting_trial": 0.9993816698070418,
+        "overlap_with_reference_trial": null,
+        "centered_fd_rayleigh": -3.574770209266447e-08,
+        "centered_fd_sign": "negative",
+        "centered_fd_jacobian_error_inf": 2.1895832369445145e-11,
+        "gmres_codes": [],
+        "newton_residual_history": [
+          9.41355492235885e-16
+        ],
+        "normalization_metric": 1.0,
+        "eigenpair_scope": "full physical Jacobian at the parent; no parity restriction"
+      },
+      "switched_positive_eigenpair": {
+        "status": "resolved_eigenpair",
+        "eigenvalue": 0.00011884359970926585,
+        "rayleigh_quotient": 0.00011884359970925169,
+        "unbordered_eigen_residual_inf": 2.956470246569254e-15,
+        "translation_leakage_inf": 1.2631870857957337e-18,
+        "overlap_with_parent_odd_trial": 0.9938819314502978,
+        "overlap_with_starting_trial": 0.9938819314502978,
+        "overlap_with_reference_trial": 2.998777719969641e-13,
+        "centered_fd_rayleigh": 0.00011884360095883805,
+        "centered_fd_sign": "positive",
+        "centered_fd_jacobian_error_inf": 2.1277951622877822e-11,
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "newton_residual_history": [
+          0.0009346481614484602,
+          5.128824050863139e-06,
+          7.59582307361344e-10,
+          2.956470246569254e-15
+        ],
+        "normalization_metric": 1.0,
+      "eigenpair_scope": "full physical Jacobian at the supplied state; no parity restriction",
+        "starting_ritz_quotient": 1.714367808539569e-06
+      },
+      "switch_solver": {
+        "alpha": 0.08,
+        "excess": 0.0012749016944131537,
+        "iterations": 3,
+        "residual_history": [
+          3.310006605611315e-08,
+          3.5036820666967117e-11,
+          1.319170467306563e-14
+        ],
+        "unbordered_residual_3n": 1.319170467306563e-14,
+        "unbordered_residual_5n": 1.3189969949589653e-14,
+        "independent_residual": 1.3194306758279595e-14,
+        "gauge_residual_inf": 6.01879657224913e-14,
+        "inversion_odd_distance": 0.011062647279658258,
+        "relative_inversion_odd_distance": 0.0015296834593299237,
+        "distance_to_translated_base": 0.01107037309402085,
+        "product_phase": -3.0992211896900628,
+        "product_modulus": 3.2382897240170203e-06,
+        "invariant_phase": -3.0992211896900628,
+        "integration_dimensions": {
+          "retained_n": 25,
+          "angular_modes": 48,
+          "response_3n": 75,
+          "response_5n": 125
+        },
+        "gmres_codes": [
+          0,
+          0
+        ],
+        "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+        "dropped_translation_rows": [],
+        "translation_gauge_rank": 2,
+        "status": "nontrivial_stationary_candidate"
+      },
+      "comparison": {
+        "parent_switching_trial_quotient": -3.574756098172952e-08,
+        "switched_switching_trial_quotient": -3.308633570423473e-07,
+        "parent_ritz_max": 1.7102467697086643e-06,
+        "switched_ritz_max": 1.714367808539569e-06,
+        "other_ritz_max_parent": 1.710246769703769e-06,
+        "other_ritz_max_switched": 1.714367808535437e-06,
+        "growth_direction_claim": "positive local eigenpair resolved; dominance unresolved"
+      }
+    }
+  ],
+  "failed_cases": [],
+  "limits": [
+    "Ritz values are trial-subspace quotients, not true eigenvalues.",
+    "Other spectrum outside the six critical quadratures is unresolved.",
+    "Translation removal uses response-metric projection; finite-grid checks are not continuum stability."
+  ],
+  "next_discriminating_step": "Apply a small matrix-free self-adjoint Lanczos solve on the full translation-complemented Jacobian, with an independently checked leading eigen-residual, before classifying the switch direction."
+}

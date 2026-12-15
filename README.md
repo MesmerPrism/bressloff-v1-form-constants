@@ -1,9 +1,11 @@
 # Bressloff V1 Form Constants Lab
 
-The [Figure 38 follow-up](docs/BRESSLOFF_FIGURE38_FOLLOWUP.md) summarizes
-the latest branch and stability tests. The corrected pattern connects to a
-hexagon in the numerical model. Its connection to a roll and the stability
-of the pattern in the continuum remain open.
+The [Figure 38 study](docs/BRESSLOFF_FIGURE38_114.md) follows two families
+of patterns to the same gain. One connects to a hexagon. The other emerges
+near a roll and retains a different phase at 10% above onset. Whether the
+families meet elsewhere and whether the hexagon-side pattern is stable in
+the continuum remain open. The [earlier studies](docs/BRESSLOFF_FIGURE38_FOLLOWUP.md)
+explain how the two families were identified.
 
 Open the [orientation simulator](viewer/orientation-gpu/index.html) locally,
 or start with the [paper draft and evidence](manuscript/README.md).
