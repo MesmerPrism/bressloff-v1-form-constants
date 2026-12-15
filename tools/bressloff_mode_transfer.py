@@ -80,16 +80,18 @@ def transfer_radius(metric_residual, floor, slope_error, action_error, norm_sq):
     return float(change*metric_residual + np.sqrt(S_MAX/(norm_sq-slope_error))*action_error)
 
 
-def assess(field, vector, metric_residual):
+def assess(field, vector, metric_residual, *, order=None):
     n, _, m = field.shape
-    if vector.shape != (n,n,m) or m != 96 or n not in ORDERS or not np.isrealobj(field):
-        raise ValueError("expected matched M96 inputs")
+    order = ORDERS.get(n) if order is None else order
+    if (vector.shape != (n,n,m) or field.shape != vector.shape or m not in (96,120)
+            or not isinstance(order,(int,np.integer)) or order < 1 or not np.isrealobj(field)):
+        raise ValueError("expected matched M96 or M120 inputs and a positive aperture order")
     if not np.isfinite(field).all() or not np.isclose(np.linalg.norm(vector), 1., atol=1e-12,rtol=0.):
         raise ValueError("invalid field or vector")
     k = np.arange(-(n//2), n//2+1)
     i, j = k[:,None]+SHIFT[0], k[None,:]+SHIFT[1]
     radius = Q*np.sqrt(i*i-i*j+j*j)
-    aperture = aperture_bound(radius, ORDERS[n])
+    aperture = aperture_bound(radius, order)
     norm_sq, ap_sq, defect_sq = 0., 0., 0.
     l1_max = alias = imaginary = operator = 0.
     min_width = 1.
@@ -112,7 +114,7 @@ def assess(field, vector, metric_residual):
     k_norm = float(np.linalg.norm(physical_local(m),2)+.2)
     action = MU*(np.sqrt(ap_sq) + k_norm*(np.sqrt(defect_sq)+alias))
     extra = transfer_radius(0.,floor,delta,action,norm_sq)
-    return dict(n=n, m=m, aperture_nodes=ORDERS[n], min_strip_width=min_width,
+    return dict(n=n, m=m, aperture_nodes=int(order), min_strip_width=min_width,
                 max_imaginary_bound=imaginary, max_field_l1=l1_max, slope_floor=floor,
                 slope_ceiling=S_MAX, metric_norm_sq=norm_sq, alias_10n=alias,
                 slope_operator_difference_3n_10n=operator,

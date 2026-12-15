@@ -1,0 +1,225 @@
+{
+  "format": "bressloff-angular-120-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "fixed N243 angular refinement",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "status": "converged_to_tolerance",
+  "n": 243,
+  "m": 120,
+  "source_m": 96,
+  "p": 729,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "aperture_nodes": 2273,
+  "input": {
+    "file": "m96-243.npy",
+    "sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+    "shape": [
+      243,
+      243,
+      96
+    ]
+  },
+  "initial_drift": {
+    "rms": 1.4919252634462174e-07,
+    "max": 1.4504031221052038e-06,
+    "finite": true
+  },
+  "accepted_steps": 17,
+  "rows": [
+    {
+      "iteration": 1,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 7.480548767616711e-08,
+      "max": 7.263994364903326e-07,
+      "finite": true,
+      "drift_from_initial_max": 7.284665930473722e-07
+    },
+    {
+      "iteration": 2,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 1.7328843114017215e-10,
+      "max": 1.640945768155433e-09,
+      "finite": true,
+      "drift_from_initial_max": 1.4610769708545135e-06
+    },
+    {
+      "iteration": 3,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 4.377833487434914e-11,
+      "max": 4.2540065914309366e-10,
+      "finite": true,
+      "drift_from_initial_max": 1.4599850631791256e-06
+    },
+    {
+      "iteration": 4,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 3.9880112494409014e-12,
+      "max": 5.7744212189625443e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4596237045694238e-06
+    },
+    {
+      "iteration": 5,
+      "accepted": true,
+      "damping": 0.5,
+      "rms": 3.717584405377312e-12,
+      "max": 4.917261042791665e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.459624426991546e-06
+    },
+    {
+      "iteration": 6,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 3.3336408357253365e-12,
+      "max": 3.66226771131295e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4596249054976695e-06
+    },
+    {
+      "iteration": 7,
+      "accepted": true,
+      "damping": 0.5,
+      "rms": 3.2818685716980594e-12,
+      "max": 3.557718009083999e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4596291585400323e-06
+    },
+    {
+      "iteration": 8,
+      "accepted": true,
+      "damping": 0.5,
+      "rms": 3.2448522299553587e-12,
+      "max": 3.4415054139813606e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4596333285377128e-06
+    },
+    {
+      "iteration": 9,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 2.880853557013743e-12,
+      "max": 1.7195467272301812e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.459742279052989e-06
+    },
+    {
+      "iteration": 10,
+      "accepted": true,
+      "damping": 0.5,
+      "rms": 2.822539974008588e-12,
+      "max": 1.6453033380159354e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4597470863186857e-06
+    },
+    {
+      "iteration": 11,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 2.033309459040757e-12,
+      "max": 1.6661255708427802e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4599806258397408e-06
+    },
+    {
+      "iteration": 12,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 1.1842094800305942e-12,
+      "max": 1.660450943408165e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.460147708187698e-06
+    },
+    {
+      "iteration": 13,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 1.115918407168687e-12,
+      "max": 1.2471523813673002e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4602360866033948e-06
+    },
+    {
+      "iteration": 14,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 8.384947393208918e-13,
+      "max": 7.77483633029874e-12,
+      "finite": true,
+      "drift_from_initial_max": 1.4602624536230735e-06
+    },
+    {
+      "iteration": 15,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 3.1118694464669005e-13,
+      "max": 2.1602719613156296e-12,
+      "finite": true,
+      "drift_from_initial_max": 1.4602684009767941e-06
+    },
+    {
+      "iteration": 16,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 2.7784980221245107e-13,
+      "max": 1.8807733148662464e-12,
+      "finite": true,
+      "drift_from_initial_max": 1.46026678882194e-06
+    },
+    {
+      "iteration": 17,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 1.087512489735258e-13,
+      "max": 9.122147481832599e-13,
+      "finite": true,
+      "drift_from_initial_max": 1.4602658121587453e-06
+    }
+  ],
+  "fresh_map_validation": {
+    "rms": 1.087512489735258e-13,
+    "max": 9.122147481832599e-13,
+    "finite": true
+  },
+  "angular_checks": {
+    "retained_fourier_coefficient_max": 1.77857806510033e-16,
+    "nyquist_half_max_error": 1.410256471789687e-17,
+    "inversion_even_proxy_max": 5.499598172697961e-13,
+    "finite": true
+  },
+  "output_sha256": "f06a1b794f5d4e476cc8e4a9b6c0927eff4bc40054a9ca1d5f6c7ebb6f2066e7",
+  "output_written": true,
+  "history_memory": 6,
+  "iteration_budget": 100,
+  "unresolved_limits": [
+    "This finite fixed-Q stationary diagnostic leaves continuum stability open."
+  ],
+  "next_discriminating_step": "Compare this M120 field with an independently reproduced M96-to-M120 correction at N279.",
+  "reproducible_cli": "python tools/bressloff_angular_120.py --input Figure38-115/m96-243.npy --work Figure38-118/angular_120 --out Figure38-118/angular_120/m120-243.npy --report Figure38-118/angular_120/result.json",
+  "solution_inversion_even_proxy_max": 0.0,
+  "drift_against_m96_finer_denominator": {
+    "rms": 1.545373837650517e-07,
+    "max": 1.4602658121587453e-06,
+    "finite": true,
+    "relative_l2_to_m120": 3.480005996025516e-07,
+    "denominator": "M120 field RMS"
+  },
+  "five_n_check": {
+    "spatial_factor": 5,
+    "fresh_map_validation": {
+      "rms": 1.0874373988746401e-13,
+      "max": 9.194311978433234e-13,
+      "finite": true
+    }
+  }
+}

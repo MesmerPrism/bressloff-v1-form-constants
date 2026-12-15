@@ -1,6 +1,10 @@
 # Bressloff V1 Form Constants Lab
 
-The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_117.md) extend the
+The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_118.md) test the
+closest branch approach and separate changes in spatial resolution from
+changes in the number of orientation channels.
+
+The [1.17 results](docs/BRESSLOFF_FIGURE38_117.md) extend the
 equal-gain comparisons and examine how restoring spatial frequencies
 changes the stability calculation for a fixed field.
 

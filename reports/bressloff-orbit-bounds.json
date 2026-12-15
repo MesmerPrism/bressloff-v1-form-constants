@@ -1,0 +1,1771 @@
+{
+  "format": "bressloff-orbit-bounds-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "adaptive torus translation bounds",
+  "rights_status": "generated summary metrics only",
+  "public_claim_level": "finite-grid diagnostic",
+  "calibration_claim_allowed": false,
+  "reference": "positive field RMS",
+  "m": 48,
+  "grid": 128,
+  "depth": 13,
+  "rows": [
+    {
+      "n": 37,
+      "best_gain": 0.01032,
+      "best_interval": [
+        0.4281665066917455,
+        0.4281665067075759
+      ],
+      "margin_to_other_samples": 6.84152794971915e-08,
+      "samples": [
+        {
+          "n": 37,
+          "gain": 0.009275990963731974,
+          "hashes": {
+            "positive": "7ae9facc8271985898dd7b0c782f58ded742b1d78fee2c70b81366184cb1b418",
+            "switched": "d25b13db7cf09985adf0a0ad556337b4b5a991e7ad58801b81a4d9bc48e6a83e"
+          },
+          "lower": 0.4284477238974389,
+          "upper": 0.42844772391321573,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.012826138469878807,
+              "upper": 0.01282613846997628,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.009661421417128993,
+              "upper": 0.00966142141724903,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.009661421417141242,
+              "upper": 0.00966142141722099,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.012826138469878809,
+              "upper": 0.012826138469976281,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.009661421417128993,
+              "upper": 0.00966142141724903,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.009661421417141243,
+              "upper": 0.009661421417220992,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.012826138469878809,
+              "upper": 0.012826138469976281,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.009661421417129315,
+              "upper": 0.009661421417249353,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.009661421417140919,
+              "upper": 0.009661421417220668,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.01282613846987881,
+              "upper": 0.012826138469976283,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.009661421417129317,
+              "upper": 0.009661421417249355,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.009661421417140919,
+              "upper": 0.009661421417220668,
+              "survivors": 3,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "gain": 0.0103,
+          "hashes": {
+            "positive": "957383e015523d80c0fb5533a06287073d54dbac132a48f67bfeb8a39f772082",
+            "switched": "ff5c1c429964b3789fdf68973c27376e0df085693fbbd0854429bcbcf5e45914"
+          },
+          "lower": 0.42816661622252683,
+          "upper": 0.42816661623835633,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.014364021072726824,
+              "upper": 0.014364021072836429,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.01080415386762834,
+              "upper": 0.010804153867762803,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.010804153867638585,
+              "upper": 0.010804153867727753,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.014364021072726826,
+              "upper": 0.01436402107283643,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.01080415386762834,
+              "upper": 0.010804153867762803,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.010804153867638586,
+              "upper": 0.010804153867727755,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.014364021072726791,
+              "upper": 0.014364021072836396,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.010804153867629816,
+              "upper": 0.01080415386776428,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.010804153867636944,
+              "upper": 0.010804153867726112,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.014364021072726793,
+              "upper": 0.014364021072836398,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.010804153867629816,
+              "upper": 0.01080415386776428,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.010804153867636945,
+              "upper": 0.010804153867726114,
+              "survivors": 4,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "gain": 0.01032,
+          "hashes": {
+            "positive": "de374caebbf3815b1eb2c3cfe93d810c8e97d3855d00e76d10c575483c917062",
+            "switched": "6bc3ec979b5d374e7bb07e375df7494ae1d02d946538aed58c84c973e5797d4e"
+          },
+          "lower": 0.4281665066917455,
+          "upper": 0.4281665067075759,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.01439418278581729,
+              "upper": 0.014394182785927134,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.010826557095782792,
+              "upper": 0.010826557095917542,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.010826557095791861,
+              "upper": 0.010826557095881217,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.014394182785817286,
+              "upper": 0.01439418278592713,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.010826557095782792,
+              "upper": 0.010826557095917542,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.010826557095791861,
+              "upper": 0.010826557095881217,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.01439418278581732,
+              "upper": 0.014394182785927164,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.010826557095784419,
+              "upper": 0.010826557095919169,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.01082655709579021,
+              "upper": 0.010826557095879565,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.01439418278581732,
+              "upper": 0.014394182785927164,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.010826557095784419,
+              "upper": 0.010826557095919169,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.010826557095790208,
+              "upper": 0.010826557095879564,
+              "survivors": 3,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "gain": 0.01034,
+          "hashes": {
+            "positive": "7873a0900d1291f323a1ba46efdd4511cc75ac63f2c8008c4ef81afbcb3e2610",
+            "switched": "58dd729f2c67e747e36d020f9a1cb16f00499448ccedb61cad7dbe94506cf38c"
+          },
+          "lower": 0.4281665751228554,
+          "upper": 0.42816657513395034,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.014424349153563323,
+              "upper": 0.014424349153640534,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.010848963460911918,
+              "upper": 0.010848963461036198,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.010848963460875908,
+              "upper": 0.010848963460965448,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.014424349153563321,
+              "upper": 0.014424349153640534,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.010848963460911916,
+              "upper": 0.010848963461036198,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.010848963460875908,
+              "upper": 0.010848963460965448,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.014424349153563384,
+              "upper": 0.0144243491536405,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.010848963460913557,
+              "upper": 0.01084896346103774,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.010848963460874392,
+              "upper": 0.010848963460963932,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.014424349153563384,
+              "upper": 0.0144243491536405,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.010848963460913555,
+              "upper": 0.01084896346103774,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.010848963460874392,
+              "upper": 0.010848963460963932,
+              "survivors": 4,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "gain": 0.01041485976963693,
+          "hashes": {
+            "positive": "1ebbee5763e4857cc998f94c0e849350e75b57f1ea6dfffa38887c5fbe0431ff",
+            "switched": "d40c5374097689e41bb24ce1fafe95356a3e52182b34a1bfedff5f432546caf2"
+          },
+          "lower": 0.4281683871773495,
+          "upper": 0.4281683871931837,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.014537302706588411,
+              "upper": 0.01453730270669939,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.010932857983616448,
+              "upper": 0.010932857983752547,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.010932857983634605,
+              "upper": 0.01093285798369053,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.014537302706588411,
+              "upper": 0.01453730270669939,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.010932857983616448,
+              "upper": 0.010932857983752547,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.010932857983634605,
+              "upper": 0.01093285798369053,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.014537302706588378,
+              "upper": 0.014537302706699357,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.010932857983618167,
+              "upper": 0.010932857983754266,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.01093285798363279,
+              "upper": 0.010932857983688787,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.014537302706588377,
+              "upper": 0.014537302706699355,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.010932857983618167,
+              "upper": 0.010932857983754266,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.01093285798363279,
+              "upper": 0.010932857983688787,
+              "survivors": 4,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "gain": 0.010598462449676424,
+          "hashes": {
+            "positive": "a68c71515ebfd64650309d5b7d297f879a16b557711f5d1b55cb7d0e84801f40",
+            "switched": "c59df91091486f363f851e0857e0871efc95163adc1dd9b6546e68428c70b24d"
+          },
+          "lower": 0.42818285876524387,
+          "upper": 0.4281828587791889,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.014814608142474707,
+              "upper": 0.014814608142574374,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.011138803550365168,
+              "upper": 0.011138803550497942,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.011138803550355939,
+              "upper": 0.01113880355044788,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.014814608142474707,
+              "upper": 0.014814608142574372,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.011138803550365168,
+              "upper": 0.011138803550497943,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.011138803550355939,
+              "upper": 0.01113880355044788,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.01481460814247477,
+              "upper": 0.014814608142574404,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.01113880355036743,
+              "upper": 0.0111388035505003,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.011138803550353604,
+              "upper": 0.011138803550445544,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.014814608142474772,
+              "upper": 0.014814608142574404,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.01113880355036743,
+              "upper": 0.011138803550500304,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.011138803550353604,
+              "upper": 0.011138803550445544,
+              "survivors": 4,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "gain": 0.011553728575541886,
+          "hashes": {
+            "positive": "11806909a0ee343597821f52e3ff0ad6ba51d222f85de37bf906c4c1aa291032",
+            "switched": "933a9898814c54818df5a65a9b81a5c4f17d87af78d9344638356d8a7ba3673d"
+          },
+          "lower": 0.42845554657664603,
+          "upper": 0.42845554659252105,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.016263460059423716,
+              "upper": 0.016263460059548485,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.012214402161071636,
+              "upper": 0.01221440216122408,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.012214402161073128,
+              "upper": 0.012214402161174009,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.016263460059423716,
+              "upper": 0.016263460059548485,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.012214402161071634,
+              "upper": 0.012214402161224078,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.012214402161073128,
+              "upper": 0.012214402161174009,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.01626346005942367,
+              "upper": 0.01626346005954844,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.01221440216107671,
+              "upper": 0.012214402161229154,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.012214402161068076,
+              "upper": 0.012214402161168958,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.01626346005942367,
+              "upper": 0.01626346005954844,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.012214402161076708,
+              "upper": 0.012214402161229152,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.012214402161068076,
+              "upper": 0.012214402161168958,
+              "survivors": 3,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "gain": 0.014376592161769963,
+          "hashes": {
+            "positive": "94640b6422fbe01dc06073886d0c4f563c983a1f88d3b73dd9e187c053b2dd30",
+            "switched": "c605e03701dd36083654253ff8186d24d2ac9fe0ada1745bca1a3b441743ab86"
+          },
+          "lower": 0.4304875693475238,
+          "upper": 0.43048756936346666,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.020598668170376845,
+              "upper": 0.020598668170536953,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.01542929099667251,
+              "upper": 0.015429290996866508,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.015429290996789486,
+              "upper": 0.015429290996912605,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.020598668170376845,
+              "upper": 0.020598668170536953,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.015429290996672507,
+              "upper": 0.015429290996866504,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.015429290996789488,
+              "upper": 0.015429290996912606,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.020598668170377473,
+              "upper": 0.02059866817053758,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.0154292909968234,
+              "upper": 0.015429290997017397,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.015429290996635803,
+              "upper": 0.015429290996761031,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.020598668170377473,
+              "upper": 0.02059866817053758,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.015429290996823402,
+              "upper": 0.0154292909970174,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.015429290996635803,
+              "upper": 0.015429290996761035,
+              "survivors": 3,
+              "level": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "best_gain": 0.01032,
+      "best_interval": [
+        0.42816650669185935,
+        0.4281665067076897
+      ],
+      "margin_to_other_samples": 6.841525929113246e-08,
+      "samples": [
+        {
+          "n": 45,
+          "gain": 0.009275990963731974,
+          "hashes": {
+            "positive": "ab1c98677f715003732e48e6a206cb3a12aab95699134303b4f014294322b188",
+            "switched": "a673f56ddc37246715ba5968b33bc16ef971026493c69068fbd01fd76f6ade20"
+          },
+          "lower": 0.42844772389749736,
+          "upper": 0.4284477239132743,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.012826138469878814,
+              "upper": 0.012826138469976286,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.009661421417129862,
+              "upper": 0.0096614214172499,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.009661421417141814,
+              "upper": 0.009661421417221563,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.012826138469878815,
+              "upper": 0.012826138469976288,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.009661421417129862,
+              "upper": 0.0096614214172499,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.009661421417141814,
+              "upper": 0.009661421417221563,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.012826138469878814,
+              "upper": 0.012826138469976286,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.009661421417129794,
+              "upper": 0.009661421417249832,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.00966142141714188,
+              "upper": 0.009661421417221629,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.012826138469878812,
+              "upper": 0.012826138469976284,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.009661421417129796,
+              "upper": 0.009661421417249834,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.00966142141714188,
+              "upper": 0.009661421417221629,
+              "survivors": 3,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 45,
+          "gain": 0.0103,
+          "hashes": {
+            "positive": "0332e4b696462a88360a5ccefb6f1930bab6fcbc98e2d5ee19fd3a84a1eae239",
+            "switched": "cce6cc09abcc4cf460b5a2d875cb89c97473611630bff94a6e3fd7f98540984f"
+          },
+          "lower": 0.42816661622260865,
+          "upper": 0.42816661623843816,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.014364021072728309,
+              "upper": 0.014364021072837914,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.010804153867630785,
+              "upper": 0.010804153867765249,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.010804153867639889,
+              "upper": 0.010804153867729057,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.01436402107272831,
+              "upper": 0.014364021072837916,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.010804153867630787,
+              "upper": 0.01080415386776525,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.010804153867639889,
+              "upper": 0.010804153867729057,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.014364021072728278,
+              "upper": 0.014364021072837883,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.010804153867630652,
+              "upper": 0.010804153867765115,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.010804153867639854,
+              "upper": 0.010804153867729023,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.014364021072728276,
+              "upper": 0.014364021072837881,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.010804153867630652,
+              "upper": 0.010804153867765115,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.010804153867639856,
+              "upper": 0.010804153867729024,
+              "survivors": 4,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 45,
+          "gain": 0.01032,
+          "hashes": {
+            "positive": "fe886e4b880bc99ccef6db441719a87632f9d1c61379f51dc3a1b3cbbe812f24",
+            "switched": "96bf19d9cf4973abade7741a679d528cd72ef1b8831f7bfc949da2652cd19241"
+          },
+          "lower": 0.42816650669185935,
+          "upper": 0.4281665067076897,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.0143941827858186,
+              "upper": 0.014394182785928444,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.0108265570957853,
+              "upper": 0.01082655709592005,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.010826557095793166,
+              "upper": 0.010826557095882521,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.0143941827858186,
+              "upper": 0.014394182785928444,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.010826557095785302,
+              "upper": 0.010826557095920052,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.010826557095793166,
+              "upper": 0.010826557095882521,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.01439418278581863,
+              "upper": 0.014394182785928475,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.01082655709578516,
+              "upper": 0.01082655709591991,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.010826557095793285,
+              "upper": 0.010826557095882641,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.01439418278581863,
+              "upper": 0.014394182785928475,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.010826557095785158,
+              "upper": 0.010826557095919908,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.010826557095793285,
+              "upper": 0.010826557095882641,
+              "survivors": 3,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 45,
+          "gain": 0.01034,
+          "hashes": {
+            "positive": "69f2d76d91479b6b164c4dd798c005ded28b904097cdae9ee9fee714a983e35e",
+            "switched": "919f0bb5597e6cd21dd024b3c33cd67eb869156f71238750511149dfafdd3a82"
+          },
+          "lower": 0.428166575122949,
+          "upper": 0.4281665751340435,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.01442434915356485,
+              "upper": 0.014424349153642057,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.010848963460914346,
+              "upper": 0.010848963461038627,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.010848963460877109,
+              "upper": 0.010848963460966648,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.014424349153564848,
+              "upper": 0.014424349153642059,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.010848963460914346,
+              "upper": 0.010848963461038627,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.010848963460877109,
+              "upper": 0.010848963460966648,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.014424349153564912,
+              "upper": 0.014424349153642026,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.010848963460914234,
+              "upper": 0.01084896346103842,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.010848963460877343,
+              "upper": 0.010848963460966882,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.01442434915356491,
+              "upper": 0.014424349153642026,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.010848963460914235,
+              "upper": 0.010848963461038422,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.010848963460877345,
+              "upper": 0.010848963460966884,
+              "survivors": 4,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 45,
+          "gain": 0.01041485976963693,
+          "hashes": {
+            "positive": "1feba477cb66ba4a078a1830910aa27e7fb84ddbcda3b1e66a3f4ff10709b2f3",
+            "switched": "13f9ab7556445b119c146b756bf84c024952616558e55d87c86b015f6d1be7f4"
+          },
+          "lower": 0.42816838717744854,
+          "upper": 0.4281683871932827,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.014537302706590193,
+              "upper": 0.014537302706701172,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.010932857983618989,
+              "upper": 0.010932857983755088,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.010932857983635618,
+              "upper": 0.010932857983691544,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.014537302706590193,
+              "upper": 0.014537302706701172,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.01093285798361899,
+              "upper": 0.01093285798375509,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.010932857983635618,
+              "upper": 0.010932857983691542,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.014537302706590162,
+              "upper": 0.01453730270670114,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.010932857983618857,
+              "upper": 0.010932857983754957,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.010932857983635655,
+              "upper": 0.01093285798369165,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.014537302706590162,
+              "upper": 0.01453730270670114,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.010932857983618859,
+              "upper": 0.010932857983754958,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.010932857983635655,
+              "upper": 0.010932857983691651,
+              "survivors": 4,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 45,
+          "gain": 0.010598462449676424,
+          "hashes": {
+            "positive": "bb91989aa20c09e872f9bda7dd7b25472383107ecac7f6e5c2b98ef5093b680e",
+            "switched": "dc87679f17422d66fa348cf9866feeb4db0e6413f23d7b861d77a7ed4b5b863a"
+          },
+          "lower": 0.4281828587653859,
+          "upper": 0.4281828587793304,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.0148146081424769,
+              "upper": 0.01481460814257656,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.011138803550368401,
+              "upper": 0.011138803550501175,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.01113880355035769,
+              "upper": 0.01113880355044963,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.014814608142476897,
+              "upper": 0.01481460814257656,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.011138803550368401,
+              "upper": 0.011138803550501177,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.01113880355035769,
+              "upper": 0.01113880355044963,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.014814608142476962,
+              "upper": 0.014814608142576591,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.011138803550368207,
+              "upper": 0.011138803550501081,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.011138803550357809,
+              "upper": 0.01113880355044975,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.014814608142476962,
+              "upper": 0.014814608142576591,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.011138803550368207,
+              "upper": 0.011138803550501081,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.011138803550357809,
+              "upper": 0.01113880355044975,
+              "survivors": 4,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 45,
+          "gain": 0.011553728575541886,
+          "hashes": {
+            "positive": "d67d0520d4317558c0e2d133a97114fb14b4ff863de433ec0efd4dc12bf4ad33",
+            "switched": "49bf38bfeabb9b2a95f48b040eea40a383bd5bd7403d7887e9f896ca5a551643"
+          },
+          "lower": 0.42845554657699647,
+          "upper": 0.42845554659287155,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.016263460059432078,
+              "upper": 0.016263460059556846,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.012214402161081142,
+              "upper": 0.012214402161233586,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.012214402161078119,
+              "upper": 0.012214402161179,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.016263460059432074,
+              "upper": 0.016263460059556843,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.012214402161081142,
+              "upper": 0.012214402161233586,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.012214402161078117,
+              "upper": 0.012214402161178998,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.016263460059432043,
+              "upper": 0.01626346005955681,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.012214402161078837,
+              "upper": 0.012214402161231281,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.01221440216108045,
+              "upper": 0.012214402161181331,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.01626346005943204,
+              "upper": 0.016263460059556808,
+              "survivors": 5,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.012214402161078837,
+              "upper": 0.012214402161231281,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.012214402161080449,
+              "upper": 0.01221440216118133,
+              "survivors": 3,
+              "level": 13
+            }
+          ]
+        },
+        {
+          "n": 45,
+          "gain": 0.014376592161769963,
+          "hashes": {
+            "positive": "abfee0644ebeacd5984afee1f4060e50c80e17ba567eca9a8c69e5bfa886be0a",
+            "switched": "da5e1d20d8c03594ab6ce662bea540188536ab9e4554ea86b96f7bd9edf5015d"
+          },
+          "lower": 0.43048756935352683,
+          "upper": 0.43048756936946964,
+          "correlations": [
+            {
+              "turn": 0,
+              "handed": 1,
+              "lower": 0.02059866817058875,
+              "upper": 0.020598668170748857,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": 1,
+              "lower": 0.015429290996889026,
+              "upper": 0.015429290997083024,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": 1,
+              "lower": 0.015429290996916126,
+              "upper": 0.015429290997039241,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": 1,
+              "lower": 0.020598668170588752,
+              "upper": 0.02059866817074886,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": 1,
+              "lower": 0.015429290996889026,
+              "upper": 0.015429290997083024,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": 1,
+              "lower": 0.015429290996916126,
+              "upper": 0.015429290997039245,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 0,
+              "handed": -1,
+              "lower": 0.0205986681705897,
+              "upper": 0.020598668170749807,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 1,
+              "handed": -1,
+              "lower": 0.015429290996888025,
+              "upper": 0.015429290997082023,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 2,
+              "handed": -1,
+              "lower": 0.015429290996914329,
+              "upper": 0.015429290997039559,
+              "survivors": 3,
+              "level": 13
+            },
+            {
+              "turn": 3,
+              "handed": -1,
+              "lower": 0.0205986681705897,
+              "upper": 0.020598668170749807,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 4,
+              "handed": -1,
+              "lower": 0.015429290996888022,
+              "upper": 0.01542929099708202,
+              "survivors": 4,
+              "level": 13
+            },
+            {
+              "turn": 5,
+              "handed": -1,
+              "lower": 0.015429290996914325,
+              "upper": 0.015429290997039557,
+              "survivors": 3,
+              "level": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Only sampled gains and stored fields.",
+    "Floating point without directed rounding.",
+    "Translation uncertainty excludes error in either stationary field."
+  ],
+  "reproducible_cli": "python tools/bressloff_orbit_bounds.py --fields Figure38-118/branch_minimum --out replay/orbit-bounds.json"
+}

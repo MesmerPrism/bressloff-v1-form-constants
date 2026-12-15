@@ -1,0 +1,101 @@
+{
+  "format": "bressloff-neighbor-243-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "tight N243 neighboring-mode correction",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "status": "converged",
+  "n": 243,
+  "m": 96,
+  "p": 729,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "aperture_nodes": 2273,
+  "target_residual": 1e-11,
+  "input": {
+    "file": "m96-243.npy",
+    "sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+    "shape": [
+      243,
+      243,
+      96
+    ],
+    "dtype": "float64"
+  },
+  "saved_mode": {
+    "file": "tight-243.npy",
+    "sha256": "fc13eb940003ea68b6364042a77f7db3f9f1c32d206c3be29048d6b3f5fc2d53",
+    "provenance": "1.16 angular polish"
+  },
+  "warm_start": {
+    "file": "neighbor-243.npy",
+    "sha256": "ae997216fa698d48d3fd0b0575b525fa5ecdb216f6fd0627b260b976d8098a47",
+    "provenance": "1.16 angular neighbor"
+  },
+  "eigenpair": {
+    "eigenvalue_two_I_plus_J": [
+      1.9999978660441273,
+      0.0
+    ],
+    "shifted_rate": -2.133955872674065e-06,
+    "projected_residual": 2.2370253605158582e-12,
+    "original_full_unprojected_residual": 2.237023914314214e-12,
+    "d_weighted_orthogonality": 1.6987029540048862e-16,
+    "saved_mode_d_norm": 0.9359919040951001,
+    "neighbor_mode_d_norm": 0.9360884172604784,
+    "vector_norm": 1.0,
+    "independent_check": {
+      "physical_residual": 2.2371030647279605e-12,
+      "metric_residual": 2.129502866989387e-12,
+      "metric_quotient": [
+        -2.1339558735527667e-06,
+        7.550357694240125e-17
+      ]
+    },
+    "vector_sha256": "5a87f3adc1a09a1a2b14072438cc1e81bbef342b0598cb7c8bf54e98eb364c32",
+    "check_2617": {
+      "physical_residual": 2.2371634831185735e-12,
+      "metric_residual": 2.1295616860105234e-12,
+      "metric_quotient": [
+        -2.133955873890817e-06,
+        7.570356227496843e-17
+      ]
+    }
+  },
+  "centered_real_unit_vector": true,
+  "overlap_with_n279": 0.9996853833766098,
+  "comparison": {
+    "relative": 0.0018477802529558664,
+    "relative_interval": [
+      0.0018455438240543888,
+      0.0018500166873786177
+    ],
+    "classification": "above"
+  },
+  "reference_n279": {
+    "vector_sha256": "1734ea34ff3dd8a1c86ca510361268455cc250fce802a01fee61e598b35adbc0",
+    "shifted_rate": -2.1300200636620303e-06,
+    "metric_residual": 2.6292831069120683e-12
+  },
+  "output_written": true,
+  "evidence": [
+    "N243 field, polished mode, warm start, and verified N279 hashes were checked.",
+    "D-metric deflation used ncv=12, tol=2e-12, maxiter=300, and the bounded runtime.",
+    "Projected, original, D-orthogonality, and independent physical/metric checks passed.",
+    "Overlap uses centered Fourier zero-padding from N243 to N279."
+  ],
+  "unresolved_limits": [
+    "One deflated Ritz solve is not a full spectral certificate.",
+    "The comparison is between targeted finite-grid modes; no continuum or calibration claim follows."
+  ],
+  "next_discriminating_step": "Use an independent k=2 solve or finite-spectrum bound if spectral ordering is required.",
+  "reproducible_cli": "python tools/bressloff_neighbor_243.py --field Figure38-115/m96-243.npy --saved Figure38-116/angular_polish/tight-243.npy --warm Figure38-116/angular_neighbor/neighbor-243.npy --reference Figure38-117/neighbor_budget/neighbor-279-tight.npy --polish-report reports/bressloff-angular-polish.json --raw-report reports/bressloff-angular-neighbor.json --reference-report reports/bressloff-neighbor-budget.json --out Figure38-118/neighbor_243/neighbor-243-tight.npy --report Figure38-118/neighbor_243/result.json --max-seconds 2700"
+}

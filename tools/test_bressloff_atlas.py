@@ -186,10 +186,115 @@ class AtlasTest(unittest.TestCase):
         self.assertLess(refined["independent_check"]["metric_residual"],1.e-11)
         self.assertEqual(study["raw_1_16_comparison"]["classification"],"unresolved")
 
+    def test_118_branch_evidence(self):
+        data = load("branch-minimum")
+        selected = data["rows"]+data["refinement"]["rows"]
+        by_gain = {r["gain"]:r for r in selected}
+        self.assertEqual(len(by_gain),8)
+        self.assertEqual([r["n"] for r in load("orbit-bounds")["rows"]],[37,45])
+        for grid in load("orbit-bounds")["rows"]:
+            self.assertEqual(grid["best_gain"],.01032)
+            self.assertEqual([v["gain"] for v in grid["samples"]],sorted(by_gain))
+            self.assertGreater(grid["margin_to_other_samples"],6.84e-8)
+            for sample in grid["samples"]:
+                point = by_gain[sample["gain"]]["n"+str(grid["n"])]
+                self.assertTrue(all(point["guards"].values()))
+                self.assertEqual(len(sample["correlations"]),12)
+                self.assertLessEqual(sample["lower"],sample["upper"])
+                self.assertGreater(sample["lower"],.42816)
+                self.assertLess(sample["upper"]-sample["lower"],1e-9)
+                self.assertLessEqual(sample["lower"],point["orbit_distance_1024"]["global_upper"]+1e-12)
+                self.assertGreaterEqual(sample["upper"],point["orbit_distance_1024"]["global_lower"]-1e-12)
+                for side in ("positive","switched"):
+                    self.assertEqual(sample["hashes"][side],point["fields"][side]["sha256"])
+                    self.assertLess(point[side]["independent_residual_5n"],1.3e-14)
+        tangent = load("orbit-tangent")
+        bracket = tangent["derivative_sign_bracket"]
+        self.assertTrue(bracket["tie_derivatives_agree"])
+        self.assertLess(.01030,bracket["secant_interpolant_root"])
+        self.assertGreater(.01034,bracket["secant_interpolant_root"])
+        self.assertEqual([r["grid"] for r in tangent["refinements"]],["N37 M48","N45 M48"])
+        for study in [tangent]+tangent["refinements"]:
+            for point in study["tangent_checks"]:
+                self.assertTrue(point["ties_agree"])
+                self.assertLessEqual(point["tie_derivative_range"],1e-8)
+                for key in ["envelope_derivative","scalar_central_fd_upper"]:
+                    self.assertGreater(point[key]*(1 if point["gain"]==.01034 else -1),0)
+                if study is not tangent:
+                    self.assertLess(abs(point["orbit_bounds_comparison"]["restart_minus_reference_upper"]),5e-12)
+        check = tangent["refinements"][1]["proposed_root_test"]
+        self.assertEqual(check["gain"],bracket["secant_interpolant_root"])
+        self.assertGreater(check["derivative"]["envelope_derivative"],0.)
+        self.assertGreater(check["derivative"]["scalar_central_fd_upper"],0.)
+        self.assertTrue(check["derivative"]["ties_agree"])
+
+    def test_118_paired_budgets(self):
+        import bressloff_refinement_budget as b
+        data = load("refinement-budget")
+        self.assertEqual(data,b.assemble(data["rows"]))
+        self.assertFalse(data["stability_claim_allowed"])
+        self.assertEqual(data["benchmark"],.001)
+        for key,source in (("120","angular-120"),("351","spatial-351")):
+            field = load(source)
+            self.assertLess(field["fresh_map_validation"]["max"],1.e-12)
+            for mode in ("first","neighbor"):
+                endpoint = data["rows"][key+"-"+mode]
+                self.assertEqual(endpoint["field_sha256"],field["output_sha256"])
+                self.assertLess(endpoint["rate"]+endpoint["radius"],0.)
+        m120 = load("angular-120")
+        self.assertLess(m120["five_n_check"]["fresh_map_validation"]["max"],1.e-12)
+        self.assertEqual(m120["input"]["sha256"],data["rows"]["243-first"]["field_sha256"])
+        n243 = load("neighbor-243")
+        self.assertEqual(n243["aperture_nodes"],2273)
+        self.assertLess(n243["eigenpair"]["check_2617"]["metric_residual"],1.e-11)
+        m_pair = load("angular-modes-120")
+        self.assertEqual(m_pair["warm_start"]["sha256"],data["rows"]["243-first"]["vector_sha256"])
+        self.assertEqual(m_pair["neighbor"]["warm_start_sha256"],n243["eigenpair"]["vector_sha256"])
+        for axis,pair in (("angular",m_pair),("spatial",load("spatial-modes-351"))):
+            for key in ("q","mu","bias","shift"):
+                self.assertEqual(data[key],pair[key])
+            for mode in ("first","neighbor"):
+                e = pair[mode]["eigenpair"]
+                self.assertLess(e["independent_check"]["metric_residual"],1.e-11)
+                self.assertLess(e["independent_check"]["physical_residual"],1.e-11)
+                if mode=="neighbor":
+                    self.assertLess(e["original_full_unprojected_residual"],1.e-11)
+                    self.assertLess(e["projected_residual"],1.e-11)
+                if axis=="angular":
+                    self.assertEqual(pair[mode]["comparison_to_m96"],data["comparisons"][axis][mode]["sampled"])
+                    self.assertEqual(pair[mode]["input_sha256"],m120["output_sha256"])
+                    self.assertEqual(data["comparisons"][axis][mode]["integrated"]["classification"],"below")
+                else:
+                    self.assertEqual(pair[mode]["warm_start"]["sha256"],data["rows"]["315-"+mode]["vector_sha256"])
+        self.assertEqual(len(m120["rows"]),m120["accepted_steps"])
+        self.assertTrue(all(a["rms"]>b["rms"] for a,b in zip(
+            [m120["initial_drift"]]+m120["rows"],m120["rows"])))
+
+    def test_118_snapshot_contents(self):
+        import bressloff_release as release
+        import posixpath
+        self.assertEqual(release.NAME, "Bressloff-reproduction-1.18")
+        archive = sources()
+        for path in release.required_118_files():
+            self.assertIn(path, archive)
+            self.assertNotRegex(archive[path],rb"(?i)(?:[A-Z]:[\\/](?:Users|Work)|/Users/\w|/home/\w)")
+        overview = archive["docs/BRESSLOFF_FIGURE38_118.md"].decode()
+        for name in release.NEW_118_STUDIES:
+            data = load(name)
+            self.assertEqual(data["model_family"],"bressloff_orientation_hypercolumn")
+            self.assertEqual(data["source_key"],"bressloff-2001")
+            self.assertIs(data["calibration_claim_allowed"],False)
+            for key in ("public_claim_level","rights_status","implementation_status"):
+                self.assertTrue(data[key])
+            self.assertNotRegex(data["implementation_status"],r"pending|placeholder|running")
+            self.assertIn("BRESSLOFF_"+name.replace("-","_").upper()+".md",overview)
+        for link in re.findall(r"\]\(([^)]+)\)",overview):
+            if not link.startswith(("https://","#")):
+                self.assertIn(posixpath.normpath("docs/"+link.split("#")[0]),archive)
+
     def test_117_snapshot_contents(self):
         import bressloff_release as release
         import posixpath
-        self.assertEqual(release.NAME, "Bressloff-reproduction-1.17")
         archive = sources()
         for path in release.required_117_files():
             self.assertIn(path, archive)

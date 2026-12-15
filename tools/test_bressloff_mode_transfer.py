@@ -9,6 +9,19 @@ import bressloff_mode_transfer as study
 
 
 class ModeTransferTests(unittest.TestCase):
+    def test_explicit_quadrature_on_a_second_angular_grid(self):
+        for m in (96,120):
+            u = np.zeros((45,45,m))
+            v = np.zeros_like(u)
+            v[22,22,0] = 1.
+            result = study.assess(u,v,1e-12,order=1100)
+            self.assertEqual(result["aperture_nodes"],1100)
+            self.assertEqual(result["m"],m)
+            self.assertAlmostEqual(result["metric_norm_sq"],1.,places=13)
+            self.assertGreaterEqual(result["transferred_radius"],1e-12)
+            with self.assertRaises(ValueError):
+                study.assess(u,v,1e-12,order=0)
+
     def test_signed_convolution_for_asymmetric_slope(self):
         for n in (7, 9):
             rng = np.random.default_rng(n)
