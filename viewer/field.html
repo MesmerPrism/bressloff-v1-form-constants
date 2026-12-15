@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Field laboratory · V1 form constants</title>
+  <link rel="stylesheet" href="field.css">
+</head>
+<body>
+  <header>
+    <a id="home" href="experiments.html">← V1 form constants</a>
+    <nav aria-label="Laboratory">
+      <a href="#field">Live field</a><a href="#frequency">Frequency</a>
+      <a href="#atlas">Form atlas</a><a href="#evidence">Evidence</a><a href="#research">Research</a>
+    </nav>
+  </header>
+  <main>
+    <section id="field">
+      <div class="eyebrow">01 &nbsp; / &nbsp; PAIRED SIMULATION</div>
+      <h1>What changes when neurons respond to orientation?</h1>
+      <p>Two fields start with the same activity. The control balances excitation and inhibition. The second field adds a response to local orientation. Change one setting to compare how their patterns develop.</p>
+      <div class="bench">
+        <div class="pair">
+          <figure><figcaption>Control <span>01</span></figcaption><canvas width="480" height="480" aria-label="Control field"></canvas><output id="baseline"></output></figure>
+          <figure><figcaption id="second">Orientation feedback</figcaption><canvas width="480" height="480" aria-label="Experimental field"></canvas><output id="variant"></output></figure>
+          <div class="legend"><span>Below mean</span><i></i><span>Above mean</span></div>
+        </div>
+        <form id="controls">
+          <label>Mechanism<select id="mechanism"></select></label>
+          <label>Projection<select id="projection"><option value="retinal">Visual field</option><option value="cortical">Cortical sheet</option></select></label>
+          <label>Frequency <output id="hz"></output><input id="frequencyInput" type="range" min="2" max="80" step="1" value="18"></label>
+          <label>Drive <output id="amplitude"></output><input id="drive" type="range" min="0" max="1.5" step=".05" value=".8"></label>
+          <label>Orientation gain <output id="coupling"></output><input id="gain" type="range" min="0" max="4" step=".25" value="2"></label>
+          <label>Initial state<select id="seed"><option value="1">Seed 1</option><option value="2">Seed 2</option><option value="3">Seed 3</option><option value="4">Seed 4</option></select></label>
+          <label>Time step<select id="dt"><option value="1">1 ms · preview</option><option value=".5">0.5 ms</option><option value=".25">0.25 ms</option><option value=".125">0.125 ms</option></select></label>
+          <div class="buttons"><button id="run" type="button">Run</button><button type="button" id="step">Step</button><button type="reset">Reset</button></div>
+          <button type="button" id="settle">Advance to 2 s</button>
+          <button type="button" id="save">Export paired fields ↓</button>
+        </form>
+      </div>
+      <p id="state" class="metric" role="status"></p>
+      <p id="description"></p>
+      <details><summary>How to read the fields</summary>
+        <p>Frequency sets a numerical input. The display subtracts the mean of each field and uses a shared color scale with a minimum half-range of 0.02. Uniform color means little spatial variation. The number under each image is the spatial standard deviation of excitatory activity. Step advances 5 ms. Run shows a slowed sequence. No input light stimulus is displayed.</p>
+        <p>These are exploratory 32 × 32 models. The projected pattern wraps one cortical axis around the center and maps the other to log radius. The simulation computes on the CPU. WebGL accelerates display when available. Export includes current parameters and both numerical fields.</p>
+      </details>
+    </section>
+    <section id="frequency">
+      <div class="eyebrow">02 &nbsp; / &nbsp; FREQUENCY RESPONSE</div>
+      <h2>Which inputs sustain a pattern?</h2>
+      <p>Mean spatial contrast across four initial states and four phases after two seconds, with drive 0.8 and orientation gain 2. Select a frequency to open that comparison above.</p>
+      <div class="keys"><span>● Control</span><span>● Orientation feedback</span></div>
+      <div id="chart"></div>
+      <p id="sweepNote"></p>
+      <p>The chart uses 1 ms steps. At 40 and 80 Hz this can miss patterns that emerge with smaller time steps. Compare the same seed at 0.5 and 0.125 ms before interpreting a weak response.</p>
+    </section>
+    <section id="atlas">
+      <div class="eyebrow">03 &nbsp; / &nbsp; FORM ATLAS</div>
+      <h2>From cortical geometry to visual patterns</h2>
+      <p>The Bressloff model produces these static forms separately from the driven simulation. Select a form to compare its two renderings. Both images are generated.</p>
+      <label>Planform<select id="formChoice"></select></label>
+      <div class="pair examples">
+        <figure><figcaption>Original rendering</figcaption><canvas width="192" height="192" aria-label="Original generated planform"></canvas></figure>
+        <figure><figcaption>Cortical transfer</figcaption><canvas width="192" height="192" aria-label="New generated planform"></canvas></figure>
+      </div>
+      <p id="accuracy" class="metric"></p>
+      <p>Frequency similarity measures the spacing and orientation of the pattern. Pixel overlap also depends on line thickness and position. Both scores approach one for a closer match.</p>
+    </section>
+    <section id="evidence">
+      <div class="eyebrow">04 &nbsp; / &nbsp; IMAGE RECREATION</div>
+      <h2>Can the model predict a change in detail?</h2>
+      <p>People recreated their experiences with a freehand tool or a generative interface in <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.31234/osf.io/2gtsy_v1">Hewitt and colleagues’ experiments</a>. Our comparison measures the share of spatial power at finer scales, from 12 to 32 cycles across the image, relative to 2 to 32 cycles.</p>
+      <div id="scores"></div><p id="finding"></p>
+      <details><summary>What counts as a match?</summary>
+        <p>The difference is 11 Hz minus 40 Hz, in percentage points. For each person we average trials within frequency, then resample participants in pairs across conditions to estimate a 95% interval. If either model condition has spatial contrast below 0.001, its orientation and detail are too weak to interpret. The study also includes an 80 Hz control.</p>
+        <p>This measurement was specified after inspecting other properties of these same images. Agreement on it would still require testing with an independent sample. No participant drawings appear here.</p>
+      </details>
+    </section>
+    <section id="research">
+      <div class="eyebrow">05 &nbsp; / &nbsp; RESEARCH ATLAS</div>
+      <h2>What each experiment tests</h2>
+      <div id="register"></div>
+      <p><a href="laboratory.json" download>Download the experiment registry and results ↓</a></p>
+    </section>
+    <p id="error" role="alert"></p>
+  </main>
+  <script src="coupled-core.js"></script>
+  <script src="field-renderer.js"></script>
+  <script src="field.js"></script>
+</body>
+</html>

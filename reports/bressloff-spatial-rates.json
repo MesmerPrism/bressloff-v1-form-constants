@@ -1,0 +1,367 @@
+{
+  "format": "bressloff-spatial-rates-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "fixed-direction spatial and response refinement of one Bloch rate",
+  "public_claim_level": "conditional numerical diagnostic",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated summary metrics only",
+  "kind": "even",
+  "kernel": "finite",
+  "bias": 0.01,
+  "cell_degrees": 120,
+  "excess": 0.1,
+  "aperture_nodes": 96,
+  "m": 48,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "references": [
+    "bressloff-longwave-v1",
+    "bressloff-bandwidth-v1"
+  ],
+  "reused_n": 99,
+  "shift_magnitude": 0.0078125,
+  "seed": 42,
+  "solver_tolerance": 2e-11,
+  "rate_benchmark": 0.001,
+  "sign_rule": "unresolved within ten times the larger eigenpair or finite difference residual",
+  "relative_change_denominator": "finer rate magnitude",
+  "rows": [
+    {
+      "n": 99,
+      "degrees": 26.446656757652363,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "rate": -3.9496042225639627e-07,
+      "eigen_residual": 1.0841851490064295e-11,
+      "finite_difference_residual": 1.0864888672041311e-11,
+      "observed_rate": -3.949604212711478e-07,
+      "rate_error": 9.852484483950273e-16,
+      "imaginary_residual": 4.929107340449845e-13,
+      "max_perturbation": 0.0002,
+      "phase_pairs": 3,
+      "richardson_ratio": 2,
+      "sign": "negative",
+      "p": 297,
+      "m": 48
+    },
+    {
+      "n": 117,
+      "p": 351,
+      "m": 48,
+      "degrees": 26.446656757652363,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "rate": -3.9329039092095286e-07,
+      "eigen_residual": 5.952618068231572e-12,
+      "finite_difference_residual": 6.004429264960886e-12,
+      "observed_rate": -3.932903943663502e-07,
+      "rate_error": 3.4453973572404597e-15,
+      "imaginary_residual": 5.417290763213769e-13,
+      "max_perturbation": 0.0002,
+      "phase_pairs": 3,
+      "richardson_ratio": 2,
+      "sign": "negative"
+    },
+    {
+      "n": 135,
+      "p": 405,
+      "m": 48,
+      "degrees": 26.446656757652363,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "rate": -3.920958310255074e-07,
+      "eigen_residual": 1.0958689747561472e-12,
+      "finite_difference_residual": 1.3765341474122325e-12,
+      "observed_rate": -3.9209583180391096e-07,
+      "rate_error": 7.784035850106783e-16,
+      "imaginary_residual": 5.895984991316217e-13,
+      "max_perturbation": 0.0002,
+      "phase_pairs": 3,
+      "richardson_ratio": 2,
+      "sign": "negative"
+    },
+    {
+      "n": 153,
+      "p": 459,
+      "m": 48,
+      "degrees": 26.446656757652363,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "rate": -3.911235629816545e-07,
+      "eigen_residual": 5.9706141611089966e-12,
+      "finite_difference_residual": 6.036481893580958e-12,
+      "observed_rate": -3.911235641284897e-07,
+      "rate_error": 1.1468351767372764e-15,
+      "imaginary_residual": 6.381398755301374e-13,
+      "max_perturbation": 0.0002,
+      "phase_pairs": 3,
+      "richardson_ratio": 2,
+      "sign": "negative"
+    },
+    {
+      "n": 171,
+      "p": 513,
+      "m": 48,
+      "degrees": 26.446656757652363,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "rate": -3.9040312649341047e-07,
+      "eigen_residual": 2.2272785266477447e-12,
+      "finite_difference_residual": 2.4167709534134135e-12,
+      "observed_rate": -3.9040313312383287e-07,
+      "rate_error": 6.630422398088223e-15,
+      "imaginary_residual": 6.657202059663248e-13,
+      "max_perturbation": 0.0002,
+      "phase_pairs": 3,
+      "richardson_ratio": 2,
+      "sign": "negative"
+    },
+    {
+      "n": 135,
+      "p": 540,
+      "m": 48,
+      "degrees": 26.446656757652363,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "rate": -3.920957186709373e-07,
+      "eigen_residual": 1.095845581820858e-12,
+      "finite_difference_residual": 1.2604187342988418e-12,
+      "observed_rate": -3.920957202151612e-07,
+      "rate_error": 1.5442239132547428e-15,
+      "imaginary_residual": 4.4164154630505687e-13,
+      "max_perturbation": 0.0002,
+      "phase_pairs": 3,
+      "richardson_ratio": 2,
+      "sign": "negative"
+    }
+  ],
+  "slopes": [
+    {
+      "n": 99,
+      "p": 297,
+      "minimum": 0.6448023269201654,
+      "maximum": 1.0001000099986816
+    },
+    {
+      "n": 117,
+      "p": 351,
+      "minimum": 0.6448309563003262,
+      "maximum": 1.0001000100009982
+    },
+    {
+      "n": 135,
+      "p": 405,
+      "minimum": 0.6448637240141768,
+      "maximum": 1.000100010000915
+    },
+    {
+      "n": 153,
+      "p": 459,
+      "minimum": 0.6448658053445285,
+      "maximum": 1.0001000100009998
+    },
+    {
+      "n": 171,
+      "p": 513,
+      "minimum": 0.6448673635319547,
+      "maximum": 1.0001000100009985
+    },
+    {
+      "n": 135,
+      "p": 540,
+      "minimum": 0.6448634300237863,
+      "maximum": 1.000100010001
+    }
+  ],
+  "spectral_distance_radii": [
+    1.35024280538979e-11,
+    7.413218397385468e-12,
+    1.3647288549637852e-12,
+    7.435429294720108e-12,
+    2.7737099651444494e-12,
+    1.3647000338991718e-12
+  ],
+  "comparisons": [
+    {
+      "kind": "spatial",
+      "coarse": [
+        99,
+        297
+      ],
+      "fine": [
+        117,
+        351
+      ],
+      "rate_difference": 1.6700313354434115e-09,
+      "relative_interval": [
+        0.004193045757275132,
+        0.004299568193296121
+      ],
+      "relative_change": 0.004246305971353035,
+      "within_rate_benchmark": false,
+      "field_relative_change": 0.0010615407382811505,
+      "field_criteria_passed": false
+    },
+    {
+      "kind": "spatial",
+      "coarse": [
+        117,
+        351
+      ],
+      "fine": [
+        135,
+        405
+      ],
+      "rate_difference": 1.1945598954454795e-09,
+      "relative_interval": [
+        0.0030242041030458904,
+        0.0030689998103349985
+      ],
+      "relative_change": 0.003046601878732469,
+      "within_rate_benchmark": false,
+      "field_relative_change": 0.0007902299506774308,
+      "field_criteria_passed": true
+    },
+    {
+      "kind": "spatial",
+      "coarse": [
+        135,
+        405
+      ],
+      "fine": [
+        153,
+        459
+      ],
+      "rate_difference": 9.722680438528641e-10,
+      "relative_interval": [
+        0.0024632869540319436,
+        0.002508380843669531
+      ],
+      "relative_change": 0.0024858334702234954,
+      "within_rate_benchmark": false,
+      "field_relative_change": 0.0005658122979188438,
+      "field_criteria_passed": true
+    },
+    {
+      "kind": "spatial",
+      "coarse": [
+        153,
+        459
+      ],
+      "fine": [
+        171,
+        513
+      ],
+      "rate_difference": 7.204364882440473e-10,
+      "relative_interval": [
+        0.0018192023957993497,
+        0.0018715291169554863
+      ],
+      "relative_change": 0.0018453655704937274,
+      "within_rate_benchmark": false,
+      "field_relative_change": 0.0004434217977982125,
+      "field_criteria_passed": true
+    },
+    {
+      "kind": "spatial",
+      "coarse": [
+        99,
+        297
+      ],
+      "fine": [
+        135,
+        405
+      ],
+      "rate_difference": 2.864591230888891e-09,
+      "relative_interval": [
+        0.0072679022059757336,
+        0.007343787365821176
+      ],
+      "relative_change": 0.007305844653835501,
+      "within_rate_benchmark": false,
+      "field_relative_change": 0.0015080089884003307,
+      "field_criteria_passed": false
+    },
+    {
+      "kind": "spatial",
+      "coarse": [
+        117,
+        351
+      ],
+      "fine": [
+        153,
+        459
+      ],
+      "rate_difference": 2.1668279392983436e-09,
+      "relative_interval": [
+        0.005501940015874732,
+        0.005578078819310212
+      ],
+      "relative_change": 0.005540008693876564,
+      "within_rate_benchmark": false,
+      "field_relative_change": 0.0011162742447618193,
+      "field_criteria_passed": false
+    },
+    {
+      "kind": "spatial",
+      "coarse": [
+        135,
+        405
+      ],
+      "fine": [
+        171,
+        513
+      ],
+      "rate_difference": 1.6927045320969114e-09,
+      "relative_interval": [
+        0.004325155158764691,
+        0.004346417616733703
+      ],
+      "relative_change": 0.004335786312217154,
+      "within_rate_benchmark": false,
+      "field_relative_change": 0.0008308647958275444,
+      "field_criteria_passed": true
+    },
+    {
+      "kind": "response",
+      "coarse": [
+        135,
+        405
+      ],
+      "fine": [
+        135,
+        540
+      ],
+      "rate_difference": 1.1235457009206584e-13,
+      "relative_interval": [
+        0.0,
+        7.247703085176041e-06
+      ],
+      "relative_change": 2.86548831680456e-07,
+      "within_rate_benchmark": true,
+      "field_relative_change": 5.177557415899402e-13,
+      "field_criteria_passed": true
+    }
+  ],
+  "angle_control": {
+    "n": 135,
+    "p": 405,
+    "prior_degrees": 26.44864960733824,
+    "prior_rate": -3.9209583446719876e-07,
+    "relative_change": 8.77767908762613e-09
+  }
+}

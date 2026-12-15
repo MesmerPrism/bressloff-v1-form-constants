@@ -750,8 +750,9 @@ function orientationPlanformActivity(corticalX, corticalY, phi, info) {
     const normal = Number(mode.normal_angle || 0);
     const projection = corticalX * Math.cos(normal) + corticalY * Math.sin(normal);
     const spatial =
-      Number(mode.amplitude || 1) *
-      Math.cos(info.waveNumber * projection + info.phase * Number(mode.phase_scale || 1));
+      Number(mode.amplitude ?? 1) *
+      Math.cos(info.waveNumber * projection + info.phase * Number(mode.phase_scale ?? 1)
+        + Number(mode.phase_offset ?? 0));
     const tangentCenter = normal + Math.PI / 2;
     value += spatial * orientationEigenValue(phi - tangentCenter, info.eigen);
   }
@@ -812,12 +813,19 @@ function drawGlyph(x, y, angle, strength, length) {
   ctx.stroke();
 }
 
+function cellOrientations(index,row,col,corticalX,corticalY,info,threshold) {
+  if (!state.moments) return dominantOrientations(corticalX,corticalY,info,threshold);
+  const i = 2 * (index * state.frameSize + row * state.meta.width + col);
+  const strength = state.moments[i+1] / 255;
+  return strength > 0 && strength >= threshold ? [{ phi: Math.PI * state.moments[i] / 256, strength }] : [];
+}
+
 function renderContourOverlay(index) {
   const meta = state.meta;
   if (
     !els.contours.checked ||
-    meta?.params?.generator !== "planform" ||
-    meta?.planform?.contour_mode === "noncontoured"
+    (!state.moments && (meta?.params?.generator !== "planform" ||
+    meta?.planform?.contour_mode === "noncontoured"))
   ) {
     return;
   }
@@ -843,7 +851,7 @@ function renderContourOverlay(index) {
         if (!mapped) {
           continue;
         }
-        for (const orientation of dominantOrientations(
+        for (const orientation of cellOrientations(index, mapped.row, mapped.col,
           mapped.corticalX,
           mapped.corticalY,
           info,
@@ -861,7 +869,7 @@ function renderContourOverlay(index) {
       for (let x = stride / 2; x < canvas.width; x += stride) {
         const col = Math.floor((x / canvas.width) * meta.width);
         const corticalX = (col + 0.5) * meta.cell_mm - (meta.width * meta.cell_mm) / 2;
-        for (const orientation of dominantOrientations(corticalX, corticalY, info, threshold)) {
+        for (const orientation of cellOrientations(index,row,col,corticalX, corticalY, info, threshold)) {
           drawGlyph(x, y, orientation.phi, orientation.strength, length);
         }
       }
@@ -981,7 +989,9 @@ function updateStats() {
     const channels = meta.orientation_channels;
     els.orientationExport.textContent = `Orientation channels exported: ${channels.frame_count} x ${channels.width} x ${channels.height} x ${channels.orientation_count}`;
   } else {
-    els.orientationExport.textContent = "Orientation channels not exported";
+    els.orientationExport.textContent = state.moments
+      ? "Contours use simulated orientation and selectivity. Lower the threshold to reveal weaker responses."
+      : "Orientation channels not exported";
   }
 }
 
@@ -1111,6 +1121,7 @@ function applyInitialParamsFromLocation() {
 function installPayload(payload) {
   state.meta = payload;
   state.bytes = decodeBase64(payload.data_base64);
+  state.moments = payload.orientation_moments ? decodeBase64(payload.orientation_moments.data_base64) : null;
   state.palette = packPalette(payload.palette);
   state.frameSize = payload.width * payload.height;
   state.currentFrame = 0;
@@ -1261,6 +1272,12 @@ async function init() {
     input.addEventListener("input", () => paint(state.currentFrame));
   });
   document.getElementById("generator")?.addEventListener("change", updateGeneratorVisibility);
+  document.getElementById("pattern").addEventListener("change", (event) => {
+    if (event.target.value === "patchwork_quilt") {
+      applyParams({...currentParams(), generator: "planform", paper_preset: "manual",
+        rule_preset: "manual", parity: "odd", contour_mode: "contoured"});
+    }
+  });
   els.paperPreset?.addEventListener("change", () => {
     if (applyPaperPreset(els.paperPreset.value)) {
       runModel();
@@ -1272,6 +1289,28 @@ async function init() {
     }
   });
   els.paramForm.addEventListener("submit", runModel);
+  document.getElementById("exportRun").onclick = () => {
+    if (state.meta) downloadReport(state.meta,"v1-run.json");
+  };
+  document.getElementById("keepRun").onclick = () => {
+    if (!state.meta) return;
+    const {params,metrics,model_family} = state.meta;
+    const snapshot = document.createElement("canvas");
+    snapshot.width = snapshot.height = 256;
+    const context = snapshot.getContext("2d");
+    context.drawImage(canvas,0,0,256,256);
+    const pixels = context.getImageData(0,0,256,256).data;
+    let rgb = "";
+    for (let i=0;i<pixels.length;i+=4) rgb+=String.fromCharCode(pixels[i],pixels[i+1],pixels[i+2]);
+    const run = {label:`Saved · ${params.generator} · ${els.view.value} · frame ${state.currentFrame+1}`,
+      params:{...params,view:els.view.value},metrics,model_family,frame_index:state.currentFrame,
+      note:"Saved display frame. Open in the lab to rerun the model.",
+      image:{width:256,height:256,channels:3,data_base64:btoa(rgb)}};
+    try {
+      localStorage.setItem(storageKey,JSON.stringify(historyWithRun(savedRuns(),run)));
+      els.status.textContent = "Frame saved to Compare";
+    } catch { els.status.textContent = "Browser storage unavailable. Export the run to keep it."; }
+  };
   els.resetButton.addEventListener("click", resetToDefault);
   window.addEventListener("resize", () => paint(state.currentFrame));
 

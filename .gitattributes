@@ -1,0 +1,10 @@
+reports/**/*.json text eol=lf
+docs/COUPLED_PROTOCOL.md text eol=lf
+viewer/coupled-core.js text eol=lf
+viewer/field*.js text eol=lf
+viewer/field.css text eol=lf
+viewer/field.html text eol=lf
+viewer/laboratory.json text eol=lf
+tools/temporal.py text eol=lf
+tools/temporal_solver.rs text eol=lf
+tools/coupled_growth.py text eol=lf

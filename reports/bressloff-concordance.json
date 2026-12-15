@@ -1,0 +1,138 @@
+{
+  "format": "bressloff-concordance-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "independent_second_order_convention_check",
+  "public_claim_level": "diagnostic",
+  "rights_status": "generated_numerical_data_only",
+  "calibration_claim_allowed": false,
+  "source": "https://doi.org/10.1098/rstb.2000.0769",
+  "quantity": "coefficient of beta squared in (lambda + alpha)/(sigma1 mu)",
+  "harmonic_cutoff": 10,
+  "q": 1.0,
+  "beta_steps": [
+    0.01,
+    0.005
+  ],
+  "local_sigma_degrees": [
+    20.0,
+    60.0
+  ],
+  "narrow_sigma": 1.0,
+  "local_inhibition": 1.0,
+  "lateral_inhibition": 1.0,
+  "cases": [
+    {
+      "wide_sigma": 3.0,
+      "spread_degrees": 0.0,
+      "W1": 0.6721733482096443,
+      "L1": 0.05655199365511105,
+      "branches": {
+        "even": {
+          "constant_term": 0.009515783376077136,
+          "literal_eq29": 0.042518623511576564,
+          "normalized": 0.03300284013549943,
+          "signed_centered": [
+            0.03300269080852569,
+            0.033002802803938636
+          ],
+          "signed_limit": 0.03300284013574295
+        },
+        "odd": {
+          "constant_term": 0.0,
+          "literal_eq29": 0.008941791285800988,
+          "normalized": 0.008941791285800988,
+          "signed_centered": [
+            0.008941873274603829,
+            0.008941811779905606
+          ],
+          "signed_limit": 0.008941791281672865
+        }
+      }
+    },
+    {
+      "wide_sigma": 3.0,
+      "spread_degrees": 60.0,
+      "W1": 0.6721733482096443,
+      "L1": 0.02338406114682943,
+      "branches": {
+        "even": {
+          "constant_term": 0.001627003858975116,
+          "literal_eq29": 0.005258840325406786,
+          "normalized": 0.0036318364664316696,
+          "signed_centered": [
+            0.0036318339813323774,
+            0.0036318358320741595
+          ],
+          "signed_limit": 0.003631836448988087
+        },
+        "odd": {
+          "constant_term": 0.0,
+          "literal_eq29": 0.002036961315595925,
+          "normalized": 0.002036961315595925,
+          "signed_centered": [
+            0.002036961433415918,
+            0.0020369613418225185
+          ],
+          "signed_limit": 0.0020369613112913854
+        }
+      }
+    },
+    {
+      "wide_sigma": 1.5,
+      "spread_degrees": 0.0,
+      "W1": 0.6721733482096443,
+      "L1": 0.03428048555191102,
+      "branches": {
+        "even": {
+          "constant_term": 0.0034965732955786937,
+          "literal_eq29": 0.011332616883711179,
+          "normalized": 0.007836043588132485,
+          "signed_centered": [
+            0.00783603171017333,
+            0.007836040631925556
+          ],
+          "signed_limit": 0.007836043605842965
+        },
+        "odd": {
+          "constant_term": 0.0,
+          "literal_eq29": 0.0038935353792638916,
+          "normalized": 0.0038935353792638916,
+          "signed_centered": [
+            0.0038935343515955623,
+            0.0038935351209801183
+          ],
+          "signed_limit": 0.003893535377441637
+        }
+      }
+    },
+    {
+      "wide_sigma": 1.5,
+      "spread_degrees": 60.0,
+      "W1": 0.6721733482096443,
+      "L1": 0.014174866675393357,
+      "branches": {
+        "even": {
+          "constant_term": 0.0005978423446878766,
+          "literal_eq29": 0.0018821494026143026,
+          "normalized": 0.001284307057926426,
+          "signed_centered": [
+            0.001284306730409135,
+            0.0012843070007484414
+          ],
+          "signed_limit": 0.0012843070908615435
+        },
+        "odd": {
+          "constant_term": 0.0,
+          "literal_eq29": 0.0006865574739437784,
+          "normalized": 0.0006865574739437784,
+          "signed_centered": [
+            0.0006865574042613787,
+            0.000686557464213422
+          ],
+          "signed_limit": 0.0006865574841974365
+        }
+      }
+    }
+  ]
+}

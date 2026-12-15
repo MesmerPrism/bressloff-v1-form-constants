@@ -41,19 +41,18 @@ unless reuse permission or a compatible license has been confirmed.
 The v4 calibration report also includes non-rendering checks for
 `fig37_even_coefficients`, `fig38_even_hex_bifurcation`,
 `fig39_odd_coefficients`, `fig40_odd_hex_bifurcation`, and
-`rhombic_stability_angle`. Four currently pass; the Fig 40 odd triangular
-selection remains a review target because the paper's odd-hexagonal discussion
-depends on higher-order terms not yet fitted in this normalized selector.
+`rhombic_stability_angle`. Three pass. The Figure 38 preset fails the
+positive exchange check. Figure 40 needs an independently estimated
+quintic sign. See [the branch analysis](../docs/stability.md).
 
 ## Geometry Metrics
 
 `reports/figure-targets/bressloff-generated-stills.json` is the public-safe
-geometry surface for Figures 29-36. Its v2 schema stores generated stills plus
-radial profile, angular profile, active fraction, edge density, and dominant
-angle metrics. If ignored private source profiles exist under
-`private/figure-targets/derived/`, the same command adds radial-profile error,
-angular-profile error, edge overlap, active-fraction error, edge-density error,
-and lattice-angle error without exporting source paper scans or crops.
+geometry report for Figures 29–36. Its v3 schema records baseline and
+fitted visual-field renderings through their parameters, scores and selected
+images. All 16 panels have comparison data. None pass every check.
+See the [geometry guide](../reports/figure-targets/README.md) for spatial
+edge overlap, source registration and the Figure 29b angular sampling limit.
 
 ## Presentation Rules
 

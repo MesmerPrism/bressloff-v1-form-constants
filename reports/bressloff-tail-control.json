@@ -1,0 +1,203 @@
+{
+  "format": "bressloff-tail-control-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "public_claim_level": "conditional numerical diagnostic",
+  "implementation_status": "selfadjoint response-variable Schur control with continuous angular tail",
+  "references": [
+    "bressloff-wider-v1",
+    "bressloff-continuum-v1",
+    "bressloff-annulus-v1"
+  ],
+  "kind": "even",
+  "kernel": "finite",
+  "bias": 0.01,
+  "excess": 0.1,
+  "cell_degrees": 120,
+  "m": 48,
+  "aperture_nodes": [
+    2273,
+    2617
+  ],
+  "angular_rule": "continuous tail_multiplier plus wider-report schedule error",
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "rate_benchmark": 0.001,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "low_cutoff": 99,
+  "translation_claim": "translation modes not measured; calculation uses a fixed nonzero shift",
+  "continuum_limit": "not tested: finite spatial cutoff, fixed direction, finite angular rule",
+  "independent_small_grid": {
+    "n": 11,
+    "m": 48,
+    "cutoff": 3,
+    "high_dimension": 3456,
+    "translation_modes": "not measured",
+    "high_symmetric_margin": -0.9440475109113716,
+    "coupling": 0.10675882707657673,
+    "low_symmetric_margin": -0.9953225363787338,
+    "matrix_free_error": 1.750880111896233e-16,
+    "block_shapes": {
+      "HH": [
+        3456,
+        3456
+      ],
+      "HL": [
+        3456,
+        2352
+      ],
+      "LH": [
+        2352,
+        3456
+      ]
+    },
+    "selfadjoint_blocks": {
+      "n": 11,
+      "m": 48,
+      "cutoff": 3,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "selfadjoint": true,
+      "off_block_norm": 0.19880766418474216,
+      "midpoint_bound": 0.2838008031847184,
+      "inverse_range": [
+        0.9858745289852647,
+        1.5534761353547015
+      ],
+      "high_dimension": 3456,
+      "translation_modes": "not measured"
+    },
+    "source_field_n": 243,
+    "resampling": "Fourier resample of archived response slope to 11x11"
+  },
+  "rows": [
+    {
+      "high_gap": 0.0026714632263831195,
+      "coupling": 0.2754026429275149,
+      "remainder": 28.391412983868246,
+      "low_margin": 0.0,
+      "corrected_margin": -28.391412983868246,
+      "certified": false,
+      "n": 243,
+      "m": 48,
+      "p": 729,
+      "cutoff": 99,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "high_norm": 0.997328269600577,
+      "slope_min": 0.6448678605287779,
+      "slope_max": 1.000100010001,
+      "inverse_midpoint_bound": 0.2754026429275149,
+      "high_radius": {
+        "cutoff": 99,
+        "global_integer_radius": 86.90663615450477,
+        "finite_radius": 86.90663615450477,
+        "n": 243
+      },
+      "angular_tail": {
+        "radius": 86.90663615450477,
+        "angular_bound": 0.0018440173463753517,
+        "schedule_error": 9.971349009969747e-09,
+        "finite_bound": 0.0018440273177243616
+      },
+      "high_modes": 933504,
+      "low_modes": 1900848,
+      "orientation_block_norm": 1.001844027317724,
+      "field_rms": 0.44407217633995577,
+      "low_margin_status": "not certified; low block inverse/gap remains open",
+      "form": "selfadjoint C=M^-1-mu*D; cross block is P_H M^-1 P_L",
+      "translation_modes": "not measured",
+      "source": "corrected-243.npy",
+      "sha256": "8beb6f0dca5637ea3ba913ab4580ed3bab932095fed5807d24a2488cec2f7edb",
+      "q": 1.0036017573926368,
+      "mu": 0.9953930048807454,
+      "bias": 0.01,
+      "orientation_count": 48,
+      "kind": "even",
+      "kernel": "finite",
+      "excess": 0.1,
+      "translation_note": "nonzero fixed Bloch shift",
+      "wider_report_sha256": "8beb6f0dca5637ea3ba913ab4580ed3bab932095fed5807d24a2488cec2f7edb",
+      "aperture_nodes": 2273,
+      "aperture_schedule": {
+        "n": 243,
+        "max_wave_number": 211.2021419758895,
+        "h": 0.010354009185817265,
+        "nodes": 2273,
+        "tolerance": 1e-08,
+        "bound": 9.971349009969747e-09
+      },
+      "operator_claim": "sampled finite-field Schur energy bound"
+    },
+    {
+      "high_gap": 0.002671463204029445,
+      "coupling": 0.27540285469162823,
+      "remainder": 28.391456883215266,
+      "low_margin": 0.0,
+      "corrected_margin": -28.391456883215266,
+      "certified": false,
+      "n": 279,
+      "m": 48,
+      "p": 837,
+      "cutoff": 99,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "high_norm": 0.9973282696229329,
+      "slope_min": 0.6448676844026824,
+      "slope_max": 1.0001000100009994,
+      "inverse_midpoint_bound": 0.27540285469162823,
+      "high_radius": {
+        "cutoff": 99,
+        "global_integer_radius": 86.90663615450477,
+        "finite_radius": 86.90663615450477,
+        "n": 279
+      },
+      "angular_tail": {
+        "radius": 86.90663615450477,
+        "angular_bound": 0.0018440173463753517,
+        "schedule_error": 9.993806944069527e-09,
+        "finite_bound": 0.0018440273401822958
+      },
+      "high_modes": 1835520,
+      "low_modes": 1900848,
+      "orientation_block_norm": 1.0018440273401819,
+      "field_rms": 0.444072304827878,
+      "low_margin_status": "not certified; low block inverse/gap remains open",
+      "form": "selfadjoint C=M^-1-mu*D; cross block is P_H M^-1 P_L",
+      "translation_modes": "not measured",
+      "source": "corrected-279.npy",
+      "sha256": "0532d64a92f788f26bf9c977f123ddbed7ce68a03f0b48fe1cb2f1895b87eb64",
+      "q": 1.0036017573926368,
+      "mu": 0.9953930048807454,
+      "bias": 0.01,
+      "orientation_count": 48,
+      "kind": "even",
+      "kernel": "finite",
+      "excess": 0.1,
+      "translation_note": "nonzero fixed Bloch shift",
+      "wider_report_sha256": "0532d64a92f788f26bf9c977f123ddbed7ce68a03f0b48fe1cb2f1895b87eb64",
+      "aperture_nodes": 2617,
+      "aperture_schedule": {
+        "n": 279,
+        "max_wave_number": 242.4913481945398,
+        "h": 0.009057387948151177,
+        "nodes": 2617,
+        "tolerance": 1e-08,
+        "bound": 9.993806944069527e-09
+      },
+      "operator_claim": "sampled finite-field Schur energy bound"
+    }
+  ]
+}

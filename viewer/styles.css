@@ -64,6 +64,11 @@ select {
   text-decoration: none;
 }
 
+#compareLink {
+  color: var(--accent-2);
+  font-size: 14px;
+}
+
 .topnav a:hover,
 .topnav a[aria-current="page"] {
   color: var(--text);

@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Extract public-safe numeric profiles from private Bressloff source masks.
+"""Extract private numeric profiles and masks for local comparisons.
 
 The script reads local image crops or binary masks listed in a private JSON
 config and writes only derived numeric profiles to the ignored private output
-directory. It never copies source images into reports.
+directory. The derived masks must remain private.
 """
 
 from __future__ import annotations
 
 import argparse
+import base64
 import json
 import math
 from pathlib import Path
@@ -35,7 +36,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--out-dir",
         type=Path,
-        default=Path("private/figure-targets/derived"),
+        default=Path("private/figure-targets/derived-v2"),
         help="Ignored output directory for derived numeric profile JSON files.",
     )
     parser.add_argument("--radial-bins", type=int, default=16)
@@ -167,7 +168,16 @@ def normalize_entry(
         threshold,
         autocrop_padding,
     )
-    mask = threshold_mask(values, threshold)
+    if not 0 < threshold <= 1:
+        raise ValueError("threshold must be in (0, 1]")
+    side = max(width, height)
+    square = Image.new("L", (side, side), 0)
+    square.paste(Image.frombytes("L", (width, height),
+                                 bytes(round(x * 255) for x in values)),
+                 ((side - width) // 2, (side - height) // 2))
+    width = height = 192
+    reduced = square.resize((width, height), Image.Resampling.LANCZOS)
+    mask = threshold_mask([x / 255 for x in reduced.tobytes()], threshold)
     radial = radial_profile(
         mask, width, height, int(entry.get("radial_bins", radial_bins))
     )
@@ -180,7 +190,8 @@ def normalize_entry(
         source_angle = dominant_angle_degrees(angular)
         angle_method = angle_method or "dominant_angular_profile_bin_center"
     return {
-        "format": "bressloff-source-profile-v1",
+        "format": "bressloff-source-profile-v2",
+        "binary_mask": base64.b64encode(bytes(int(x * 255) for x in mask)).decode(),
         "preset_id": preset_id,
         "profile_id": entry.get("profile_id", f"{preset_id}-private-derived-profile"),
         "mask_id": entry.get("mask_id", f"{preset_id}-private-derived-mask"),
@@ -198,7 +209,7 @@ def normalize_entry(
         "edge_density": edge_density(mask, width, height),
         "lattice_angle_degrees": source_angle,
         "angle_annotation_method": angle_method,
-        "crop_qa_status": entry.get("crop_qa_status", "first_pass_private_crop_reviewed"),
+        "crop_qa_status": entry.get("crop_qa_status", "unreviewed"),
         "radial_profile": radial,
         "angular_profile": angular,
     }
@@ -207,16 +218,21 @@ def normalize_entry(
 def main() -> None:
     args = parse_args()
     config = json.loads(args.config.read_text(encoding="utf-8"))
-    entries = config.get("targets", config if isinstance(config, list) else [])
+    entries = config if isinstance(config, list) else config.get("targets")
     if not isinstance(entries, list) or not entries:
         raise SystemExit("config must contain a non-empty targets list")
 
+    private = Path(__file__).resolve().parents[1] / "private"
+    if not args.out_dir.resolve().is_relative_to(private):
+        raise SystemExit("Derived masks must stay under private/")
     args.out_dir.mkdir(parents=True, exist_ok=True)
     for entry in entries:
         derived = normalize_entry(
             args.config, entry, args.radial_bins, args.angular_bins
         )
         out_path = args.out_dir / f"{derived['preset_id']}.json"
+        if out_path.resolve().parent != args.out_dir.resolve():
+            raise SystemExit("Invalid preset id or output path")
         out_path.write_text(json.dumps(derived, indent=2) + "\n", encoding="utf-8")
         print(f"wrote {out_path}")
 

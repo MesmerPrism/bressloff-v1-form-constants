@@ -1,0 +1,241 @@
+\documentclass[10pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\IfFileExists{booktabs.sty}{\usepackage{booktabs}}{%
+  \let\toprule\hline\let\midrule\hline\let\bottomrule\hline}
+\usepackage{graphicx}
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{1.2em}
+
+\title{Which roll mode crosses zero in the contoured\\Bressloff orientation model?}
+\author{Draft for author review}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Which perturbation of a cortical roll changes stability in the scenario of Figure~38 of Bressloff et al.~\cite{Bressloff2001}? We compute the difference between cross- and self-interaction on a hexagonal lattice. With the illustrated positive third harmonic, the published first-order overlap gives a negative difference for the even contoured mode. We test this prediction in a specified orientation field and a scalar truncation. At response bias $b=0.01$ the smaller transverse rate in the contoured field crosses upward at relative excess gain $0.000249125$, while the larger remains positive. In the scalar truncation the larger rate crosses downward at $0.000379384$. The cubic equations identify the crossing mode but overestimate the contoured threshold by a factor of $3.14$. Reducing the bias to $0.000625$ brings the measured threshold to $98.1\%$ of the prediction. These comparisons concern periodic fields and the stated kernel conventions. The source schematic supplies no numerical threshold for calibration.
+\end{abstract}
+
+\noindent\textbf{Keywords} visual cortex, orientation hypercolumns, bifurcation, roll stability, neural fields
+
+\section{Introduction}
+
+Geometric visual hallucinations provide a particularly clear setting in which spatial symmetry, orientation selectivity, and cortical connectivity meet. The model of Bressloff, Cowan, Golubitsky, Thomas, and Wiener develops this connection through a neural field with a retino-cortical map and an orientation-dependent lateral interaction \cite{Bressloff2001}. The later paper by the same authors presents the geometric interpretation and its relation to cortical architecture \cite{Bressloff2002}. In the symmetry reduction of the 2001 paper, several planforms are organized by critical wavevectors related by Euclidean symmetry. Figure~38 depicts a roll branch, zero-phase and $\pi$-phase hexagonal branches, and a secondary branch between marked stability changes.
+
+Figure~38 gives neither numerical axes nor a unique parameter set. We therefore ask whether the even contoured kernel has the sign required for a roll to acquire stability through the proposed cubic exchange. Weak anisotropy near isotropic coupling has its own bifurcation structure \cite{Golubitsky2003}. Reducing lateral strength at fixed directional spread and widening the aperture at fixed strength are distinct operations. We examine the latter separately. Earlier scalar calculations also illustrate how the choice of periodic domain affects secondary bifurcations \cite{Veltz2015}.
+
+Our test combines a sign calculation, a numerical field spectrum, and a scalar control. It distinguishes a roll that acquires an additional growing direction from one that loses its last growing direction. All numerical gains refer to the onset of the specified kernel.
+
+\section{Model and conventions}
+
+\subsection{Response normalization}
+
+Let $\mu_c$ denote the linear onset of the selected critical mode and define the relative excess gain
+\begin{equation}
+ e=\frac{\mu}{\mu_c}-1.
+ \label{eq:excess}
+\end{equation}
+The shifted response is obtained by subtracting the resting value of the logistic and dividing by its initial slope. With $z=\gamma a/2$ and $b=\tanh(\gamma\zeta/2)$, the unforced field in decay-time units is represented locally by
+\begin{equation}
+ \dot z=-z+(1+e)K F(z),
+ \qquad
+ F(z)=\frac{\tanh z}{1-b\tanh z}.
+ \label{eq:field}
+\end{equation}
+The expansion needed below is
+\begin{equation}
+ F(z)=z+bz^2+\left(b^2-\frac13\right)z^3+O(z^4).
+ \label{eq:response-expansion}
+\end{equation}
+The operator $K$ is scaled so that the selected critical eigenvalue is one. The published paper uses a gain difference such as $\Lambda=\mu-\mu_c$ in its amplitude equations; here $e$ is used for numerical comparison and should not be identified with $\Lambda$ without the corresponding scale factor.
+
+For the finite local kernel take the difference of Gaussians of widths $20^\circ$ and $60^\circ$, each normalized on the real line, restricted to $[-\pi/2,\pi/2]$. Integrate against $\cos(2p\phi)$, then divide the coefficients by the $p=1$ coefficient. We use 192 Gauss--Legendre nodes. The wrapped control periodizes the Gaussians. At spatial frequency $k$ add the diagonal lateral multiplier
+\begin{equation}
+ L_\phi(k)=0.2\,\mathop{\rm mean}_{|\delta|\leq\pi/3}
+ (\exp(-t)-\exp(-9t)),\qquad
+ t=\tfrac12(k\cdot n_{\phi+\delta})^2,\quad n_\theta=(\cos\theta,\sin\theta).
+\end{equation}
+The mean uses 96 Gauss--Legendre nodes unless stated otherwise. The factor $0.2$ includes a half-line factor with $\beta/W_1=0.4$ and $\alpha/(\sigma_1 W_1)=1$. The scalar $p=0$ control takes local multiplier one and a full axial lateral average with $\beta/W_0=0.4$. It omits all higher angular harmonics. Divide the total symbol by its peak eigenvalue to obtain $K$. The critical wave numbers are $1.003602$, $1.005847$ and $0.996321$ for finite, wrapped and scalar cases respectively. These choices combine source illustrations and do not specify a unique reconstruction.
+
+Critical wavevectors $k_1,k_2,k_3$ satisfy $k_1+k_2+k_3=0$ and are separated by $120^\circ$. The spatial calculation uses one periodic cell and unit-RMS angular eigenvectors. Complex Fourier amplitudes are used for the critical modes. The finite field is sampled on a $120^\circ$ reciprocal basis with 48 preferred orientations in the refined calculations; the scalar control has one angular bin.
+
+\subsection{Cubic amplitudes}
+
+Let $u,v,w$ be the critical eigenvectors associated with $k_1,k_2,k_3$, and let brackets denote an axial mean. For a wavevector $s$, define
+\begin{equation}
+ T(s)=(I-K(s))^{-1}K(s)
+ \label{eq:T}
+\end{equation}
+on the complement of the critical modes, with the critical components set to zero. The quadratic response generates noncritical second-order fields. The two feedback combinations used here are
+\begin{align}
+ A&=2\left\langle u^2\left[2T(0)u^2+T(2k_1)u^2\right]\right\rangle,\\
+ B&=4\left\langle u^2T(0)v^2+uv\left[T(k_1+k_2)uv+T(k_1-k_2)uv\right]\right\rangle.
+ \label{eq:AB}
+\end{align}
+The self-interaction, cross-minus-self gap, and triad coefficients are then
+\begin{align}
+ a&=(1-3b^2)\langle u^4\rangle-b^2A,\\
+ d&=(1-3b^2)\left[2\langle u^2v^2\rangle-\langle u^4\rangle\right]+b^2(A-B),\\
+ \eta&=2b\langle uvw\rangle.
+ \label{eq:coefficients}
+\end{align}
+In the source's weak quadratic ordering the quadratic response is of order $\sqrt{\mu-\mu_c}$. We also retain the displayed $b^2$ feedback for a fixed small bias in orthogonal projection coordinates. This retains selected corrections without claiming a complete higher-order expansion in that joint limit. Writing $Z_j$ for complex amplitudes gives, with cyclic permutations,
+\begin{equation}
+ \dot Z_1=eZ_1+\eta\overline{Z_2Z_3}-
+ [a|Z_1|^2+(a+d)(|Z_2|^2+|Z_3|^2)]Z_1 .
+\end{equation}
+Linearizing the two transverse amplitudes at a real roll $Z_1=R$ gives
+\begin{equation}
+ \lambda_\pm=-dR^2\pm|\eta|R,
+ \qquad R^2=\frac{e}{a}.
+ \label{eq:rates}
+\end{equation}
+The distinction between the two signs in Eq.~\eqref{eq:rates} matters. A zero of the smaller rate does not imply that the larger rate has become stable.
+
+\section{The sign calculation}
+
+For the finite contoured kernel, the numerical values of the cubic coefficients are
+\begin{equation}
+ a_{\mathrm{fc}}=1.51668-11.65939b^2,
+ \qquad
+ d_{\mathrm{fc}}=-0.028721-1.35879b^2,
+ \qquad
+ \frac{\eta_{\mathrm{fc}}}{b}=0.06558.
+ \label{eq:finite-coefficients}
+\end{equation}
+The corresponding values for the wrapped contoured control are $a=1.51358-8.31552b^2$, $d=-0.024442-0.84785b^2$, and $\eta/b=0.04967$. For the scalar control,
+\begin{equation}
+ a_{\mathrm{sc}}=1-104.93268b^2,
+ \qquad
+ d_{\mathrm{sc}}=1-123.70604b^2,
+ \qquad
+ \frac{\eta_{\mathrm{sc}}}{b}=2.
+ \label{eq:scalar-coefficients}
+\end{equation}
+The finite case gives $A=7.10934$ and $B=8.55430$. To compare signs with the original calculation, temporarily use unit fundamental amplitude instead of unit RMS. Write the axial mean of $u(\phi)^2u(\phi-\theta)^2$ as $\gamma(\theta)$. Keeping the even third harmonic in Eqs.~(49) and (54) of \cite{Bressloff2001} gives
+\begin{align}
+ \gamma(\theta)&=\tfrac18[2+\cos(4\theta)+4\beta u_3^+\cos(4\theta)]+O(\beta^2),\\
+ d_0&=2\gamma(120^\circ)-\gamma(0)=-\beta u_3^++O(\beta^2).
+\end{align}
+The two constant terms cancel because $\cos(480^\circ)=-1/2$. For positive $u_3^+$ the leading sign is opposite to the inference in \S6(c) under these conventions. Direct convolution for $u=\cos(2\phi)+h\cos(6\phi)$ gives the exact polynomial $-h-3h^2/2+3h^4/8$. The full angular profiles with unit fundamental give gaps $-0.007196$ (finite) and $-0.006118$ (wrapped). A rescaling $u\mapsto cu$ multiplies the gap by $c^4$. Thus $d_0$ and the unit-RMS $d$ at $b=0$ share a sign but differ in magnitude.
+
+The negative sign persists for seventeen single-factor changes and one combined preset. The changes include lateral strength, relative inhibition, critical wave number and wrapping. The coefficients agree within $10^{-6}$ across 24, 48 and 96 orientations for the baseline contoured cases. This comparison leaves the intended source parameters open.
+
+\section{Full-field roll spectra}
+
+The cubic calculation was checked against stationary solutions of Eq.~\eqref{eq:field}. Newton iteration solves an even stationary roll, and the derivative $F'(z)$ is positive for the tested states. Perturbations are transformed by $\sqrt{F'}$ to obtain a symmetric linearization. Because the roll depends on one spatial phase, each transverse Fourier index separates. The top two rates are computed in the first transverse block. In the longitudinal block the translation is identified by its overlap with the phase derivative. Higher blocks are bounded using the maximum response slope and the top kernel eigenvalue.
+
+Table~\ref{tab:crossings} shows the refined crossings for $b=0.01$. The two rates are ordered by signed value.
+
+\begin{table}[t]
+\centering
+\caption{Full-field transverse-rate crossings at $b=0.01$.}
+\label{tab:crossings}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Branch & $e$ at crossing & Rate crossing & Other rate at crossing\\
+\midrule
+Finite contoured & $0.000249125107$ & smaller, upward & $+0.000016660$\\
+Wrapped contoured & $0.0002031872$ & smaller, upward & $+0.000011428$\\
+Scalar & $0.0003793841$ & larger, downward & $-0.000741248$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In the finite contoured field the larger rate is positive when the smaller crosses. At $e=0.001$ the larger rate is $8.797\times10^{-5}$, against $3.589\times10^{-5}$ at cubic order. The scalar leading rate falls from $3.901\times10^{-5}$ at $e=0.0003$ to $-6.706\times10^{-5}$ at $e=0.0005$. The remaining nontranslation rates are negative at those two samples.
+
+Equation~\eqref{eq:rates} gives $e_{\rm cubic}=a(\eta/d)^2$ for the nonzero crossing. At $b=0.01$ the predictions are $0.000782790$, $0.000620287$ and $0.000405780$ respectively in table order. These exceed the field measurements by factors of $3.14$, $3.05$ and $1.07$. The ordering agrees even when the thresholds differ substantially (Fig.~\ref{fig:rates}).
+
+Refining from 17 to 33 spatial samples per axis and from 24 to 48 angular samples in the contoured fields changes the crossing locations by less than $10^{-11}$ and sampled rates by at most $1.14\times10^{-8}$. The scalar field retains one angular component. Stationary residuals are below $3\times10^{-14}$. On the finer grid the translation rate has magnitude below $2\times10^{-12}$ and the normalized differentiated mode has residual below $6\times10^{-7}$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/crossings.pdf}
+\caption{Cubic rates (solid lines) and full-field spectra (points) for $b=0.01$. Vertical lines mark measured (dotted) and predicted (dashed) crossings. The panels have different scales. Above zero a perturbation grows.}
+\label{fig:rates}
+\end{figure}
+We halved the bias four times while keeping each cell at its own onset wave number. Table~\ref{tab:scaling} reports the ratio between the measured and predicted nonzero crossings. The approach toward unity supports an asymptotic interpretation. The identity of the crossing rate persists throughout. The data do not establish the order of the error in the limit.
+\begin{table}[ht]
+\centering
+\caption{Measured crossing divided by the cubic prediction on the refined $33^2$ grid.}
+\label{tab:scaling}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+Bias $b$ & Finite & Wrapped & Scalar\\
+\midrule
+0.010000 & 0.3183 & 0.3276 & 0.9349\\
+0.005000 & 0.5535 & 0.5661 & 0.9829\\
+0.002500 & 0.7913 & 0.8011 & 0.9957\\
+0.001250 & 0.9306 & 0.9348 & 0.9989\\
+0.000625 & 0.9810 & 0.9822 & 0.9997\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The two transverse rates were checked independently on the coarse grids with dense physical-coordinate matrices. The maximum difference from the iterative spectral calculation was $2.45\times10^{-15}$ or less. Perturbing each measured crossing gain excess up and down by 0.02\% gave opposite signs of the crossing rate. The largest change in the ratio under grid refinement was below $5.4\times10^{-8}$.
+
+\section{Dependence on aperture}
+An independent quadrature of the real-space Gaussian lines and local angular coefficients reproduces the native symbol to within $7\times10^{-15}$ per matrix entry at two unit wavevectors, for 16 and 48 orientations and both a line and a $60^\circ$ half-width. We then maximize the largest eigenvalues separately in the reflection-even and reflection-odd spaces over $0.05\leq q\leq3$. The peaks attain equal height near $44.57864^\circ$ at both 24 and 48 orientations. Their wave numbers differ ($0.97073$ even and $0.98470$ odd). At $90^\circ$ the two parities are degenerate at the same wave number (Fig.~\ref{fig:aperture}).
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/aperture.pdf}
+\caption{Separate maxima of the even and odd multipliers. Lower onset gain identifies the first instability. Crosses mark the equal-height solution bracketed between $30^\circ$ and $45^\circ$. Symbols coincide at $90^\circ$.}
+\label{fig:aperture}
+\end{figure}
+
+A complementary nonlinear test used a centered response ($b=0$), two random seeds and gain 1\% above each onset. At time 1800 on the $9^2$ grid, the even share of the leading two parity projections on the three fundamental waves remained below 1.5\% through $30^\circ$, reached 72--82\% at $45^\circ$ (rounded), and exceeded 97\% at $60^\circ$. The fields still changed over the last 200 units. Increasing the grid to $13^2$ changed final fields by 0.16--0.50\% in relative norm. These trajectories describe finite-time competition and cannot establish asymptotic selection.
+
+For 14 paired fields the next spatial change, from $13^2$ to $17^2$, ranged from 0.0129\% to 0.0550\% at the same time. Halving the time step on the original grid changed the final field by at most 0.00168\%. The angular resolution remained fixed at 48.
+
+\section{What can be compared with Figure 38?}
+Suppose $a,d,\eta>0$. A roll stabilizes at per-wave amplitude $C=\eta/d$. The equal, zero-phase hexagon has $e=(3a+2d)C^2-\eta C$ and its unequal-amplitude rate $2C(dC-\eta)$ vanishes at the same $C$. Thus its crossing must be $3+d/a>3$ times as far from onset as the roll crossing on any common linear gain scale. We use the self coefficient in Eq.~(59) of \cite{Bressloff2001}. The threshold written in Eq.~(62) agrees directly when $a=1$.
+
+Measuring horizontal distances between marker centers in the diagram gives a ratio of $1.017$. Allowing each distance to vary independently by the sum of its endpoint marker half-widths gives $0.904$--$1.144$. This is a geometric tolerance, with no sampling distribution. The discrepancy shows why the drawing cannot calibrate the cubic thresholds. The bound assumes a cubic model that actually stabilizes the roll and does not constrain the full field.
+
+\subsection{Branch geometry beyond the roll limit}
+
+The full-field calculation also follows the finite contoured stationary family away from onset. At 10\% excess gain on the $171^2$ band, the three critical amplitudes in the refined field are approximately $0.003651$, $0.210891$, and $0.210892$; together they account for 90.227\% of the squared field norm. Discarding the remaining modes gives a relative field error of 31.26\%. A three-mode description therefore leaves appreciable structure unresolved.
+
+The numerical continuation uses overlapping grids, with a check at 6\% on the $99^2$ band. On the $19^2$ band we find a sampled turn near $e=0.0006405$ and a three-amplitude meeting near $e=0.0007097$. At the latter, the amplitudes agree and an independently solved equal hexagon matches the field to relative $L^2$ error $1.37\times10^{-8}$. The hexagon-side event is thus a separate full-field diagnostic. It does not repair the roll-side ordering in Table~\ref{tab:crossings}.
+
+The roll-side family approaches the one-dimensional roll at $e=0.000249125107$ to within $1.15\times10^{-12}$ in gain and $6.49\times10^{-9}$ in relative field norm. Its larger transverse rate is still positive, about $1.666\times10^{-5}$. A continuous connection from this roll limit to the branch labelled RA in the published schematic has not been established here.
+
+The product $Z_1 Z_2 Z_3$ is invariant under translation because the wavevectors sum to zero. A real product of opposite signs on two branches requires either a zero or an excursion into complex phase along a continuous connection. We tested the latter mechanism locally by removing both translations from the inversion-odd Jacobian on one cell. The leading remaining rate is $-3.623\times10^{-5}$ at the sampled turn and $-3.977\times10^{-5}$ at equality, against $+1.666\times10^{-5}$ at the nearest unequal roll-side sample. All 16 primary states and five refinements remain separated from zero in this test. Discrete samples leave intermediate bifurcations open.
+
+At 10\% excess gain, the $99^2$ band with 48 orientations and 96 aperture nodes has a separate conditional stability calculation. Extending sampled decay to all nonzero Bloch shifts requires assumptions on spectral separation and interpolation of the small-shift expansion. Translation symmetry predicts two neutral directions at zero shift. This calculation alone cannot establish continuum stability.
+
+We also tested a longer-period modulation with wave number $q_c/128$ and direction $26.4467^\circ$. Its decay rate changed by 0.0868\% from 225 to 243 modes per axis, by 0.0798\% from 243 to 261 and by 0.0649\% from 261 to 279. The changes over 36 modes were 0.1667\% and 0.1448\% starting at 225 and 243, respectively. The lateral integration order increases with bandwidth, and each stationary field is corrected before measuring growth. Passing a tolerance on successive small steps does not control the remaining tail.
+
+\section{Alternative interpretations and limitations}
+
+The illustrated kernel choices could differ from the combination intended for Figure~38. The persistence of the negative sign under the tested changes limits that explanation only within this set of calculations. Higher-order terms or a different branch could also produce another transition outside the sampled regime. A qualitative reading of the schematic leaves the specific numerical locations undetermined.
+
+The results depend on the response law, angular spread, gain convention and admissible perturbations. The scalar truncation establishes that the solver can detect a stabilizing crossing. Extending this observation to a field with orientation structure requires its own spectral calculation.
+
+\section{Reproducibility}
+
+The companion source package includes scripts, numerical reports and tests. The main roll comparison can be regenerated with Python, NumPy and SciPy from the package root.
+\begin{verbatim}
+python tools/bressloff_exchange.py --out exchange.json
+python tools/bressloff_scaling.py --out scaling.json
+python tools/bressloff_paper_plots.py --out manuscript/figures
+\end{verbatim}
+The plotting command uses the packaged reports and Matplotlib. The branch and spatial checks use the separate restart arrays and commands documented in the connection, triad and spatial refinement notes. These checks use a $3N\times3N$ grid to evaluate the nonlinear response before projection. A residual measures accuracy in that discrete system. It does not bound the continuum error.
+
+\section{AI disclosure}
+
+AI tools contributed to model implementation, numerical experiments, literature searches, drafting and review. All scientific interpretations, equations, citations and computational results require human author review before submission.
+
+\section{Conclusion}
+
+For the tested even contoured kernel, the smaller rate crosses upward while a growing direction persists. The scalar truncation loses its larger growing rate. A comparison based solely on the existence of a zero would miss this difference. The interpretation of the original schematic remains conditional on its intended kernel and the identity of the connecting branch.
+\bibliographystyle{plain}
+\bibliography{paper-I}
+
+\end{document}

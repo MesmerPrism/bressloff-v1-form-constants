@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Orientation field · V1 laboratory</title>
+  <link href="style.css" rel="stylesheet">
+  <script defer src="model.js"></script>
+  <script defer src="gpu.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg width="37" height="37" viewBox="0 0 42 42" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="21" cy="21" r="19"/><ellipse cx="21" cy="21" rx="18" ry="7" transform="rotate(-35 21 21)"/>
+        <ellipse cx="21" cy="21" rx="18" ry="7" transform="rotate(35 21 21)"/><circle cx="21" cy="21" r="3" fill="currentColor"/>
+      </svg>
+      <span>V1 laboratory</span>
+    </div>
+    <span class="crumb">Bressloff orientation model</span>
+    <span id="engine" role="status">Starting solver</span>
+  </header>
+  <div class="heading">
+    <div>
+      <h1>Orientation field</h1>
+      <p>Explore how lateral connections shape activity in a model of visual cortex.</p>
+    </div>
+    <div class="buttons">
+      <button id="restart">Reset</button><button id="step">Step</button>
+      <button id="run" class="primary" aria-pressed="false">▶ &nbsp;Run</button>
+    </div>
+  </div>
+  <div class="workspace">
+    <form id="parameters" autocomplete="off">
+      <div class="upper">Experiment</div>
+      <fieldset>
+        <legend>Lateral aperture</legend>
+        <div class="toggle">
+          <label><input type="radio" name="aperture" value="0">Line</label>
+          <label><input type="radio" name="aperture" value="60" checked>±60°</label>
+        </div>
+      </fieldset>
+      <label for="initial">Starting field</label>
+      <select id="initial">
+        <option value="mixed">Mixed waves</option>
+        <option value="noise">Seeded noise</option>
+        <option value="roll">Single roll</option>
+      </select>
+      <label class="number" for="seed">Seed <input type="number" id="seed" min="0" max="4294967295" step="1" value="37" required></label>
+      <label for="gain">Gain μ <output id="gainOut" for="gain"></output></label>
+      <input id="gain" type="range" min="0.76" max="1.20" step="0.005" value="1.02">
+      <label for="dt">Time step <output id="dtOut" for="dt"></output></label>
+      <input id="dt" type="range" min="0.05" max="0.50" step="0.05" value="0.35">
+      <label for="drive">Central input <output id="driveOut" for="drive"></output></label>
+      <input id="drive" type="range" min="0" max="0.12" step="0.002" value="0">
+      <p class="note">Changing a parameter pauses and restarts the same seeded experiment.</p>
+    </form>
+    <section class="views">
+      <div class="status">
+        <span class="upper" id="phase">Paused</span>
+        <span>Step <b id="count">0</b></span>
+        <span>Time <b id="time">0.00</b></span>
+        <label for="display">View</label>
+        <select id="display">
+          <option value="orientation">Orientation</option>
+          <option value="energy">RMS activity</option>
+          <option value="channel">Channel 0°</option>
+        </select>
+      </div>
+      <div class="fields">
+        <figure>
+          <canvas id="cortex" width="384" height="384" aria-label="Two-dimensional cortical field"></canvas>
+          <figcaption><strong>Cortex</strong><span>32 × 32 sites</span></figcaption>
+        </figure>
+        <figure>
+          <canvas id="retina" width="384" height="384" aria-label="Inverse log-polar projection of this cortical field"></canvas>
+          <figcaption><strong>Visual field</strong><span>Log-polar map</span></figcaption>
+        </figure>
+      </div>
+      <div class="legend"><span id="lo">0°</span><i id="ramp"></i><span id="hi">180°</span><span id="key">Peak axis · 16 orientations</span></div>
+      <p class="note" id="caption"></p>
+    </section>
+  </div>
+  <section class="measurements">
+    <figure>
+      <figcaption><strong>Field RMS</strong><b id="rms"></b></figcaption>
+      <canvas id="trace" width="520" height="130" aria-label="RMS over time"></canvas>
+      <p id="growth"></p>
+    </figure>
+    <figure>
+      <figcaption><strong>Channel RMS</strong><b id="dominant"></b></figcaption>
+      <canvas id="bars" width="480" height="130" aria-label="RMS for each orientation channel"></canvas>
+      <p>0° to 168.75° in 11.25° steps</p>
+    </figure>
+    <figure class="spec">
+      <canvas id="spectrum" width="32" height="32" aria-label="Spatial Fourier power centered at zero"></canvas>
+      <div><strong>Peak |q|</strong><b id="peak"></b><p>Nonzero spatial frequency<br>Δq = 0.25</p></div>
+    </figure>
+  </section>
+  <section class="checks">
+    <div><strong>Solver check</strong><p id="check" role="status"></p></div>
+    <button id="save">Export run ↓</button>
+  </section>
+  <details>
+    <summary>Model and interpretation</summary>
+    <p>Each site has 16 axial orientation channels. A local angular difference of Gaussians mixes the channels. Lateral coupling acts within each channel along one direction or over a uniform cone. Both modes use spatial Gaussian widths 1 and 3. The central input favors the horizontal channel.</p>
+    <p>Integration uses explicit midpoint steps on a periodic square of side 8π. The nonlinear response is sampled on the same grid. The spectrum shows summed spatial power across channels, with the origin hidden and the strongest nonzero bin at 0 dB. The trace shows up to 160 steps. Display contrast follows the current field RMS. Inspect the numbers to distinguish growth from fading.</p>
+    <p>The polar image wraps the square around a central blind spot. Orientation colors rotate by the local azimuth. This is a geometric projection of a model field. It cannot predict an individual visual experience or establish stability of a Figure 38 branch.</p>
+    <p>Model family <code>bressloff_orientation_hypercolumn</code> · Based on <a href="https://doi.org/10.1098/rstb.2000.0769" target="_blank" rel="noopener noreferrer">Bressloff et al. (2001)</a>. See the included README for units and numerical checks.</p>
+  </details>
+  <noscript>Enable JavaScript to run this local numerical model.</noscript>
+</main>
+</body>
+</html>

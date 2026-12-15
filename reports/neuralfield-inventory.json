@@ -1,0 +1,5111 @@
+{
+  "format": "neuralfield-inventory-v1",
+  "reviewed": "2026-12-12",
+  "model_family": "rule_flicker_ei",
+  "source_key": "michaelerule-neuralfield",
+  "implementation_status": "static software inventory",
+  "public_claim_level": "source inspection only",
+  "rights_status": "metadata and factual parameters only, check file notices",
+  "calibration_claim_allowed": false,
+  "external_code_executed": false,
+  "commit": "2d7f2470748967d4add086d378814e048bcb30c7",
+  "content_sha256": "3a5b23149481ae31e977333342d0fe7a71e76460817ca694faa7e84c5dfeee1d",
+  "file_count": 201,
+  "file_counts": {
+    "README.md": 1,
+    "cpu": 106,
+    "gittools": 2,
+    "gpu": 40,
+    "gpu_webgl2_migration_unstable": 44,
+    "index.html": 1,
+    "mdl": 7
+  },
+  "gpu_files_identical_in_migration": 34,
+  "gpu_files_changed_in_migration": [
+    "gpu/lib/gpgpu.js",
+    "gpu/lib/gpurand.js",
+    "gpu/wilson_cowan/wc.css",
+    "gpu/wilson_cowan/wilson_cowan_cpu_v00.html",
+    "gpu/wilson_cowan/wilson_cowan_gpu_v01_8bit.html",
+    "gpu/wilson_cowan/wilson_cowan_gpu_v02_16bit.html"
+  ],
+  "migration_additions": [
+    "gpu_webgl2_migration_unstable/wilson_cowan/wcv3.css",
+    "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v19_voltage.html",
+    "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v20_stripes_periodic_float.html",
+    "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v21_stripes_periodic_float2.html"
+  ],
+  "non_index_html_count": 116,
+  "directories": {
+    "cpu/diffusion": 2,
+    "cpu/old": 33,
+    "cpu/old/gainlike": 2,
+    "cpu/old/golf": 15,
+    "cpu/old/spiral_instability": 5,
+    "cpu/old/synaptic_version": 4,
+    "cpu/wilson_cowan": 2,
+    "gpu/wilson_cowan/obsolete": 9,
+    "gpu/wilson_cowan": 16,
+    "gpu_webgl2_migration_unstable/wilson_cowan/obsolete": 9,
+    "gpu_webgl2_migration_unstable/wilson_cowan": 19
+  },
+  "pages": [
+    {
+      "path": "cpu/diffusion/diffusion_2D.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/diffusion/diffusion_2D.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 152,
+        "presets": 732,
+        "cpu_float": 337
+      }
+    },
+    {
+      "path": "cpu/diffusion/diffusion_2D_nonlinear.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/diffusion/diffusion_2D_nonlinear.html",
+      "markers": {
+        "rights_reserved": 2,
+        "presets": 440,
+        "cpu_float": 155
+      }
+    },
+    {
+      "path": "cpu/old/flicker_publish.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/flicker_publish.html",
+      "markers": {
+        "rights_reserved": 313,
+        "spiral": 267,
+        "cpu_float": 435,
+        "stimulus": 430
+      }
+    },
+    {
+      "path": "cpu/old/flicker_publish_oldversion.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/flicker_publish_oldversion.html",
+      "markers": {
+        "rights_reserved": 287,
+        "cpu_float": 408,
+        "stimulus": 403
+      }
+    },
+    {
+      "path": "cpu/old/floatoscillator1.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/floatoscillator1.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/gainlike/20160609_gainlike.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/gainlike/20160609_gainlike.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 466,
+        "presets": 1090,
+        "cpu_float": 661,
+        "stimulus": 656
+      }
+    },
+    {
+      "path": "cpu/old/gainlike/instability_demo.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/gainlike/instability_demo.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 473,
+        "presets": 1085,
+        "cpu_float": 665,
+        "stimulus": 660
+      }
+    },
+    {
+      "path": "cpu/old/golf/microfractal.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/microfractal.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/microfractal_stripped.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/microfractal_stripped.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/microfractal_stripped2.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/microfractal_stripped2.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/microfractal_stripped_linear.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/microfractal_stripped_linear.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/minifield_commented.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/minifield_commented.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/minifractal.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/minifractal.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/minifractal_nopause.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/minifractal_nopause.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/minifractal_nopause_small.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/minifractal_nopause_small.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/minifractal_nopause_small_monolith.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/minifractal_nopause_small_monolith.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/minifractal_nopause_stripped.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/minifractal_nopause_stripped.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/neuralfield_micro.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/neuralfield_micro.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/neuralfield_micro_all.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/neuralfield_micro_all.html",
+      "markers": {
+        "cpu_float": 4
+      }
+    },
+    {
+      "path": "cpu/old/golf/neuralfield_mini.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/neuralfield_mini.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/neuralfield_mini_2.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/neuralfield_mini_2.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/golf/neuralfield_mini_check.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/golf/neuralfield_mini_check.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/neuralfield.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield.html",
+      "markers": {
+        "cpu_float": 177
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield2.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield2.html",
+      "markers": {
+        "cpu_float": 177
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield3.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield3.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield4.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield4.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield5.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield5.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield6.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield6.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield7.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield7.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield8.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield8.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield9.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield9.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/neuralfieldA.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfieldA.html",
+      "markers": {
+        "cpu_float": 175
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield_flicker.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield_flicker.html",
+      "markers": {
+        "cpu_float": 80
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield_flicker_integer.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield_flicker_integer.html",
+      "markers": {
+        "cpu_float": 108
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield_flicker_optimized (RobotFortress's conflicted copy 2015-05-29).html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield_flicker_optimized%20%28RobotFortress%27s%20conflicted%20copy%202015-05-29%29.html",
+      "markers": {
+        "cpu_float": 78
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield_flicker_optimized.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield_flicker_optimized.html",
+      "markers": {
+        "cpu_float": 78
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield_mini (RobotFortress's conflicted copy 2015-08-29).html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield_mini%20%28RobotFortress%27s%20conflicted%20copy%202015-08-29%29.html",
+      "markers": {}
+    },
+    {
+      "path": "cpu/old/neuralfield_stewart.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield_stewart.html",
+      "markers": {
+        "cpu_float": 163
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield_stewart_psychedelic.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield_stewart_psychedelic.html",
+      "markers": {
+        "cpu_float": 163
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield_stewart_simpler.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield_stewart_simpler.html",
+      "markers": {
+        "cpu_float": 163
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield_stewart_simplified.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield_stewart_simplified.html",
+      "markers": {
+        "cpu_float": 164
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield_stewart_simplified_2.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield_stewart_simplified_2.html",
+      "markers": {
+        "cpu_float": 163
+      }
+    },
+    {
+      "path": "cpu/old/neuralfield_stewart_tweaking.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/neuralfield_stewart_tweaking.html",
+      "markers": {
+        "cpu_float": 163
+      }
+    },
+    {
+      "path": "cpu/old/oscillator1.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/oscillator1.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/oscillator2.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/oscillator2.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/oscillator3.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/oscillator3.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/oscillator4.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/oscillator4.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/oscillator5.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/oscillator5.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/oscillator6.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/oscillator6.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/oscillator7.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/oscillator7.html",
+      "markers": {
+        "cpu_float": 174
+      }
+    },
+    {
+      "path": "cpu/old/oscillator8.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/oscillator8.html",
+      "markers": {
+        "cpu_float": 174
+      }
+    },
+    {
+      "path": "cpu/old/oscillator9.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/oscillator9.html",
+      "markers": {
+        "cpu_float": 176
+      }
+    },
+    {
+      "path": "cpu/old/spiral_instability/gamma_model_inhouse.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/spiral_instability/gamma_model_inhouse.html",
+      "markers": {
+        "cpu_float": 335
+      }
+    },
+    {
+      "path": "cpu/old/spiral_instability/inhosue.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/spiral_instability/inhosue.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 810,
+        "presets": 942,
+        "cpu_float": 522,
+        "stimulus": 517
+      }
+    },
+    {
+      "path": "cpu/old/spiral_instability/phase_model.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/spiral_instability/phase_model.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 473,
+        "presets": 1125,
+        "cpu_float": 679,
+        "stimulus": 672
+      }
+    },
+    {
+      "path": "cpu/old/spiral_instability/spiral_instability_demo.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/spiral_instability/spiral_instability_demo.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 473,
+        "presets": 1085,
+        "cpu_float": 665,
+        "stimulus": 660
+      }
+    },
+    {
+      "path": "cpu/old/spiral_instability/spiral_instability_demo_integration_experiment.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/spiral_instability/spiral_instability_demo_integration_experiment.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 473,
+        "presets": 1085,
+        "cpu_float": 665,
+        "stimulus": 660
+      }
+    },
+    {
+      "path": "cpu/old/synaptic_version/gamma_model_inhouse.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/synaptic_version/gamma_model_inhouse.html",
+      "markers": {
+        "cpu_float": 335
+      }
+    },
+    {
+      "path": "cpu/old/synaptic_version/inhosue.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/synaptic_version/inhosue.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 810,
+        "presets": 942,
+        "cpu_float": 522,
+        "stimulus": 517
+      }
+    },
+    {
+      "path": "cpu/old/synaptic_version/spiral_instability_demo_integration_experiment.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/synaptic_version/spiral_instability_demo_integration_experiment.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 473,
+        "presets": 1085,
+        "cpu_float": 665,
+        "stimulus": 660
+      }
+    },
+    {
+      "path": "cpu/old/synaptic_version/synaptic_field.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/old/synaptic_version/synaptic_field.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 473,
+        "presets": 1089,
+        "cpu_float": 666,
+        "stimulus": 661
+      }
+    },
+    {
+      "path": "cpu/wilson_cowan/wilson_cowan_cpu.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/wilson_cowan/wilson_cowan_cpu.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 459,
+        "presets": 1069,
+        "cpu_float": 648,
+        "stimulus": 643
+      }
+    },
+    {
+      "path": "cpu/wilson_cowan/wilson_cowan_cpu_adapt.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/cpu/wilson_cowan/wilson_cowan_cpu_adapt.html",
+      "markers": {
+        "rights_reserved": 2,
+        "spiral": 473,
+        "presets": 1123,
+        "cpu_float": 671,
+        "stimulus": 664
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/obsolete/amari_style_one_population.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/obsolete/amari_style_one_population.html",
+      "markers": {
+        "presets": 310,
+        "packed_rate": 84,
+        "repeat": 351
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_latching.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_latching.html",
+      "markers": {
+        "chaos": 459,
+        "presets": 453,
+        "packed_rate": 94,
+        "repeat": 523,
+        "stimulus": 518
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_refractory (copy).html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_refractory%20%28copy%29.html",
+      "markers": {
+        "chaos": 444,
+        "presets": 435,
+        "packed_rate": 90,
+        "repeat": 513,
+        "stimulus": 507
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_refractory_hack.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_refractory_hack.html",
+      "markers": {
+        "chaos": 446,
+        "presets": 437,
+        "packed_rate": 90,
+        "repeat": 513,
+        "stimulus": 508
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/obsolete/wilson_cowan_gpu_v06_rasa_visual_cortex.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/obsolete/wilson_cowan_gpu_v06_rasa_visual_cortex.html",
+      "markers": {
+        "chaos": 578,
+        "presets": 556,
+        "packed_rate": 94,
+        "stimulus": 651
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/obsolete/wilson_cowan_gpu_v07_rasa_visual_cortex_linearize_test.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/obsolete/wilson_cowan_gpu_v07_rasa_visual_cortex_linearize_test.html",
+      "markers": {
+        "chaos": 634,
+        "presets": 610,
+        "packed_rate": 84,
+        "cpu_float": 667,
+        "stimulus": 865,
+        "eigenvalues": 509
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/obsolete/wilson_cowan_gpu_v08_rasa_visual_cortex_eigenvalues.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/obsolete/wilson_cowan_gpu_v08_rasa_visual_cortex_eigenvalues.html",
+      "markers": {
+        "chaos": 618,
+        "presets": 593,
+        "packed_rate": 84,
+        "cpu_float": 651,
+        "stimulus": 776,
+        "eigenvalues": 488
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/obsolete/wilson_cowan_gpu_v09_rasa_more_parameters.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/obsolete/wilson_cowan_gpu_v09_rasa_more_parameters.html",
+      "markers": {
+        "chaos": 701,
+        "presets": 656,
+        "packed_rate": 92,
+        "cpu_float": 735,
+        "stimulus": 875,
+        "eigenvalues": 552
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/obsolete/wilson_cowan_gpu_v10_reflecting_boundary.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/obsolete/wilson_cowan_gpu_v10_reflecting_boundary.html",
+      "markers": {
+        "chaos": 709,
+        "presets": 699,
+        "packed_rate": 97,
+        "rate_mask": 122,
+        "cpu_float": 809,
+        "stimulus": 943,
+        "eigenvalues": 573
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/phosphor.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/phosphor.html",
+      "markers": {
+        "presets": 331,
+        "packed_rate": 97,
+        "rate_mask": 127,
+        "exponential_step": 120,
+        "cpu_float": 351,
+        "stimulus": 419
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_cpu_v00.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_cpu_v00.html",
+      "markers": {
+        "repeat": 126
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v01_8bit.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v01_8bit.html",
+      "markers": {
+        "spiral": 267,
+        "presets": 264,
+        "repeat": 319,
+        "stimulus": 317
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v02_16bit.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v02_16bit.html",
+      "markers": {
+        "presets": 326,
+        "packed_rate": 87,
+        "repeat": 381,
+        "stimulus": 379
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v03_16bit_V2.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v03_16bit_V2.html",
+      "markers": {
+        "chaos": 430,
+        "presets": 424,
+        "packed_rate": 86,
+        "repeat": 488,
+        "stimulus": 483
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v04_adaptation.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v04_adaptation.html",
+      "markers": {
+        "presets": 366,
+        "packed_rate": 88,
+        "repeat": 421,
+        "stimulus": 419
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v05_nonlinear_refractory.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v05_nonlinear_refractory.html",
+      "markers": {
+        "chaos": 453,
+        "presets": 444,
+        "packed_rate": 90,
+        "repeat": 526,
+        "stimulus": 520
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v11_reflecting_debugging.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v11_reflecting_debugging.html",
+      "markers": {
+        "chaos": 727,
+        "presets": 716,
+        "packed_rate": 97,
+        "rate_mask": 124,
+        "cpu_float": 830,
+        "stimulus": 964,
+        "eigenvalues": 300
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v12_zero_boundary_region.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v12_zero_boundary_region.html",
+      "markers": {
+        "chaos": 760,
+        "presets": 729,
+        "packed_rate": 97,
+        "rate_mask": 127,
+        "exponential_step": 120,
+        "cpu_float": 867,
+        "stimulus": 1001,
+        "eigenvalues": 314
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v12_zero_boundary_region_gulbinaite_explorations.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v12_zero_boundary_region_gulbinaite_explorations.html",
+      "markers": {
+        "chaos": 760,
+        "presets": 729,
+        "packed_rate": 97,
+        "rate_mask": 127,
+        "exponential_step": 120,
+        "cpu_float": 867,
+        "stimulus": 1001,
+        "eigenvalues": 314
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v12c_zero_boundary_region_partly_sanitized_for_teaching.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v12c_zero_boundary_region_partly_sanitized_for_teaching.html",
+      "markers": {
+        "chaos": 746,
+        "presets": 725,
+        "packed_rate": 97,
+        "rate_mask": 127,
+        "exponential_step": 120,
+        "cpu_float": 813,
+        "stimulus": 947,
+        "eigenvalues": 314
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v13_diffuse.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v13_diffuse.html",
+      "markers": {
+        "chaos": 773,
+        "presets": 754,
+        "packed_rate": 102,
+        "rate_mask": 132,
+        "exponential_step": 125,
+        "cpu_float": 865,
+        "stimulus": 1005,
+        "eigenvalues": 318
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v14_two_fields.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v14_two_fields.html",
+      "markers": {
+        "chaos": 830,
+        "presets": 811,
+        "packed_rate": 227,
+        "rate_mask": 171,
+        "exponential_step": 164,
+        "cpu_float": 922,
+        "stimulus": 1067,
+        "eigenvalues": 358
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v16_two_fields_8bit.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v16_two_fields_8bit.html",
+      "markers": {
+        "presets": 367,
+        "exponential_step": 61,
+        "cpu_float": 390,
+        "stimulus": 491,
+        "eigenvalues": 158
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v17_stripes.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v17_stripes.html",
+      "markers": {
+        "chaos": 737,
+        "presets": 716,
+        "packed_rate": 98,
+        "exponential_step": 112,
+        "cpu_float": 806,
+        "stimulus": 942,
+        "eigenvalues": 306
+      }
+    },
+    {
+      "path": "gpu/wilson_cowan/wilson_cowan_gpu_v18_stripes_periodic.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v18_stripes_periodic.html",
+      "markers": {
+        "chaos": 741,
+        "presets": 704,
+        "packed_rate": 98,
+        "repeat": 1023,
+        "exponential_step": 112,
+        "cpu_float": 808,
+        "stimulus": 937,
+        "eigenvalues": 298
+      }
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/obsolete/amari_style_one_population.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/obsolete/amari_style_one_population.html",
+      "markers": {
+        "presets": 310,
+        "packed_rate": 84,
+        "repeat": 351
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_latching.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_latching.html",
+      "markers": {
+        "chaos": 459,
+        "presets": 453,
+        "packed_rate": 94,
+        "repeat": 523,
+        "stimulus": 518
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_refractory (copy).html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_refractory%20%28copy%29.html",
+      "markers": {
+        "chaos": 444,
+        "presets": 435,
+        "packed_rate": 90,
+        "repeat": 513,
+        "stimulus": 507
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_refractory_hack.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_nonlinear_refractory_hack.html",
+      "markers": {
+        "chaos": 446,
+        "presets": 437,
+        "packed_rate": 90,
+        "repeat": 513,
+        "stimulus": 508
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_v06_rasa_visual_cortex.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_v06_rasa_visual_cortex.html",
+      "markers": {
+        "chaos": 578,
+        "presets": 556,
+        "packed_rate": 94,
+        "stimulus": 651
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_v07_rasa_visual_cortex_linearize_test.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_v07_rasa_visual_cortex_linearize_test.html",
+      "markers": {
+        "chaos": 634,
+        "presets": 610,
+        "packed_rate": 84,
+        "cpu_float": 667,
+        "stimulus": 865,
+        "eigenvalues": 509
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_v08_rasa_visual_cortex_eigenvalues.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_v08_rasa_visual_cortex_eigenvalues.html",
+      "markers": {
+        "chaos": 618,
+        "presets": 593,
+        "packed_rate": 84,
+        "cpu_float": 651,
+        "stimulus": 776,
+        "eigenvalues": 488
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_v09_rasa_more_parameters.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_v09_rasa_more_parameters.html",
+      "markers": {
+        "chaos": 701,
+        "presets": 656,
+        "packed_rate": 92,
+        "cpu_float": 735,
+        "stimulus": 875,
+        "eigenvalues": 552
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_v10_reflecting_boundary.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/obsolete/wilson_cowan_gpu_v10_reflecting_boundary.html",
+      "markers": {
+        "chaos": 709,
+        "presets": 699,
+        "packed_rate": 97,
+        "rate_mask": 122,
+        "cpu_float": 809,
+        "stimulus": 943,
+        "eigenvalues": 573
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/phosphor.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/phosphor.html",
+      "markers": {
+        "presets": 331,
+        "packed_rate": 97,
+        "rate_mask": 127,
+        "exponential_step": 120,
+        "cpu_float": 351,
+        "stimulus": 419
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_cpu_v00.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_cpu_v00.html",
+      "markers": {
+        "repeat": 113
+      },
+      "gpu_counterpart": "changed HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v01_8bit.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v01_8bit.html",
+      "markers": {
+        "spiral": 257,
+        "presets": 254,
+        "repeat": 302,
+        "stimulus": 301
+      },
+      "gpu_counterpart": "changed HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v02_16bit.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v02_16bit.html",
+      "markers": {
+        "presets": 316,
+        "packed_rate": 77,
+        "repeat": 371,
+        "stimulus": 369
+      },
+      "gpu_counterpart": "changed HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v03_16bit_V2.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v03_16bit_V2.html",
+      "markers": {
+        "chaos": 430,
+        "presets": 424,
+        "packed_rate": 86,
+        "repeat": 488,
+        "stimulus": 483
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v04_adaptation.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v04_adaptation.html",
+      "markers": {
+        "presets": 366,
+        "packed_rate": 88,
+        "repeat": 421,
+        "stimulus": 419
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v05_nonlinear_refractory.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v05_nonlinear_refractory.html",
+      "markers": {
+        "chaos": 453,
+        "presets": 444,
+        "packed_rate": 90,
+        "repeat": 526,
+        "stimulus": 520
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v11_reflecting_debugging.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v11_reflecting_debugging.html",
+      "markers": {
+        "chaos": 727,
+        "presets": 716,
+        "packed_rate": 97,
+        "rate_mask": 124,
+        "cpu_float": 830,
+        "stimulus": 964,
+        "eigenvalues": 300
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v12_zero_boundary_region.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v12_zero_boundary_region.html",
+      "markers": {
+        "chaos": 760,
+        "presets": 729,
+        "packed_rate": 97,
+        "rate_mask": 127,
+        "exponential_step": 120,
+        "cpu_float": 867,
+        "stimulus": 1001,
+        "eigenvalues": 314
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v12_zero_boundary_region_gulbinaite_explorations.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v12_zero_boundary_region_gulbinaite_explorations.html",
+      "markers": {
+        "chaos": 760,
+        "presets": 729,
+        "packed_rate": 97,
+        "rate_mask": 127,
+        "exponential_step": 120,
+        "cpu_float": 867,
+        "stimulus": 1001,
+        "eigenvalues": 314
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v12c_zero_boundary_region_partly_sanitized_for_teaching.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v12c_zero_boundary_region_partly_sanitized_for_teaching.html",
+      "markers": {
+        "chaos": 746,
+        "presets": 725,
+        "packed_rate": 97,
+        "rate_mask": 127,
+        "exponential_step": 120,
+        "cpu_float": 813,
+        "stimulus": 947,
+        "eigenvalues": 314
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v13_diffuse.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v13_diffuse.html",
+      "markers": {
+        "chaos": 773,
+        "presets": 754,
+        "packed_rate": 102,
+        "rate_mask": 132,
+        "exponential_step": 125,
+        "cpu_float": 865,
+        "stimulus": 1005,
+        "eigenvalues": 318
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v14_two_fields.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v14_two_fields.html",
+      "markers": {
+        "chaos": 830,
+        "presets": 811,
+        "packed_rate": 227,
+        "rate_mask": 171,
+        "exponential_step": 164,
+        "cpu_float": 922,
+        "stimulus": 1067,
+        "eigenvalues": 358
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v16_two_fields_8bit.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v16_two_fields_8bit.html",
+      "markers": {
+        "presets": 367,
+        "exponential_step": 61,
+        "cpu_float": 390,
+        "stimulus": 491,
+        "eigenvalues": 158
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v17_stripes.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v17_stripes.html",
+      "markers": {
+        "chaos": 737,
+        "presets": 716,
+        "packed_rate": 98,
+        "exponential_step": 112,
+        "cpu_float": 806,
+        "stimulus": 942,
+        "eigenvalues": 306
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v18_stripes_periodic.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v18_stripes_periodic.html",
+      "markers": {
+        "chaos": 741,
+        "presets": 704,
+        "packed_rate": 98,
+        "repeat": 1023,
+        "exponential_step": 112,
+        "cpu_float": 808,
+        "stimulus": 937,
+        "eigenvalues": 298
+      },
+      "gpu_counterpart": "same HTML"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v19_voltage.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v19_voltage.html",
+      "markers": {
+        "presets": 380,
+        "float_target": 602,
+        "repeat": 602,
+        "exponential_step": 98,
+        "cpu_float": 448,
+        "stimulus": 525,
+        "eigenvalues": 253
+      },
+      "gpu_counterpart": "absent"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v20_stripes_periodic_float.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v20_stripes_periodic_float.html",
+      "markers": {
+        "chaos": 416,
+        "presets": 397,
+        "packed_rate": 87,
+        "repeat": 692,
+        "exponential_step": 97,
+        "cpu_float": 510,
+        "stimulus": 606,
+        "eigenvalues": 270
+      },
+      "gpu_counterpart": "absent"
+    },
+    {
+      "path": "gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v21_stripes_periodic_float2.html",
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v21_stripes_periodic_float2.html",
+      "markers": {
+        "chaos": 416,
+        "presets": 397,
+        "packed_rate": 87,
+        "repeat": 685,
+        "exponential_step": 97,
+        "cpu_float": 508,
+        "stimulus": 599,
+        "eigenvalues": 270
+      },
+      "gpu_counterpart": "absent"
+    }
+  ],
+  "demos": {
+    "v12c": {
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v12c_zero_boundary_region_partly_sanitized_for_teaching.html",
+      "preset_count": 35,
+      "startup": "flicker: spots",
+      "presets": [
+        {
+          "label": "flicker: spots",
+          "line": 726,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 2.5,
+            "Se": 1.0,
+            "Sl": 2.0,
+            "Aii": 3.0,
+            "Aie": 12.0,
+            "Aee": 10.0,
+            "Aei": 8.5,
+            "Ti": 20.0,
+            "Te": 10.0,
+            "Hi": 3.5,
+            "He": 2.0,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.7,
+            "f": 8.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "flicker: stripes",
+          "line": 728,
+          "values": {
+            "waveform": "square",
+            "Aii": 3.0,
+            "Aie": 12.0,
+            "Aee": 10.3,
+            "Aei": 8.5,
+            "Si": 2.0,
+            "Se": 1.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 2.0,
+            "Ti": 20.0,
+            "Te": 10.0,
+            "Hi": 3.5,
+            "He": 2.0,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.6,
+            "f": 18.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "flicker: stripes2",
+          "line": 730,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 2.0,
+            "Se": 1.0,
+            "Sl": 2.0,
+            "Aii": 3.0,
+            "Aie": 12.0,
+            "Aee": 10.5,
+            "Aei": 8.5,
+            "Ti": 20.0,
+            "Te": 10.0,
+            "Hi": 3.5,
+            "He": 2.0,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.2,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.6,
+            "f": 18.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.5,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "flicker: squares",
+          "line": 732,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.4,
+            "Wie": 0.7,
+            "Wee": 0.7,
+            "Wei": 0.3,
+            "Si": 2.3,
+            "Se": 1.0,
+            "Sl": 0.1,
+            "Aii": 3.0,
+            "Aie": 12.0,
+            "Aee": 10.5,
+            "Aei": 8.5,
+            "Ti": 19.7,
+            "Te": 10.0,
+            "Hi": 3.325,
+            "He": 2.025,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.3,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.8,
+            "f": 4.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 30.0,
+            "dt": 0.1,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Spots",
+          "line": 734,
+          "values": {
+            "waveform": "square",
+            "Aii": 3.0,
+            "Aie": 12.0,
+            "Aee": 10.8,
+            "Aei": 8.5,
+            "Si": 5.0,
+            "Se": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 2.0,
+            "Ti": 10.0,
+            "Te": 10.0,
+            "Hi": 3.5,
+            "He": 2.0,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.0,
+            "f": 8.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Stripes",
+          "line": 736,
+          "values": {
+            "waveform": "square",
+            "Aii": 3.0,
+            "Aie": 11.6,
+            "Aee": 10.0,
+            "Aei": 8.3,
+            "Si": 5.0,
+            "Se": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 2.0,
+            "Ti": 10.0,
+            "Te": 10.0,
+            "Hi": 3.375,
+            "He": 0.275,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.0,
+            "f": 8.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Psychedelic",
+          "line": 738,
+          "values": {
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 13.0,
+            "Aei": 14.5,
+            "Ti": 12.5,
+            "Hi": 3.5,
+            "Gi": 0.0,
+            "Si": 2.9,
+            "Ni": 0.0,
+            "ai": 100.0,
+            "bi": 0.0,
+            "Aee": 16.1,
+            "Aie": 13.7,
+            "Te": 4.0,
+            "He": 3.1,
+            "Ge": 0.0,
+            "Se": 2.0,
+            "Ne": 0.75,
+            "ae": 50.0,
+            "be": 0.0,
+            "dt": 1.0,
+            "Amp": 0.0,
+            "f": 0.0,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "????",
+          "line": 740,
+          "values": {
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 11.7,
+            "Aie": 20.0,
+            "Ti": 80.0,
+            "Hi": 0.6,
+            "Gi": 0.3,
+            "Si": 5.0,
+            "Ni": 0.0,
+            "ai": 12.0,
+            "bi": 0.0,
+            "Aee": 15.5,
+            "Aei": 10.0,
+            "Te": 5.0,
+            "He": 2.2,
+            "Ge": 0.6,
+            "Se": 1.0,
+            "Ne": 1.0,
+            "ae": 140.0,
+            "be": 2.8,
+            "dt": 1.4,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Oscillate",
+          "line": 742,
+          "values": {
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 0.0,
+            "Aie": 2.74,
+            "Ti": 1.9,
+            "Hi": 1.2,
+            "Gi": 0.0,
+            "Si": 0.1,
+            "Ni": 0.0,
+            "ai": 9.0,
+            "bi": 0.0,
+            "Aee": 8.0,
+            "Aei": 5.1,
+            "Te": 1.0,
+            "He": 0.1,
+            "Ge": 0.0,
+            "Se": 2.0,
+            "Ne": 0.2,
+            "ae": 200.0,
+            "be": 2.2,
+            "dt": 1.0,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Mycelium",
+          "line": 744,
+          "values": {
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 0.0,
+            "Aie": 5.0,
+            "Ti": 4.0,
+            "Hi": 2.1,
+            "Gi": 0.3,
+            "Si": 2.6,
+            "Ni": 0.0,
+            "ai": 12.0,
+            "bi": 1.1,
+            "Aee": 12.6,
+            "Aei": 9.6,
+            "Te": 1.0,
+            "He": 1.7,
+            "Ge": 0.6,
+            "Se": 0.8,
+            "Ne": 0.4,
+            "ae": 1000.0,
+            "gammae": 50.0,
+            "be": 4.5,
+            "dt": 1.0,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Beautiful_Chaos",
+          "line": 746,
+          "values": {
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 6.0,
+            "Aie": 14.3,
+            "Ti": 50.0,
+            "Hi": 4.7,
+            "Gi": 0.0,
+            "Si": 0.1,
+            "Ni": 0.1,
+            "ai": 1.0,
+            "bi": 0.0,
+            "Aee": 8.6,
+            "Aei": 11.3,
+            "Te": 3.2,
+            "He": 2.3,
+            "Ge": 1.0,
+            "Se": 0.8,
+            "Ne": 0.1,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "dt": 1.0,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Pretty",
+          "line": 748,
+          "values": {
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 0.0,
+            "Aie": 3.3,
+            "Ti": 1.9,
+            "Hi": 1.7,
+            "Gi": 0.0,
+            "Si": 0.9,
+            "Ni": 0.0,
+            "ai": 9.0,
+            "bi": 0.0,
+            "Aee": 8.9,
+            "Aei": 5.7,
+            "Te": 1.0,
+            "He": 1.4,
+            "Ge": 0.0,
+            "Se": 0.8,
+            "Ne": 0.1,
+            "ae": 20.0,
+            "gammae": 1.0,
+            "be": 0.9,
+            "dt": 0.1,
+            "Amp": 8.6,
+            "f": 6.5,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Exciteable 1",
+          "line": 750,
+          "values": {
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 7.3,
+            "Aie": 21.3,
+            "Ti": 10.0,
+            "Hi": 9.2,
+            "Gi": 0.0,
+            "Si": 0.01,
+            "Ni": 0.1,
+            "ai": 1.0,
+            "bi": 0.0,
+            "Aee": 10.0,
+            "Aei": 5.0,
+            "Te": 4.0,
+            "He": 3.2,
+            "Ge": 1.0,
+            "Se": 1.0,
+            "Ne": 0.1,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "dt": 0.1,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Exciteable 2",
+          "line": 752,
+          "values": {
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 7.3,
+            "Aie": 21.3,
+            "Ti": 8.0,
+            "Hi": 9.2,
+            "Gi": 0.0,
+            "Si": 0.01,
+            "Ni": 0.1,
+            "ai": 1.0,
+            "bi": 0.0,
+            "Aee": 10.0,
+            "Aei": 5.0,
+            "Te": 4.0,
+            "He": 3.1,
+            "Ge": 1.0,
+            "Se": 1.0,
+            "Ne": 0.1,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "dt": 0.5,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Exciteable 3",
+          "line": 754,
+          "values": {
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 6.0,
+            "Aie": 18.0,
+            "Ti": 5.8,
+            "Hi": 7.6,
+            "Gi": 0.0,
+            "Si": 4.8,
+            "Ni": 0.0,
+            "ai": 2.7,
+            "bi": 0.0,
+            "Aee": 11.9,
+            "Aei": 5.3,
+            "Te": 2.0,
+            "He": 3.6,
+            "Ge": 0.0,
+            "Se": 3.0,
+            "Ne": 0.8,
+            "ae": 1000.0,
+            "gammae": 2.0,
+            "be": 0.0,
+            "dt": 1.0,
+            "Amp": 0.0,
+            "f": 0.0,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Beautiful",
+          "line": 756,
+          "values": {
+            "waveform": "sine",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.2,
+            "Wei": 4.49,
+            "Si": 0.8,
+            "Se": 5.0,
+            "Sl": 0.0,
+            "Aii": 0.0,
+            "Aie": 0.0,
+            "Aee": 1.0,
+            "Aei": 0.0,
+            "Ti": 2.1,
+            "Te": 2.3,
+            "Hi": 2.45,
+            "He": 2.4,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 5.0,
+            "f": 25.0,
+            "dt": 0.3,
+            "tskip": 5.0,
+            "stimsize": 0.1,
+            "stimradius": 0.4,
+            "bradius": 0.4,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "???",
+          "line": 758,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 5.7,
+            "Se": 3.2,
+            "Sl": 1.7,
+            "Aii": 4.3,
+            "Aie": 20.3,
+            "Aee": 11.1,
+            "Aei": 5.1,
+            "Ti": 5.6,
+            "Te": 2.7,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.8,
+            "ai": 5.0,
+            "bi": 3.6,
+            "ae": 500.0,
+            "gammae": 2.0,
+            "be": 0.2,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.6,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "plasma",
+          "line": 760,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 0.2,
+            "Se": 2.9,
+            "Sl": 1.5,
+            "Aii": 4.5,
+            "Aie": 20.3,
+            "Aee": 11.8,
+            "Aei": 5.1,
+            "Ti": 5.6,
+            "Te": 2.7,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.1,
+            "ai": 5.0,
+            "bi": 3.6,
+            "ae": 500.0,
+            "gammae": 2.0,
+            "be": 0.2,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.2,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "physarium-like 1?",
+          "line": 762,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 5.1,
+            "Se": 4.0,
+            "Sl": 1.7,
+            "Aii": 5.9,
+            "Aie": 20.3,
+            "Aee": 11.4,
+            "Aei": 5.1,
+            "Ti": 5.6,
+            "Te": 2.7,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.7,
+            "ai": 5.0,
+            "bi": 3.8,
+            "ae": 100.0,
+            "gammae": 2.0,
+            "be": 0.4,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.4,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "physarium-like 2?",
+          "line": 764,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 2.1,
+            "Se": 1.7,
+            "Sl": 0.8,
+            "Aii": 5.6,
+            "Aie": 20.3,
+            "Aee": 12.0,
+            "Aei": 5.1,
+            "Ti": 4.7,
+            "Te": 2.6,
+            "Hi": 6.2,
+            "He": 3.25,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.7,
+            "ai": 5.0,
+            "bi": 3.8,
+            "ae": 100.0,
+            "gammae": 2.1,
+            "be": 0.8,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.4,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "physarium-like 3?",
+          "line": 766,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 5.7,
+            "Se": 3.9,
+            "Sl": 1.7,
+            "Aii": 4.3,
+            "Aie": 20.3,
+            "Aee": 11.1,
+            "Aei": 5.1,
+            "Ti": 5.6,
+            "Te": 2.7,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.8,
+            "ai": 5.0,
+            "bi": 3.6,
+            "ae": 500.0,
+            "gammae": 2.0,
+            "be": 0.2,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.6,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "physarium-like 4?",
+          "line": 768,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 5.7,
+            "Se": 3.5,
+            "Sl": 1.7,
+            "Aii": 4.3,
+            "Aie": 20.3,
+            "Aee": 11.1,
+            "Aei": 5.1,
+            "Ti": 11.1,
+            "Te": 4.3,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.8,
+            "ai": 5.0,
+            "bi": 3.6,
+            "ae": 500.0,
+            "gammae": 2.0,
+            "be": 0.2,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.6,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "physarium-like 5?",
+          "line": 770,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 0.0,
+            "Se": 2.7,
+            "Sl": 1.5,
+            "Aii": 3.9,
+            "Aie": 20.6,
+            "Aee": 11.8,
+            "Aei": 5.2,
+            "Ti": 5.6,
+            "Te": 2.7,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.4,
+            "ai": 5.0,
+            "bi": 3.6,
+            "ae": 500.0,
+            "gammae": 2.0,
+            "be": 0.2,
+            "Amp": 11.0,
+            "f": 2.0,
+            "stimsize": 0.1,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.5,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 1",
+          "line": 772,
+          "values": {
+            "waveform": "sine",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.2,
+            "Wei": 4.5,
+            "Si": 4.0,
+            "Se": 10.7,
+            "Sl": 0.0,
+            "Aii": 0.0,
+            "Aie": 0.0,
+            "Aee": 1.0,
+            "Aei": 0.0,
+            "Ti": 2.1,
+            "Te": 2.2,
+            "Hi": 2.45,
+            "He": 2.4,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.2,
+            "f": 25.0,
+            "stimsize": 0.2,
+            "stimradius": 0.4,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 2",
+          "line": 774,
+          "values": {
+            "waveform": "sine",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.2,
+            "Wei": 4.5,
+            "Si": 2.0,
+            "Se": 5.0,
+            "Sl": 1.0,
+            "Aii": 0.0,
+            "Aie": 0.0,
+            "Aee": 1.0,
+            "Aei": 0.0,
+            "Ti": 2.1,
+            "Te": 2.2,
+            "Hi": 2.45,
+            "He": 2.4,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.2,
+            "f": 25.0,
+            "stimsize": 0.2,
+            "stimradius": 0.4,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 3",
+          "line": 776,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.2,
+            "Wei": 4.5,
+            "Si": 1.0,
+            "Se": 3.0,
+            "Sl": 1.0,
+            "Aii": 0.0,
+            "Aie": 0.0,
+            "Aee": 1.0,
+            "Aei": 0.0,
+            "Ti": 2.2,
+            "Te": 2.2,
+            "Hi": 2.45,
+            "He": 2.4,
+            "Gi": 0.0,
+            "Ge": 0.3,
+            "Ni": 0.0,
+            "Ne": 0.3,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.0,
+            "f": 19.0,
+            "stimsize": 10.0,
+            "stimradius": 0.4,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 4",
+          "line": 778,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 0.9,
+            "Se": 4.4,
+            "Sl": 1.1,
+            "Aii": 0.1,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 2.2,
+            "Te": 2.2,
+            "Hi": 2.45,
+            "He": 2.35,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 2.5,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.4,
+            "f": 28.0,
+            "stimsize": 50.0,
+            "stimradius": 0.0,
+            "tskip": 20.0,
+            "dt": 0.05,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 5",
+          "line": 780,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 0.9,
+            "Se": 4.4,
+            "Sl": 0.5,
+            "Aii": 0.1,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 2.2,
+            "Te": 2.2,
+            "Hi": 2.45,
+            "He": 2.35,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 2.5,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.4,
+            "f": 28.0,
+            "stimsize": 50.0,
+            "stimradius": 0.0,
+            "tskip": 5.0,
+            "dt": 0.05,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 6",
+          "line": 782,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 0.0,
+            "Se": 0.5,
+            "Sl": 0.0,
+            "Aii": 0.1,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 6.0,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.35,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.2,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.3,
+            "f": 8.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 24.0,
+            "dt": 0.15,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 7",
+          "line": 784,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 0.5,
+            "Se": 2.0,
+            "Sl": 0.5,
+            "Aii": 0.1,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 6.0,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.35,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.2,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.3,
+            "f": 8.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.2,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 8",
+          "line": 786,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 1.9,
+            "Se": 1.4,
+            "Sl": 0.5,
+            "Aii": 0.2,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 6.0,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.35,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.2,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.3,
+            "f": 12.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 9",
+          "line": 788,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 1.9,
+            "Se": 1.4,
+            "Sl": 0.5,
+            "Aii": 0.2,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 5.9,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.375,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.3,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.4,
+            "f": 8.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 10",
+          "line": 790,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 1.9,
+            "Se": 1.1,
+            "Sl": 0.5,
+            "Aii": 0.2,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 5.9,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.375,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.3,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.4,
+            "f": 8.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 11",
+          "line": 792,
+          "values": {
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 1.9,
+            "Se": 1.1,
+            "Sl": 0.5,
+            "Aii": 0.2,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 5.9,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.375,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.3,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.4,
+            "f": 8.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "BT",
+          "line": 793,
+          "values": {
+            "waveform": "square",
+            "Aii": 3.0,
+            "Aie": 21.2,
+            "Aee": 12.5,
+            "Aei": 8.5,
+            "Si": 3.1,
+            "Se": 1.3,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 2.0,
+            "Ti": 20.0,
+            "Te": 6.8,
+            "Hi": 6.175,
+            "He": 3.275,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.0,
+            "f": 8.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        }
+      ]
+    },
+    "v18": {
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu/wilson_cowan/wilson_cowan_gpu_v18_stripes_periodic.html",
+      "preset_count": 42,
+      "startup": "Stripe 6",
+      "presets": [
+        {
+          "label": "Stripe 6",
+          "line": 705,
+          "values": {
+            "waveform": "square",
+            "Aii": 8.2,
+            "Aie": 20.4,
+            "Aee": 10.5,
+            "Aei": 6.7,
+            "Si": 4.1,
+            "Se": 2.5,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 1.7,
+            "Ti": 5.8,
+            "Te": 2.5,
+            "Hi": 6.2,
+            "He": 3.1,
+            "Gi": 0.2,
+            "Ge": 0.2,
+            "Ni": 0.0,
+            "Ne": 1.0,
+            "ai": 5.0,
+            "bi": 3.0,
+            "ae": 100.0,
+            "gammae": 2.0,
+            "be": 0.0,
+            "Amp": 1.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "stripes": 10.0
+          }
+        },
+        {
+          "label": "Benjamin-Feir????",
+          "line": 707,
+          "values": {
+            "waveform": "sine",
+            "Aii": 8.2,
+            "Aie": 20.1,
+            "Aee": 10.5,
+            "Aei": 6.7,
+            "Si": 4.1,
+            "Se": 2.5,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 1.7,
+            "Ti": 5.8,
+            "Te": 2.5,
+            "Hi": 6.2,
+            "He": 3.1,
+            "Gi": 0.2,
+            "Ge": 0.2,
+            "Ni": 0.0,
+            "Ne": 0.1,
+            "ai": 5.0,
+            "bi": 3.0,
+            "ae": 100.0,
+            "gammae": 2.0,
+            "be": 0.0,
+            "Amp": 0.2,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "stripes": 0.0
+          }
+        },
+        {
+          "label": "Flicker Stripe 1",
+          "line": 709,
+          "values": {
+            "waveform": "sine",
+            "Aii": 8.2,
+            "Aie": 20.1,
+            "Aee": 10.5,
+            "Aei": 6.7,
+            "Si": 4.1,
+            "Se": 2.5,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 1.7,
+            "Ti": 5.8,
+            "Te": 2.5,
+            "Hi": 6.2,
+            "He": 3.1,
+            "Gi": 0.2,
+            "Ge": 0.2,
+            "Ni": 0.0,
+            "Ne": 1.0,
+            "ai": 5.0,
+            "bi": 3.0,
+            "ae": 100.0,
+            "gammae": 2.0,
+            "be": 0.0,
+            "Amp": 0.3,
+            "f": 26.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "stripes": 8.0
+          }
+        },
+        {
+          "label": "Stripe 5",
+          "line": 711,
+          "values": {
+            "waveform": "square",
+            "Aii": 8.2,
+            "Aie": 20.4,
+            "Aee": 10.5,
+            "Aei": 6.7,
+            "Si": 4.0,
+            "Se": 2.5,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 1.7,
+            "Ti": 5.8,
+            "Te": 2.5,
+            "Hi": 6.2,
+            "He": 3.1,
+            "Gi": 0.1,
+            "Ge": 0.2,
+            "Ni": 0.0,
+            "Ne": 1.0,
+            "ai": 5.0,
+            "bi": 3.0,
+            "ae": 100.0,
+            "gammae": 2.0,
+            "be": 0.0,
+            "Amp": 0.5,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "stripes": 9.0
+          }
+        },
+        {
+          "label": "Stripe 4",
+          "line": 713,
+          "values": {
+            "waveform": "square",
+            "Aii": 8.2,
+            "Aie": 20.4,
+            "Aee": 10.5,
+            "Aei": 6.7,
+            "Si": 4.0,
+            "Se": 2.5,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 1.7,
+            "Ti": 5.8,
+            "Te": 2.5,
+            "Hi": 6.2,
+            "He": 3.025,
+            "Gi": 0.1,
+            "Ge": 0.1,
+            "Ni": 0.0,
+            "Ne": 1.0,
+            "ai": 5.0,
+            "bi": 3.0,
+            "ae": 100.0,
+            "gammae": 2.0,
+            "be": 0.0,
+            "Amp": 1.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "stripes": 12.0
+          }
+        },
+        {
+          "label": "Stripe 3",
+          "line": 715,
+          "values": {
+            "waveform": "square",
+            "Aii": 7.5,
+            "Aie": 20.4,
+            "Aee": 10.6,
+            "Aei": 6.7,
+            "Si": 4.0,
+            "Se": 2.5,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 1.7,
+            "Ti": 5.8,
+            "Te": 2.5,
+            "Hi": 7.225,
+            "He": 3.275,
+            "Gi": 0.1,
+            "Ge": 0.1,
+            "Ni": 0.0,
+            "Ne": 1.0,
+            "ai": 5.0,
+            "bi": 3.0,
+            "ae": 100.0,
+            "gammae": 2.0,
+            "be": 0.0,
+            "Amp": 2.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "stripes": 10.0
+          }
+        },
+        {
+          "label": "Stripe 2",
+          "line": 717,
+          "values": {
+            "waveform": "square",
+            "Aii": 7.5,
+            "Aie": 20.4,
+            "Aee": 10.7,
+            "Aei": 6.7,
+            "Si": 4.0,
+            "Se": 2.5,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 1.7,
+            "Ti": 6.0,
+            "Te": 2.5,
+            "Hi": 7.225,
+            "He": 3.35,
+            "Gi": 0.1,
+            "Ge": 0.1,
+            "Ni": 0.0,
+            "Ne": 1.0,
+            "ai": 5.0,
+            "bi": 3.0,
+            "ae": 100.0,
+            "gammae": 2.0,
+            "be": 0.0,
+            "Amp": 2.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "stripes": 10.0
+          }
+        },
+        {
+          "label": "Stripe 1",
+          "line": 719,
+          "values": {
+            "waveform": "square",
+            "Aii": 5.7,
+            "Aie": 20.3,
+            "Aee": 10.6,
+            "Aei": 5.4,
+            "Si": 4.6,
+            "Se": 2.9,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 1.7,
+            "Ti": 5.0,
+            "Te": 2.5,
+            "Hi": 6.875,
+            "He": 3.325,
+            "Gi": 0.0,
+            "Ge": 0.1,
+            "Ni": 0.0,
+            "Ne": 0.5,
+            "ai": 5.0,
+            "bi": 3.0,
+            "ae": 100.0,
+            "gammae": 2.0,
+            "be": 0.0,
+            "Amp": 1.5,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "stripes": 10.0
+          }
+        },
+        {
+          "label": "flicker: spots",
+          "line": 721,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 2.5,
+            "Se": 1.0,
+            "Sl": 2.0,
+            "Aii": 3.0,
+            "Aie": 12.0,
+            "Aee": 10.0,
+            "Aei": 8.5,
+            "Ti": 20.0,
+            "Te": 10.0,
+            "Hi": 3.5,
+            "He": 2.0,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.7,
+            "f": 8.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "flicker: stripes",
+          "line": 723,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Aii": 3.0,
+            "Aie": 12.0,
+            "Aee": 10.3,
+            "Aei": 8.5,
+            "Si": 2.0,
+            "Se": 1.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 2.0,
+            "Ti": 20.0,
+            "Te": 10.0,
+            "Hi": 3.5,
+            "He": 2.0,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.6,
+            "f": 18.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "flicker: stripes2",
+          "line": 725,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 2.0,
+            "Se": 1.0,
+            "Sl": 2.0,
+            "Aii": 3.0,
+            "Aie": 12.0,
+            "Aee": 10.5,
+            "Aei": 8.5,
+            "Ti": 20.0,
+            "Te": 10.0,
+            "Hi": 3.5,
+            "He": 2.0,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.2,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.6,
+            "f": 18.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.5,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "flicker: squares",
+          "line": 727,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.4,
+            "Wie": 0.7,
+            "Wee": 0.7,
+            "Wei": 0.3,
+            "Si": 2.3,
+            "Se": 1.0,
+            "Sl": 0.1,
+            "Aii": 3.0,
+            "Aie": 12.0,
+            "Aee": 10.5,
+            "Aei": 8.5,
+            "Ti": 19.7,
+            "Te": 10.0,
+            "Hi": 3.325,
+            "He": 2.025,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.3,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.8,
+            "f": 4.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 30.0,
+            "dt": 0.1,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Spots",
+          "line": 729,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Aii": 3.0,
+            "Aie": 12.0,
+            "Aee": 10.8,
+            "Aei": 8.5,
+            "Si": 5.0,
+            "Se": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 2.0,
+            "Ti": 10.0,
+            "Te": 10.0,
+            "Hi": 3.5,
+            "He": 2.0,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.0,
+            "f": 8.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Stripes",
+          "line": 731,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Aii": 3.0,
+            "Aie": 11.6,
+            "Aee": 10.0,
+            "Aei": 8.3,
+            "Si": 5.0,
+            "Se": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Sl": 2.0,
+            "Ti": 10.0,
+            "Te": 10.0,
+            "Hi": 3.375,
+            "He": 0.275,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 1.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 0.0,
+            "f": 8.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 100.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Psychedelic",
+          "line": 733,
+          "values": {
+            "stripes": 0.0,
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 13.0,
+            "Aei": 14.5,
+            "Ti": 12.5,
+            "Hi": 3.5,
+            "Gi": 0.0,
+            "Si": 2.9,
+            "Ni": 0.0,
+            "ai": 100.0,
+            "bi": 0.0,
+            "Aee": 16.1,
+            "Aie": 13.7,
+            "Te": 4.0,
+            "He": 3.1,
+            "Ge": 0.0,
+            "Se": 2.0,
+            "Ne": 0.75,
+            "ae": 50.0,
+            "be": 0.0,
+            "dt": 1.0,
+            "Amp": 0.0,
+            "f": 0.0,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "????",
+          "line": 735,
+          "values": {
+            "stripes": 0.0,
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 11.7,
+            "Aie": 20.0,
+            "Ti": 80.0,
+            "Hi": 0.6,
+            "Gi": 0.3,
+            "Si": 5.0,
+            "Ni": 0.0,
+            "ai": 12.0,
+            "bi": 0.0,
+            "Aee": 15.5,
+            "Aei": 10.0,
+            "Te": 5.0,
+            "He": 2.2,
+            "Ge": 0.6,
+            "Se": 1.0,
+            "Ne": 1.0,
+            "ae": 140.0,
+            "be": 2.8,
+            "dt": 1.4,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Oscillate",
+          "line": 737,
+          "values": {
+            "stripes": 0.0,
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 0.0,
+            "Aie": 2.74,
+            "Ti": 1.9,
+            "Hi": 1.2,
+            "Gi": 0.0,
+            "Si": 0.1,
+            "Ni": 0.0,
+            "ai": 9.0,
+            "bi": 0.0,
+            "Aee": 8.0,
+            "Aei": 5.1,
+            "Te": 1.0,
+            "He": 0.1,
+            "Ge": 0.0,
+            "Se": 2.0,
+            "Ne": 0.2,
+            "ae": 200.0,
+            "be": 2.2,
+            "dt": 1.0,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Mycelium",
+          "line": 739,
+          "values": {
+            "stripes": 0.0,
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 0.0,
+            "Aie": 5.0,
+            "Ti": 4.0,
+            "Hi": 2.1,
+            "Gi": 0.3,
+            "Si": 2.6,
+            "Ni": 0.0,
+            "ai": 12.0,
+            "bi": 1.1,
+            "Aee": 12.6,
+            "Aei": 9.6,
+            "Te": 1.0,
+            "He": 1.7,
+            "Ge": 0.6,
+            "Se": 0.8,
+            "Ne": 0.4,
+            "ae": 1000.0,
+            "gammae": 50.0,
+            "be": 4.5,
+            "dt": 1.0,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Beautiful_Chaos",
+          "line": 741,
+          "values": {
+            "stripes": 0.0,
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 6.0,
+            "Aie": 14.3,
+            "Ti": 50.0,
+            "Hi": 4.7,
+            "Gi": 0.0,
+            "Si": 0.1,
+            "Ni": 0.1,
+            "ai": 1.0,
+            "bi": 0.0,
+            "Aee": 8.6,
+            "Aei": 11.3,
+            "Te": 3.2,
+            "He": 2.3,
+            "Ge": 1.0,
+            "Se": 0.8,
+            "Ne": 0.1,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "dt": 1.0,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Pretty",
+          "line": 743,
+          "values": {
+            "stripes": 0.0,
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 0.0,
+            "Aie": 3.3,
+            "Ti": 1.9,
+            "Hi": 1.7,
+            "Gi": 0.0,
+            "Si": 0.9,
+            "Ni": 0.0,
+            "ai": 9.0,
+            "bi": 0.0,
+            "Aee": 8.9,
+            "Aei": 5.7,
+            "Te": 1.0,
+            "He": 1.4,
+            "Ge": 0.0,
+            "Se": 0.8,
+            "Ne": 0.1,
+            "ae": 20.0,
+            "gammae": 1.0,
+            "be": 0.9,
+            "dt": 0.1,
+            "Amp": 8.6,
+            "f": 6.5,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Exciteable 1",
+          "line": 745,
+          "values": {
+            "stripes": 0.0,
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 7.3,
+            "Aie": 21.3,
+            "Ti": 10.0,
+            "Hi": 9.2,
+            "Gi": 0.0,
+            "Si": 0.01,
+            "Ni": 0.1,
+            "ai": 1.0,
+            "bi": 0.0,
+            "Aee": 10.0,
+            "Aei": 5.0,
+            "Te": 4.0,
+            "He": 3.2,
+            "Ge": 1.0,
+            "Se": 1.0,
+            "Ne": 0.1,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "dt": 0.1,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Exciteable 2",
+          "line": 747,
+          "values": {
+            "stripes": 0.0,
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 7.3,
+            "Aie": 21.3,
+            "Ti": 8.0,
+            "Hi": 9.2,
+            "Gi": 0.0,
+            "Si": 0.01,
+            "Ni": 0.1,
+            "ai": 1.0,
+            "bi": 0.0,
+            "Aee": 10.0,
+            "Aei": 5.0,
+            "Te": 4.0,
+            "He": 3.1,
+            "Ge": 1.0,
+            "Se": 1.0,
+            "Ne": 0.1,
+            "ae": 1.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "dt": 0.5,
+            "Amp": 0.0,
+            "f": 6.8,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Exciteable 3",
+          "line": 749,
+          "values": {
+            "stripes": 0.0,
+            "Sl": 2.0,
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Aii": 6.0,
+            "Aie": 18.0,
+            "Ti": 5.8,
+            "Hi": 7.6,
+            "Gi": 0.0,
+            "Si": 4.8,
+            "Ni": 0.0,
+            "ai": 2.7,
+            "bi": 0.0,
+            "Aee": 11.9,
+            "Aei": 5.3,
+            "Te": 2.0,
+            "He": 3.6,
+            "Ge": 0.0,
+            "Se": 3.0,
+            "Ne": 0.8,
+            "ae": 1000.0,
+            "gammae": 2.0,
+            "be": 0.0,
+            "dt": 1.0,
+            "Amp": 0.0,
+            "f": 0.0,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Beautiful",
+          "line": 751,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "sine",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.2,
+            "Wei": 4.49,
+            "Si": 0.8,
+            "Se": 5.0,
+            "Sl": 0.0,
+            "Aii": 0.0,
+            "Aie": 0.0,
+            "Aee": 1.0,
+            "Aei": 0.0,
+            "Ti": 2.1,
+            "Te": 2.3,
+            "Hi": 2.45,
+            "He": 2.4,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 5.0,
+            "f": 25.0,
+            "dt": 0.3,
+            "tskip": 5.0,
+            "stimsize": 0.1,
+            "stimradius": 0.4,
+            "bradius": 0.4,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "???",
+          "line": 753,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 5.7,
+            "Se": 3.2,
+            "Sl": 1.7,
+            "Aii": 4.3,
+            "Aie": 20.3,
+            "Aee": 11.1,
+            "Aei": 5.1,
+            "Ti": 5.6,
+            "Te": 2.7,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.8,
+            "ai": 5.0,
+            "bi": 3.6,
+            "ae": 500.0,
+            "gammae": 2.0,
+            "be": 0.2,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.6,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "plasma",
+          "line": 755,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 0.2,
+            "Se": 2.9,
+            "Sl": 1.5,
+            "Aii": 4.5,
+            "Aie": 20.3,
+            "Aee": 11.8,
+            "Aei": 5.1,
+            "Ti": 5.6,
+            "Te": 2.7,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.1,
+            "ai": 5.0,
+            "bi": 3.6,
+            "ae": 500.0,
+            "gammae": 2.0,
+            "be": 0.2,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.2,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "physarum-like 1?",
+          "line": 757,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 5.1,
+            "Se": 4.0,
+            "Sl": 1.7,
+            "Aii": 5.9,
+            "Aie": 20.3,
+            "Aee": 11.4,
+            "Aei": 5.1,
+            "Ti": 5.6,
+            "Te": 2.7,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.7,
+            "ai": 5.0,
+            "bi": 3.8,
+            "ae": 100.0,
+            "gammae": 2.0,
+            "be": 0.4,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.4,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "physarum-like 2?",
+          "line": 759,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 2.1,
+            "Se": 1.7,
+            "Sl": 0.8,
+            "Aii": 5.6,
+            "Aie": 20.3,
+            "Aee": 12.0,
+            "Aei": 5.1,
+            "Ti": 4.7,
+            "Te": 2.6,
+            "Hi": 6.2,
+            "He": 3.25,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.7,
+            "ai": 5.0,
+            "bi": 3.8,
+            "ae": 100.0,
+            "gammae": 2.1,
+            "be": 0.8,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.4,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "physarum-like 3?",
+          "line": 761,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 5.7,
+            "Se": 3.9,
+            "Sl": 1.7,
+            "Aii": 4.3,
+            "Aie": 20.3,
+            "Aee": 11.1,
+            "Aei": 5.1,
+            "Ti": 5.6,
+            "Te": 2.7,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.8,
+            "ai": 5.0,
+            "bi": 3.6,
+            "ae": 500.0,
+            "gammae": 2.0,
+            "be": 0.2,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.6,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "physarum-like 4?",
+          "line": 763,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 5.7,
+            "Se": 3.5,
+            "Sl": 1.7,
+            "Aii": 4.3,
+            "Aie": 20.3,
+            "Aee": 11.1,
+            "Aei": 5.1,
+            "Ti": 11.1,
+            "Te": 4.3,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.0,
+            "Ni": 0.0,
+            "Ne": 0.8,
+            "ai": 5.0,
+            "bi": 3.6,
+            "ae": 500.0,
+            "gammae": 2.0,
+            "be": 0.2,
+            "Amp": 11.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.6,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "physarum-like 5?",
+          "line": 765,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 0.0,
+            "Wee": 0.0,
+            "Wei": 0.0,
+            "Si": 0.0,
+            "Se": 2.7,
+            "Sl": 1.5,
+            "Aii": 3.9,
+            "Aie": 20.6,
+            "Aee": 11.8,
+            "Aei": 5.2,
+            "Ti": 5.6,
+            "Te": 2.7,
+            "Hi": 6.4,
+            "He": 3.28,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.4,
+            "ai": 5.0,
+            "bi": 3.6,
+            "ae": 500.0,
+            "gammae": 2.0,
+            "be": 0.2,
+            "Amp": 11.0,
+            "f": 2.0,
+            "stimsize": 0.1,
+            "stimradius": 0.0,
+            "tskip": 2.0,
+            "dt": 0.5,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 1",
+          "line": 767,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "sine",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.2,
+            "Wei": 4.5,
+            "Si": 4.0,
+            "Se": 10.7,
+            "Sl": 0.0,
+            "Aii": 0.0,
+            "Aie": 0.0,
+            "Aee": 1.0,
+            "Aei": 0.0,
+            "Ti": 2.1,
+            "Te": 2.2,
+            "Hi": 2.45,
+            "He": 2.4,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.2,
+            "f": 25.0,
+            "stimsize": 0.2,
+            "stimradius": 0.4,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 2",
+          "line": 769,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "sine",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.2,
+            "Wei": 4.5,
+            "Si": 2.0,
+            "Se": 5.0,
+            "Sl": 1.0,
+            "Aii": 0.0,
+            "Aie": 0.0,
+            "Aee": 1.0,
+            "Aei": 0.0,
+            "Ti": 2.1,
+            "Te": 2.2,
+            "Hi": 2.45,
+            "He": 2.4,
+            "Gi": 0.0,
+            "Ge": 1.0,
+            "Ni": 0.0,
+            "Ne": 0.0,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.2,
+            "f": 25.0,
+            "stimsize": 0.2,
+            "stimradius": 0.4,
+            "tskip": 20.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 3",
+          "line": 771,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.2,
+            "Wei": 4.5,
+            "Si": 1.0,
+            "Se": 3.0,
+            "Sl": 1.0,
+            "Aii": 0.0,
+            "Aie": 0.0,
+            "Aee": 1.0,
+            "Aei": 0.0,
+            "Ti": 2.2,
+            "Te": 2.2,
+            "Hi": 2.45,
+            "He": 2.4,
+            "Gi": 0.0,
+            "Ge": 0.3,
+            "Ni": 0.0,
+            "Ne": 0.3,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.0,
+            "f": 19.0,
+            "stimsize": 10.0,
+            "stimradius": 0.4,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 4",
+          "line": 773,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 0.9,
+            "Se": 4.4,
+            "Sl": 1.1,
+            "Aii": 0.1,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 2.2,
+            "Te": 2.2,
+            "Hi": 2.45,
+            "He": 2.35,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 2.5,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.4,
+            "f": 28.0,
+            "stimsize": 50.0,
+            "stimradius": 0.0,
+            "tskip": 20.0,
+            "dt": 0.05,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 5",
+          "line": 775,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 0.9,
+            "Se": 4.4,
+            "Sl": 0.5,
+            "Aii": 0.1,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 2.2,
+            "Te": 2.2,
+            "Hi": 2.45,
+            "He": 2.35,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 2.5,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.4,
+            "f": 28.0,
+            "stimsize": 50.0,
+            "stimradius": 0.0,
+            "tskip": 5.0,
+            "dt": 0.05,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 6",
+          "line": 777,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 0.0,
+            "Se": 0.5,
+            "Sl": 0.0,
+            "Aii": 0.1,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 6.0,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.35,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.2,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.3,
+            "f": 8.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 24.0,
+            "dt": 0.15,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 7",
+          "line": 779,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 0.5,
+            "Se": 2.0,
+            "Sl": 0.5,
+            "Aii": 0.1,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 6.0,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.35,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.2,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.3,
+            "f": 8.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.2,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 8",
+          "line": 781,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 1.9,
+            "Se": 1.4,
+            "Sl": 0.5,
+            "Aii": 0.2,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 6.0,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.35,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.2,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.3,
+            "f": 12.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 9",
+          "line": 783,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 1.9,
+            "Se": 1.4,
+            "Sl": 0.5,
+            "Aii": 0.2,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 5.9,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.375,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.3,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.4,
+            "f": 8.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 10",
+          "line": 785,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 1.9,
+            "Se": 1.1,
+            "Sl": 0.5,
+            "Aii": 0.2,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 5.9,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.375,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.3,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.4,
+            "f": 8.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        },
+        {
+          "label": "Resonant positive dispersion 11",
+          "line": 787,
+          "values": {
+            "stripes": 0.0,
+            "waveform": "square",
+            "Wii": 0.0,
+            "Wie": 4.8,
+            "Wee": 8.4,
+            "Wei": 4.5,
+            "Si": 1.9,
+            "Se": 1.1,
+            "Sl": 0.5,
+            "Aii": 0.2,
+            "Aie": 0.0,
+            "Aee": 0.6,
+            "Aei": 0.1,
+            "Ti": 5.9,
+            "Te": 6.0,
+            "Hi": 2.45,
+            "He": 2.375,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 0.3,
+            "ai": 9.0,
+            "bi": 0.0,
+            "ae": 1.0,
+            "gammae": 1.0,
+            "be": 0.0,
+            "Amp": 0.4,
+            "f": 8.0,
+            "stimsize": 33.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "bradius": 1.0,
+            "bhardness": 1.0
+          }
+        }
+      ]
+    },
+    "v19": {
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v19_voltage.html",
+      "preset_count": 1,
+      "startup": "Bard",
+      "presets": [
+        {
+          "label": "Bard",
+          "line": 381,
+          "values": {
+            "waveform": "square",
+            "Aii": 8.0,
+            "Aie": 10.0,
+            "Aee": 5.4,
+            "Aei": 10.0,
+            "Si": 8.0,
+            "Se": 4.0,
+            "Ti": 6.6,
+            "Te": 3.0,
+            "Hi": 0.3,
+            "He": 0.5,
+            "Gi": 0.0,
+            "Ge": 0.4,
+            "Ni": 0.0,
+            "Ne": 5.0,
+            "ai": 20.0,
+            "bi": 0.0,
+            "ae": 20.0,
+            "gammae": 100.0,
+            "be": 0.0,
+            "Amp": 1.0,
+            "f": 0.0,
+            "stimsize": 100.0,
+            "stimradius": 0.0,
+            "tskip": 10.0,
+            "dt": 0.1,
+            "stripes": 10.0
+          }
+        }
+      ]
+    },
+    "v20": {
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v20_stripes_periodic_float.html",
+      "preset_count": 42,
+      "startup": "Stripe6",
+      "presets": [
+        {
+          "label": "Stripe6",
+          "line": 398,
+          "same_values_as_v18_index": 0
+        },
+        {
+          "label": "Benjamin-Feir????",
+          "line": 399,
+          "same_values_as_v18_index": 1
+        },
+        {
+          "label": "FlickerStripe1",
+          "line": 400,
+          "same_values_as_v18_index": 2
+        },
+        {
+          "label": "Stripe5",
+          "line": 401,
+          "same_values_as_v18_index": 3
+        },
+        {
+          "label": "Stripe4",
+          "line": 402,
+          "same_values_as_v18_index": 4
+        },
+        {
+          "label": "Stripe3",
+          "line": 403,
+          "same_values_as_v18_index": 5
+        },
+        {
+          "label": "Stripe2",
+          "line": 404,
+          "same_values_as_v18_index": 6
+        },
+        {
+          "label": "Stripe1",
+          "line": 405,
+          "same_values_as_v18_index": 7
+        },
+        {
+          "label": "flickerspots",
+          "line": 406,
+          "same_values_as_v18_index": 8
+        },
+        {
+          "label": "flickerstripes",
+          "line": 407,
+          "same_values_as_v18_index": 9
+        },
+        {
+          "label": "flickerstripes2",
+          "line": 408,
+          "same_values_as_v18_index": 10
+        },
+        {
+          "label": "flickersquares",
+          "line": 409,
+          "same_values_as_v18_index": 11
+        },
+        {
+          "label": "Spots",
+          "line": 410,
+          "same_values_as_v18_index": 12
+        },
+        {
+          "label": "Stripes",
+          "line": 411,
+          "same_values_as_v18_index": 13
+        },
+        {
+          "label": "Psychedelic",
+          "line": 412,
+          "same_values_as_v18_index": 14
+        },
+        {
+          "label": "????",
+          "line": 413,
+          "same_values_as_v18_index": 15
+        },
+        {
+          "label": "Oscillate",
+          "line": 414,
+          "same_values_as_v18_index": 16
+        },
+        {
+          "label": "Mycelium",
+          "line": 415,
+          "same_values_as_v18_index": 17
+        },
+        {
+          "label": "BeautifulChaos",
+          "line": 416,
+          "same_values_as_v18_index": 18
+        },
+        {
+          "label": "Pretty",
+          "line": 417,
+          "same_values_as_v18_index": 19
+        },
+        {
+          "label": "Exciteable1",
+          "line": 418,
+          "same_values_as_v18_index": 20
+        },
+        {
+          "label": "Exciteable2",
+          "line": 419,
+          "same_values_as_v18_index": 21
+        },
+        {
+          "label": "Exciteable3",
+          "line": 420,
+          "same_values_as_v18_index": 22
+        },
+        {
+          "label": "Beautiful",
+          "line": 421,
+          "same_values_as_v18_index": 23
+        },
+        {
+          "label": "???",
+          "line": 422,
+          "same_values_as_v18_index": 24
+        },
+        {
+          "label": "plasma",
+          "line": 423,
+          "same_values_as_v18_index": 25
+        },
+        {
+          "label": "physarumlike1?",
+          "line": 424,
+          "same_values_as_v18_index": 26
+        },
+        {
+          "label": "physarumlike2?",
+          "line": 425,
+          "same_values_as_v18_index": 27
+        },
+        {
+          "label": "physarumlike3?",
+          "line": 426,
+          "same_values_as_v18_index": 28
+        },
+        {
+          "label": "physarumlike4?",
+          "line": 427,
+          "same_values_as_v18_index": 29
+        },
+        {
+          "label": "physarumlike5?",
+          "line": 428,
+          "same_values_as_v18_index": 30
+        },
+        {
+          "label": "Positive1",
+          "line": 429,
+          "same_values_as_v18_index": 31
+        },
+        {
+          "label": "Positive2",
+          "line": 430,
+          "same_values_as_v18_index": 32
+        },
+        {
+          "label": "Positive3",
+          "line": 431,
+          "same_values_as_v18_index": 33
+        },
+        {
+          "label": "Positive4",
+          "line": 432,
+          "same_values_as_v18_index": 34
+        },
+        {
+          "label": "Positive5",
+          "line": 433,
+          "same_values_as_v18_index": 35
+        },
+        {
+          "label": "Positive6",
+          "line": 434,
+          "same_values_as_v18_index": 36
+        },
+        {
+          "label": "Positive7",
+          "line": 435,
+          "same_values_as_v18_index": 37
+        },
+        {
+          "label": "Positive8",
+          "line": 436,
+          "same_values_as_v18_index": 38
+        },
+        {
+          "label": "Positive9",
+          "line": 437,
+          "same_values_as_v18_index": 39
+        },
+        {
+          "label": "Positive10",
+          "line": 438,
+          "same_values_as_v18_index": 40
+        },
+        {
+          "label": "Positive11",
+          "line": 439,
+          "same_values_as_v18_index": 41
+        }
+      ]
+    },
+    "v21": {
+      "url": "https://github.com/michaelerule/neuralfield/blob/2d7f2470748967d4add086d378814e048bcb30c7/gpu_webgl2_migration_unstable/wilson_cowan/wilson_cowan_gpu_v21_stripes_periodic_float2.html",
+      "preset_count": 42,
+      "startup": "Stripe6",
+      "presets": [
+        {
+          "label": "Stripe6",
+          "line": 398,
+          "same_values_as_v18_index": 0
+        },
+        {
+          "label": "Benjamin-Feir????",
+          "line": 399,
+          "same_values_as_v18_index": 1
+        },
+        {
+          "label": "FlickerStripe1",
+          "line": 400,
+          "same_values_as_v18_index": 2
+        },
+        {
+          "label": "Stripe5",
+          "line": 401,
+          "same_values_as_v18_index": 3
+        },
+        {
+          "label": "Stripe4",
+          "line": 402,
+          "same_values_as_v18_index": 4
+        },
+        {
+          "label": "Stripe3",
+          "line": 403,
+          "same_values_as_v18_index": 5
+        },
+        {
+          "label": "Stripe2",
+          "line": 404,
+          "same_values_as_v18_index": 6
+        },
+        {
+          "label": "Stripe1",
+          "line": 405,
+          "same_values_as_v18_index": 7
+        },
+        {
+          "label": "flickerspots",
+          "line": 406,
+          "same_values_as_v18_index": 8
+        },
+        {
+          "label": "flickerstripes",
+          "line": 407,
+          "same_values_as_v18_index": 9
+        },
+        {
+          "label": "flickerstripes2",
+          "line": 408,
+          "same_values_as_v18_index": 10
+        },
+        {
+          "label": "flickersquares",
+          "line": 409,
+          "same_values_as_v18_index": 11
+        },
+        {
+          "label": "Spots",
+          "line": 410,
+          "same_values_as_v18_index": 12
+        },
+        {
+          "label": "Stripes",
+          "line": 411,
+          "same_values_as_v18_index": 13
+        },
+        {
+          "label": "Psychedelic",
+          "line": 412,
+          "same_values_as_v18_index": 14
+        },
+        {
+          "label": "????",
+          "line": 413,
+          "same_values_as_v18_index": 15
+        },
+        {
+          "label": "Oscillate",
+          "line": 414,
+          "same_values_as_v18_index": 16
+        },
+        {
+          "label": "Mycelium",
+          "line": 415,
+          "same_values_as_v18_index": 17
+        },
+        {
+          "label": "BeautifulChaos",
+          "line": 416,
+          "same_values_as_v18_index": 18
+        },
+        {
+          "label": "Pretty",
+          "line": 417,
+          "same_values_as_v18_index": 19
+        },
+        {
+          "label": "Exciteable1",
+          "line": 418,
+          "same_values_as_v18_index": 20
+        },
+        {
+          "label": "Exciteable2",
+          "line": 419,
+          "same_values_as_v18_index": 21
+        },
+        {
+          "label": "Exciteable3",
+          "line": 420,
+          "same_values_as_v18_index": 22
+        },
+        {
+          "label": "Beautiful",
+          "line": 421,
+          "same_values_as_v18_index": 23
+        },
+        {
+          "label": "???",
+          "line": 422,
+          "same_values_as_v18_index": 24
+        },
+        {
+          "label": "plasma",
+          "line": 423,
+          "same_values_as_v18_index": 25
+        },
+        {
+          "label": "physarumlike1?",
+          "line": 424,
+          "same_values_as_v18_index": 26
+        },
+        {
+          "label": "physarumlike2?",
+          "line": 425,
+          "same_values_as_v18_index": 27
+        },
+        {
+          "label": "physarumlike3?",
+          "line": 426,
+          "same_values_as_v18_index": 28
+        },
+        {
+          "label": "physarumlike4?",
+          "line": 427,
+          "same_values_as_v18_index": 29
+        },
+        {
+          "label": "physarumlike5?",
+          "line": 428,
+          "same_values_as_v18_index": 30
+        },
+        {
+          "label": "Positive1",
+          "line": 429,
+          "same_values_as_v18_index": 31
+        },
+        {
+          "label": "Positive2",
+          "line": 430,
+          "same_values_as_v18_index": 32
+        },
+        {
+          "label": "Positive3",
+          "line": 431,
+          "same_values_as_v18_index": 33
+        },
+        {
+          "label": "Positive4",
+          "line": 432,
+          "same_values_as_v18_index": 34
+        },
+        {
+          "label": "Positive5",
+          "line": 433,
+          "same_values_as_v18_index": 35
+        },
+        {
+          "label": "Positive6",
+          "line": 434,
+          "same_values_as_v18_index": 36
+        },
+        {
+          "label": "Positive7",
+          "line": 435,
+          "same_values_as_v18_index": 37
+        },
+        {
+          "label": "Positive8",
+          "line": 436,
+          "same_values_as_v18_index": 38
+        },
+        {
+          "label": "Positive9",
+          "line": 437,
+          "same_values_as_v18_index": 39
+        },
+        {
+          "label": "Positive10",
+          "line": 438,
+          "same_values_as_v18_index": 40
+        },
+        {
+          "label": "Positive11",
+          "line": 439,
+          "same_values_as_v18_index": 41
+        }
+      ]
+    }
+  },
+  "cpu_controls": {
+    "cpu/old/flicker_publish.html": [
+      {
+        "control": "spots",
+        "line": 589,
+        "values": {
+          "Aei": 8.5,
+          "Aii": 3.0,
+          "Ti": 20.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Si": 2.0,
+          "Aee": 10.0,
+          "Aie": 12.0,
+          "Te": 10.0,
+          "He": 2.0,
+          "Ge": 0.8,
+          "Se": 0.8,
+          "dt": 1.0,
+          "Amp": 0.7,
+          "T": 125.0
+        }
+      },
+      {
+        "control": "stripei",
+        "line": 592,
+        "values": {
+          "Aei": 8.5,
+          "Aii": 3.0,
+          "Ti": 20.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Si": 2.0,
+          "Aee": 10.0,
+          "Aie": 12.0,
+          "Te": 10.0,
+          "He": 2.0,
+          "Ge": 0.8,
+          "Se": 0.8,
+          "dt": 1.0,
+          "Amp": 0.35,
+          "T": 60.0
+        }
+      },
+      {
+        "control": "stripeii",
+        "line": 595,
+        "values": {
+          "Aei": 8.5,
+          "Aii": 3.0,
+          "Ti": 20.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Si": 2.0,
+          "Aee": 10.0,
+          "Aie": 12.0,
+          "Te": 10.0,
+          "He": 2.0,
+          "Ge": 0.8,
+          "Se": 0.8,
+          "dt": 1.0,
+          "Amp": 1.5,
+          "T": 50.0
+        }
+      },
+      {
+        "control": "spirals",
+        "line": 598,
+        "values": {
+          "Aei": 8.0,
+          "Aii": 5.0,
+          "Ti": 12.0,
+          "Hi": 2.0,
+          "Gi": 0.0,
+          "Ni": 0.0,
+          "Si": 1.0,
+          "Aee": 16.0,
+          "Aie": 10.0,
+          "Te": 1.0,
+          "He": 4.0,
+          "Ge": 0.0,
+          "Ne": 0.0,
+          "Se": 1.0,
+          "dt": 1.0,
+          "Amp": 0.0,
+          "T": 125.0
+        }
+      },
+      {
+        "control": "bumps",
+        "line": 601,
+        "values": {
+          "Aei": 8.5,
+          "Aii": 3.0,
+          "Ti": 30.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Ni": 0.0,
+          "Si": 2.4,
+          "Aee": 14.0,
+          "Aie": 12.0,
+          "Te": 10.0,
+          "He": 3.0,
+          "Ge": 0.8,
+          "Ne": 0.0,
+          "Se": 1.0,
+          "dt": 1.0,
+          "Amp": 0.0,
+          "T": 60.0
+        }
+      },
+      {
+        "control": "stripes",
+        "line": 604,
+        "values": {
+          "Aei": 8.0,
+          "Aii": 5.0,
+          "Ti": 16.0,
+          "Hi": 4.0,
+          "Gi": 0.0,
+          "Ni": 0.0,
+          "Si": 8.0,
+          "Aee": 12.0,
+          "Aie": 10.0,
+          "Te": 1.0,
+          "He": 2.5,
+          "Ge": 0.0,
+          "Ne": 0.0,
+          "Se": 0.8,
+          "dt": 1.0,
+          "Amp": 0.0,
+          "T": 125.0
+        }
+      },
+      {
+        "control": "oscillatingspots",
+        "line": 607,
+        "values": {
+          "Aei": 40.0,
+          "Aii": 16.0,
+          "Ti": 6.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Ni": 0.0,
+          "Si": 3.0,
+          "Aee": 25.0,
+          "Aie": 20.0,
+          "Te": 1.0,
+          "He": 2.0,
+          "Ge": 0.8,
+          "Ne": 0.0,
+          "Se": 1.0,
+          "dt": 0.1,
+          "Amp": 0.0,
+          "T": 125.0
+        }
+      },
+      {
+        "control": "growing",
+        "line": 610,
+        "values": {
+          "Aei": 8.0,
+          "Aii": 5.0,
+          "Ti": 16.0,
+          "Hi": 2.0,
+          "Gi": 0.0,
+          "Ni": 0.0,
+          "Si": 6.0,
+          "Aee": 14.7,
+          "Aie": 10.0,
+          "Te": 1.0,
+          "He": 3.8,
+          "Ge": 0.0,
+          "Ne": 0.0,
+          "Se": 1.5,
+          "dt": 1.0,
+          "Amp": 0.0,
+          "T": 125.0
+        }
+      },
+      {
+        "control": "bubbles",
+        "line": 613,
+        "values": {
+          "Aei": 8.5,
+          "Aii": 3.0,
+          "Ti": 45.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Ni": 0.0,
+          "Si": 2.4,
+          "Aee": 14.0,
+          "Aie": 12.0,
+          "Te": 10.0,
+          "He": 3.0,
+          "Ge": 0.8,
+          "Ne": 0.0,
+          "Se": 1.0,
+          "dt": 2.0,
+          "Amp": 0.0,
+          "T": 60.0
+        }
+      },
+      {
+        "control": "oscillatingstripes",
+        "line": 616,
+        "values": {
+          "Aei": 8.5,
+          "Aii": 3.0,
+          "Ti": 45.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Ni": 0.0,
+          "Si": 2.4,
+          "Aee": 14.8,
+          "Aie": 14.0,
+          "Te": 10.0,
+          "He": 3.0,
+          "Ge": 0.8,
+          "Ne": 0.0,
+          "Se": 1.0,
+          "dt": 2.0,
+          "Amp": 0.0,
+          "T": 60.0
+        }
+      },
+      {
+        "control": "division",
+        "line": 619,
+        "values": {
+          "Aei": 8.5,
+          "Aii": 3.0,
+          "Ti": 50.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Si": 5.0,
+          "Aee": 14.0,
+          "Aie": 12.0,
+          "Te": 10.0,
+          "He": 3.2,
+          "Ge": 0.8,
+          "Se": 1.5,
+          "dt": 7.0,
+          "Amp": 0.0,
+          "T": 60.0
+        }
+      },
+      {
+        "control": "cables",
+        "line": 622,
+        "values": {
+          "Aei": 8.5,
+          "Aii": 3.0,
+          "Ti": 10.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Si": 5.0,
+          "Aee": 14.0,
+          "Aie": 12.0,
+          "Te": 10.0,
+          "He": 3.2,
+          "Ge": 0.8,
+          "Se": 1.5,
+          "dt": 10.0,
+          "Amp": 0.0,
+          "T": 60.0
+        }
+      }
+    ],
+    "cpu/old/flicker_publish_oldversion.html": [
+      {
+        "control": "spots",
+        "line": 562,
+        "values": {
+          "Aei": 8.5,
+          "Aii": 3.0,
+          "Ti": 20.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Si": 2.0,
+          "Aee": 10.0,
+          "Aie": 12.0,
+          "Te": 10.0,
+          "He": 2.0,
+          "Ge": 0.8,
+          "Se": 0.8,
+          "dt": 1.0,
+          "Amp": 0.7,
+          "T": 125.0
+        }
+      },
+      {
+        "control": "stripei",
+        "line": 565,
+        "values": {
+          "Aei": 8.5,
+          "Aii": 3.0,
+          "Ti": 20.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Si": 2.0,
+          "Aee": 10.0,
+          "Aie": 12.0,
+          "Te": 10.0,
+          "He": 2.0,
+          "Ge": 0.8,
+          "Se": 0.8,
+          "dt": 1.0,
+          "Amp": 0.35,
+          "T": 60.0
+        }
+      },
+      {
+        "control": "stripeii",
+        "line": 568,
+        "values": {
+          "Aei": 8.5,
+          "Aii": 3.0,
+          "Ti": 20.0,
+          "Hi": 3.5,
+          "Gi": 0.0,
+          "Si": 2.0,
+          "Aee": 10.0,
+          "Aie": 12.0,
+          "Te": 10.0,
+          "He": 2.0,
+          "Ge": 0.8,
+          "Se": 0.8,
+          "dt": 1.0,
+          "Amp": 1.5,
+          "T": 50.0
+        }
+      }
+    ],
+    "cpu/old/spiral_instability/spiral_instability_demo.html": [
+      {
+        "control": "Spiral wave edge-origin with 2:1 forcing",
+        "initialization": "perturbhomogeneous",
+        "line": 1087,
+        "values": {
+          "Aii": 11.0,
+          "Aie": 20.0,
+          "Ti": 36.0,
+          "Hi": 4.0,
+          "Gi": 0.3,
+          "Six": 2.0,
+          "Siy": 2.0,
+          "Ni": 0.0,
+          "ai": 50.0,
+          "bi": 0.0,
+          "Aee": 14.5,
+          "Aei": 10.0,
+          "Te": 10.0,
+          "He": 2.9,
+          "Ge": 0.6,
+          "Sex": 4.0,
+          "Sey": 4.0,
+          "Ne": 0.0,
+          "ae": 50.0,
+          "be": 1.0,
+          "dt": 4.0,
+          "display_every": 1.0,
+          "Amp": 7.0,
+          "Sb": 0.1
+        }
+      }
+    ],
+    "cpu/old/synaptic_version/synaptic_field.html": [
+      {
+        "control": "Spiral wave edge-origin with 2:1 forcing",
+        "initialization": "perturbhomogeneous",
+        "line": 1091,
+        "values": {
+          "Aii": 11.0,
+          "Aie": 20.0,
+          "Ti": 36.0,
+          "Hi": 4.0,
+          "Gi": 0.3,
+          "Six": 2.0,
+          "Siy": 2.0,
+          "Ni": 0.0,
+          "ai": 50.0,
+          "bi": 0.0,
+          "Aee": 14.5,
+          "Aei": 10.0,
+          "Te": 10.0,
+          "He": 2.9,
+          "Ge": 0.6,
+          "Sex": 4.0,
+          "Sey": 4.0,
+          "Ne": 0.0,
+          "ae": 50.0,
+          "be": 1.0,
+          "dt": 4.0,
+          "display_every": 1.0,
+          "Amp": 7.0,
+          "Sb": 0.1
+        }
+      }
+    ],
+    "cpu/wilson_cowan/wilson_cowan_cpu_adapt.html": [
+      {
+        "control": "Spiral wave edge-origin with 2:1 forcing",
+        "initialization": "perturbhomogeneous",
+        "line": 1125,
+        "values": {
+          "Aii": 11.0,
+          "Aie": 20.0,
+          "Ti": 36.0,
+          "Hi": 4.0,
+          "Gi": 0.3,
+          "Six": 2.0,
+          "Siy": 2.0,
+          "Ni": 0.0,
+          "ai": 50.0,
+          "bi": 0.0,
+          "Aee": 14.5,
+          "Aei": 10.0,
+          "Te": 10.0,
+          "He": 2.9,
+          "Ge": 0.6,
+          "Sex": 4.0,
+          "Sey": 4.0,
+          "Ne": 0.0,
+          "ae": 50.0,
+          "be": 1.0,
+          "dt": 4.0,
+          "display_every": 1.0,
+          "Amp": 7.0,
+          "Sb": 0.1
+        }
+      },
+      {
+        "control": "Exciteable1",
+        "initialization": "perturbhomogeneous",
+        "line": 1126,
+        "values": {
+          "Aii": 0.26,
+          "Aie": 3.08,
+          "Ti": 6.0,
+          "Hi": 1.28,
+          "Gi": 0.0,
+          "Six": 3.0,
+          "Siy": 3.0,
+          "Ni": 0.72,
+          "ai": 50.0,
+          "bi": 0.18,
+          "Aee": 8.42,
+          "Aei": 5.14,
+          "Te": 3.0,
+          "He": 1.24,
+          "Ge": 0.0,
+          "Sex": 3.0,
+          "Sey": 3.0,
+          "Ne": 0.74,
+          "ae": 50.0,
+          "be": 1.0,
+          "dt": 1.0,
+          "display_every": 1.0,
+          "Amp": 0.0,
+          "Sb": 0.1
+        }
+      },
+      {
+        "control": "Refractory waves",
+        "initialization": "perturbhomogeneous",
+        "line": 1127,
+        "values": {
+          "Aii": 0.0,
+          "Aie": 2.74,
+          "Ti": 6.0,
+          "Hi": 1.34,
+          "Gi": 0.0,
+          "Six": 0.06,
+          "Siy": 3.0,
+          "Ni": 0.0,
+          "ai": 9.0,
+          "bi": 0.0,
+          "Aee": 9.88,
+          "Aei": 5.14,
+          "Te": 5.0,
+          "He": 1.24,
+          "Ge": 0.0,
+          "Sex": 0.8,
+          "Sey": 3.0,
+          "Ne": 0.52,
+          "ae": 450.0,
+          "be": 2.0,
+          "dt": 5.0,
+          "display_every": 1.0,
+          "Amp": 0.0,
+          "Sb": 0.1
+        }
+      }
+    ]
+  }
+}

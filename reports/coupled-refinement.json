@@ -1,0 +1,83 @@
+{
+  "format": "coupled-time-refinement-v1",
+  "model_family": "rule_orientation_reduced_hybrid",
+  "source_key": "coupled_protocol_v1",
+  "implementation_status": "time_step_sensitivity",
+  "public_claim_level": "diagnostic",
+  "rights_status": "generated_metrics_only",
+  "calibration_claim_allowed": false,
+  "checks": [
+    {
+      "hz": 11,
+      "dt": 0.25,
+      "seed": 1,
+      "sd": 2.8750314637359733e-15
+    },
+    {
+      "hz": 11,
+      "dt": 0.25,
+      "seed": 2,
+      "sd": 2.871480427024686e-15
+    },
+    {
+      "hz": 11,
+      "dt": 0.125,
+      "seed": 1,
+      "sd": 4.06674853174455e-15
+    },
+    {
+      "hz": 11,
+      "dt": 0.125,
+      "seed": 2,
+      "sd": 4.070198683310757e-15
+    },
+    {
+      "hz": 40,
+      "dt": 0.25,
+      "seed": 1,
+      "sd": 0.023840619637276482
+    },
+    {
+      "hz": 40,
+      "dt": 0.25,
+      "seed": 2,
+      "sd": 0.017203023139332148
+    },
+    {
+      "hz": 40,
+      "dt": 0.125,
+      "seed": 1,
+      "sd": 0.021128237257055163
+    },
+    {
+      "hz": 40,
+      "dt": 0.125,
+      "seed": 2,
+      "sd": 0.01575285869306329
+    },
+    {
+      "hz": 80,
+      "dt": 0.25,
+      "seed": 1,
+      "sd": 0.2193631420944284
+    },
+    {
+      "hz": 80,
+      "dt": 0.25,
+      "seed": 2,
+      "sd": 0.21947899850830893
+    },
+    {
+      "hz": 80,
+      "dt": 0.125,
+      "seed": 1,
+      "sd": 0.21944211747071166
+    },
+    {
+      "hz": 80,
+      "dt": 0.125,
+      "seed": 2,
+      "sd": 0.2194655746537141
+    }
+  ]
+}

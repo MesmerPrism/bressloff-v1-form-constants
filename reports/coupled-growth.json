@@ -1,0 +1,389 @@
+{
+  "format": "coupled-growth-v1",
+  "model_family": "rule_orientation_reduced_hybrid",
+  "source_key": "coupled_protocol_v1",
+  "implementation_status": "independent_tangent_test",
+  "public_claim_level": "diagnostic",
+  "rights_status": "generated_metrics_only",
+  "calibration_claim_allowed": false,
+  "checks": [
+    {
+      "frequency_hz": 2.5,
+      "steps_per_period": 400,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          2,
+          0
+        ],
+        "rate_per_s": -4.535404297362182,
+        "growing_octant_modes": 0
+      },
+      "coupled": {
+        "mode": [
+          2,
+          0
+        ],
+        "rate_per_s": -4.449244169235103,
+        "growing_octant_modes": 0
+      }
+    },
+    {
+      "frequency_hz": 2.5,
+      "steps_per_period": 800,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          2,
+          0
+        ],
+        "rate_per_s": -4.535422704246773,
+        "growing_octant_modes": 0
+      },
+      "coupled": {
+        "mode": [
+          2,
+          0
+        ],
+        "rate_per_s": -4.449262745617586,
+        "growing_octant_modes": 0
+      }
+    },
+    {
+      "frequency_hz": 5,
+      "steps_per_period": 200,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": -4.344283059276126,
+        "growing_octant_modes": 0
+      },
+      "coupled": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": -4.238740598059277,
+        "growing_octant_modes": 0
+      }
+    },
+    {
+      "frequency_hz": 5,
+      "steps_per_period": 400,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": -4.344234607087138,
+        "growing_octant_modes": 0
+      },
+      "coupled": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": -4.238693281462463,
+        "growing_octant_modes": 0
+      }
+    },
+    {
+      "frequency_hz": 8,
+      "steps_per_period": 128,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 0.6552378991682815,
+        "growing_octant_modes": 1
+      },
+      "coupled": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 0.7023460305639265,
+        "growing_octant_modes": 1
+      }
+    },
+    {
+      "frequency_hz": 8,
+      "steps_per_period": 256,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 0.6552327762100066,
+        "growing_octant_modes": 1
+      },
+      "coupled": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 0.7023406399878146,
+        "growing_octant_modes": 1
+      }
+    },
+    {
+      "frequency_hz": 11,
+      "steps_per_period": 128,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": -16.06484717025453,
+        "growing_octant_modes": 0
+      },
+      "coupled": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": -15.999677481307993,
+        "growing_octant_modes": 0
+      }
+    },
+    {
+      "frequency_hz": 11,
+      "steps_per_period": 256,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": -16.064823346365248,
+        "growing_octant_modes": 0
+      },
+      "coupled": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": -15.99965379638453,
+        "growing_octant_modes": 0
+      }
+    },
+    {
+      "frequency_hz": 16,
+      "steps_per_period": 128,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 0.3100443668692651,
+        "growing_octant_modes": 1
+      },
+      "coupled": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 0.340889798747215,
+        "growing_octant_modes": 1
+      }
+    },
+    {
+      "frequency_hz": 16,
+      "steps_per_period": 256,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 0.3100457736096849,
+        "growing_octant_modes": 1
+      },
+      "coupled": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 0.34089119224642417,
+        "growing_octant_modes": 1
+      }
+    },
+    {
+      "frequency_hz": 18,
+      "steps_per_period": 128,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 4.5797728318012725,
+        "growing_octant_modes": 2
+      },
+      "coupled": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 4.60701144033463,
+        "growing_octant_modes": 2
+      }
+    },
+    {
+      "frequency_hz": 18,
+      "steps_per_period": 256,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 4.579780686334113,
+        "growing_octant_modes": 2
+      },
+      "coupled": {
+        "mode": [
+          1,
+          1
+        ],
+        "rate_per_s": 4.60701928985369,
+        "growing_octant_modes": 2
+      }
+    },
+    {
+      "frequency_hz": 24,
+      "steps_per_period": 128,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          0
+        ],
+        "rate_per_s": 8.285197263351453,
+        "growing_octant_modes": 1
+      },
+      "coupled": {
+        "mode": [
+          1,
+          0
+        ],
+        "rate_per_s": 8.289604336585782,
+        "growing_octant_modes": 1
+      }
+    },
+    {
+      "frequency_hz": 24,
+      "steps_per_period": 256,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          1,
+          0
+        ],
+        "rate_per_s": 8.285208033103734,
+        "growing_octant_modes": 1
+      },
+      "coupled": {
+        "mode": [
+          1,
+          0
+        ],
+        "rate_per_s": 8.289615110709114,
+        "growing_octant_modes": 1
+      }
+    },
+    {
+      "frequency_hz": 40,
+      "steps_per_period": 128,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          3,
+          1
+        ],
+        "rate_per_s": -1.9566587684196577,
+        "growing_octant_modes": 0
+      },
+      "coupled": {
+        "mode": [
+          3,
+          1
+        ],
+        "rate_per_s": 1.4354970943493461,
+        "growing_octant_modes": 2
+      }
+    },
+    {
+      "frequency_hz": 40,
+      "steps_per_period": 256,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          3,
+          1
+        ],
+        "rate_per_s": -1.9566508059834584,
+        "growing_octant_modes": 0
+      },
+      "coupled": {
+        "mode": [
+          3,
+          1
+        ],
+        "rate_per_s": 1.4355047029156836,
+        "growing_octant_modes": 2
+      }
+    },
+    {
+      "frequency_hz": 80,
+      "steps_per_period": 128,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          3,
+          1
+        ],
+        "rate_per_s": -0.79592919871942,
+        "growing_octant_modes": 0
+      },
+      "coupled": {
+        "mode": [
+          3,
+          1
+        ],
+        "rate_per_s": 2.522584257896603,
+        "growing_octant_modes": 2
+      }
+    },
+    {
+      "frequency_hz": 80,
+      "steps_per_period": 256,
+      "measurement_s": 4,
+      "rule": {
+        "mode": [
+          3,
+          1
+        ],
+        "rate_per_s": -0.7959205456438632,
+        "growing_octant_modes": 0
+      },
+      "coupled": {
+        "mode": [
+          3,
+          1
+        ],
+        "rate_per_s": 2.522592529268235,
+        "growing_octant_modes": 2
+      }
+    }
+  ]
+}

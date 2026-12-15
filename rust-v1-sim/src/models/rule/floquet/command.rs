@@ -38,9 +38,11 @@ pub(crate) fn rule_floquet_command(args: &[String]) -> Result<(), Box<dyn std::e
     let mut source_beta_max: Option<f64> = None;
     let mut source_beta_steps: Option<usize> = None;
     let mut raw = HashMap::new();
+    let mut validation = false;
     let mut iter = args.iter();
     while let Some(arg) = iter.next() {
         match arg.as_str() {
+            "--validation" => validation = true,
             "--out" => out = PathBuf::from(iter.next().ok_or("--out requires a value")?),
             "--preset-grid" | "--grid" => {
                 grid =
@@ -182,12 +184,12 @@ pub(crate) fn rule_floquet_command(args: &[String]) -> Result<(), Box<dyn std::e
             }
             "--modes" | "--mode-cycles" => {
                 mode_cycles =
-                    parse_f64_csv(iter.next().ok_or("--modes requires a value")?, 0.5, 32.0)?;
+                    parse_f64_csv(iter.next().ok_or("--modes requires a value")?, 0., 32.0)?;
             }
             "--mode-min" => {
                 mode_min = Some(parse_clamped_f64(
                     iter.next().ok_or("--mode-min requires a value")?,
-                    0.05,
+                    0.,
                     32.0,
                 )?);
             }
@@ -343,14 +345,14 @@ pub(crate) fn rule_floquet_command(args: &[String]) -> Result<(), Box<dyn std::e
         source_key: "rule-2011",
         parameter_set,
         status: "figure8-refined-beta-boundary-curves",
-        note: "Homogeneous-orbit monodromy grid for Rule et al. 2011 Figure 8 style diagnostics. The mode grid resolves true +1/-1 sign-change crossings and refines beta-axis roots into source-axis boundary curves; the curves are still numerical calibration targets, not a final published-figure reproduction.",
+        note: "Bisection-refined beta roots with secant tracking across adjacent periods. Figure 8C scoring uses only amplitude 0.6 without inhibitory stimulation. These are exploratory stability diagnostics.",
         source_axes: RuleFloquetSourceAxes {
             x_axis: "forcing_period",
             x_units: "ms",
             x_secondary_axis: "stimulus_frequency",
             x_secondary_units: "Hz",
             y_axis: "wave_number",
-            y_units: "radians_per_domain",
+            y_units: "radians_per_cell",
             y_secondary_axis: "beta_cycles",
             y_secondary_units: "cycles_per_domain",
         },
@@ -364,7 +366,18 @@ pub(crate) fn rule_floquet_command(args: &[String]) -> Result<(), Box<dyn std::e
         boundary_candidates: evaluation.boundary_candidates,
         boundary_curves: evaluation.boundary_curves,
     };
-    fs::write(&out, serde_json::to_vec_pretty(&report)?)?;
+    #[derive(Serialize)]
+    struct Output {
+        #[serde(flatten)]
+        report: RuleFloquetCalibrationReport,
+        #[serde(skip_serializing_if = "Option::is_none")]
+        validation: Option<serde_json::Value>,
+    }
+    let output = Output {
+        report,
+        validation: validation.then(|| super::validation::rule_validation(true)),
+    };
+    fs::write(&out, serde_json::to_vec_pretty(&output)?)?;
     println!(
         "wrote {} floquet_points={point_count} boundary_candidates={boundary_count} boundary_curves={curve_count}",
         out.display()

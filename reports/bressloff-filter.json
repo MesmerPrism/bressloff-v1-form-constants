@@ -1,0 +1,58 @@
+{
+  "format": "bressloff-filter-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "implementation_status": "Gaussian Chebyshev check of the translation complement",
+  "public_claim_level": "conditional numerical diagnostic",
+  "n": 99,
+  "p": 297,
+  "m": 48,
+  "aperture_nodes": 96,
+  "kind": "even",
+  "cell_degrees": 120,
+  "bias": 0.01,
+  "excess": 0.1,
+  "kernel": "finite",
+  "polynomial": {
+    "seed": 71002570442540,
+    "degree": 2460,
+    "lower": -1.02,
+    "upper": -0.00156,
+    "translation_gram_error": 6.815053248163667e-16,
+    "start_norm": 685.5266228624711,
+    "end_norm": 502.728327629829,
+    "weighted_norm": 456.4734318071193,
+    "min_slope": 0.6448023269201654,
+    "max_slope": 1.0001000099986816,
+    "local_lower": -0.0029940179864524573,
+    "kernel_norm": 1.1214124629470839
+  },
+  "transfer": {
+    "response_grid": 990,
+    "coefficient_difference": 1.1801842275569862e-08
+  },
+  "threshold": -0.0015,
+  "amplification": 1.2569486355045638e+16,
+  "miss_exact": 2.838817857400496e-12,
+  "assumed_step_error": 1e-09,
+  "miss_with_defects": 3.0287293834627328e-05,
+  "slope_alias_bound": 5.012603584506397e-12,
+  "transfer_budget": 1.0741182904227412e-07,
+  "even_gap": 0.0014998925881709578,
+  "root_gap": 0.0014715401353282524,
+  "area_transfer_budget": 3e-05,
+  "root_area": {
+    "negative": 0.8802614890866812,
+    "unresolved": 0.11973851091331905,
+    "triangles": 398,
+    "maximum": 0.00031859476255811974,
+    "near_maximum": [
+      -0.09562174479166667,
+      -0.053985633080963547
+    ],
+    "subdivisions": 7
+  }
+}

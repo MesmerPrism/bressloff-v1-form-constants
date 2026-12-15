@@ -1,0 +1,223 @@
+{
+  "format": "bressloff-tail-trial-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "public_claim_level": "conditional numerical diagnostic",
+  "implementation_status": "direct response-variable translation quadratic-form trial",
+  "references": [
+    "bressloff-wider-v1",
+    "bressloff-joint-v1"
+  ],
+  "kernel": "finite",
+  "kind": "even",
+  "bias": 0.01,
+  "excess": 0.1,
+  "cell_degrees": 120,
+  "m": 48,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "tail_multiplier_radius": 86.90663615450477,
+  "continuum_limit": "not tested; finite 3N grid, fixed direction, finite orientation count",
+  "translation_claim": "translation derivatives are trial vectors only; no stability claim",
+  "rows": [
+    {
+      "n": 243,
+      "p": 729,
+      "m": 48,
+      "source": "Figure38-wider-fields.zip:corrected-243.npy",
+      "sha256": "8beb6f0dca5637ea3ba913ab4580ed3bab932095fed5807d24a2488cec2f7edb",
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "mu": 0.9953930048807454,
+      "slope_range": [
+        0.6448678605287779,
+        1.000100010001
+      ],
+      "tail_radius": {
+        "cutoff": 99,
+        "global_integer_radius": 86.90663615450477,
+        "finite_radius": 86.90663615450477,
+        "n": null
+      },
+      "tau": 0.0018440273177243616,
+      "retained_cutoff": 99,
+      "shell_cutoff": 4,
+      "matrices": {
+        "gram": [
+          [
+            3787218.3098483393,
+            3200587.0740244635
+          ],
+          [
+            3200587.0740244635,
+            6410399.304530557
+          ]
+        ],
+        "actual_q": [
+          [
+            0.43054589349776506,
+            1.4935665116645396
+          ],
+          [
+            1.4935665423981845,
+            -0.5750551214441657
+          ]
+        ],
+        "major_q": [
+          [
+            -260.9233683971688,
+            -209.5889386208728
+          ],
+          [
+            -209.5889386245981,
+            -429.3219086769968
+          ]
+        ],
+        "lower_q": [
+          [
+            9358.867482146248,
+            7389.839050361887
+          ],
+          [
+            7389.839050323237,
+            12944.840853613801
+          ]
+        ]
+      },
+      "diagnostics": {
+        "actual": {
+          "minimum": -8.480195752650641e-07,
+          "combination": [
+            -0.0005726538411103625,
+            0.0004956854425295878
+          ],
+          "residual": 2.168404344971009e-19
+        },
+        "major": {
+          "minimum": -7.275178780681641e-05,
+          "combination": [
+            -0.0006600700555678346,
+            0.00041442673680107135
+          ],
+          "residual": 1.962615573354719e-17
+        },
+        "lower": {
+          "minimum": 0.001893189683122757,
+          "combination": [
+            0.00030705169108368125,
+            -0.0005051550550219251
+          ],
+          "residual": 1.1102230246251565e-15
+        },
+        "native_vs_high_order_low_max": 2.3475037018438893e-14,
+        "true_lateral_order": 2401,
+        "native_lateral_order": 2273
+      },
+      "interpretation": "negative major trial rejects positivity of this sufficient C_major comparison only; it is not a physical stability claim"
+    },
+    {
+      "n": 279,
+      "p": 837,
+      "m": 48,
+      "source": "Figure38-wider-fields.zip:corrected-279.npy",
+      "sha256": "0532d64a92f788f26bf9c977f123ddbed7ce68a03f0b48fe1cb2f1895b87eb64",
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "mu": 0.9953930048807454,
+      "slope_range": [
+        0.6448676844026824,
+        1.0001000100009994
+      ],
+      "tail_radius": {
+        "cutoff": 99,
+        "global_integer_radius": 86.90663615450477,
+        "finite_radius": 86.90663615450477,
+        "n": null
+      },
+      "tau": 0.0018440273401822958,
+      "retained_cutoff": 99,
+      "shell_cutoff": 4,
+      "matrices": {
+        "gram": [
+          [
+            5001761.146805382,
+            4226597.460653119
+          ],
+          [
+            4226597.460653119,
+            8463431.279010149
+          ]
+        ],
+        "actual_q": [
+          [
+            11.280834891833365,
+            9.989129457622766
+          ],
+          [
+            9.989129479043186,
+            13.472787167876959
+          ]
+        ],
+        "major_q": [
+          [
+            -346.01699892710894,
+            -277.86449942551553
+          ],
+          [
+            -277.86449942551553,
+            -569.4403940085322
+          ]
+        ],
+        "lower_q": [
+          [
+            12337.642261468805,
+            9742.430578856729
+          ],
+          [
+            9742.430578835309,
+            17064.56489374675
+          ]
+        ]
+      },
+      "diagnostics": {
+        "actual": {
+          "minimum": 9.43234136948168e-07,
+          "combination": [
+            0.00041249384027118726,
+            -0.0004510149204400156
+          ],
+          "residual": 4.543635057563099e-19
+        },
+        "major": {
+          "minimum": -7.311058592069924e-05,
+          "combination": [
+            -0.0005736810021000891,
+            0.00036222293776044047
+          ],
+          "residual": 3.925231146709438e-17
+        },
+        "lower": {
+          "minimum": 0.0018903569545645903,
+          "combination": [
+            0.00026733728511846495,
+            -0.0004396805476720643
+          ],
+          "residual": 1.5100665727558131e-15
+        },
+        "native_vs_high_order_low_max": 9.603429163007604e-15,
+        "true_lateral_order": 2745,
+        "native_lateral_order": 2617
+      },
+      "interpretation": "negative major trial rejects positivity of this sufficient C_major comparison only; it is not a physical stability claim"
+    }
+  ]
+}

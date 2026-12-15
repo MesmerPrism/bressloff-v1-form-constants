@@ -7,10 +7,17 @@ use crate::models::rule::sweep::rule_sweep_params;
 use crate::*;
 
 pub(crate) fn default_rule_figure8_source_curve_file(out: &Path) -> PathBuf {
-    out.parent()
+    let neighboring = out
+        .parent()
         .unwrap_or_else(|| Path::new("."))
         .join("source-curves")
-        .join("rule-2011-fig8-source-curves.json")
+        .join("rule-2011-fig8-source-curves.json");
+    let repo = PathBuf::from("reports/source-curves/rule-2011-fig8-source-curves.json");
+    if neighboring.exists() || !repo.exists() {
+        neighboring
+    } else {
+        repo
+    }
 }
 
 pub(crate) fn rule_figure8_wave_number_normalization(
@@ -96,8 +103,22 @@ pub(crate) fn rule_floquet_evaluation(
         config.curve_refinement.tolerance,
         config.curve_refinement.max_steps,
     );
+    // Fig. 8C follows one forcing amplitude without inhibitory drive. Keep
+    // other slices available to the viewer but out of every fit denominator.
+    let eligible = |curve: &RuleFloquetBoundaryCurve| {
+        config.source_curves.is_none()
+            || ((curve.amplitude - 0.6).abs() < 1e-8 && curve.stim_i_fraction.abs() < 1e-8)
+    };
+    boundary_curves.sort_by_key(|c| !eligible(c));
+    let count = boundary_curves.partition_point(eligible);
+    for curve in &mut boundary_curves[count..] {
+        curve.source_comparison = RuleFloquetBoundarySourceComparison {
+            status: "outside-figure8c-forcing-slice",
+            ..RuleFloquetBoundarySourceComparison::disabled()
+        };
+    }
     let source_curve_comparison = apply_rule_figure8_source_comparison(
-        &mut boundary_curves,
+        &mut boundary_curves[..count],
         config.wave_number_normalization,
         config.source_curves,
         config.source_curve_file,

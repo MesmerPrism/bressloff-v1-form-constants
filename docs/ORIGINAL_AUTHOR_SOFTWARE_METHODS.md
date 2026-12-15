@@ -1,6 +1,6 @@
 # Original Author Software Methods
 
-Updated: 2026-05-26
+Updated 2026-12-12
 
 This public-safe note records what the source papers and public source records
 say about software, numerical methods, and figure-generation workflows. It is
@@ -39,15 +39,28 @@ source-safe summaries and public citations.
   and MCMC-style estimation methods; no named software package or language was
   identified in the public paper record.
 
+## Author software located in the follow-up search
+
+The [source and experiment review](SOURCE_COVERAGE_REVIEW.md) identifies
+additional comparisons. The [MacKay notebook](https://github.com/dprn/MacKay)
+and [localized illusion notebook](https://github.com/dprn/MacKay-Billock_Tsou-2022)
+give concrete reference implementations to check against the stationary
+solver. Match the article version, nonlinearity, spatial units, boundary
+conditions and stopping test before treating a notebook output as a target.
+The [WebGL demonstrations by Michael Rule](https://github.com/michaelerule/neuralfield)
+cite the 2011 model. Their fixed-point arithmetic and interactive controls
+serve a different purpose from the AUTO continuation described in the paper.
+The Rust results here were computed independently.
+
 ## Source Ledger
 
 | Source | Evidence class | Named software or method | Public code status | Repo implication |
 | --- | --- | --- | --- | --- |
 | Bressloff et al. 2001/2002 | Methods-only in public record | Analytic retinocortical map, Euclidean symmetry, orientation-hypercolumn planforms, stability/bifurcation analysis | No article-linked figure-code repository identified | Keep current generated planform and report code as an independent implementation. Do not imply original-code reuse. |
 | Bressloff 2012 review | Review/survey | Continuum neural-field theory and pattern-formation methods | Not a primary figure-code source for this repo | Use as model lineage context, not as implementation provenance. |
-| Rule, Stoffregen, and Ermentrout 2011 | Explicit software/methods | AUTO through XPPAUT, monodromy/Floquet stability, two-dimensional periodic-grid simulations | No public source repository identified for the figure code | Our Rule module should keep continuation/Floquet language explicit and treat generated sweep maps as first-pass diagnostics until source-target reports support stronger claims. |
-| Nicks et al. 2021 | Explicit software/methods | MATLAB simulations, FFT/inverse-FFT pseudo-spectral convolution, `ode45`, XPPAUT amplitude-equation stability checks | SIAM supplementary material exposes movies, not reusable figure code | Our Nicks implementation should keep reduced amplitude-equation diagnostics separate from deferred full-field MATLAB-style simulations. |
-| Tamekue, Prandi, and Chitour 2024 | Explicit software/methods | Julia visualization/solver workflow, fixed-point iteration for stationary Amari fields, dense rectangular grids | Related work points to a Julia toolbox, but no standalone article figure-code repository was identified | Our MacKay implementation can remain a compact Rust fixed-point diagnostic while recording the grid and solver assumptions. |
+| Rule, Stoffregen, and Ermentrout 2011 | Explicit software/methods | AUTO through XPPAUT, monodromy/Floquet stability, two-dimensional periodic-grid simulations | Author WebGL examples above. Exact Figure 8 continuation files remain unverified. | The 61-period comparison uses independent periodic shooting and beta bisection. |
+| Nicks et al. 2021 | Explicit software/methods | MATLAB simulations, FFT/inverse-FFT pseudo-spectral convolution, `ode45`, XPPAUT amplitude-equation stability checks | SIAM supplementary movies | Compare reduced amplitudes and independent Rust FFT runs separately. The time integrator and grid differ. |
+| Tamekue, Prandi, and Chitour 2024 | Explicit software/methods | Julia visualization/solver workflow, fixed-point iteration for stationary Amari fields, dense rectangular grids | Author notebooks above. Verify version-specific parameters. | Compare the three stationary controls and localized half-space extensions separately. |
 | Bolelli and Prandi 2025 | Explicit software/methods | Mathematica for principal-pole computations, Julia for nonlinear mean-field simulations | Article states raw data are available from the authors; no public figure-code repository identified | Keep Mathematica-style pole formulas as source-target diagnostics, but keep Rust generated widths separate until conventions match. |
 | Veltz, Chossat, and Faugeras 2015 | Explicit software/methods | Trilinos, FFTW, Newton-Krylov/GMRES, Arnoldi eigensolver, PETSc, `petsc4py`, deflated GMRES, BDF integration, large meshes | The article names software stacks; public reusable figure scripts were not identified | Treat pinwheel architecture as deferred high-cost work. It likely needs a different numerical layer before implementation. |
 | Faugeras, Song, and Veltz 2022 | Explicit software/methods | Julia 1.4.2, BifurcationKit.jl, KrylovKit.jl, pseudo-arclength continuation, Newton-Krylov/GMRES, Arnoldi, CUDA.jl GPU FFTs | BifurcationKit.jl is public; exact article figure scripts are not part of this repo | Treat color hallucinations and localized snaking as architecture-level deferred work, not as near-term Rust report additions. |

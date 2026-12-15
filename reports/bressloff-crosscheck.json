@@ -1,0 +1,196 @@
+{
+  "format": "bressloff-crosscheck-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "independent real-space Gaussian quadrature against native continuous finite-angular spectrum",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "model_kind": "even",
+  "kernel": "finite",
+  "fixed_wavevector": [
+    1.0,
+    0.0
+  ],
+  "angular_half_width_deg": 60.0,
+  "orientation_counts": [
+    16,
+    48
+  ],
+  "line_real_space_density": "normal_pdf(s; sigma=1) - normal_pdf(s; sigma=3) on exact continuous oriented line positions",
+  "reference": "bressloff_emergence.symbol('even', m, kx, ky, 'finite')",
+  "comparison": "dense m-by-m channel block at one fixed wavevector; onset gain is 1 / leading_multiplier and growth is leading_multiplier - 1 at unit gain",
+  "rows": [
+    {
+      "m": 16,
+      "wavevector": [
+        1.0,
+        0.0
+      ],
+      "angular_half_width_deg": 60.0,
+      "angular_quadrature_order": 96,
+      "line_gaussian_quadrature_order": 64,
+      "reference_leading_multiplier": 1.1050898472034651,
+      "independent_leading_multiplier": 1.1050898472034654,
+      "reference_onset_gain": 0.9049037981215691,
+      "independent_onset_gain": 0.9049037981215688,
+      "reference_growth_at_gain_1": 0.10508984720346515,
+      "independent_growth_at_gain_1": 0.10508984720346537,
+      "matrix_max_abs_difference": 6.50868248186498e-15,
+      "leading_eigenvalue_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "m": 48,
+      "wavevector": [
+        1.0,
+        0.0
+      ],
+      "angular_half_width_deg": 60.0,
+      "angular_quadrature_order": 96,
+      "line_gaussian_quadrature_order": 64,
+      "reference_leading_multiplier": 1.1050898472049193,
+      "independent_leading_multiplier": 1.1050898472049213,
+      "reference_onset_gain": 0.9049037981203782,
+      "independent_onset_gain": 0.9049037981203767,
+      "reference_growth_at_gain_1": 0.10508984720491932,
+      "independent_growth_at_gain_1": 0.10508984720492132,
+      "matrix_max_abs_difference": 6.692563170318522e-15,
+      "leading_eigenvalue_abs_difference": 1.9984014443252818e-15
+    }
+  ],
+  "controls": [
+    {
+      "m": 16,
+      "wavevector": [
+        1.0,
+        0.0
+      ],
+      "angular_half_width_deg": 0.0,
+      "angular_quadrature_order": 1,
+      "line_gaussian_quadrature_order": 64,
+      "reference_leading_multiplier": 1.120467135593538,
+      "independent_leading_multiplier": 1.1204671355935376,
+      "reference_onset_gain": 0.8924849004788313,
+      "independent_onset_gain": 0.8924849004788317,
+      "reference_growth_at_gain_1": 0.12046713559353806,
+      "independent_growth_at_gain_1": 0.12046713559353761,
+      "matrix_max_abs_difference": 6.50868248186498e-15,
+      "leading_eigenvalue_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "m": 16,
+      "wavevector": [
+        0.8,
+        0.6
+      ],
+      "angular_half_width_deg": 0.0,
+      "angular_quadrature_order": 1,
+      "line_gaussian_quadrature_order": 64,
+      "reference_leading_multiplier": 1.120467135757171,
+      "independent_leading_multiplier": 1.1204671357571707,
+      "reference_onset_gain": 0.8924849003484929,
+      "independent_onset_gain": 0.8924849003484931,
+      "reference_growth_at_gain_1": 0.12046713575717094,
+      "independent_growth_at_gain_1": 0.12046713575717072,
+      "matrix_max_abs_difference": 6.50868248186498e-15,
+      "leading_eigenvalue_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "m": 16,
+      "wavevector": [
+        0.8,
+        0.6
+      ],
+      "angular_half_width_deg": 60.0,
+      "angular_quadrature_order": 96,
+      "line_gaussian_quadrature_order": 64,
+      "reference_leading_multiplier": 1.1050898472051691,
+      "independent_leading_multiplier": 1.1050898472051687,
+      "reference_onset_gain": 0.9049037981201737,
+      "independent_onset_gain": 0.9049037981201741,
+      "reference_growth_at_gain_1": 0.10508984720516912,
+      "independent_growth_at_gain_1": 0.10508984720516867,
+      "matrix_max_abs_difference": 6.50868248186498e-15,
+      "leading_eigenvalue_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "m": 48,
+      "wavevector": [
+        1.0,
+        0.0
+      ],
+      "angular_half_width_deg": 0.0,
+      "angular_quadrature_order": 1,
+      "line_gaussian_quadrature_order": 64,
+      "reference_leading_multiplier": 1.1204671357333083,
+      "independent_leading_multiplier": 1.1204671357333056,
+      "reference_onset_gain": 0.8924849003675003,
+      "independent_onset_gain": 0.8924849003675024,
+      "reference_growth_at_gain_1": 0.12046713573330825,
+      "independent_growth_at_gain_1": 0.12046713573330559,
+      "matrix_max_abs_difference": 6.692563170318522e-15,
+      "leading_eigenvalue_abs_difference": 2.6645352591003757e-15
+    },
+    {
+      "m": 48,
+      "wavevector": [
+        0.8,
+        0.6
+      ],
+      "angular_half_width_deg": 0.0,
+      "angular_quadrature_order": 1,
+      "line_gaussian_quadrature_order": 64,
+      "reference_leading_multiplier": 1.1204671357333083,
+      "independent_leading_multiplier": 1.120467135733309,
+      "reference_onset_gain": 0.8924849003675003,
+      "independent_onset_gain": 0.8924849003674997,
+      "reference_growth_at_gain_1": 0.12046713573330825,
+      "independent_growth_at_gain_1": 0.12046713573330892,
+      "matrix_max_abs_difference": 6.692563170318522e-15,
+      "leading_eigenvalue_abs_difference": 6.661338147750939e-16
+    },
+    {
+      "m": 48,
+      "wavevector": [
+        0.8,
+        0.6
+      ],
+      "angular_half_width_deg": 60.0,
+      "angular_quadrature_order": 96,
+      "line_gaussian_quadrature_order": 64,
+      "reference_leading_multiplier": 1.10508984720492,
+      "independent_leading_multiplier": 1.1050898472049184,
+      "reference_onset_gain": 0.9049037981203777,
+      "independent_onset_gain": 0.904903798120379,
+      "reference_growth_at_gain_1": 0.10508984720491998,
+      "independent_growth_at_gain_1": 0.10508984720491843,
+      "matrix_max_abs_difference": 6.692563170318522e-15,
+      "leading_eigenvalue_abs_difference": 1.5543122344752192e-15
+    }
+  ],
+  "convergence": [
+    {
+      "m": 16,
+      "coarse_to_fine_matrix_max_abs_change": 3.3306690738754696e-16,
+      "coarse_to_fine_leading_eigenvalue_abs_change": 4.440892098500626e-16
+    },
+    {
+      "m": 48,
+      "coarse_to_fine_matrix_max_abs_change": 4.440892098500626e-16,
+      "coarse_to_fine_leading_eigenvalue_abs_change": 4.440892098500626e-16
+    }
+  ],
+  "limiting_cases": {
+    "zero_wavevector_reference_local_only": true,
+    "zero_wavevector_independent_local_only": true,
+    "one_orientation_local_value": 1.0,
+    "one_orientation_local_is_one": true,
+    "finite_spread_half_width_deg": 60.0
+  },
+  "tolerances": {
+    "matrix_pass_abs": 1e-12,
+    "eigenvalue_pass_abs": 1e-12,
+    "limiting_case_abs": 1e-13
+  },
+  "provenance": "Generated from local project code and this independent real-space quadrature only; no outside code, papers, PDFs, private sources, Rust executable, or archived external data."
+}

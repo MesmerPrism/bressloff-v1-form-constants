@@ -1,0 +1,3323 @@
+{
+  "format": "bressloff-phase-bridge-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "dense stationary triad bridge with physical bordered Newton restart probes",
+  "public_claim_level": "sampled N=19 one-cell diagnostic; no global existence or exclusion theorem",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "kernel": "finite",
+  "bias": 0.01,
+  "kind": "even",
+  "m": 48,
+  "aperture_nodes": 96,
+  "native_n": 19,
+  "response_grid": 57,
+  "ratio_definition": "distinct amplitude / mean of the other two",
+  "prior_evidence": "bressloff-triad-v1 and bressloff-connection-v1 preserved",
+  "coverage": {
+    "sampled_ratios": [
+      0.5,
+      0.6,
+      0.65,
+      0.675,
+      0.679,
+      0.679739,
+      0.6805,
+      0.69,
+      0.72,
+      0.76,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      0.98,
+      0.99,
+      0.995,
+      0.9975,
+      1.0025,
+      1.005,
+      1.01,
+      1.02,
+      1.05,
+      1.1,
+      1.2
+    ],
+    "rows": 49,
+    "interior_points_per_prior_interval": 1.0
+  },
+  "rows": [
+    {
+      "ratio_target": 0.5,
+      "excess": 0.0006693818348180079,
+      "odd_rate": -3.973982837068846e-05,
+      "odd_second_rate": -0.007287462358182006,
+      "odd_eigen_residual": 1.4176277468567764e-15,
+      "odd_second_eigen_residual": 8.95976380423498e-13,
+      "odd_fd_residual": 1.430729608328416e-13,
+      "odd_second_fd_residual": 9.111682259379534e-13,
+      "odd_observed_rate": -3.973982836666091e-05,
+      "odd_second_observed_rate": -0.007287462358179952,
+      "phase_share": 0.9997393313328597,
+      "phase_fixed_rad": [
+        6.812746890874165e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.4605599144364372e-06,
+      "triad_product_complex": [
+        1.4605599144364372e-06,
+        9.950425016012272e-23
+      ],
+      "triad_phase_invariant_rad": 6.812746890874164e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.007147482959092958,
+        0.014294965918242527,
+        0.014294965918129328
+      ],
+      "amplitudes_complex": [
+        [
+          0.007147482959092958,
+          5.125683400854832e-19
+        ],
+        [
+          0.014294965918242527,
+          2.4603280324103192e-18
+        ],
+        [
+          0.014294965918129328,
+          -2.5115848664188674e-18
+        ]
+      ],
+      "ratio": 0.49999999999999967,
+      "stationary_residual": 8.326672684688674e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 3.406625913889512e-06,
+          "residual_history": [
+            1.8831127380353196e-07,
+            1.091464895408567e-07,
+            2.097137186130027e-10,
+            1.3266748810636386e-12
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 3.4066258227831654e-06,
+          "residual_history": [
+            1.8831127379659307e-07,
+            1.0914648953391781e-07,
+            2.097137047352149e-10,
+            1.3265083476099448e-12
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.55,
+      "excess": 0.0006547465124439951,
+      "odd_rate": -3.8109666633534545e-05,
+      "odd_second_rate": -0.007293321578678458,
+      "odd_eigen_residual": 2.065245224272939e-15,
+      "odd_second_eigen_residual": 2.1974955867672458e-12,
+      "odd_fd_residual": 1.3674812082108708e-13,
+      "odd_second_fd_residual": 2.2011637436921666e-12,
+      "odd_observed_rate": -3.8109666634481046e-05,
+      "odd_second_observed_rate": -0.007293321578678148,
+      "phase_share": 0.9997479680942781,
+      "phase_fixed_rad": [
+        -7.521862433021249e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.4993514573750677e-06,
+      "triad_product_complex": [
+        1.4993514573750677e-06,
+        -1.127791540112518e-22
+      ],
+      "triad_phase_invariant_rad": -7.521862433021248e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.007683214211882807,
+        0.013969480385298223,
+        0.013969480385184745
+      ],
+      "amplitudes_complex": [
+        [
+          0.007683214211882807,
+          1.127650348188063e-18
+        ],
+        [
+          0.013969480385298223,
+          -2.562841700427416e-19
+        ],
+        [
+          0.013969480385184745,
+          -2.8447542874744314e-18
+        ]
+      ],
+      "ratio": 0.5499999999999994,
+      "stationary_residual": 6.938893903907228e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.6,
+      "excess": 0.0006456317285466953,
+      "odd_rate": -3.704742160304253e-05,
+      "odd_second_rate": -0.00730009604325621,
+      "odd_eigen_residual": 2.8933755268067105e-15,
+      "odd_second_eigen_residual": 1.2677742480568786e-12,
+      "odd_fd_residual": 1.379945955768261e-13,
+      "odd_second_fd_residual": 1.2788033199395653e-12,
+      "odd_observed_rate": -3.7047421600079215e-05,
+      "odd_second_observed_rate": -0.007300096043264152,
+      "phase_share": 0.9997569114047501,
+      "phase_fixed_rad": [
+        -7.858561708793801e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.5418256409193802e-06,
+      "triad_product_complex": [
+        1.5418256409193802e-06,
+        -1.2116531943365509e-22
+      ],
+      "triad_phase_invariant_rad": -7.858561708793805e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.008218248229755505,
+        0.013697080382983687,
+        0.013697080382867991
+      ],
+      "amplitudes_complex": [
+        [
+          0.008218248229755505,
+          6.150820081025798e-19
+        ],
+        [
+          0.013697080382983687,
+          8.20109344136773e-19
+        ],
+        [
+          0.013697080382867991,
+          -2.921639538487254e-18
+        ]
+      ],
+      "ratio": 0.6000000000000001,
+      "stationary_residual": 1.0824674490095276e-15,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.625,
+      "excess": 0.0006428652150402347,
+      "odd_rate": -3.6687307371496836e-05,
+      "odd_second_rate": -0.007303808097811171,
+      "odd_eigen_residual": 1.0758802969192903e-15,
+      "odd_second_eigen_residual": 3.661084309242342e-12,
+      "odd_fd_residual": 1.359824837254447e-13,
+      "odd_second_fd_residual": 3.66503422267543e-12,
+      "odd_observed_rate": -3.6687307372017226e-05,
+      "odd_second_observed_rate": -0.007303808097816114,
+      "phase_share": 0.9997613558119841,
+      "phase_fixed_rad": [
+        5.209520293791123e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.5645138299492985e-06,
+      "triad_product_complex": [
+        1.5645138299492985e-06,
+        8.150366547037747e-23
+      ],
+      "triad_phase_invariant_rad": 5.2095202937911245e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.00848619773767453,
+        0.013577916380337136,
+        0.013577916380221359
+      ],
+      "amplitudes_complex": [
+        [
+          0.00848619773767453,
+          1.6914755222820945e-18
+        ],
+        [
+          0.013577916380337136,
+          5.638251740940315e-19
+        ],
+        [
+          0.013577916380221359,
+          -2.5628417004274156e-18
+        ]
+      ],
+      "ratio": 0.625,
+      "stationary_residual": 8.326672684688674e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.65,
+      "excess": 0.0006411804683251732,
+      "odd_rate": -3.642473922216283e-05,
+      "odd_second_rate": -0.00730773158815301,
+      "odd_eigen_residual": 4.833652771600994e-15,
+      "odd_second_eigen_residual": 7.337904098684877e-12,
+      "odd_fd_residual": 1.3296619316256816e-13,
+      "odd_second_fd_residual": 7.337112302935721e-12,
+      "odd_observed_rate": -3.642473922601287e-05,
+      "odd_second_observed_rate": -0.007307731588160905,
+      "phase_share": 0.9997656947092508,
+      "phase_fixed_rad": [
+        -6.42555526923622e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.5882183720315065e-06,
+      "triad_product_complex": [
+        1.5882183720315065e-06,
+        -1.020518492910482e-22
+      ],
+      "triad_phase_invariant_rad": -6.425555269236221e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.008754788180673037,
+        0.013468904893401485,
+        0.013468904893284775
+      ],
+      "amplitudes_complex": [
+        [
+          0.008754788180673037,
+          8.20109344136773e-19
+        ],
+        [
+          0.013468904893401485,
+          6.919672591154022e-19
+        ],
+        [
+          0.013468904893284775,
+          -2.8191258704701575e-18
+        ]
+      ],
+      "ratio": 0.6500000000000002,
+      "stationary_residual": 6.938893903907228e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.6625000000000001,
+      "excess": 0.0006407225170897882,
+      "odd_rate": -3.6326952562282244e-05,
+      "odd_second_rate": -0.007309772085039246,
+      "odd_eigen_residual": 1.4167260156388444e-15,
+      "odd_second_eigen_residual": 9.903015230101914e-12,
+      "odd_fd_residual": 1.359426250757412e-13,
+      "odd_second_fd_residual": 9.90544791561454e-12,
+      "odd_observed_rate": -3.632695256275402e-05,
+      "odd_second_observed_rate": -0.007309772085041589,
+      "phase_share": 0.9997678027090802,
+      "phase_fixed_rad": [
+        2.2055177227882222e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.6004651794193196e-06,
+      "triad_product_complex": [
+        1.6004651794193196e-06,
+        3.52985431791474e-23
+      ],
+      "triad_phase_invariant_rad": 2.2055177227882216e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.008889404426364567,
+        0.013417968945514596,
+        0.013417968945397296
+      ],
+      "amplitudes_complex": [
+        [
+          0.008889404426364567,
+          1.486448186247901e-18
+        ],
+        [
+          0.013417968945514596,
+          5.638251740940315e-19
+        ],
+        [
+          0.013417968945397296,
+          -2.5115848664188674e-18
+        ]
+      ],
+      "ratio": 0.6625000000000003,
+      "stationary_residual": 7.632783294297951e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.675,
+      "excess": 0.0006405110230707252,
+      "odd_rate": -3.625007679308734e-05,
+      "odd_second_rate": -0.007311865000565798,
+      "odd_eigen_residual": 1.9186230081876724e-15,
+      "odd_second_eigen_residual": 1.3204049781217297e-11,
+      "odd_fd_residual": 1.3331409061335361e-13,
+      "odd_second_fd_residual": 1.3206012442482032e-11,
+      "odd_observed_rate": -3.625007679180287e-05,
+      "odd_second_observed_rate": -0.007311865000567408,
+      "phase_share": 0.9997698576702685,
+      "phase_fixed_rad": [
+        -1.2211747237339664e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.612982839905469e-06,
+      "triad_product_complex": [
+        1.612982839905469e-06,
+        -1.96973387390919e-23
+      ],
+      "triad_phase_invariant_rad": -1.2211747237339665e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.00902427727857756,
+        0.013369299672025336,
+        0.013369299671908164
+      ],
+      "amplitudes_complex": [
+        [
+          0.00902427727857756,
+          5.125683400854832e-19
+        ],
+        [
+          0.013369299672025336,
+          7.688525101282247e-19
+        ],
+        [
+          0.013369299671908164,
+          -1.6914755222820945e-18
+        ]
+      ],
+      "ratio": 0.6750000000000003,
+      "stationary_residual": 1.0130785099704553e-15,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "converged_separated_candidate_unverified",
+          "phase_fixed_distance": 0.00014264681589132392,
+          "residual_history": [
+            1.8564696272621584e-07,
+            1.1798732151013791e-07,
+            2.771127632916759e-10,
+            2.453398040280774e-10,
+            2.392764666958591e-10,
+            1.7813104463693108e-10,
+            1.1934484824005498e-10,
+            5.711556227971926e-12,
+            1.968307461464036e-12
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "converged_separated_candidate_unverified",
+          "phase_fixed_distance": 0.00014264681592611437,
+          "residual_history": [
+            1.8564696272621584e-07,
+            1.1798732151013791e-07,
+            2.771127771694637e-10,
+            2.4533982484475914e-10,
+            2.392764805736469e-10,
+            1.7813102382024937e-10,
+            1.193448395664376e-10,
+            5.711604800229253e-12,
+            1.9683005225701322e-12
+          ]
+        }
+      ],
+      "restart_sign_invariant": true,
+      "candidate_resolution": [
+        {
+          "excess": 0.0006405110230707252,
+          "gain_mu": 0.9054823318842354,
+          "critical_shift_rad": [
+            -4.4943119179067175e-05,
+            0.00017743458494645702
+          ],
+          "critical_phases_before_rad": [
+            4.494312852587868e-05,
+            -0.00017743458494645702,
+            0.00013249146576738984
+          ],
+          "critical_phases_after_rad": [
+            9.34690638267946e-12,
+            4.9840966497777166e-17,
+            -8.051233095079718e-17
+          ],
+          "base_critical_phases_before_rad": [
+            5.679882435596838e-17,
+            5.7508809660166e-17,
+            -1.2651938125347404e-16
+          ],
+          "base_critical_phases_after_rad": [
+            -5.111894192037154e-17,
+            1.1501761932033202e-17,
+            2.3003523864268013e-17
+          ],
+          "phase_fix_residual": 0.0,
+          "base_phase_fix_residual": 0.0,
+          "inversion_distance": 4.0704196555275255e-12,
+          "candidate_interpretation": "adjacent_inversion_even_return_at_examined_gain",
+          "aligned_distance_to_base": 5.470543962831213e-08,
+          "aligned_odd_part_norm_over_field_norm": 4.0704196555275255e-12,
+          "triad_product": 1.612982784995098e-06,
+          "triad_product_complex": [
+            1.612982784995098e-06,
+            1.5076349615839916e-17
+          ],
+          "triad_phase_invariant_rad": 9.346875711315007e-12,
+          "base_triad_phase_invariant_rad": -1.661365612407032e-17,
+          "product_class": "positive",
+          "amplitudes": [
+            0.009024276343466604,
+            0.01336930017480391,
+            0.013369300099351514
+          ],
+          "amplitudes_complex": [
+            [
+              0.009024276343466604,
+              8.434906615381125e-14
+            ],
+            [
+              0.01336930017480391,
+              6.663388421111281e-19
+            ],
+            [
+              0.013369300099351514,
+              -1.0763935141795146e-18
+            ]
+          ],
+          "amplitude_yz_difference": 7.545239606721046e-11,
+          "ratio": 0.6749999065724579,
+          "native_residual": 2.928178532979331e-12,
+          "oversampled_residual": 1.968480933811634e-12,
+          "even_root_native_residual": 2.927935671692694e-12,
+          "even_root_oversampled_residual": 1.9679674556627447e-12,
+          "even_root_distance_to_base": 5.4705439432971085e-08,
+          "constrained_root_native_residual": 1.6627255128298657e-12,
+          "constrained_root_oversampled_residual": 2.400857290751901e-15,
+          "constrained_root_distance_to_base": 6.630213770313767e-10,
+          "constrained_root_distance_to_candidate": 5.4052405636276896e-08,
+          "n25_resolution": {
+            "response_grid": 75,
+            "even_root_native_residual": 1.4491879918310246e-14,
+            "even_root_oversampled_residual": 1.4814538484841933e-15,
+            "even_root_distance_to_base": 1.8896888325313855e-09,
+            "constrained_root_status": "converged",
+            "constrained_root_error": null,
+            "constrained_root_native_residual": 1.479372180313021e-14,
+            "constrained_root_oversampled_residual": 8.743006318923108e-16,
+            "constrained_root_distance_to_base": 2.0100186804757794e-09,
+            "constrained_root_distance_to_candidate": 5.272787319990522e-08
+          }
+        },
+        {
+          "excess": 0.0006405110230707252,
+          "gain_mu": 0.9054823318842354,
+          "critical_shift_rad": [
+            4.494311898175382e-05,
+            -0.00017743458484189447
+          ],
+          "critical_phases_before_rad": [
+            -4.494312875080361e-05,
+            0.00017743458484189447,
+            -0.00013249146586014065
+          ],
+          "critical_phases_after_rad": [
+            -9.768978492183884e-12,
+            4.9840966495516685e-17,
+            1.5335682085122005e-17
+          ],
+          "base_critical_phases_before_rad": [
+            5.679882435596838e-17,
+            5.7508809660166e-17,
+            -1.2651938125347404e-16
+          ],
+          "base_critical_phases_after_rad": [
+            -5.111894192037154e-17,
+            1.1501761932033202e-17,
+            2.3003523864268013e-17
+          ],
+          "phase_fix_residual": 0.0,
+          "base_phase_fix_residual": 0.0,
+          "inversion_distance": 4.25053768766579e-12,
+          "candidate_interpretation": "adjacent_inversion_even_return_at_examined_gain",
+          "aligned_distance_to_base": 5.480117669069609e-08,
+          "aligned_odd_part_norm_over_field_norm": 4.25053768766579e-12,
+          "triad_product": 1.6129827848196957e-06,
+          "triad_product_complex": [
+            1.6129827848196957e-06,
+            -1.5757089004354338e-17
+          ],
+          "triad_phase_invariant_rad": -9.768913315535302e-12,
+          "base_triad_phase_invariant_rad": -1.661365612407032e-17,
+          "product_class": "positive",
+          "amplitudes": [
+            0.009024276341638101,
+            0.01336930017541026,
+            0.013369300100000224
+          ],
+          "amplitudes_complex": [
+            [
+              0.009024276341638101,
+              -8.815796148898647e-14
+            ],
+            [
+              0.01336930017541026,
+              6.663388421111281e-19
+            ],
+            [
+              0.013369300100000224,
+              2.0502733603419326e-19
+            ]
+          ],
+          "amplitude_yz_difference": 7.541003585465056e-11,
+          "ratio": 0.6749999064040059,
+          "native_residual": 2.9281924107671387e-12,
+          "oversampled_residual": 1.968467056023826e-12,
+          "even_root_native_residual": 2.927942610586598e-12,
+          "even_root_oversampled_residual": 1.967939700087129e-12,
+          "even_root_distance_to_base": 5.480117648127705e-08,
+          "constrained_root_native_residual": 1.6627116350420579e-12,
+          "constrained_root_oversampled_residual": 2.435551760271437e-15,
+          "constrained_root_distance_to_base": 4.4427875571752234e-10,
+          "constrained_root_distance_to_candidate": 5.436404142198081e-08,
+          "n25_resolution": {
+            "response_grid": 75,
+            "even_root_native_residual": 1.449014519483427e-14,
+            "even_root_oversampled_residual": 1.4779844015322396e-15,
+            "even_root_distance_to_base": 1.2550011947642953e-09,
+            "constrained_root_status": "converged",
+            "constrained_root_error": null,
+            "constrained_root_native_residual": 1.4797191250082165e-14,
+            "constrained_root_oversampled_residual": 8.534839501805891e-16,
+            "constrained_root_distance_to_base": 1.304519786167091e-09,
+            "constrained_root_distance_to_candidate": 5.3520255289246026e-08
+          }
+        }
+      ]
+    },
+    {
+      "ratio_target": 0.677,
+      "excess": 0.0006404996101708307,
+      "odd_rate": -3.6239652860037275e-05,
+      "odd_second_rate": -0.007312204733919581,
+      "odd_eigen_residual": 1.3350104028960187e-15,
+      "odd_second_eigen_residual": 1.3816020824492693e-11,
+      "odd_fd_residual": 1.356040525814304e-13,
+      "odd_second_fd_residual": 1.3815976300707888e-11,
+      "odd_observed_rate": -3.623965286039883e-05,
+      "odd_second_observed_rate": -0.007312204733913955,
+      "phase_share": 0.9997701809244421,
+      "phase_fixed_rad": [
+        4.165592463650208e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.615011216833717e-06,
+      "triad_product_complex": [
+        1.615011216833717e-06,
+        6.727478553553078e-23
+      ],
+      "triad_phase_invariant_rad": 4.165592463650204e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.009045882872347711,
+        0.013361717684471735,
+        0.013361717684354589
+      ],
+      "amplitudes_complex": [
+        [
+          0.009045882872347711,
+          1.4351913522393528e-18
+        ],
+        [
+          0.013361717684471735,
+          1.3583061012265303e-18
+        ],
+        [
+          0.013361717684354589,
+          -2.921639538487254e-18
+        ]
+      ],
+      "ratio": 0.677,
+      "stationary_residual": 4.718447854656915e-16,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8569397323975334e-07,
+            1.184012668048462e-07,
+            2.410003169250885e-10,
+            2.1745268780071214e-10,
+            1.9113514243551677e-10,
+            1.8486438768672286e-10,
+            1.4042007140391277e-10,
+            1.0628652992450416e-10,
+            1.0114364207280957e-11
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8569397323281445e-07,
+            1.1840126681872398e-07,
+            2.41000282230619e-10,
+            2.1745269473960605e-10,
+            1.9113514243551677e-10,
+            1.8486436687004115e-10,
+            1.4042007140391277e-10,
+            1.0628655247590935e-10,
+            1.0114305226682774e-11
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.679,
+      "excess": 0.0006404943129002433,
+      "odd_rate": -3.6229736247839206e-05,
+      "odd_second_rate": -0.007312545810854054,
+      "odd_eigen_residual": 8.616114802631991e-16,
+      "odd_second_eigen_residual": 1.4453381392439443e-11,
+      "odd_fd_residual": 1.340330881801767e-13,
+      "odd_second_fd_residual": 1.4454580155211884e-11,
+      "odd_observed_rate": -3.622973625162309e-05,
+      "odd_second_observed_rate": -0.0073125458108587536,
+      "phase_share": 0.9997705025452008,
+      "phase_fixed_rad": [
+        5.963432149612198e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.617046714775834e-06,
+      "triad_product_complex": [
+        1.617046714775834e-06,
+        9.643148366318992e-23
+      ],
+      "triad_phase_invariant_rad": 5.963432149612196e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.009067495978773604,
+        0.013354191426824116,
+        0.013354191426706383
+      ],
+      "amplitudes_complex": [
+        [
+          0.009067495978773604,
+          8.713661781453213e-19
+        ],
+        [
+          0.013354191426824116,
+          1.460819769243627e-18
+        ],
+        [
+          0.013354191426706383,
+          -1.947759692324836e-18
+        ]
+      ],
+      "ratio": 0.6789999999999999,
+      "stationary_residual": 9.71445146547012e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8574222704348387e-07,
+            1.1885787286336491e-07,
+            2.01766513219237e-10,
+            1.8440129284647e-10,
+            1.6406241643007746e-10,
+            1.4256029690074001e-10,
+            1.3737558313131615e-10,
+            1.0665748839677747e-10,
+            9.226668734596544e-11,
+            3.6209202303183474e-11
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8574222704348387e-07,
+            1.1885787282173155e-07,
+            2.01766513219237e-10,
+            1.8440132060204562e-10,
+            1.6406245806344089e-10,
+            1.4256030383963392e-10,
+            1.3737556925352834e-10,
+            1.0665749533567137e-10,
+            9.226668734596544e-11,
+            3.6209202303183474e-11
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.6793695,
+      "excess": 0.0006404940015422141,
+      "odd_rate": -3.622795938729162e-05,
+      "odd_second_rate": -0.007312608971900558,
+      "odd_eigen_residual": 1.0034190171059993e-15,
+      "odd_second_eigen_residual": 1.4574015011240088e-11,
+      "odd_fd_residual": 1.3434807929445646e-13,
+      "odd_second_fd_residual": 1.4578525628032248e-11,
+      "odd_observed_rate": -3.622795938763477e-05,
+      "odd_second_observed_rate": -0.007312608971902545,
+      "phase_share": 0.9997705617828031,
+      "phase_fixed_rad": [
+        4.269306642230133e-18,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.6174235544790116e-06,
+      "triad_product_complex": [
+        1.6174235544790116e-06,
+        6.905277124436694e-24
+      ],
+      "triad_phase_invariant_rad": 4.26930664223012e-18,
+      "product_class": "positive",
+      "amplitudes": [
+        0.0090714898327141,
+        0.013352807025858917,
+        0.013352807025740687
+      ],
+      "amplitudes_complex": [
+        [
+          0.0090714898327141,
+          -2.0502733603419326e-19
+        ],
+        [
+          0.013352807025858917,
+          2.152787028359029e-18
+        ],
+        [
+          0.013352807025740687,
+          -1.793989190299191e-18
+        ]
+      ],
+      "ratio": 0.6793695000000001,
+      "stationary_residual": 6.245004513516506e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8575127738035269e-07,
+            1.1894750050200908e-07,
+            1.945284419657689e-10,
+            1.7770708515829625e-10,
+            1.582706812830459e-10,
+            1.376417105292127e-10,
+            1.33173527760988e-10,
+            1.0393452765100619e-10,
+            9.485385393803725e-11,
+            4.490559313286013e-11
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.857512773734138e-07,
+            1.1894750053670355e-07,
+            1.9452850441581404e-10,
+            1.7770707821940235e-10,
+            1.582706812830459e-10,
+            1.376417035903188e-10,
+            1.3317348612762459e-10,
+            1.03934541528794e-10,
+            9.48537776102043e-11,
+            4.4905648644011364e-11
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.679739,
+      "excess": 0.000640493897937728,
+      "odd_rate": -3.622619969967378e-05,
+      "odd_second_rate": -0.0073126721788304705,
+      "odd_eigen_residual": 1.0429277880509065e-15,
+      "odd_second_eigen_residual": 1.4695544460599114e-11,
+      "odd_fd_residual": 1.3521456003867026e-13,
+      "odd_second_fd_residual": 1.4698499032860736e-11,
+      "odd_observed_rate": -3.6226199697779514e-05,
+      "odd_second_observed_rate": -0.007312672178829757,
+      "phase_share": 0.9997706209630833,
+      "phase_fixed_rad": [
+        3.1006867156856113e-18,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.6178006383892972e-06,
+      "triad_product_complex": [
+        1.6178006383892972e-06,
+        5.0162929480814446e-24
+      ],
+      "triad_phase_invariant_rad": 3.1006867156856418e-18,
+      "product_class": "positive",
+      "amplitudes": [
+        0.009075483948450924,
+        0.013351424515131978,
+        0.013351424515013198
+      ],
+      "amplitudes_complex": [
+        [
+          0.009075483948450924,
+          1.2301640162051596e-18
+        ],
+        [
+          0.013351424515131978,
+          6.150820081025798e-19
+        ],
+        [
+          0.013351424515013198,
+          -2.3834427813974967e-18
+        ]
+      ],
+      "ratio": 0.6797389999999999,
+      "stationary_residual": 3.608224830031759e-16,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8576036978773525e-07,
+            1.1903890613507162e-07,
+            1.8722117606229105e-10,
+            1.7083272990658926e-10,
+            1.522226442118857e-10,
+            1.324155438076069e-10,
+            1.283419620579096e-10,
+            1.0047215143194066e-10,
+            9.639158568552908e-11,
+            5.4899237933447864e-11
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8576036980161303e-07,
+            1.1903890614894941e-07,
+            1.8722114830671543e-10,
+            1.7083275766216488e-10,
+            1.522226580896735e-10,
+            1.32415536868713e-10,
+            1.283419481801218e-10,
+            1.0047212367636504e-10,
+            9.639159609386994e-11,
+            5.489923099455396e-11
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.6801195,
+      "excess": 0.0006404940081657176,
+      "odd_rate": -3.622440554529316e-05,
+      "odd_second_rate": -0.007312737315369411,
+      "odd_eigen_residual": 1.1505449082495721e-15,
+      "odd_second_eigen_residual": 1.482157808876933e-11,
+      "odd_fd_residual": 1.3582516162578725e-13,
+      "odd_second_fd_residual": 1.481937439679526e-11,
+      "odd_observed_rate": -3.6224405541947176e-05,
+      "odd_second_observed_rate": -0.007312737315379615,
+      "phase_share": 0.9997706818450267,
+      "phase_fixed_rad": [
+        -6.2570572963104e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.6181892033041195e-06,
+      "triad_product_complex": [
+        1.6181892033041195e-06,
+        -1.0125102561344764e-22
+      ],
+      "triad_phase_invariant_rad": -6.257057296310406e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.009079597243003414,
+        0.01335000282015744,
+        0.01335000282003789
+      ],
+      "amplitudes_complex": [
+        [
+          0.009079597243003414,
+          5.125683400854832e-19
+        ],
+        [
+          0.01335000282015744,
+          1.2814208502137078e-18
+        ],
+        [
+          0.01335000282003789,
+          -2.8703827044787057e-18
+        ]
+      ],
+      "ratio": 0.6801195000000001,
+      "stationary_residual": 8.326672684688674e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.857697769433453e-07,
+            1.1913495314569422e-07,
+            1.7963273230003907e-10,
+            1.6357043497450263e-10,
+            1.4572918566324589e-10,
+            1.267118424075342e-10,
+            1.226979559620922e-10,
+            9.610812840010752e-11,
+            8.453888283854738e-11
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8576977695028418e-07,
+            1.1913495309712197e-07,
+            1.7963272536114516e-10,
+            1.6357044191339654e-10,
+            1.4572914402988246e-10,
+            1.2671181465195858e-10,
+            1.226979490231983e-10,
+            9.61081006445319e-11,
+            8.453886202186567e-11
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.6805,
+      "excess": 0.0006404943383672903,
+      "odd_rate": -3.622262955271793e-05,
+      "odd_second_rate": -0.007312802500579196,
+      "odd_eigen_residual": 1.8821209303650514e-15,
+      "odd_second_eigen_residual": 1.4948608684653634e-11,
+      "odd_fd_residual": 1.3351040774991822e-13,
+      "odd_second_fd_residual": 1.494922565008241e-11,
+      "odd_observed_rate": -3.62226295477992e-05,
+      "odd_second_observed_rate": -0.0073128025005853425,
+      "phase_share": 0.9997707426656589,
+      "phase_fixed_rad": [
+        -1.0711856949464496e-16,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.618578027546535e-06,
+      "triad_product_complex": [
+        1.618578027546535e-06,
+        -1.7337976292624883e-22
+      ],
+      "triad_phase_invariant_rad": -1.0711856949464493e-16,
+      "product_class": "positive",
+      "amplitudes": [
+        0.009083710816928482,
+        0.013348583125597833,
+        0.013348583125477797
+      ],
+      "amplitudes_complex": [
+        [
+          0.009083710816928482,
+          6.663388421111281e-19
+        ],
+        [
+          0.013348583125597833,
+          6.150820081025798e-19
+        ],
+        [
+          0.013348583125477797,
+          -3.0241532065043507e-18
+        ]
+      ],
+      "ratio": 0.6804999999999999,
+      "stationary_residual": 8.326672684688674e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8577922861195972e-07,
+            1.19233016487863e-07,
+            1.7198969332055114e-10,
+            1.561296578134197e-10,
+            1.3897191730727343e-10,
+            1.206865440916971e-10,
+            1.1638523478296747e-10,
+            9.112254700793798e-11,
+            8.480232488450312e-11
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8577922861195972e-07,
+            1.1923301646010742e-07,
+            1.7198969332055114e-10,
+            1.5612962311895018e-10,
+            1.3897192424616733e-10,
+            1.2068666205289347e-10,
+            1.1638533192748213e-10,
+            9.112268578581606e-11,
+            8.480230753726836e-11
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.6852499999999999,
+      "excess": 0.000640516904788336,
+      "odd_rate": -3.620197738474218e-05,
+      "odd_second_rate": -0.007313620341882321,
+      "odd_eigen_residual": 1.4976672855488577e-15,
+      "odd_second_eigen_residual": 1.6613027482801698e-11,
+      "odd_fd_residual": 1.351465287814526e-13,
+      "odd_second_fd_residual": 1.6616487954148786e-11,
+      "odd_observed_rate": -3.6201977379651104e-05,
+      "odd_second_observed_rate": -0.007313620341891391,
+      "phase_share": 0.9997714966572581,
+      "phase_fixed_rad": [
+        4.62303073175438e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.6234538401972706e-06,
+      "triad_product_complex": [
+        1.6234538401972706e-06,
+        7.505276994816646e-23
+      ],
+      "triad_phase_invariant_rad": 4.62303073175438e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.009135086788310057,
+        0.013331027783077497,
+        0.013331027782949683
+      ],
+      "amplitudes_complex": [
+        [
+          0.009135086788310057,
+          1.2301640162051596e-18
+        ],
+        [
+          0.013331027783077497,
+          7.688525101282247e-19
+        ],
+        [
+          0.013331027782949683,
+          -1.947759692324836e-18
+        ]
+      ],
+      "ratio": 0.6852499999999996,
+      "stationary_residual": 8.326672684688674e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8590094862103168e-07,
+            1.206602717532257e-07,
+            8.634894882453281e-11,
+            6.01904932145958e-11,
+            3.7376456096804844e-12
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8590094862103168e-07,
+            1.2066027181567573e-07,
+            8.6348934946745e-11,
+            6.019051576600098e-11,
+            3.737680304150004e-12
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.69,
+      "excess": 0.0006405734039158147,
+      "odd_rate": -3.61841052167744e-05,
+      "odd_second_rate": -0.007314445775519429,
+      "odd_eigen_residual": 2.508504162803217e-15,
+      "odd_second_eigen_residual": 1.8453431739298635e-11,
+      "odd_fd_residual": 1.3305752831708155e-13,
+      "odd_second_fd_residual": 1.8455377819575463e-11,
+      "odd_observed_rate": -3.61841052189911e-05,
+      "odd_second_observed_rate": -0.0073144457755214935,
+      "phase_share": 0.9997722405346517,
+      "phase_fixed_rad": [
+        -3.794112684505421e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.6283704535667938e-06,
+      "triad_product_complex": [
+        1.6283704535667938e-06,
+        -6.178220992951624e-23
+      ],
+      "triad_phase_invariant_rad": -3.794112684505424e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.009186508157594007,
+        0.013313779938609972,
+        0.013313779938474109
+      ],
+      "amplitudes_complex": [
+        [
+          0.009186508157594007,
+          3.587978380598382e-19
+        ],
+        [
+          0.013313779938609972,
+          1.2301640162051596e-18
+        ],
+        [
+          0.013313779938474109,
+          -2.255300696376126e-18
+        ]
+      ],
+      "ratio": 0.69,
+      "stationary_residual": 9.020562075079397e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8602950520307804e-07,
+            1.2320408552396467e-07,
+            1.2542888949695907e-10,
+            1.2487984951681241e-10,
+            1.1704078331509216e-10,
+            4.139634468547371e-11,
+            3.539638027127978e-11
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "unresolved_restart",
+          "phase_fixed_distance": null,
+          "residual_history": [
+            1.8602950520307804e-07,
+            1.2320408567662033e-07,
+            1.2542885480248955e-10,
+            1.2487984951681241e-10,
+            1.1704079025398606e-10,
+            4.139634468547371e-11,
+            3.539628659621208e-11
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.705,
+      "excess": 0.0006409711846037561,
+      "odd_rate": -3.6145422681821415e-05,
+      "odd_second_rate": -0.007317102378464169,
+      "odd_eigen_residual": 1.3144168027660705e-15,
+      "odd_second_eigen_residual": 2.2107370069351172e-12,
+      "odd_fd_residual": 1.3304818857661928e-13,
+      "odd_second_fd_residual": 2.2131677536514243e-12,
+      "odd_observed_rate": -3.614542268100865e-05,
+      "odd_second_observed_rate": -0.007317102378461637,
+      "phase_share": 0.999774517294402,
+      "phase_fixed_rad": [
+        9.284576635700475e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.644168735425828e-06,
+      "triad_product_complex": [
+        1.644168735425828e-06,
+        1.5265410626083843e-22
+      ],
+      "triad_phase_invariant_rad": 9.284576635700477e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.009349209102079726,
+        0.013261289506576127,
+        0.013261289506416002
+      ],
+      "amplitudes_complex": [
+        [
+          0.009349209102079726,
+          6.150820081025798e-19
+        ],
+        [
+          0.013261289506576127,
+          2.5628417004274156e-18
+        ],
+        [
+          0.013261289506416002,
+          -2.2040438623675774e-18
+        ]
+      ],
+      "ratio": 0.7050000000000001,
+      "stationary_residual": 8.326672684688674e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.72,
+      "excess": 0.0006416953994488581,
+      "odd_rate": -3.613272291302927e-05,
+      "odd_second_rate": -0.007319835242952433,
+      "odd_eigen_residual": 1.1546879970755425e-15,
+      "odd_second_eigen_residual": 3.202930460619567e-12,
+      "odd_fd_residual": 1.3093620204729175e-13,
+      "odd_second_fd_residual": 3.202723325562071e-12,
+      "odd_observed_rate": -3.6132722915208685e-05,
+      "odd_second_observed_rate": -0.007319835242951249,
+      "phase_share": 0.9997766712502794,
+      "phase_fixed_rad": [
+        -8.190372750623051e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.660389971413752e-06,
+      "triad_product_complex": [
+        1.660389971413752e-06,
+        -1.3599212777274977e-22
+      ],
+      "triad_phase_invariant_rad": -8.190372750623049e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.009512434911865824,
+        0.013211715155461734,
+        0.013211715155276665
+      ],
+      "amplitudes_complex": [
+        [
+          0.009512434911865824,
+          9.73879846162418e-19
+        ],
+        [
+          0.013211715155461734,
+          0.0
+        ],
+        [
+          0.013211715155276665,
+          -2.434699615406045e-18
+        ]
+      ],
+      "ratio": 0.7200000000000001,
+      "stationary_residual": 1.1102230246251565e-16,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.74,
+      "excess": 0.0006431553030947461,
+      "odd_rate": -3.615422053426798e-05,
+      "odd_second_rate": -0.007323598747795312,
+      "odd_eigen_residual": 1.5573898776067864e-15,
+      "odd_second_eigen_residual": 5.363018912575123e-12,
+      "odd_fd_residual": 1.3201878945426967e-13,
+      "odd_second_fd_residual": 5.367442859662033e-12,
+      "odd_observed_rate": -3.615422053485607e-05,
+      "odd_second_observed_rate": -0.007323598747793614,
+      "phase_share": 0.9997793226581274,
+      "phase_fixed_rad": [
+        -6.578965391015186e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.6826988693809143e-06,
+      "triad_product_complex": [
+        1.6826988693809143e-06,
+        -1.1070417625157416e-22
+      ],
+      "triad_phase_invariant_rad": -6.578965391015185e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.009730980765682493,
+        0.01314997400778676,
+        0.01314997400757132
+      ],
+      "amplitudes_complex": [
+        [
+          0.009730980765682493,
+          8.20109344136773e-19
+        ],
+        [
+          0.01314997400778676,
+          1.5377050202564495e-19
+        ],
+        [
+          0.01314997400757132,
+          -2.1271586113547552e-18
+        ]
+      ],
+      "ratio": 0.7400000000000002,
+      "stationary_residual": 6.245004513516506e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.76,
+      "excess": 0.0006451656002855721,
+      "odd_rate": -3.621746854098884e-05,
+      "odd_second_rate": -0.0073275007624789,
+      "odd_eigen_residual": 1.6902487118397365e-15,
+      "odd_second_eigen_residual": 9.325568862002285e-12,
+      "odd_fd_residual": 1.3225702695165784e-13,
+      "odd_second_fd_residual": 9.328370325609818e-12,
+      "odd_observed_rate": -3.6217468537898416e-05,
+      "odd_second_observed_rate": -0.007327500762478313,
+      "phase_share": 0.9997816840356268,
+      "phase_fixed_rad": [
+        -1.5885943729526743e-16,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.7058160506424076e-06,
+      "triad_product_complex": [
+        1.7058160506424076e-06,
+        -2.7098497793428835e-22
+      ],
+      "triad_phase_invariant_rad": -1.5885943729526746e-16,
+      "product_class": "positive",
+      "amplitudes": [
+        0.009950688405864275,
+        0.013093011060471909,
+        0.013093011060223566
+      ],
+      "amplitudes_complex": [
+        [
+          0.009950688405864275,
+          -2.562841700427416e-19
+        ],
+        [
+          0.013093011060471909,
+          1.3839345182308044e-18
+        ],
+        [
+          0.013093011060223566,
+          -3.126666874521447e-18
+        ]
+      ],
+      "ratio": 0.7599999999999996,
+      "stationary_residual": 1.2351231148954867e-15,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.78,
+      "excess": 0.0006477131212698155,
+      "odd_rate": -3.632044127022116e-05,
+      "odd_second_rate": -0.007331543619902847,
+      "odd_eigen_residual": 1.3421697217446581e-15,
+      "odd_second_eigen_residual": 1.7428129534354847e-11,
+      "odd_fd_residual": 1.312540572198793e-13,
+      "odd_second_fd_residual": 1.7430815717509133e-11,
+      "odd_observed_rate": -3.6320441272751166e-05,
+      "odd_second_observed_rate": -0.0073315436199057745,
+      "phase_share": 0.9997837128132439,
+      "phase_fixed_rad": [
+        -5.366711645306026e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.7297771945764987e-06,
+      "triad_product_complex": [
+        1.7297771945764987e-06,
+        -9.283215413918482e-23
+      ],
+      "triad_phase_invariant_rad": -5.3667116453060254e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.010171690194957748,
+        0.013040628455213041,
+        0.013040628454935031
+      ],
+      "amplitudes_complex": [
+        [
+          0.010171690194957748,
+          1.5377050202564495e-19
+        ],
+        [
+          0.013040628455213041,
+          1.127650348188063e-18
+        ],
+        [
+          0.013040628454935031,
+          -2.0246449433376584e-18
+        ]
+      ],
+      "ratio": 0.78,
+      "stationary_residual": 6.938893903907228e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.8,
+      "excess": 0.0006507872977197194,
+      "odd_rate": -3.646143924118661e-05,
+      "odd_second_rate": -0.00733573012080635,
+      "odd_eigen_residual": 2.447950243924783e-15,
+      "odd_second_eigen_residual": 2.217539041302833e-12,
+      "odd_fd_residual": 1.3057828407707564e-13,
+      "odd_second_fd_residual": 2.2196817008510455e-12,
+      "odd_observed_rate": -3.6461439238730635e-05,
+      "odd_second_observed_rate": -0.0073357301208015055,
+      "phase_share": 0.9997853651072272,
+      "phase_fixed_rad": [
+        3.254677567529122e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.7546207189359181e-06,
+      "triad_product_complex": [
+        1.7546207189359181e-06,
+        5.710724693442556e-23
+      ],
+      "triad_phase_invariant_rad": 3.2546775675291234e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.010394120382585477,
+        0.012992650478386398,
+        0.0129926504780773
+      ],
+      "amplitudes_complex": [
+        [
+          0.010394120382585477,
+          6.663388421111281e-19
+        ],
+        [
+          0.012992650478386398,
+          9.73879846162418e-19
+        ],
+        [
+          0.0129926504780773,
+          -1.3839345182308044e-18
+        ]
+      ],
+      "ratio": 0.7999999999999998,
+      "stationary_residual": 6.38378239159465e-16,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.825,
+      "excess": 0.0006553584039906726,
+      "odd_rate": -3.66890412322185e-05,
+      "odd_second_rate": -0.007341170258515106,
+      "odd_eigen_residual": 1.4136362215771534e-15,
+      "odd_second_eigen_residual": 6.0629734153627904e-12,
+      "odd_fd_residual": 1.3171702914245815e-13,
+      "odd_second_fd_residual": 6.0641272107018745e-12,
+      "odd_observed_rate": -3.6689041234891655e-05,
+      "odd_second_observed_rate": -0.007341170258517307,
+      "phase_share": 0.9997868317926725,
+      "phase_fixed_rad": [
+        -1.3325155884577044e-16,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.7869792223483904e-06,
+      "triad_product_complex": [
+        1.7869792223483904e-06,
+        -2.3811776700292565e-22
+      ],
+      "triad_phase_invariant_rad": -1.3325155884577044e-16,
+      "product_class": "positive",
+      "amplitudes": [
+        0.010674375265114416,
+        0.012938636685159828,
+        0.012938636684814514
+      ],
+      "amplitudes_complex": [
+        [
+          0.010674375265114416,
+          -1.5377050202564495e-19
+        ],
+        [
+          0.012938636685159828,
+          1.2301640162051596e-18
+        ],
+        [
+          0.012938636684814514,
+          -2.767869036461609e-18
+        ]
+      ],
+      "ratio": 0.825,
+      "stationary_residual": 7.632783294297951e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.85,
+      "excess": 0.0006607287572412285,
+      "odd_rate": -3.697170363947677e-05,
+      "odd_second_rate": -0.007346847352274755,
+      "odd_eigen_residual": 1.4653789447822657e-15,
+      "odd_second_eigen_residual": 1.8516104940746537e-11,
+      "odd_fd_residual": 1.2886967187620252e-13,
+      "odd_second_fd_residual": 1.8515005184817662e-11,
+      "odd_observed_rate": -3.697170364080543e-05,
+      "odd_second_observed_rate": -0.007346847352277423,
+      "phase_share": 0.999787546928085,
+      "phase_fixed_rad": [
+        -1.988086160987701e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.8208688435228035e-06,
+      "triad_product_complex": [
+        1.8208688435228035e-06,
+        -3.620044148781364e-23
+      ],
+      "triad_phase_invariant_rad": -1.9880861609877003e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.010957349276172082,
+        0.012890999148629404,
+        0.012890999148246072
+      ],
+      "amplitudes_complex": [
+        [
+          0.010957349276172082,
+          8.713661781453213e-19
+        ],
+        [
+          0.012890999148629404,
+          7.175956761196764e-19
+        ],
+        [
+          0.012890999148246072,
+          -1.999016526333384e-18
+        ]
+      ],
+      "ratio": 0.8500000000000003,
+      "stationary_residual": 1.8041124150158794e-16,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.875,
+      "excess": 0.00066689239215746,
+      "odd_rate": -3.7307829997001996e-05,
+      "odd_second_rate": -0.007352769923627989,
+      "odd_eigen_residual": 8.380379382462679e-16,
+      "odd_second_eigen_residual": 1.2481000643528511e-11,
+      "odd_fd_residual": 1.3039592212698752e-13,
+      "odd_second_fd_residual": 1.2481656652355607e-11,
+      "odd_observed_rate": -3.730782999663013e-05,
+      "odd_second_observed_rate": -0.00735276992363054,
+      "phase_share": 0.9997874134341292,
+      "phase_fixed_rad": [
+        9.68759461202591e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.8563854620235853e-06,
+      "triad_product_complex": [
+        1.8563854620235853e-06,
+        1.7983909799742916e-22
+      ],
+      "triad_phase_invariant_rad": 9.68759461202591e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.011243324749416297,
+        0.012849513999542494,
+        0.012849513999123329
+      ],
+      "amplitudes_complex": [
+        [
+          0.011243324749416297,
+          8.20109344136773e-19
+        ],
+        [
+          0.012849513999542494,
+          1.7171039392863686e-18
+        ],
+        [
+          0.012849513999123329,
+          -1.4095629352350787e-18
+        ]
+      ],
+      "ratio": 0.8749999999999999,
+      "stationary_residual": 6.591949208711867e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.9,
+      "excess": 0.0006738481532254565,
+      "odd_rate": -3.769634947481393e-05,
+      "odd_second_rate": -0.007358947665388027,
+      "odd_eigen_residual": 9.801402462534875e-16,
+      "odd_second_eigen_residual": 7.608504437416768e-12,
+      "odd_fd_residual": 1.2835711532211023e-13,
+      "odd_second_fd_residual": 7.61210739100589e-12,
+      "odd_observed_rate": -3.769634947767937e-05,
+      "odd_second_observed_rate": -0.007358947665389772,
+      "phase_share": 0.9997863286264747,
+      "phase_fixed_rad": [
+        5.51120338564074e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.893634047036233e-06,
+      "triad_product_complex": [
+        1.893634047036233e-06,
+        1.0436202371190661e-22
+      ],
+      "triad_phase_invariant_rad": 5.5112033856407384e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.011532594557008582,
+        0.01281399395245996,
+        0.01281399395200365
+      ],
+      "amplitudes_complex": [
+        [
+          0.011532594557008582,
+          1.7427323562906427e-18
+        ],
+        [
+          0.01281399395245996,
+          2.562841700427416e-19
+        ],
+        [
+          0.01281399395200365,
+          -1.486448186247901e-18
+        ]
+      ],
+      "ratio": 0.8999999999999966,
+      "stationary_residual": 7.632783294297951e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.925,
+      "excess": 0.0006815995018542451,
+      "odd_rate": -3.8136677993239054e-05,
+      "odd_second_rate": -0.007365391491673368,
+      "odd_eigen_residual": 9.79930834254916e-16,
+      "odd_second_eigen_residual": 2.9685893301234674e-12,
+      "odd_fd_residual": 1.2937143568307156e-13,
+      "odd_second_fd_residual": 2.974534934978008e-12,
+      "odd_observed_rate": -3.813667800009452e-05,
+      "odd_second_observed_rate": -0.007365391491679984,
+      "phase_share": 0.9997841832555188,
+      "phase_fixed_rad": [
+        -2.654848135882824e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.93272959250567e-06,
+      "triad_product_complex": [
+        1.93272959250567e-06,
+        -5.1311035558292444e-23
+      ],
+      "triad_phase_invariant_rad": -2.654848135882822e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.01182546391679857,
+        0.012784285315705156,
+        0.01278428531521068
+      ],
+      "amplitudes_complex": [
+        [
+          0.01182546391679857,
+          8.713661781453213e-19
+        ],
+        [
+          0.012784285315705156,
+          8.20109344136773e-19
+        ],
+        [
+          0.01278428531521068,
+          -2.101530194350481e-18
+        ]
+      ],
+      "ratio": 0.9249999999999997,
+      "stationary_residual": 9.020562075079397e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.95,
+      "excess": 0.0006901544050866406,
+      "odd_rate": -3.862869096171728e-05,
+      "odd_second_rate": -0.007372113605613184,
+      "odd_eigen_residual": 1.3644349091623542e-15,
+      "odd_second_eigen_residual": 6.591084439583238e-12,
+      "odd_fd_residual": 1.308455982850203e-13,
+      "odd_second_fd_residual": 6.592210815980462e-12,
+      "odd_observed_rate": -3.862869095963323e-05,
+      "odd_second_observed_rate": -0.00737211360561602,
+      "phase_share": 0.999780860406753,
+      "phase_fixed_rad": [
+        3.9006306832617675e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.9737981980913556e-06,
+      "triad_product_complex": [
+        1.9737981980913556e-06,
+        7.699057814041942e-23
+      ],
+      "triad_phase_invariant_rad": 3.9006306832617737e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012122252323921327,
+        0.01276026560439333,
+        0.01276026560386209
+      ],
+      "amplitudes_complex": [
+        [
+          0.012122252323921327,
+          2.152787028359029e-18
+        ],
+        [
+          0.01276026560439333,
+          1.127650348188063e-18
+        ],
+        [
+          0.01276026560386209,
+          -2.89601112148298e-18
+        ]
+      ],
+      "ratio": 0.9500000000000003,
+      "stationary_residual": 9.71445146547012e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.965,
+      "excess": 0.0006956780401072268,
+      "odd_rate": -3.894882139032774e-05,
+      "odd_second_rate": -0.007376286040240543,
+      "odd_eigen_residual": 8.532497456023715e-16,
+      "odd_second_eigen_residual": 6.209407392946937e-12,
+      "odd_fd_residual": 1.3052143155501808e-13,
+      "odd_second_fd_residual": 6.2101735246227665e-12,
+      "odd_observed_rate": -3.894882138853107e-05,
+      "odd_second_observed_rate": -0.0073762860402422185,
+      "phase_share": 0.9997782495744303,
+      "phase_fixed_rad": [
+        -1.0768132607983148e-16,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.999443470022067e-06,
+      "triad_product_complex": [
+        1.999443470022067e-06,
+        -2.15302724273636e-22
+      ],
+      "triad_phase_invariant_rad": -1.076813260798315e-16,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012302345478576556,
+        0.01274854453766299,
+        0.01274854453710708
+      ],
+      "amplitudes_complex": [
+        [
+          0.012302345478576556,
+          3.075410040512899e-19
+        ],
+        [
+          0.01274854453766299,
+          9.226230121538698e-19
+        ],
+        [
+          0.01274854453710708,
+          -2.6140985344359642e-18
+        ]
+      ],
+      "ratio": 0.9649999999999999,
+      "stationary_residual": 7.632783294297951e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.98,
+      "excess": 0.0007014988074059906,
+      "odd_rate": -3.928780819084654e-05,
+      "odd_second_rate": -0.007380566702608005,
+      "odd_eigen_residual": 9.388575295946668e-16,
+      "odd_second_eigen_residual": 7.005569822669847e-13,
+      "odd_fd_residual": 1.2981940906217561e-13,
+      "odd_second_fd_residual": 7.147549525343088e-13,
+      "odd_observed_rate": -3.928780818757542e-05,
+      "odd_second_observed_rate": -0.007380566702612064,
+      "phase_share": 0.9997751408354435,
+      "phase_fixed_rad": [
+        1.8903043851571105e-16,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.025880856142495e-06,
+      "triad_product_complex": [
+        2.025880856142495e-06,
+        3.8295314661719997e-22
+      ],
+      "triad_phase_invariant_rad": 1.8903043851571105e-16,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012484045723926501,
+        0.012738822167561338,
+        0.012738822166982544
+      ],
+      "amplitudes_complex": [
+        [
+          0.012484045723926501,
+          2.4603280324103192e-18
+        ],
+        [
+          0.012738822167561338,
+          2.4090711984017706e-18
+        ],
+        [
+          0.012738822166982544,
+          -2.5115848664188674e-18
+        ]
+      ],
+      "ratio": 0.9799999999999999,
+      "stationary_residual": 7.632783294297951e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.985,
+      "excess": 0.0007035057751629429,
+      "odd_rate": -3.94050270169366e-05,
+      "odd_second_rate": -0.007382018219703634,
+      "odd_eigen_residual": 1.0149711408709435e-15,
+      "odd_second_eigen_residual": 2.498179873487745e-13,
+      "odd_fd_residual": 1.321064146482204e-13,
+      "odd_second_fd_residual": 2.9590945133541114e-13,
+      "odd_observed_rate": -3.940502701680455e-05,
+      "odd_second_observed_rate": -0.0073820182197037775,
+      "phase_share": 0.9997739887383421,
+      "phase_fixed_rad": [
+        1.2931693798811605e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.0348751849996894e-06,
+      "triad_product_complex": [
+        2.0348751849996894e-06,
+        2.6314382811216085e-23
+      ],
+      "triad_phase_invariant_rad": 1.2931693798811597e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012544983050746047,
+        0.012736023402067876,
+        0.012736023401477404
+      ],
+      "amplitudes_complex": [
+        [
+          0.012544983050746047,
+          7.175956761196764e-19
+        ],
+        [
+          0.012736023402067876,
+          2.2040438623675774e-18
+        ],
+        [
+          0.012736023401477404,
+          -2.767869036461609e-18
+        ]
+      ],
+      "ratio": 0.9849999999999998,
+      "stationary_residual": 9.71445146547012e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.99,
+      "excess": 0.0007055463679260778,
+      "odd_rate": -3.9524371576282746e-05,
+      "odd_second_rate": -0.00738348226710317,
+      "odd_eigen_residual": 1.4173066959923367e-15,
+      "odd_second_eigen_residual": 2.3621690693523247e-12,
+      "odd_fd_residual": 1.2993762669636928e-13,
+      "odd_second_fd_residual": 2.3697570300590448e-12,
+      "odd_observed_rate": -3.9524371576361195e-05,
+      "odd_second_observed_rate": -0.007383482267104748,
+      "phase_share": 0.9997727767932368,
+      "phase_fixed_rad": [
+        -5.916074825047915e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.043962618493464e-06,
+      "triad_product_complex": [
+        2.043962618493464e-06,
+        -1.2092235790608196e-22
+      ],
+      "triad_phase_invariant_rad": -5.916074825047913e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012606110587747535,
+        0.01273344503842777,
+        0.012733445037829878
+      ],
+      "amplitudes_complex": [
+        [
+          0.012606110587747535,
+          1.5377050202564495e-18
+        ],
+        [
+          0.01273344503842777,
+          4.613115060769349e-19
+        ],
+        [
+          0.012733445037829878,
+          -2.767869036461609e-18
+        ]
+      ],
+      "ratio": 0.9900000000000001,
+      "stationary_residual": 7.771561172376096e-16,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 0.9924999999999999,
+      "excess": 0.0007065793259471297,
+      "odd_rate": -3.958484387145411e-05,
+      "odd_second_rate": -0.0073842190308731626,
+      "odd_eigen_residual": 1.8288398864855588e-15,
+      "odd_second_eigen_residual": 4.1417337817813185e-12,
+      "odd_fd_residual": 1.283193268356147e-13,
+      "odd_second_fd_residual": 4.143241084054965e-12,
+      "odd_observed_rate": -3.958484386739202e-05,
+      "odd_second_observed_rate": -0.007384219030876502,
+      "phase_share": 0.999772148009506,
+      "phase_fixed_rad": [
+        -5.806919079797792e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.048541661533877e-06,
+      "triad_product_complex": [
+        2.048541661533877e-06,
+        -1.1895715660121743e-22
+      ],
+      "triad_phase_invariant_rad": -5.806919079797793e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012636746610427073,
+        0.012732238398717446,
+        0.012732238398112931
+      ],
+      "amplitudes_complex": [
+        [
+          0.012636746610427073,
+          5.125683400854832e-19
+        ],
+        [
+          0.012732238398717446,
+          1.7427323562906427e-18
+        ],
+        [
+          0.012732238398112931,
+          -2.9985247895000764e-18
+        ]
+      ],
+      "ratio": 0.9924999999999998,
+      "stationary_residual": 6.522560269672795e-16,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 2.4772913089569137e-07,
+          "residual_history": [
+            2.0546005608662599e-07,
+            1.2183279450572737e-07,
+            9.062030292827927e-11,
+            7.80417397372446e-14
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 2.4764775104106555e-07,
+          "residual_history": [
+            2.0546005609356488e-07,
+            1.2183279449878848e-07,
+            9.062028211159756e-11,
+            7.802092305553288e-14
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.995,
+      "excess": 0.0007076207575131192,
+      "odd_rate": -3.964585134141885e-05,
+      "odd_second_rate": -0.007384958977871947,
+      "odd_eigen_residual": 1.870257430855563e-15,
+      "odd_second_eigen_residual": 1.0187704614242308e-12,
+      "odd_fd_residual": 1.3007349465085135e-13,
+      "odd_second_fd_residual": 1.0314511304795043e-12,
+      "odd_observed_rate": -3.96458513410286e-05,
+      "odd_second_observed_rate": -0.0073849589778736645,
+      "phase_share": 0.9997715038170494,
+      "phase_fixed_rad": [
+        -2.586627887197993e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.053144494456644e-06,
+      "triad_product_complex": [
+        2.053144494456644e-06,
+        -5.310720805808578e-23
+      ],
+      "triad_phase_invariant_rad": -2.5866278871979916e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.01266743133344336,
+        0.012731086767584436,
+        0.012731086766975082
+      ],
+      "amplitudes_complex": [
+        [
+          0.01266743133344336,
+          7.688525101282247e-19
+        ],
+        [
+          0.012731086767584436,
+          7.688525101282247e-19
+        ],
+        [
+          0.012731086766975082,
+          -1.8708744413120134e-18
+        ]
+      ],
+      "ratio": 0.995,
+      "stationary_residual": 8.239936510889834e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 1.794449654714743e-07,
+          "residual_history": [
+            2.0568478853455474e-07,
+            1.219354196779765e-07,
+            9.050180743708225e-11,
+            4.3201553445726404e-14
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 1.7942170012120967e-07,
+          "residual_history": [
+            2.0568478853455474e-07,
+            1.2193541969185429e-07,
+            9.050180049818835e-11,
+            4.3097470037167795e-14
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.9962500000000001,
+      "excess": 0.0007081446566798792,
+      "odd_rate": -3.967655609571352e-05,
+      "odd_second_rate": -0.00738533015010312,
+      "odd_eigen_residual": 1.0897090636668127e-15,
+      "odd_second_eigen_residual": 7.71637237861954e-13,
+      "odd_fd_residual": 1.3049159626484618e-13,
+      "odd_second_fd_residual": 7.889562451493893e-13,
+      "odd_observed_rate": -3.967655609740775e-05,
+      "odd_second_observed_rate": -0.0073853301501059935,
+      "phase_share": 0.999771175896174,
+      "phase_fixed_rad": [
+        5.656510484768944e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.0554548801114224e-06,
+      "triad_product_complex": [
+        2.0554548801114224e-06,
+        1.1626702080319756e-22
+      ],
+      "triad_phase_invariant_rad": 5.656510484768945e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.01268279206508798,
+        0.01273053155873927,
+        0.012730531558124926
+      ],
+      "amplitudes_complex": [
+        [
+          0.01268279206508798,
+          6.663388421111281e-19
+        ],
+        [
+          0.01273053155873927,
+          1.460819769243627e-18
+        ],
+        [
+          0.012730531558124926,
+          -1.4095629352350787e-18
+        ]
+      ],
+      "ratio": 0.9962500000000001,
+      "stationary_residual": 9.71445146547012e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 1.5134423825268192e-07,
+          "residual_history": [
+            2.0579772472967273e-07,
+            1.2198694511467156e-07,
+            9.047339266654575e-11,
+            2.977479374166592e-14
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 1.5154752250386752e-07,
+          "residual_history": [
+            2.0579772472967273e-07,
+            1.2198694509385488e-07,
+            9.047339266654575e-11,
+            2.969846590872294e-14
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 0.9975,
+      "excess": 0.0007086706540926528,
+      "odd_rate": -3.970739345282581e-05,
+      "odd_second_rate": -0.007385702117756687,
+      "odd_eigen_residual": 1.2400486905984843e-15,
+      "odd_second_eigen_residual": 5.9753971422077516e-12,
+      "odd_fd_residual": 1.3168498432392205e-13,
+      "odd_second_fd_residual": 5.977476530243139e-12,
+      "odd_observed_rate": -3.97073934548067e-05,
+      "odd_second_observed_rate": -0.007385702117759088,
+      "phase_share": 0.9997708440847413,
+      "phase_fixed_rad": [
+        -7.730001802433626e-18,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.0577711519344803e-06,
+      "triad_product_complex": [
+        2.0577711519344803e-06,
+        -1.590657471344937e-23
+      ],
+      "triad_phase_invariant_rad": -7.730001802433586e-18,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012698164856137594,
+        0.012729989831023032,
+        0.012729989830405733
+      ],
+      "amplitudes_complex": [
+        [
+          0.012698164856137594,
+          1.640218688273546e-18
+        ],
+        [
+          0.012729989831023032,
+          1.1789071821966112e-18
+        ],
+        [
+          0.012729989830405733,
+          -2.921639538487254e-18
+        ]
+      ],
+      "ratio": 0.9974999999999998,
+      "stationary_residual": 5.689893001203927e-15,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 1.5864021861079172e-07,
+          "residual_history": [
+            2.0591103495198881e-07,
+            1.2203860110665543e-07,
+            9.046597498896247e-11,
+            2.0324020244544272e-14
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 1.601660984026326e-07,
+          "residual_history": [
+            2.0591103495198881e-07,
+            1.2203860109971654e-07,
+            9.046598192785638e-11,
+            2.0344836926255994e-14
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 1.0,
+      "excess": 0.000709732164117582,
+      "odd_rate": -3.97696548994908e-05,
+      "odd_second_rate": -0.007386449211298385,
+      "odd_eigen_residual": 6.071336457859318e-15,
+      "odd_second_eigen_residual": 2.21122425760824e-13,
+      "odd_fd_residual": 1.3100530560162081e-13,
+      "odd_second_fd_residual": 2.628407472967185e-13,
+      "odd_observed_rate": -3.976965490457677e-05,
+      "odd_second_observed_rate": -0.00738644921130028,
+      "phase_share": 0.9997701666504752,
+      "phase_fixed_rad": [
+        6.644193343791521e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.062435520154313e-06,
+      "triad_product_complex": [
+        2.062435520154313e-06,
+        1.3703220355008489e-22
+      ],
+      "triad_phase_invariant_rad": 6.644193343791521e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012728975772916347,
+        0.012728975773229716,
+        0.01272897577260298
+      ],
+      "amplitudes_complex": [
+        [
+          0.012728975772916347,
+          1.3326776842222562e-18
+        ],
+        [
+          0.012728975773229716,
+          1.8708744413120134e-18
+        ],
+        [
+          0.01272897577260298,
+          -2.3578143643932224e-18
+        ]
+      ],
+      "ratio": 0.9999999999999999,
+      "stationary_residual": 8.326672684688674e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 1.687041143240452e-10,
+          "residual_history": [
+            2.061394134070249e-07,
+            1.2214255795672813e-07,
+            9.050428462220594e-11,
+            1.2559397966072083e-14
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 1.7021835281005414e-10,
+          "residual_history": [
+            2.061394134070249e-07,
+            1.2214255797060591e-07,
+            9.050429849999375e-11,
+            1.1823875212257917e-14
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 1.0025,
+      "excess": 0.0007107961055309274,
+      "odd_rate": -3.983209697799861e-05,
+      "odd_second_rate": -0.007386055657828683,
+      "odd_eigen_residual": 7.332495880762124e-16,
+      "odd_second_eigen_residual": 1.9731477354067157e-11,
+      "odd_fd_residual": 1.3195463119776762e-13,
+      "odd_second_fd_residual": 1.9729996465194854e-11,
+      "odd_observed_rate": -3.9832096980409354e-05,
+      "odd_second_observed_rate": -0.007386055657836274,
+      "phase_share": 0.9997694772799821,
+      "phase_fixed_rad": [
+        5.821225099927444e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.067097380927702e-06,
+      "triad_product_complex": [
+        2.067097380927702e-06,
+        1.2033039157850617e-22
+      ],
+      "triad_phase_invariant_rad": 5.821225099927442e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012759781369584174,
+        0.012727961466237269,
+        0.012727961465601493
+      ],
+      "amplitudes_complex": [
+        [
+          0.012759781369584174,
+          9.226230121538698e-19
+        ],
+        [
+          0.012727961466237269,
+          7.944809271324988e-19
+        ],
+        [
+          0.012727961465601493,
+          -9.73879846162418e-19
+        ]
+      ],
+      "ratio": 1.0024999999999995,
+      "stationary_residual": 9.71445146547012e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 5.0383644531522983e-08,
+          "residual_history": [
+            2.063366602994554e-07,
+            1.2221966415315588e-07,
+            9.02511329559097e-11,
+            1.6167622796103842e-14
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 4.910350810687991e-08,
+          "residual_history": [
+            2.063366602994554e-07,
+            1.2221966415315588e-07,
+            9.02511468336975e-11,
+            1.614680611439212e-14
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 1.00375,
+      "excess": 0.0007113328083192154,
+      "odd_rate": -3.986360989416404e-05,
+      "odd_second_rate": -0.0073857831150409,
+      "odd_eigen_residual": 1.2787852264400416e-15,
+      "odd_second_eigen_residual": 7.80710856760325e-12,
+      "odd_fd_residual": 1.329088837845567e-13,
+      "odd_second_fd_residual": 7.809108076152508e-12,
+      "odd_observed_rate": -3.9863609890215283e-05,
+      "odd_second_observed_rate": -0.007385783115051367,
+      "phase_share": 0.9997691256184023,
+      "phase_fixed_rad": [
+        1.6244178694117513e-16,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.0694441561940096e-06,
+      "triad_product_complex": [
+        2.0694441561940096e-06,
+        3.3616420670712726e-22
+      ],
+      "triad_phase_invariant_rad": 1.6244178694117513e-16,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012775216712301186,
+        0.012727488630260256,
+        0.01272748862961758
+      ],
+      "amplitudes_complex": [
+        [
+          0.012775216712301186,
+          2.255300696376126e-18
+        ],
+        [
+          0.012727488630260256,
+          1.7427323562906427e-18
+        ],
+        [
+          0.01272748862961758,
+          -1.9221312753205616e-18
+        ]
+      ],
+      "ratio": 1.0037499999999997,
+      "stationary_residual": 1.1102230246251565e-16,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 3.5848193365575936e-08,
+          "residual_history": [
+            2.0643613294485386e-07,
+            1.22258459418767e-07,
+            9.010667906261816e-11,
+            2.130240428499519e-14
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 3.566079985852074e-08,
+          "residual_history": [
+            2.0643613295179275e-07,
+            1.2225845938407254e-07,
+            9.010668600151206e-11,
+            2.130240428499519e-14
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 1.005,
+      "excess": 0.0007118716687586858,
+      "odd_rate": -3.9895258902467035e-05,
+      "odd_second_rate": -0.00738548302698061,
+      "odd_eigen_residual": 8.718547468847866e-16,
+      "odd_second_eigen_residual": 4.167453031379556e-12,
+      "odd_fd_residual": 1.3041348496896444e-13,
+      "odd_second_fd_residual": 4.1697336526603445e-12,
+      "odd_observed_rate": -3.9895258902625884e-05,
+      "odd_second_observed_rate": -0.007385483026979658,
+      "phase_share": 0.9997687699236659,
+      "phase_fixed_rad": [
+        -7.524825466902984e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.0717971315682122e-06,
+      "triad_product_complex": [
+        2.0717971315682122e-06,
+        -1.558991181788103e-22
+      ],
+      "triad_phase_invariant_rad": -7.52482546690298e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.01279066477906469,
+        0.012727029631233532,
+        0.012727029630586754
+      ],
+      "amplitudes_complex": [
+        [
+          0.01279066477906469,
+          1.8965028583162877e-18
+        ],
+        [
+          0.012727029631233532,
+          2.562841700427416e-19
+        ],
+        [
+          0.012727029630586754,
+          -3.1010384575171732e-18
+        ]
+      ],
+      "ratio": 1.0049999999999997,
+      "stationary_residual": 5.745404152435185e-15,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 2.2350770799205562e-08,
+          "residual_history": [
+            2.065359757455476e-07,
+            1.2229733716007107e-07,
+            8.999453959823711e-11,
+            2.7450264283856995e-14
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 2.238569916228673e-08,
+          "residual_history": [
+            2.0653597573166982e-07,
+            1.2229733718782665e-07,
+            8.999455347602492e-11,
+            2.741556981433746e-14
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 1.0074999999999998,
+      "excess": 0.0007129557923033617,
+      "odd_rate": -3.995896107811259e-05,
+      "odd_second_rate": -0.007384834866196233,
+      "odd_eigen_residual": 1.6377591917485707e-15,
+      "odd_second_eigen_residual": 1.1903967810075929e-12,
+      "odd_fd_residual": 1.3154327752296116e-13,
+      "odd_second_fd_residual": 1.1982501654405622e-12,
+      "odd_observed_rate": -3.9958961081918076e-05,
+      "odd_second_observed_rate": -0.0073848348662027075,
+      "phase_share": 0.9997680464094791,
+      "phase_fixed_rad": [
+        -2.2272155521594254e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.076521408777706e-06,
+      "triad_product_complex": [
+        2.076521408777706e-06,
+        -4.624860776021711e-23
+      ],
+      "triad_phase_invariant_rad": -2.2272155521594276e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012821598532497761,
+        0.01272615238990633,
+        0.012726152389245559
+      ],
+      "amplitudes_complex": [
+        [
+          0.012821598532497761,
+          2.0502733603419326e-19
+        ],
+        [
+          0.01272615238990633,
+          1.3070492672179821e-18
+        ],
+        [
+          0.012726152389245559,
+          -1.793989190299191e-18
+        ]
+      ],
+      "ratio": 1.0074999999999998,
+      "stationary_residual": 6.522560269672795e-16,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 3.2994668079828996e-08,
+          "residual_history": [
+            2.0673676481841596e-07,
+            1.2237533439374282e-07,
+            8.981317078937678e-11,
+            4.120315200140112e-14
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 3.299832162251082e-08,
+          "residual_history": [
+            2.0673676481147707e-07,
+            1.223753344145595e-07,
+            8.98132054838463e-11,
+            4.123090757701675e-14
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    },
+    {
+      "ratio_target": 1.01,
+      "excess": 0.0007140485428053487,
+      "odd_rate": -4.002320747287236e-05,
+      "odd_second_rate": -0.007384151810369777,
+      "odd_eigen_residual": 7.82902570754418e-16,
+      "odd_second_eigen_residual": 3.803683007295517e-13,
+      "odd_fd_residual": 1.3163643344533986e-13,
+      "odd_second_fd_residual": 4.0501665507896127e-13,
+      "odd_observed_rate": -4.002320747580592e-05,
+      "odd_second_observed_rate": -0.007384151810370717,
+      "phase_share": 0.9997673065525627,
+      "phase_fixed_rad": [
+        -6.779696827555331e-19,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.081270575425565e-06,
+      "triad_product_complex": [
+        2.081270575425565e-06,
+        -1.4110383517496368e-24
+      ],
+      "triad_phase_invariant_rad": -6.779696827555046e-19,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012852583398575148,
+        0.012725330097934785,
+        0.012725330097263527
+      ],
+      "amplitudes_complex": [
+        [
+          0.012852583398575148,
+          8.713661781453213e-19
+        ],
+        [
+          0.012725330097934785,
+          1.5889618542649977e-18
+        ],
+        [
+          0.012725330097263527,
+          -2.4603280324103192e-18
+        ]
+      ],
+      "ratio": 1.01,
+      "stationary_residual": 7.632783294297951e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 1.0150000000000001,
+      "excess": 0.0007162599933155766,
+      "odd_rate": -4.0153337205528494e-05,
+      "odd_second_rate": -0.007382738393477362,
+      "odd_eigen_residual": 8.448320966160083e-16,
+      "odd_second_eigen_residual": 4.1430310779408144e-13,
+      "odd_fd_residual": 1.3062384770965192e-13,
+      "odd_second_fd_residual": 4.3757611705155114e-13,
+      "odd_observed_rate": -4.015333720658956e-05,
+      "odd_second_observed_rate": -0.007382738393476165,
+      "phase_share": 0.9997657771930838,
+      "phase_fixed_rad": [
+        -9.562007115974458e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.0908441569975156e-06,
+      "triad_product_complex": [
+        2.0908441569975156e-06,
+        -1.9992666707603857e-22
+      ],
+      "triad_phase_invariant_rad": -9.562007115974456e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.01291470774385573,
+        0.012723849994296666,
+        0.012723849993596392
+      ],
+      "amplitudes_complex": [
+        [
+          0.01291470774385573,
+          8.20109344136773e-19
+        ],
+        [
+          0.012723849994296666,
+          1.2045355992008853e-18
+        ],
+        [
+          0.012723849993596392,
+          -3.229180542538544e-18
+        ]
+      ],
+      "ratio": 1.0150000000000003,
+      "stationary_residual": 6.938893903907228e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 1.02,
+      "excess": 0.0007185062157876317,
+      "odd_rate": -4.028566028180247e-05,
+      "odd_second_rate": -0.0073812962671230276,
+      "odd_eigen_residual": 2.193533923614982e-15,
+      "odd_second_eigen_residual": 7.591825310314417e-12,
+      "odd_fd_residual": 1.282871152047745e-13,
+      "odd_second_fd_residual": 7.595089689954603e-12,
+      "odd_observed_rate": -4.0285660278166206e-05,
+      "odd_second_observed_rate": -0.007381296267124493,
+      "phase_share": 0.9997641805612505,
+      "phase_fixed_rad": [
+        1.1849427270994786e-16,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.100519288924016e-06,
+      "triad_product_complex": [
+        2.100519288924016e-06,
+        2.488995054542681e-22
+      ],
+      "triad_phase_invariant_rad": 1.1849427270994783e-16,
+      "product_class": "positive",
+      "amplitudes": [
+        0.012977040872898665,
+        0.012722589091438549,
+        0.012722589090715697
+      ],
+      "amplitudes_complex": [
+        [
+          0.012977040872898665,
+          1.5377050202564495e-18
+        ],
+        [
+          0.012722589091438549,
+          1.640218688273546e-18
+        ],
+        [
+          0.012722589090715697,
+          -1.640218688273546e-18
+        ]
+      ],
+      "ratio": 1.02,
+      "stationary_residual": 8.326672684688674e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 1.0350000000000001,
+      "excess": 0.0007254557374457478,
+      "odd_rate": -4.0695931073808644e-05,
+      "odd_second_rate": -0.007376909619862482,
+      "odd_eigen_residual": 1.7455915495852224e-15,
+      "odd_second_eigen_residual": 1.928370893251167e-11,
+      "odd_fd_residual": 1.3196319253770815e-13,
+      "odd_second_fd_residual": 1.9286187470691144e-11,
+      "odd_observed_rate": -4.069593107233175e-05,
+      "odd_second_observed_rate": -0.007376909619865576,
+      "phase_share": 0.9997589737312595,
+      "phase_fixed_rad": [
+        1.0574258951823239e-16,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.130169219373653e-06,
+      "triad_product_complex": [
+        2.130169219373653e-06,
+        2.2524960936860173e-22
+      ],
+      "triad_phase_invariant_rad": 1.057425895182324e-16,
+      "product_class": "positive",
+      "amplitudes": [
+        0.013165325512392445,
+        0.01272012126841548,
+        0.01272012126760856
+      ],
+      "amplitudes_complex": [
+        [
+          0.013165325512392445,
+          2.6653553684445124e-18
+        ],
+        [
+          0.01272012126841548,
+          1.5377050202564495e-18
+        ],
+        [
+          0.01272012126760856,
+          -2.767869036461609e-18
+        ]
+      ],
+      "ratio": 1.0350000000000004,
+      "stationary_residual": 1.1102230246251565e-16,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 1.05,
+      "excess": 0.0007327265466485401,
+      "odd_rate": -4.1126482653530694e-05,
+      "odd_second_rate": -0.007372486391262201,
+      "odd_eigen_residual": 1.2025963235550472e-15,
+      "odd_second_eigen_residual": 3.4106462186014737e-12,
+      "odd_fd_residual": 1.358423661796707e-13,
+      "odd_second_fd_residual": 3.4074375891080986e-12,
+      "odd_observed_rate": -4.112648265248449e-05,
+      "odd_second_observed_rate": -0.007372486391264698,
+      "phase_share": 0.9997531124942164,
+      "phase_fixed_rad": [
+        -9.940034030047977e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.1607892626066644e-06,
+      "triad_product_complex": [
+        2.1607892626066644e-06,
+        -2.147831880207252e-22
+      ],
+      "triad_phase_invariant_rad": -9.940034030047978e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.013355608209203737,
+        0.012719626866349474,
+        0.012719626865467166
+      ],
+      "amplitudes_complex": [
+        [
+          0.013355608209203737,
+          7.175956761196764e-19
+        ],
+        [
+          0.012719626866349474,
+          3.075410040512899e-19
+        ],
+        [
+          0.012719626865467166,
+          -2.255300696376126e-18
+        ]
+      ],
+      "ratio": 1.05,
+      "stationary_residual": 4.6629367034256575e-15,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 1.0750000000000002,
+      "excess": 0.000745577845507725,
+      "odd_rate": -4.189045199354258e-05,
+      "odd_second_rate": -0.007365067490738397,
+      "odd_eigen_residual": 1.0665018073618118e-15,
+      "odd_second_eigen_residual": 3.16828829636151e-13,
+      "odd_fd_residual": 1.3248639418943118e-13,
+      "odd_second_fd_residual": 3.4304376720425573e-13,
+      "odd_observed_rate": -4.18904519948133e-05,
+      "odd_second_observed_rate": -0.007365067490733488,
+      "phase_share": 0.9997417821774357,
+      "phase_fixed_rad": [
+        4.909284618602859e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.214102166427958e-06,
+      "triad_product_complex": [
+        2.214102166427958e-06,
+        1.0869657709660036e-22
+      ],
+      "triad_phase_invariant_rad": 4.909284618602856e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.01367744136982154,
+        0.012723201274767641,
+        0.01272320127373755
+      ],
+      "amplitudes_complex": [
+        [
+          0.01367744136982154,
+          1.3326776842222562e-18
+        ],
+        [
+          0.012723201274767641,
+          1.127650348188063e-18
+        ],
+        [
+          0.01272320127373755,
+          -1.7427323562906427e-18
+        ]
+      ],
+      "ratio": 1.0749999999999997,
+      "stationary_residual": 2.7755575615628914e-16,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 1.1,
+      "excess": 0.0007593780546623833,
+      "odd_rate": -4.2714689944656214e-05,
+      "odd_second_rate": -0.007357590000889647,
+      "odd_eigen_residual": 3.531559479580033e-15,
+      "odd_second_eigen_residual": 6.953590861470659e-14,
+      "odd_fd_residual": 1.3865818188626e-13,
+      "odd_second_fd_residual": 1.5071775174670718e-13,
+      "odd_observed_rate": -4.271468994048547e-05,
+      "odd_second_observed_rate": -0.007357590000887541,
+      "phase_share": 0.9997283281219066,
+      "phase_fixed_rad": [
+        3.4767659006950805e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.270463000525156e-06,
+      "triad_product_complex": [
+        2.270463000525156e-06,
+        7.893868339015699e-23
+      ],
+      "triad_phase_invariant_rad": 3.4767659006950805e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.014005542415465443,
+        0.012732311287369581,
+        0.012732311286203944
+      ],
+      "amplitudes_complex": [
+        [
+          0.014005542415465443,
+          1.3326776842222562e-18
+        ],
+        [
+          0.012732311287369581,
+          1.3326776842222562e-18
+        ],
+        [
+          0.012732311286203944,
+          -2.101530194350481e-18
+        ]
+      ],
+      "ratio": 1.1000000000000003,
+      "stationary_residual": 8.326672684688674e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 1.15,
+      "excess": 0.0007900015193337437,
+      "odd_rate": -4.4557037915504694e-05,
+      "odd_second_rate": -0.007342409529433436,
+      "odd_eigen_residual": 1.4605576767627707e-15,
+      "odd_second_eigen_residual": 1.0786465495649787e-14,
+      "odd_fd_residual": 1.4223949446718421e-13,
+      "odd_second_fd_residual": 1.3581033387137564e-13,
+      "odd_observed_rate": -4.45570379149053e-05,
+      "odd_second_observed_rate": -0.007342409529436373,
+      "phase_share": 0.9996941545134187,
+      "phase_fixed_rad": [
+        2.079765072888328e-16,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.3933651524758297e-06,
+      "triad_product_complex": [
+        2.3933651524758297e-06,
+        4.977637250787278e-22
+      ],
+      "triad_phase_invariant_rad": 2.079765072888328e-16,
+      "product_class": "positive",
+      "amplitudes": [
+        0.01468255201382146,
+        0.012767436534200807,
+        0.012767436533314774
+      ],
+      "amplitudes_complex": [
+        [
+          0.01468255201382146,
+          4.203060388700962e-18
+        ],
+        [
+          0.012767436534200807,
+          1.2301640162051596e-18
+        ],
+        [
+          0.012767436533314774,
+          -2.2296722793718517e-18
+        ]
+      ],
+      "ratio": 1.15,
+      "stationary_residual": 9.71445146547012e-17,
+      "inversion_even_distance": 0.0
+    },
+    {
+      "ratio_target": 1.2,
+      "excess": 0.0008250163301224178,
+      "odd_rate": -4.668584099309925e-05,
+      "odd_second_rate": -0.007326822419182255,
+      "odd_eigen_residual": 1.6595458154807148e-15,
+      "odd_second_eigen_residual": 7.461921997802917e-15,
+      "odd_fd_residual": 1.451629711441342e-13,
+      "odd_second_fd_residual": 1.3676668608524768e-13,
+      "odd_observed_rate": -4.668584099671934e-05,
+      "odd_second_observed_rate": -0.007326822419185668,
+      "phase_share": 0.9996485350651745,
+      "phase_fixed_rad": [
+        -2.1979968733604174e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.5318818550870743e-06,
+      "triad_product_complex": [
+        2.5318818550870743e-06,
+        -5.565068401199362e-23
+      ],
+      "triad_phase_invariant_rad": -2.197996873360417e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.01539106395518513,
+        0.012825886629606454,
+        0.012825886629035435
+      ],
+      "amplitudes_complex": [
+        [
+          0.01539106395518513,
+          3.075410040512899e-19
+        ],
+        [
+          0.012825886629606454,
+          7.688525101282247e-19
+        ],
+        [
+          0.012825886629035435,
+          -1.3070492672179821e-18
+        ]
+      ],
+      "ratio": 1.2,
+      "stationary_residual": 6.938893903907228e-17,
+      "inversion_even_distance": 0.0,
+      "restarts": [
+        {
+          "sign": -1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 1.347980688392361e-06,
+          "residual_history": [
+            2.178643767752897e-07,
+            1.2316155070801749e-07,
+            9.31286575633905e-11,
+            8.991418720682987e-14
+          ]
+        },
+        {
+          "sign": 1,
+          "status": "local_return_modulo_translation",
+          "phase_fixed_distance": 1.3479806870889308e-06,
+          "residual_history": [
+            2.1786437678222859e-07,
+            1.2316155072189527e-07,
+            9.312866450228441e-11,
+            8.991418720682987e-14
+          ]
+        }
+      ],
+      "restart_sign_invariant": true
+    }
+  ],
+  "n25_refinement": [
+    {
+      "odd_rate": -3.973982836924517e-05,
+      "odd_second_rate": -0.007287462358178232,
+      "odd_eigen_residual": 1.436711988864774e-15,
+      "odd_second_eigen_residual": 6.233970346082056e-15,
+      "odd_fd_residual": 1.4226185847300127e-13,
+      "odd_second_fd_residual": 1.538562689784418e-13,
+      "odd_observed_rate": -3.9739828370223734e-05,
+      "odd_second_observed_rate": -0.007287462358183001,
+      "phase_share": 0.9997393313328568,
+      "phase_fixed_rad": [
+        2.28756711922575e-16,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.4605599144236242e-06,
+      "triad_product_complex": [
+        1.4605599144236242e-06,
+        3.341128835894658e-22
+      ],
+      "triad_phase_invariant_rad": 2.28756711922575e-16,
+      "product_class": "positive",
+      "amplitudes": [
+        0.0071474829590044845,
+        0.014294965918211966,
+        0.014294965918211429
+      ],
+      "amplitudes_complex": [
+        [
+          0.0071474829590044845,
+          1.6738925060858872e-18
+        ],
+        [
+          0.014294965918211966,
+          2.8754776337791558e-18
+        ],
+        [
+          0.014294965918211429,
+          -2.9531932455029166e-18
+        ]
+      ],
+      "ratio": 0.49999999999290906,
+      "n": 25,
+      "response_grid": 75,
+      "ratio_target": 0.5,
+      "stationary_residual": 3.365883960437799e-14,
+      "source_n": 19
+    },
+    {
+      "odd_rate": -3.622606897035752e-05,
+      "odd_second_rate": -0.0073126769058172725,
+      "odd_eigen_residual": 2.1685472514038914e-15,
+      "odd_second_eigen_residual": 2.2715291260562596e-12,
+      "odd_fd_residual": 1.350784033215486e-13,
+      "odd_second_fd_residual": 2.2763610002820245e-12,
+      "odd_observed_rate": -3.6226068968706046e-05,
+      "odd_second_observed_rate": -0.007312676905819325,
+      "phase_share": 0.9997706253851304,
+      "phase_fixed_rad": [
+        3.791453868225353e-17,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 1.6178288355674529e-06,
+      "triad_product_complex": [
+        1.6178288355674529e-06,
+        6.133923396738736e-23
+      ],
+      "triad_phase_invariant_rad": 3.791453868225352e-17,
+      "product_class": "positive",
+      "amplitudes": [
+        0.00907578253750992,
+        0.013351321236166159,
+        0.013351321236175108
+      ],
+      "amplitudes_complex": [
+        [
+          0.00907578253750992,
+          7.475501699142721e-19
+        ],
+        [
+          0.013351321236166159,
+          2.0562255601911754e-18
+        ],
+        [
+          0.013351321236175108,
+          -2.649732285438707e-18
+        ]
+      ],
+      "ratio": 0.6797666221169429,
+      "n": 25,
+      "response_grid": 75,
+      "ratio_target": 0.679739,
+      "stationary_residual": 2.724209746673978e-14,
+      "source_n": 19
+    },
+    {
+      "odd_rate": -4.6685840994431516e-05,
+      "odd_second_rate": -0.007326822419181145,
+      "odd_eigen_residual": 1.151221067981715e-15,
+      "odd_second_eigen_residual": 3.318325823930788e-14,
+      "odd_fd_residual": 1.47983127267904e-13,
+      "odd_second_fd_residual": 1.4625424444787223e-13,
+      "odd_observed_rate": -4.668584099070863e-05,
+      "odd_second_observed_rate": -0.00732682241918412,
+      "phase_share": 0.9996485350651763,
+      "phase_fixed_rad": [
+        1.0666252727549206e-16,
+        0.0,
+        0.0
+      ],
+      "phase_fix_residual": 0.0,
+      "triad_product": 2.531881855087757e-06,
+      "triad_product_complex": [
+        2.531881855087757e-06,
+        2.700569174266214e-22
+      ],
+      "triad_phase_invariant_rad": 1.0666252727549209e-16,
+      "product_class": "positive",
+      "amplitudes": [
+        0.015391063955185734,
+        0.012825886629615809,
+        0.012825886629029035
+      ],
+      "amplitudes_complex": [
+        [
+          0.015391063955185734,
+          2.627527824946204e-18
+        ],
+        [
+          0.012825886629615809,
+          2.509104035652854e-18
+        ],
+        [
+          0.012825886629029035,
+          -3.33066907387547e-18
+        ]
+      ],
+      "ratio": 1.1999999999999085,
+      "n": 25,
+      "response_grid": 75,
+      "ratio_target": 1.2,
+      "stationary_residual": 2.803399873352319e-14,
+      "source_n": 19
+    }
+  ],
+  "summary": {
+    "min_odd_rate": -4.668584099309925e-05,
+    "max_odd_rate": -3.613272291302927e-05,
+    "min_second_odd_rate": -0.007386449211298385,
+    "max_stationary_residual": 5.745404152435185e-15,
+    "max_odd_fd_residual": 1.451629711441342e-13,
+    "product_classes": [
+      "positive"
+    ],
+    "restart_interpretation": "phase-fixed local returns are separated from unresolved or unverified candidates; no candidate is a proved new branch",
+    "restart_sign_invariant": true,
+    "n25_representatives": 3,
+    "candidate_resolution_statuses": [
+      "converged"
+    ]
+  }
+}

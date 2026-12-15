@@ -1,0 +1,450 @@
+{
+  "format": "bressloff-oblique-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "exploratory oblique stationary solve",
+  "public_claim_level": "conditional numerical diagnostic",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated fields and metrics only",
+  "excess": 0.012,
+  "trials": [
+    {
+      "kind": "odd",
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 27,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0526315789473684,
+        "kernel": "wrapped",
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "period_factor": 0.95,
+      "peaks": [
+        {
+          "mode": [
+            3,
+            3
+          ],
+          "share": 0.49900345783283034,
+          "q_ratio": 1.0526315789473686,
+          "azimuth_deg": 59.99999999999999
+        },
+        {
+          "mode": [
+            3,
+            1
+          ],
+          "share": 0.49117571322520176,
+          "q_ratio": 0.9283337933559965,
+          "azimuth_deg": 19.106605350869096
+        },
+        {
+          "mode": [
+            3,
+            -1
+          ],
+          "share": 0.007952153786011143,
+          "q_ratio": 1.2651057106891188,
+          "azimuth_deg": 166.10211375198602
+        },
+        {
+          "mode": [
+            3,
+            5
+          ],
+          "share": 0.0007501722992918794,
+          "q_ratio": 1.529438225803745,
+          "azimuth_deg": 83.41322444637053
+        },
+        {
+          "mode": [
+            9,
+            7
+          ],
+          "share": 0.0002761307445989411,
+          "q_ratio": 2.8720536041657723,
+          "azimuth_deg": 47.783651160272726
+        },
+        {
+          "mode": [
+            9,
+            9
+          ],
+          "share": 0.000274658000833494,
+          "q_ratio": 3.1578947368421053,
+          "azimuth_deg": 59.99999999999999
+        }
+      ],
+      "residuals": [
+        0.0009414906737152812,
+        0.0035006764801210344,
+        0.0007469104733844323,
+        8.432051577880739e-05,
+        1.5701839707338294e-06,
+        5.516511691894266e-10,
+        3.1433189384699745e-15
+      ],
+      "stability": {
+        "translations": [
+          -4.457278192494371e-08,
+          -1.3121224428638728e-10
+        ],
+        "leading": -0.0005526840797746793,
+        "max_residual": 2.446710367269954e-14,
+        "rates": [
+          -1.3121224428638728e-10,
+          -4.457278192494371e-08,
+          -0.0005526840797746793,
+          -0.0027850196422268218,
+          -0.0027850196422269623,
+          -0.0030534631847432443
+        ],
+        "translation_shares": [
+          0.9971990383175163,
+          0.9995414721615163,
+          3.7375611179181987e-08,
+          1.15391976053854e-30,
+          1.3405085428014328e-32,
+          5.824587238267891e-30
+        ]
+      },
+      "field": {
+        "scale": 0.13333086424145962,
+        "xy_i8": "hR6UKsNGAV0uXzpOJCrz8c3ByKfloB6sWMl333ffWMkerOWgyKfNwfPxJCo6Ti5fAV3DRpQqmxnSMhlGSUVXMUQKFtTrq+CY+Jcrql7LeOZz7E7cCsLLuKzCr+DREQNEH2EYa/FiukaRJocU5gczHWAgbA9Y6iq9/Z3tkv+ZLrRd3XL+aQw+BPLtst+W5poBvS3vVhBqDmzsXLk4lRCP+Kj1R+5v+3bwXtIurv2X6JT2oyLHUPliIFU0JjPbH6AJigiSHbhB7WARbRVn907FH6PxoNS+yv7VduN44FzIJanwmtWe3bUF4jUaSUE7VA1Uyj+XJIUckiq+SPhhImYrWRI44AG90Lqz2KkUtFPQduNT0BS02Km6s73Q4AESOCtZImb4Yb5IkiqFHJckyj8NVDtUSUE1GgXi3bXVnvCaJalcyHjgR+7+1b7KoNSj8cUf904VZxFt7WC4QZIdigigCdsfJjNVNGIgUPkix/aj6JT9ly6uXtJ28G/75geo9Y/4lRC5OOxcDmwQau9WvS2aAZbmst/y7T4EaQxy/l3dLrT/me2S/Z0qvVjqbA9gIDMdmxmHFJEmukbxYhhrH2EDRNERr+Cswsu4CsJO3HPseOZeyyuq+JfgmOurFtREClcxSUUZRtIyhR6UKsNGAV0uXzpOJCrz8c3ByKfloB6sWMl333ffWMkerOWgyKfNwfPxJCo6Ti5fAV3DRpQqmxnSMhlGSUVXMUQKFtTrq+CY+Jcrql7LeOZz7E7cCsLLuKzCr+DREQNEH2EYa/FiukaRJocU5gczHWAgbA9Y6iq9/Z3tkv+ZLrRd3XL+aQw+BPLtst+W5poBvS3vVhBqDmzsXLk4lRCP+Kj1R+5v+3bwXtIurv2X6JT2oyLHUPliIFU0JjPbH6AJigiSHbhB7WARbRVn907FH6PxoNS+yv7VduN44FzIJanwmtWe3bUF4jUaSUE7VA1Uyj+XJIUckiq+SPhhImYrWRI44AG90Lqz2KkUtFPQduNT0BS02Km6s73Q4AESOCtZImb4Yb5IkiqFHJckyj8NVDtUSUE1GgXi3bXVnvCaJalcyHjgR+7+1b7KoNSj8cUf904VZxFt7WC4QZIdigigCdsfJjNVNGIgUPkix/aj6JT9ly6uXtJ28G/75geo9Y/4lRC5OOxcDmwQau9WvS2aAZbmst/y7T4EaQxy/l3dLrT/me2S/Z0qvVjqbA9gIDMdmxmHFJEmukbxYhhrH2EDRNERr+Cswsu4CsJO3HPseOZeyyuq+JfgmOurFtREClcxSUUZRtIyhR6UKsNGAV0uXzpOJCrz8c3ByKfloB6sWMl333ffWMkerOWgyKfNwfPxJCo6Ti5fAV3DRpQqmxnSMhlGSUVXMUQKFtTrq+CY+Jcrql7LeOZz7E7cCsLLuKzCr+DREQNEH2EYa/FiukaRJocU5gczHWAgbA9Y6iq9/Z3tkv+ZLrRd3XL+aQw+BPLtst+W5poBvS3vVhBqDmzsXLk4lRCP+Kj1R+5v+3bwXtIurv2X6JT2oyLHUPliIFU0JjPbH6AJigiSHbhB7WARbRVn907FH6PxoNS+yv7VduN44FzIJanwmtWe3bUF4jUaSUE7VA1Uyj+XJIUckiq+SPhhImYrWRI44AG90Lqz2KkUtFPQduNT0BS02Km6s73Q4AESOCtZImb4Yb5IkiqFHJckyj8NVDtUSUE1GgXi3bXVnvCaJalcyHjgR+7+1b7KoNSj8cUf904VZxFt7WC4QZIdigigCdsfJjNVNGIgUPkix/aj6JT9ly6uXtJ28G/75geo9Y/4lRC5OOxcDmwQau9WvS2aAZbmst/y7T4EaQxy/l3dLrT/me2S/Z0qvVjqbA9gIDMdmxmHFJEmukbxYhhrH2EDRNERr+Cswsu4CsJO3HPseOZeyyuq+JfgmOurFtREClcxSUUZRtIy"
+      }
+    },
+    {
+      "kind": "odd",
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0526315789473684,
+        "kernel": "wrapped",
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "period_factor": 0.95,
+      "peaks": [
+        {
+          "mode": [
+            3,
+            3
+          ],
+          "share": 0.49903507687765297,
+          "q_ratio": 1.0526315789473686,
+          "azimuth_deg": 59.99999999999999
+        },
+        {
+          "mode": [
+            3,
+            1
+          ],
+          "share": 0.49114820860994585,
+          "q_ratio": 0.9283337933559965,
+          "azimuth_deg": 19.106605350869096
+        },
+        {
+          "mode": [
+            3,
+            -1
+          ],
+          "share": 0.007950311850911117,
+          "q_ratio": 1.2651057106891188,
+          "azimuth_deg": 166.10211375198602
+        },
+        {
+          "mode": [
+            3,
+            5
+          ],
+          "share": 0.0007505252774791956,
+          "q_ratio": 1.529438225803745,
+          "azimuth_deg": 83.41322444637053
+        },
+        {
+          "mode": [
+            9,
+            7
+          ],
+          "share": 0.0002756523786506394,
+          "q_ratio": 2.8720536041657723,
+          "azimuth_deg": 47.783651160272726
+        },
+        {
+          "mode": [
+            9,
+            9
+          ],
+          "share": 0.00027469935363522656,
+          "q_ratio": 3.1578947368421053,
+          "azimuth_deg": 59.99999999999999
+        }
+      ],
+      "residuals": [
+        0.0009469917421368879,
+        0.0035132723140053335,
+        0.0007465880334770747,
+        8.53865288498179e-05,
+        1.5873592236759215e-06,
+        5.457488905236119e-10,
+        1.4675760606763788e-15
+      ],
+      "stability": {
+        "translations": [
+          -3.510908617751558e-11,
+          -8.35251430056181e-15
+        ],
+        "leading": -0.0005527746316221084,
+        "max_residual": 2.4228563377062608e-14,
+        "rates": [
+          -8.35251430056181e-15,
+          -3.510908617751558e-11,
+          -0.0005527746316221084,
+          -0.0027840012258856677,
+          -0.0027840012258859063,
+          -0.003052783816012956
+        ],
+        "translation_shares": [
+          0.999887116125135,
+          0.9999866670406399,
+          1.6246987537322508e-13,
+          1.2038967779769292e-29,
+          8.859712129680686e-31,
+          9.686717010591185e-31
+        ]
+      },
+      "field": {
+        "scale": 0.13326507610906885,
+        "xy_i8": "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"
+      }
+    },
+    {
+      "kind": "even",
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 27,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0526315789473684,
+        "kernel": "wrapped",
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "period_factor": 0.95,
+      "peaks": [
+        {
+          "mode": [
+            3,
+            1
+          ],
+          "share": 0.5008773430140782,
+          "q_ratio": 0.9283337933559969,
+          "azimuth_deg": 19.106605350869096
+        },
+        {
+          "mode": [
+            3,
+            3
+          ],
+          "share": 0.4830672012981643,
+          "q_ratio": 1.0526315789473686,
+          "azimuth_deg": 59.99999999999999
+        },
+        {
+          "mode": [
+            3,
+            -1
+          ],
+          "share": 0.012320884608508519,
+          "q_ratio": 1.2651057106891193,
+          "azimuth_deg": 166.10211375198602
+        },
+        {
+          "mode": [
+            3,
+            5
+          ],
+          "share": 0.0017847899867085653,
+          "q_ratio": 1.5294382258037453,
+          "azimuth_deg": 83.41322444637053
+        },
+        {
+          "mode": [
+            9,
+            9
+          ],
+          "share": 0.00037922496035676026,
+          "q_ratio": 3.1578947368421058,
+          "azimuth_deg": 59.99999999999999
+        },
+        {
+          "mode": [
+            9,
+            7
+          ],
+          "share": 0.00036410507691531975,
+          "q_ratio": 2.872053604165773,
+          "azimuth_deg": 47.78365116027273
+        }
+      ],
+      "residuals": [
+        0.0009438787566758561,
+        0.011607546823787784,
+        0.0029854729814778325,
+        0.0006452976366220498,
+        7.717541443513776e-05,
+        1.450162008032052e-06,
+        4.968819244943745e-10,
+        1.817990202823694e-15
+      ],
+      "stability": {
+        "translations": [
+          -2.714627936664512e-07,
+          2.1335847361318685e-09
+        ],
+        "leading": -0.00022265179678671612,
+        "max_residual": 5.568515034042603e-15,
+        "rates": [
+          2.1335847361318685e-09,
+          -2.714627936664512e-07,
+          -0.00022265179678671612,
+          -0.001969688900843276,
+          -0.0020100434023638276,
+          -0.0020100434023638592
+        ],
+        "translation_shares": [
+          0.9962103415839363,
+          0.999217185116043,
+          5.81076146553849e-29,
+          2.0521635179875245e-08,
+          3.145840638873358e-30,
+          5.79133159869827e-28
+        ]
+      },
+      "field": {
+        "scale": 0.12616138601612756,
+        "xy_i8": "iRCS/bDM4J4IjBuXFcT4FuVX7HIKbzhOYhl19XX1Yhk4Tgpv7HLlV/gWFcQblwiM4J6wzJL9ng3G3ACrLJxErEfdLyoTZA56JXFLS2sVde1t51IIHUDnYcZguEDC/uG0843ph8meo9COA40b5gMlzE64Yshj90w5LGsgey9tUEBpA2vWW8k24vkbxEOmRJskpujFqt2J3IjBpqHfkxebNbQwRvdm2nLjbA1QRixvGnsjaEEyWOpVuj6pErnV7acdkiaPC6DWw6Lgh+WLz6+w86cytFPVUwwwcvF282cZQ04Zcf93/V8WITDQMKAaku+iutGXAooTj/2ozNOd94gGkfm72grNTNhq+WosSVsUcvFbFCxJ+WrYas1M2gr5uwaR94jTnajMj/2KE5cCutHvohqSMKAw0BYh/V//dxlxQ05nGXbzRvcMMNVTtFOnMrDzz6/li+CHw6Kg1o8LkianHdXtErk+qVW6WOpBMiNoGnssb1BGbA1y42ba5gO0MJs1kxeh38Gm3IjdicWqpuibJKZExEP5GzbiW8lr1mkDUEAvbSB7LGtMOWP3YshOuCXMng2NG44Do9DJnumH843htML+uEDGYOdhHUBSCG3nde1rFUtLJXEOehNkLypH3USsLJwAq8bciRCS/bDM4J4IjBuXFcT4FuVX7HIKbzhOYhl19XX1Yhk4Tgpv7HLlV/gWFcQblwiM4J6wzJL9ng3G3ACrLJxErEfdLyoTZA56JXFLS2sVde1t51IIHUDnYcZguEDC/uG0843ph8meo9COA40b5gMlzE64Yshj90w5LGsgey9tUEBpA2vWW8k24vkbxEOmRJskpujFqt2J3IjBpqHfkxebNbQwRvdm2nLjbA1QRixvGnsjaEEyWOpVuj6pErnV7acdkiaPC6DWw6Lgh+WLz6+w86cytFPVUwwwcvF282cZQ04Zcf93/V8WITDQMKAaku+iutGXAooTj/2ozNOd94gGkfm72grNTNhq+WosSVsUcvFbFCxJ+WrYas1M2gr5uwaR94jTnajMj/2KE5cCutHvohqSMKAw0BYh/V//dxlxQ05nGXbzRvcMMNVTtFOnMrDzz6/li+CHw6Kg1o8LkianHdXtErk+qVW6WOpBMiNoGnssb1BGbA1y42ba5gO0MJs1kxeh38Gm3IjdicWqpuibJKZExEP5GzbiW8lr1mkDUEAvbSB7LGtMOWP3YshOuCXMng2NG44Do9DJnumH843htML+uEDGYOdhHUBSCG3nde1rFUtLJXEOehNkLypH3USsLJwAq8bciRCS/bDM4J4IjBuXFcT4FuVX7HIKbzhOYhl19XX1Yhk4Tgpv7HLlV/gWFcQblwiM4J6wzJL9ng3G3ACrLJxErEfdLyoTZA56JXFLS2sVde1t51IIHUDnYcZguEDC/uG0843ph8meo9COA40b5gMlzE64Yshj90w5LGsgey9tUEBpA2vWW8k24vkbxEOmRJskpujFqt2J3IjBpqHfkxebNbQwRvdm2nLjbA1QRixvGnsjaEEyWOpVuj6pErnV7acdkiaPC6DWw6Lgh+WLz6+w86cytFPVUwwwcvF282cZQ04Zcf93/V8WITDQMKAaku+iutGXAooTj/2ozNOd94gGkfm72grNTNhq+WosSVsUcvFbFCxJ+WrYas1M2gr5uwaR94jTnajMj/2KE5cCutHvohqSMKAw0BYh/V//dxlxQ05nGXbzRvcMMNVTtFOnMrDzz6/li+CHw6Kg1o8LkianHdXtErk+qVW6WOpBMiNoGnssb1BGbA1y42ba5gO0MJs1kxeh38Gm3IjdicWqpuibJKZExEP5GzbiW8lr1mkDUEAvbSB7LGtMOWP3YshOuCXMng2NG44Do9DJnumH843htML+uEDGYOdhHUBSCG3nde1rFUtLJXEOehNkLypH3USsLJwAq8bc"
+      }
+    },
+    {
+      "kind": "even",
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0526315789473684,
+        "kernel": "wrapped",
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "period_factor": 0.95,
+      "peaks": [
+        {
+          "mode": [
+            3,
+            1
+          ],
+          "share": 0.5008878073140995,
+          "q_ratio": 0.9283337933559969,
+          "azimuth_deg": 19.106605350869096
+        },
+        {
+          "mode": [
+            3,
+            3
+          ],
+          "share": 0.4830599007850509,
+          "q_ratio": 1.0526315789473686,
+          "azimuth_deg": 59.99999999999999
+        },
+        {
+          "mode": [
+            3,
+            -1
+          ],
+          "share": 0.01231672790610434,
+          "q_ratio": 1.2651057106891193,
+          "azimuth_deg": 166.10211375198602
+        },
+        {
+          "mode": [
+            3,
+            5
+          ],
+          "share": 0.001784656923617589,
+          "q_ratio": 1.5294382258037453,
+          "azimuth_deg": 83.41322444637053
+        },
+        {
+          "mode": [
+            9,
+            9
+          ],
+          "share": 0.00037886323733041726,
+          "q_ratio": 3.1578947368421058,
+          "azimuth_deg": 59.99999999999999
+        },
+        {
+          "mode": [
+            9,
+            7
+          ],
+          "share": 0.00036480836110378353,
+          "q_ratio": 2.872053604165773,
+          "azimuth_deg": 47.78365116027273
+        }
+      ],
+      "residuals": [
+        0.0009443518308844684,
+        0.01189338624655184,
+        0.0030410577430137753,
+        0.0006613837157120883,
+        7.787620562155206e-05,
+        1.462914877736754e-06,
+        4.979623935419397e-10,
+        1.908195823574488e-15
+      ],
+      "stability": {
+        "translations": [
+          -4.905721590750987e-10,
+          6.262313594684778e-13
+        ],
+        "leading": -0.0002227119555900536,
+        "max_residual": 7.490218125979976e-15,
+        "rates": [
+          6.262313594684778e-13,
+          -4.905721590750987e-10,
+          -0.0002227119555900536,
+          -0.0019691797539615106,
+          -0.002009100572528594,
+          -0.0020091005725286224
+        ],
+        "translation_shares": [
+          0.9997896430755839,
+          0.9999715058643902,
+          1.2243978705688411e-30,
+          5.794145428073492e-13,
+          3.0564894507528404e-30,
+          1.5464459428446992e-29
+        ]
+      },
+      "field": {
+        "scale": 0.12630486268506994,
+        "xy_i8": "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"
+      }
+    }
+  ]
+}

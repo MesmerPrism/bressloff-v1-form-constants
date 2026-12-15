@@ -46,13 +46,84 @@ struct BolelliGeneratedWidthEstimate {
 
 const GENERATED_DECAY_WIDTH_MIN_R_SQUARED: f64 = 0.70;
 const GENERATED_DECAY_WIDTH_MIN_POINTS: usize = 8;
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn equation_88_scales_match_the_first_two_figure_5_widths() {
+        // Approximate axis readings, independent of the pole implementation.
+        for (scale, reference) in [(0.2, 0.56), (1.0, 2.8)] {
+            let config = BolelliReportConfig {
+                sigma_exc: source_sigma(scale),
+                sigma_inh: source_sigma(2. * scale),
+                ..Default::default()
+            };
+            let width = bolelli_figure5_curve_point(&config, 100.)
+                .target_width_principal_pole
+                .unwrap();
+            assert!((width / reference - 1.).abs() < 0.05, "{width}");
+        }
+        let config = BolelliReportConfig::default();
+        assert!((config.sigma_exc - 0.4 / (2_f64.sqrt() * PI)).abs() < 1e-12);
+        assert!(bolelli_source_parameter_match(&config));
+    }
+
+    #[test]
+    fn harmonic_width_tracks_source_without_looking_up_the_pole() {
+        let report = bolelli_time_periodic_report(BolelliReportConfig::default()).unwrap();
+        for row in report.frequency_sweep {
+            assert!(row.source_target.generated_width_comparable);
+            assert!(
+                row.source_target.relative_width_error.unwrap() < 0.1,
+                "lambda {} error {:?}",
+                row.frequency_lambda,
+                row.source_target.relative_width_error
+            );
+        }
+    }
+
+    #[test]
+    fn mismatched_gain_disables_source_comparison() {
+        assert!(!bolelli_source_parameter_match(&BolelliReportConfig {
+            mu: 0.35,
+            ..Default::default()
+        }));
+    }
+
+    #[test]
+    fn harmonic_fit_survives_grid_refinement_but_rejects_an_unresolved_tail() {
+        let base = BolelliReportConfig::default();
+        let fine = BolelliReportConfig {
+            n: 2 * base.n,
+            ..base.clone()
+        };
+        for &lambda in &base.frequencies {
+            let a = generated_pole_convention_width(&base, lambda);
+            let b = generated_pole_convention_width(&fine, lambda);
+            assert!(a.fit_pass && b.fit_pass);
+            assert!((a.width.unwrap() / b.width.unwrap() - 1.0).abs() < 0.05);
+        }
+        let coarse = BolelliReportConfig {
+            n: 48,
+            ..base.clone()
+        };
+        let no_drive = BolelliReportConfig {
+            drive_amplitude: 0.0,
+            ..base
+        };
+        assert!(!generated_pole_convention_width(&coarse, 2.0).fit_pass);
+        assert!(!generated_pole_convention_width(&no_drive, 2.0).fit_pass);
+    }
+}
 const FIGURE5_POLE_RESIDUAL_TOLERANCE: f64 = 1.0e-8;
 const FIGURE5_LAMBDA_SAMPLES: [f64; 10] =
     [2.0, 5.0, 8.0, 10.0, 20.0, 30.0, 40.0, 60.0, 80.0, 100.0];
 const FIGURE5_SOURCE_KERNEL_PAIRS: [(f64, f64, &str); 3] = [
-    (0.2, 0.4, "(0.2/sqrt(2*pi), 0.4/sqrt(2*pi))"),
-    (1.0, 2.0, "(1/sqrt(2*pi), 2/sqrt(2*pi))"),
-    (0.4, 0.8, "(0.4/sqrt(2*pi), 0.8/sqrt(2*pi))"),
+    (0.2, 0.4, "(0.2/(sqrt(2)*pi), 0.4/(sqrt(2)*pi))"),
+    (1.0, 2.0, "(1/(sqrt(2)*pi), 2/(sqrt(2)*pi))"),
+    (0.4, 0.8, "(0.4/(sqrt(2)*pi), 0.8/(sqrt(2)*pi))"),
 ];
 
 pub(crate) fn bolelli_time_periodic_report(
@@ -104,10 +175,10 @@ pub(crate) fn bolelli_time_periodic_report(
         model_family: MODEL_FAMILY_LOCALIZED_PERIODIC,
         source_key: "bolelli-prandi-2025",
         status: "generated-first-pass-diagnostic",
-        note: "Generated Bolelli-Prandi-style localized time-periodic input diagnostics. This report checks period locking, phase, generated stripe-width metrics, accepted source-side principal-pole width conventions, source-equation Figure 5 curve samples, and a generated decay-width estimate in the same pole convention; it is not a source-figure reproduction or generated-width calibration claim.",
+        note: "Generated Bolelli-Prandi-style localized time-periodic input diagnostics. This report checks period locking, phase, generated stripe-width metrics, accepted source-side principal-pole width conventions, source-equation Figure 5 curve samples, and a generated harmonic phase-width estimate in the same pole convention; it is not a source-figure reproduction or generated-width calibration claim.",
         rights_status: "generated outputs only; no copied paper figures or full text",
         solver: BolelliReportSolver {
-            method: "explicit Euler integration to a periodic state after warmup",
+            method: "Euler time traces after warmup and independent complex harmonic response via a convergent convolution series",
             boundary_model: "one-dimensional periodic cortical coordinate",
             transfer_function: "linear response with localized time-periodic external input",
             claim_level: "first-pass diagnostic",
@@ -154,10 +225,7 @@ fn representative_frequency(config: &BolelliReportConfig) -> f64 {
 fn bolelli_report_parameters(config: &BolelliReportConfig) -> BolelliReportParameters {
     let dx = bolelli_dx(config);
     let kernel = bolelli_kernel_offsets(dx, config.sigma_exc, config.sigma_inh, config.inhibition);
-    let approximate_kernel_l1 = kernel
-        .iter()
-        .map(|(_, weight)| weight.abs() * dx)
-        .sum::<f64>();
+    let approximate_kernel_l1 = kernel.iter().map(|(_, weight)| weight.abs()).sum::<f64>();
     BolelliReportParameters {
         n: config.n,
         domain_min: config.domain_min,
@@ -218,7 +286,7 @@ fn bolelli_generated_example(
         },
         expected_behavior: "periodic response locked to localized flicker with a generated stripe-width diagnostic",
         public_claim_level: "source-target comparison",
-        note: "Uses generated profiles, numeric period metrics, an equation-derived pole-width target, and a generated decay-width estimate in the same pole convention; source figure comparison remains deferred.",
+        note: "Uses generated profiles, numeric period metrics, an equation-derived pole-width target, and a generated harmonic phase-width estimate in the same pole convention; source figure comparison remains deferred.",
     }
 }
 
@@ -253,7 +321,7 @@ fn bolelli_figure5_source_curves() -> BolelliFigure5SourceCurves {
             "Bolelli-Prandi 2025 Figure 5 and Section 4.3.1; generated from public equations, not digitized source panels",
         derivation: "For each source DoG pair and lambda sample, solve 1 +/- i*lambda = omega_hat(z), report Re z0, Im z0, width=1/(2*Re z0), and the Proposition 4.17 dominant-inhibitory asymptotic width.",
         source_parameter_set:
-            "Figure 5 source families with k=1 and (sigma_exc,sigma_inh) in {(0.2,0.4),(1,2),(0.4,0.8)}/sqrt(2*pi), lambda in [2,100]",
+            "Figure 5 source families with k=1 and (sigma_exc,sigma_inh) in {(0.2,0.4),(1,2),(0.4,0.8)}/(sqrt(2)*pi), lambda in [2,100]",
         lambda_range: [2.0, 100.0],
         sample_grid_kind: "repo-generated lambda samples over the source Figure 5 range; no paper curve pixels or source-panel crops",
         pole_residual_tolerance: FIGURE5_POLE_RESIDUAL_TOLERANCE,
@@ -267,7 +335,7 @@ fn bolelli_figure5_source_curves() -> BolelliFigure5SourceCurves {
         } else {
             "source-equation-curve-diagnostic-review"
         },
-        note: "This block provides public-safe numeric source-equation curve samples for the paper's Figure 5 target families. It is not digitized source-panel data and does not allow calibration language.",
+        note: "Equation 88 uses a/(sqrt(2)*pi). The first two widths agree approximately with Figure 5c at lambda 100. The third pair follows the printed equation and gives a larger width than the plotted curve. This discrepancy remains open.",
     }
 }
 
@@ -423,12 +491,8 @@ fn bolelli_frequency_run(
         dt,
         total_steps,
     });
-    let source_target = bolelli_pole_width_comparison(
-        config,
-        frequency_lambda,
-        metrics.stripe_width_half_max,
-        &amplitude_profile,
-    );
+    let source_target =
+        bolelli_pole_width_comparison(config, frequency_lambda, metrics.stripe_width_half_max);
     metrics.source_target_comparison = source_target.source_target_comparison;
     metrics.calibrated = source_target.calibrated;
     BolelliRunOutput {
@@ -516,12 +580,11 @@ fn bolelli_pole_width_comparison(
     config: &BolelliReportConfig,
     frequency_lambda: f64,
     generated_width_half_max: f64,
-    amplitude_profile: &[f64],
 ) -> BolelliPoleWidthComparison {
     let source_parameter_match = bolelli_source_parameter_match(config);
     let lambda_in_source_range = (2.0..=100.0).contains(&frequency_lambda);
     let pole_residual_tolerance = 1.0e-8;
-    let generated_width_estimate = generated_pole_convention_width(config, amplitude_profile);
+    let generated_width_estimate = generated_pole_convention_width(config, frequency_lambda);
     if let Some((pole, pole_residual)) = principal_pole_root(config, frequency_lambda) {
         let pole = Complex::new(pole.re, pole.im.abs());
         let target_width = 1.0 / (2.0 * pole.re);
@@ -549,7 +612,7 @@ fn bolelli_pole_width_comparison(
                 "Bolelli-Prandi 2025 Section 4.3.1 / Proposition 4.17; no source figure data",
             pole_equation: "1 +/- i*lambda = omega_hat(z)",
             fourier_convention: "source convention: omega_hat(z)=exp(-2*pi^2*sigma_exc^2*z^2)-k*exp(-2*pi^2*sigma_inh^2*z^2)",
-            source_parameter_set: "Figure 5 source families with k=1 and (sigma_exc,sigma_inh) in {(0.2,0.4),(1,2),(0.4,0.8)}/sqrt(2*pi)",
+            source_parameter_set: "Figure 5 source families with k=1 and (sigma_exc,sigma_inh) in {(0.2,0.4),(1,2),(0.4,0.8)}/(sqrt(2)*pi)",
             source_parameter_match,
             source_lambda_range: [2.0, 100.0],
             lambda_in_source_range,
@@ -571,15 +634,16 @@ fn bolelli_pole_width_comparison(
             generated_width_half_max,
             generated_width_pole_convention: generated_width_estimate.width,
             generated_width_decay_rate: generated_width_estimate.decay_rate,
+            generated_spatial_frequency: generated_width_estimate.width.map(|w| 0.5/w),
             generated_width_fit_r_squared: generated_width_estimate.fit_r_squared,
             generated_width_fit_points: generated_width_estimate.fit_points,
             generated_width_fit_min_r_squared: GENERATED_DECAY_WIDTH_MIN_R_SQUARED,
-            generated_width_comparison_convention: "generated decay-width estimate uses the source pole convention width=1/(2*alpha), where alpha is fitted from the generated unforced-side amplitude envelope; generated half-max support remains an auxiliary finite-domain renderer metric",
+            generated_width_comparison_convention: "width = 1/(2*abs(spatial frequency)) from unwrapped harmonic phase over 8 to 13 inhibitory standard deviations on the unforced side, clipped before the periodic midpoint. Log-amplitude decay is reported separately.",
             generated_width_comparable,
             generated_width_residual_status: if generated_width_comparable {
-                "diagnostic-comparable: generated decay-width estimate shares the source pole-width convention, but calibration remains disallowed without source-figure residuals"
+                "diagnostic-comparable: generated harmonic phase-width estimate shares the source pole-width convention, but calibration remains disallowed without source-figure residuals"
             } else {
-                "not-accepted: generated decay-width fit did not meet the source-convention diagnostic quality gate"
+                "not-accepted: generated harmonic phase-width fit did not meet the source-convention diagnostic quality gate"
             },
             absolute_width_error,
             relative_width_error,
@@ -591,7 +655,7 @@ fn bolelli_pole_width_comparison(
             } else {
                 "source-pole-target-outside-validation-window"
             },
-            note: "Accepts the source-side pole equation and width convention. The generated decay-width estimate now uses the same width convention when the envelope fit passes; the generated half-max support remains auxiliary and no calibration claim is allowed.",
+            note: "Accepts the source-side pole equation and width convention. The generated harmonic phase-width estimate now uses the same width convention when the phase fit passes; the generated half-max support remains auxiliary and no calibration claim is allowed.",
         }
     } else {
         BolelliPoleWidthComparison {
@@ -600,7 +664,7 @@ fn bolelli_pole_width_comparison(
                 "Bolelli-Prandi 2025 Section 4.3.1 / Proposition 4.17; no source figure data",
             pole_equation: "1 +/- i*lambda = omega_hat(z)",
             fourier_convention: "source convention: omega_hat(z)=exp(-2*pi^2*sigma_exc^2*z^2)-k*exp(-2*pi^2*sigma_inh^2*z^2)",
-            source_parameter_set: "Figure 5 source families with k=1 and (sigma_exc,sigma_inh) in {(0.2,0.4),(1,2),(0.4,0.8)}/sqrt(2*pi)",
+            source_parameter_set: "Figure 5 source families with k=1 and (sigma_exc,sigma_inh) in {(0.2,0.4),(1,2),(0.4,0.8)}/(sqrt(2)*pi)",
             source_parameter_match,
             source_lambda_range: [2.0, 100.0],
             lambda_in_source_range,
@@ -622,10 +686,11 @@ fn bolelli_pole_width_comparison(
             generated_width_half_max,
             generated_width_pole_convention: generated_width_estimate.width,
             generated_width_decay_rate: generated_width_estimate.decay_rate,
+            generated_spatial_frequency: generated_width_estimate.width.map(|w| 0.5/w),
             generated_width_fit_r_squared: generated_width_estimate.fit_r_squared,
             generated_width_fit_points: generated_width_estimate.fit_points,
             generated_width_fit_min_r_squared: GENERATED_DECAY_WIDTH_MIN_R_SQUARED,
-            generated_width_comparison_convention: "generated decay-width estimate uses the source pole convention width=1/(2*alpha), where alpha is fitted from the generated unforced-side amplitude envelope; generated half-max support remains an auxiliary finite-domain renderer metric",
+            generated_width_comparison_convention: "width = 1/(2*abs(spatial frequency)) from unwrapped harmonic phase over 8 to 13 inhibitory standard deviations on the unforced side, clipped before the periodic midpoint. Log-amplitude decay is reported separately.",
             generated_width_comparable: false,
             generated_width_residual_status:
                 "not-accepted: source principal-pole target was unresolved",
@@ -641,7 +706,7 @@ fn bolelli_pole_width_comparison(
 }
 
 fn bolelli_source_parameter_match(config: &BolelliReportConfig) -> bool {
-    if (config.inhibition - 1.0).abs() > 1.0e-10 {
+    if (config.inhibition - 1.0).abs() > 1.0e-10 || (config.mu - 1.0).abs() > 1.0e-10 {
         return false;
     }
     let source_pairs = [(0.2, 0.4), (1.0, 2.0), (0.4, 0.8)];
@@ -651,8 +716,9 @@ fn bolelli_source_parameter_match(config: &BolelliReportConfig) -> bool {
     })
 }
 
-fn source_sigma(scale: f64) -> f64 {
-    scale / (2.0 * PI).sqrt()
+pub(super) fn source_sigma(scale: f64) -> f64 {
+    // Equation (88) puts only the 2 under the radical.
+    scale / (2.0_f64.sqrt() * PI)
 }
 
 fn dominant_inhibitory_width_approximation(
@@ -843,59 +909,89 @@ fn half_max_width(values: &[f64], dx: f64) -> (f64, f64) {
     )
 }
 
+// The pole's real part controls spatial phase. Its imaginary part controls
+// decay, so the log-amplitude slope alone cannot identify stripe width.
+// Compute the generated first harmonic independently of the pole solver.
+// Iterating individual terms keeps the very weak far-field signal above
+// local roundoff without subtracting a much larger static component.
 fn generated_pole_convention_width(
     config: &BolelliReportConfig,
-    amplitude_profile: &[f64],
+    lambda: f64,
 ) -> BolelliGeneratedWidthEstimate {
-    let x_values = bolelli_x_values(config);
+    use rustfft::num_complex::Complex64;
     let dx = bolelli_dx(config);
-    let max_amplitude = amplitude_profile.iter().copied().fold(0.0, f64::max);
-    if max_amplitude <= 1.0e-12 || x_values.len() != amplitude_profile.len() {
+    let kernel = bolelli_kernel_offsets(dx, config.sigma_exc, config.sigma_inh, config.inhibition);
+    let gain = Complex64::new(1.0, lambda).inv();
+    let ratio = config.mu * gain.norm() * kernel.iter().map(|(_, k)| k.abs()).sum::<f64>();
+    if ratio >= 1.0 || config.drive_amplitude == 0.0 || config.domain_min >= 0.0 {
         return empty_generated_width_estimate(0);
     }
-
-    let fit_window_max = (config.domain_max - config.domain_min).abs() * 0.30;
-    let candidates = x_values
-        .iter()
-        .zip(amplitude_profile.iter())
-        .filter_map(|(x, amplitude)| {
-            if *x >= dx
-                && *x <= fit_window_max
-                && amplitude.is_finite()
-                && *amplitude > max_amplitude * 1.0e-4
-            {
-                Some((*x, *amplitude))
-            } else {
-                None
-            }
+    let xs = bolelli_x_values(config);
+    // Keep away from the driven edge and its periodic image.
+    let indices: Vec<_> = (0..xs.len())
+        .filter(|&i| {
+            xs[i] >= 8.0 * config.sigma_inh
+                && xs[i] <= (13.0 * config.sigma_inh).min(0.45 * config.domain_max)
         })
-        .collect::<Vec<_>>();
-
-    if candidates.len() < GENERATED_DECAY_WIDTH_MIN_POINTS {
-        return empty_generated_width_estimate(candidates.len());
+        .collect();
+    if indices.len() < GENERATED_DECAY_WIDTH_MIN_POINTS || dx > config.sigma_exc {
+        return empty_generated_width_estimate(indices.len());
     }
-
-    let baseline = candidates
+    let mut term: Vec<_> = xs
         .iter()
-        .map(|(_, amplitude)| *amplitude)
-        .fold(f64::INFINITY, f64::min)
-        .min(max_amplitude * 0.05);
-    let points = candidates
-        .iter()
-        .filter_map(|(x, amplitude)| {
-            let adjusted = amplitude - baseline;
-            if adjusted > max_amplitude * 1.0e-5 {
-                Some((*x, adjusted.ln()))
-            } else {
-                None
-            }
-        })
-        .collect::<Vec<_>>();
-
-    if points.len() < GENERATED_DECAY_WIDTH_MIN_POINTS {
-        return empty_generated_width_estimate(points.len());
+        .map(|x| gain * (config.drive_amplitude * heaviside(-*x)))
+        .collect();
+    let mut response = term.clone();
+    let mut next = vec![Complex64::default(); config.n];
+    let mut converged = false;
+    for _ in 0..128 {
+        for (i, dest) in next.iter_mut().enumerate() {
+            let sum: Complex64 = kernel
+                .iter()
+                .map(|(off, k)| {
+                    let j = (i as isize + off).rem_euclid(config.n as isize) as usize;
+                    term[j] * *k
+                })
+                .sum();
+            *dest = gain * config.mu * sum;
+            response[i] += *dest;
+        }
+        std::mem::swap(&mut term, &mut next);
+        let bound = term.iter().map(|v| v.norm()).fold(0., f64::max) * ratio / (1.0 - ratio);
+        if indices
+            .iter()
+            .all(|&i| response[i].norm() > 0.0 && bound < 1e-8 * response[i].norm())
+        {
+            converged = true;
+            break;
+        }
     }
+    if !converged {
+        return empty_generated_width_estimate(indices.len());
+    }
+    let mut phase = 0.0;
+    let mut phases = Vec::new();
+    let mut attenuation = Vec::new();
+    for &i in &indices {
+        if i != indices[0] {
+            phase += (response[i] / response[i - 1]).arg();
+        }
+        phases.push((xs[i], phase / (2.0 * PI)));
+        attenuation.push((xs[i], response[i].norm().ln()));
+    }
+    let (frequency, r2) = linear_fit(&phases);
+    let (decay, _) = linear_fit(&attenuation);
+    let width = (frequency.abs() > 1e-12 && frequency.is_finite()).then(|| 0.5 / frequency.abs());
+    BolelliGeneratedWidthEstimate {
+        width,
+        decay_rate: Some(-decay),
+        fit_r_squared: Some(r2),
+        fit_points: indices.len(),
+        fit_pass: width.is_some() && decay < 0.0 && r2 >= GENERATED_DECAY_WIDTH_MIN_R_SQUARED,
+    }
+}
 
+fn linear_fit(points: &[(f64, f64)]) -> (f64, f64) {
     let count = points.len() as f64;
     let mean_x = points.iter().map(|(x, _)| *x).sum::<f64>() / count;
     let mean_y = points.iter().map(|(_, y)| *y).sum::<f64>() / count;
@@ -903,45 +999,20 @@ fn generated_pole_convention_width(
         .iter()
         .map(|(x, _)| (x - mean_x).powi(2))
         .sum::<f64>();
-    if variance_x <= 1.0e-12 {
-        return empty_generated_width_estimate(points.len());
-    }
-    let covariance_xy = points
-        .iter()
-        .map(|(x, y)| (x - mean_x) * (y - mean_y))
-        .sum::<f64>();
-    let slope = covariance_xy / variance_x;
-    let intercept = mean_y - slope * mean_x;
-    let total_sum_squares = points
+    let variance_y = points
         .iter()
         .map(|(_, y)| (y - mean_y).powi(2))
         .sum::<f64>();
-    let residual_sum_squares = points
+    let covariance = points
         .iter()
-        .map(|(x, y)| (y - (intercept + slope * x)).powi(2))
+        .map(|(x, y)| (x - mean_x) * (y - mean_y))
         .sum::<f64>();
-    let r_squared = if total_sum_squares > 1.0e-12 {
-        1.0 - residual_sum_squares / total_sum_squares
+    let r2 = if variance_y > 1e-12 {
+        (covariance.powi(2) / (variance_x * variance_y)).clamp(0.0, 1.0)
     } else {
         0.0
     };
-    let decay_rate = -slope;
-    let width = if decay_rate.is_finite() && decay_rate > 1.0e-12 {
-        Some(1.0 / (2.0 * decay_rate))
-    } else {
-        None
-    };
-    let fit_pass = width.is_some()
-        && r_squared.is_finite()
-        && r_squared >= GENERATED_DECAY_WIDTH_MIN_R_SQUARED
-        && points.len() >= GENERATED_DECAY_WIDTH_MIN_POINTS;
-    BolelliGeneratedWidthEstimate {
-        width,
-        decay_rate: Some(decay_rate),
-        fit_r_squared: Some(r_squared),
-        fit_points: points.len(),
-        fit_pass,
-    }
+    (covariance / variance_x, r2)
 }
 
 fn empty_generated_width_estimate(fit_points: usize) -> BolelliGeneratedWidthEstimate {
@@ -988,7 +1059,7 @@ fn bolelli_kernel_offsets(
     sigma_inh: f64,
     inhibition: f64,
 ) -> Vec<(isize, f64)> {
-    let radius = ((4.0 * sigma_inh.max(sigma_exc)) / dx).ceil().max(1.0) as isize;
+    let radius = ((8.0 * sigma_inh.max(sigma_exc)) / dx).ceil().max(1.0) as isize;
     (-radius..=radius)
         .map(|offset| {
             let x = offset as f64 * dx;
@@ -1030,7 +1101,7 @@ fn bolelli_x_values(config: &BolelliReportConfig) -> Vec<f64> {
 }
 
 fn bolelli_dx(config: &BolelliReportConfig) -> f64 {
-    (config.domain_max - config.domain_min) / (config.n.saturating_sub(1).max(1) as f64)
+    (config.domain_max - config.domain_min) / config.n as f64
 }
 
 #[derive(Clone, Copy, Debug)]

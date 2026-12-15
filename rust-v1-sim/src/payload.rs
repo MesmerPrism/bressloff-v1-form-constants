@@ -64,6 +64,7 @@ pub(crate) struct Structure {
 
 #[derive(Default)]
 pub(crate) struct ServerState {
+    pub(crate) generation: Mutex<()>,
     pub(crate) structures: Mutex<HashMap<StructureKey, Arc<Structure>>>,
     pub(crate) payloads: Mutex<HashMap<String, Arc<Payload>>>,
 }
@@ -91,6 +92,8 @@ pub(crate) struct Payload {
     pub(crate) rule: Option<RuleDetails>,
     pub(crate) calibration: Option<CalibrationReport>,
     pub(crate) orientation_channels: Option<OrientationChannelPayload>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub(crate) orientation_moments: Option<OrientationMoments>,
     pub(crate) params: PayloadParams,
     pub(crate) metrics: Metrics,
     pub(crate) warmup: Warmup,
@@ -255,7 +258,7 @@ pub(crate) fn coerce_params(raw: &HashMap<String, String>) -> FrameParams {
         high = defaults.high_percentile;
     }
 
-    FrameParams {
+    let mut params = FrameParams {
         paper_preset: defaults.paper_preset,
         rule_preset: defaults.rule_preset,
         generator: match raw.get("generator").map(String::as_str) {
@@ -273,6 +276,7 @@ pub(crate) fn coerce_params(raw: &HashMap<String, String>) -> FrameParams {
             Some("rhombic") => PatternPreset::Rhombic,
             Some("hex_pi") => PatternPreset::HexPi,
             Some("triangle") => PatternPreset::Triangle,
+            Some("patchwork_quilt") => PatternPreset::PatchworkQuilt,
             _ => defaults.pattern,
         },
         contour_mode: match raw.get("contour_mode").map(String::as_str) {
@@ -413,7 +417,14 @@ pub(crate) fn coerce_params(raw: &HashMap<String, String>) -> FrameParams {
             0.0,
             0.2,
         ),
+    };
+    if matches!(params.generator, Generator::Planform)
+        && params.pattern == PatternPreset::PatchworkQuilt
+    {
+        params.parity = Parity::Odd;
+        params.contour_mode = ContourMode::Contoured;
     }
+    params
 }
 
 pub(crate) fn get_usize(
@@ -444,6 +455,7 @@ pub(crate) fn get_f64(
 ) -> f64 {
     raw.get(key)
         .and_then(|value| value.parse::<f64>().ok())
+        .filter(|value| value.is_finite())
         .unwrap_or(default)
         .clamp(min, max)
 }
@@ -459,6 +471,7 @@ pub(crate) fn generate_payload(
     state: &ServerState,
 ) -> Result<Payload, Box<dyn std::error::Error>> {
     let started = Instant::now();
+    let mut moments = Vec::new();
     let (
         mut frames,
         mut times,
@@ -470,7 +483,8 @@ pub(crate) fn generate_payload(
         Generator::Dynamics => {
             let (structure, cache_hit) = get_structure(params, state);
             let built = Instant::now();
-            let (frames, times, orientation_frames) = simulate_frames(params, &structure);
+            let (frames, times, orientation_frames) =
+                simulate_frames(params, &structure, &mut moments);
             let solved = Instant::now();
             (
                 frames,
@@ -580,6 +594,12 @@ pub(crate) fn generate_payload(
         rule,
         calibration,
         orientation_channels,
+        orientation_moments: (!moments.is_empty()).then(|| OrientationMoments {
+            format: "axial-first-moment-u8-v1",
+            order: "frame,row,col,phi_pi_over_256,selectivity_over_255",
+            data_base64: general_purpose::STANDARD
+                .encode(&moments[warmup.dropped_frames * params.n * params.n * 2..]),
+        }),
         params: PayloadParams {
             model_family: params.generator.model_family(),
             paper_preset: params.paper_preset.as_str(),
@@ -658,11 +678,12 @@ pub(crate) fn get_structure(params: FrameParams, state: &ServerState) -> (Arc<St
         return (structure, true);
     }
     let structure = Arc::new(Structure::new(params.n, params.m, params.r0));
-    state
-        .structures
-        .lock()
-        .unwrap()
-        .insert(key, Arc::clone(&structure));
+    crate::server::cache_insert(
+        &mut state.structures.lock().unwrap(),
+        key,
+        Arc::clone(&structure),
+        2,
+    );
     (structure, false)
 }
 
@@ -739,10 +760,44 @@ impl Structure {
     }
 }
 
+#[derive(Serialize)]
+pub(crate) struct OrientationMoments {
+    format: &'static str,
+    order: &'static str,
+    data_base64: String,
+}
+
+fn orientation_basis(m: usize) -> Vec<(f64, f64)> {
+    (0..m)
+        .map(|k| (2. * PI * k as f64 / m as f64).sin_cos())
+        .collect()
+}
+
+fn append_orientation_moments(state: &[f64], basis: &[(f64, f64)], out: &mut Vec<u8>) {
+    for cell in state.chunks_exact(basis.len()) {
+        let (mut x, mut y, mut mass) = (0., 0., 0.);
+        for (&value, &(sin, cos)) in cell.iter().zip(basis) {
+            x += value * cos;
+            y += value * sin;
+            mass += value.abs();
+        }
+        let magnitude = x.hypot(y);
+        if magnitude <= 1e-12 * mass {
+            out.extend([0, 0]);
+            continue;
+        }
+        let phi = (y.atan2(x).rem_euclid(2. * PI) * 128. / PI).round() as u16;
+        out.extend([phi as u8, (255. * magnitude / mass).round() as u8]);
+    }
+}
+
 pub(crate) fn simulate_frames(
     params: FrameParams,
     structure: &Structure,
+    moments: &mut Vec<u8>,
 ) -> (Vec<f32>, Vec<f64>, Option<Vec<f32>>) {
+    let basis = orientation_basis(params.m);
+    moments.reserve(params.frames * params.n * params.n * 2);
     let total_dim = params.n * params.n * params.m;
     let mut rng = SplitMix64::new(params.seed);
     let mut state: Vec<f64> = (0..total_dim)
@@ -786,6 +841,7 @@ pub(crate) fn simulate_frames(
 
         times.push(target_t);
         append_scalar_frame(&state, params, &mut frames);
+        append_orientation_moments(&state, &basis, moments);
         if let Some(channels) = orientation_frames.as_mut() {
             channels.extend(state.iter().map(|value| *value as f32));
         }
@@ -1307,6 +1363,18 @@ impl SplitMix64 {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn compact_orientation_tracks_axial_preference() {
+        let mut bytes = Vec::new();
+        let basis = orientation_basis(4);
+        append_orientation_moments(
+            &[1., 0., 0., 0., 0., 0., 2., 0., 1., 1., 1., 1.],
+            &basis,
+            &mut bytes,
+        );
+        assert_eq!(bytes, [0, 255, 128, 255, 0, 0]);
+    }
 
     #[test]
     fn smoke_generates_payload() {

@@ -1,0 +1,153 @@
+{
+  "format": "bressloff-retinal-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "roll comparison across editions",
+  "public_claim_level": "diagnostic",
+  "rights_status": "summary metrics only",
+  "calibration_claim_allowed": false,
+  "versions": {
+    "author": {
+      "url": "https://www.asc.ohio-state.edu/golubitsky.4/reprintweb-0.5/output/papers/final.pdf",
+      "sha256": "72c8deb0a00d51f69ee9822250002e407157b598b60e17b540a426f71e78b9f0",
+      "panels": {
+        "31b": {
+          "cortical_panel": "21b",
+          "cortical_count": 2701,
+          "cortical_axis_deg": -5.215121775938085e-15,
+          "count": 777,
+          "mean_axial_error_deg": 0.10666556518634185,
+          "signed_power": 0.9994059283696823,
+          "magnitude": 0.9994059314433864,
+          "pixel_vote": 0.7630987264525948
+        },
+        "32b": {
+          "cortical_panel": "22b",
+          "cortical_count": 2701,
+          "cortical_axis_deg": -44.98377077488389,
+          "count": 777,
+          "mean_axial_error_deg": 0.1488309694392806,
+          "signed_power": -0.9993672335844251,
+          "magnitude": 0.9993673345933157,
+          "pixel_vote": -0.7839938829885817
+        },
+        "33b": {
+          "cortical_panel": "23b",
+          "cortical_count": 3176,
+          "cortical_axis_deg": 22.4982849548584,
+          "count": 894,
+          "mean_axial_error_deg": 0.1957684355700058,
+          "signed_power": 0.9989169179118398,
+          "magnitude": 0.9989169361475916,
+          "pixel_vote": 0.7748062181536499
+        },
+        "34b": {
+          "cortical_panel": "24b",
+          "cortical_count": 3176,
+          "cortical_axis_deg": -22.50196476477595,
+          "count": 894,
+          "mean_axial_error_deg": 0.144193817221973,
+          "signed_power": -0.9989570593677947,
+          "magnitude": 0.9989570594637908,
+          "pixel_vote": -0.7841018232195799
+        }
+      },
+      "pair": {
+        "matched_centers": 894,
+        "unmatched_first": 0,
+        "unmatched_second": 0,
+        "max_center_distance": 0.0021524953376681087,
+        "mean_center_distance": 0.0003981217534906175,
+        "mean_axial_difference_deg": 44.99537131356187
+      }
+    },
+    "journal": {
+      "url": "https://doi.org/10.1098/rstb.2000.0769",
+      "sha256": "26713615a5e3424a2b23b808d065e7a4ec391210de8e3efaf408a6844dcd073a",
+      "panels": {
+        "31b": {
+          "cortical_panel": "21b",
+          "cortical_count": 2701,
+          "cortical_axis_deg": 1.6119467307444988e-15,
+          "count": 777,
+          "mean_axial_error_deg": 0.10700142933023972,
+          "signed_power": 0.9993846564759968,
+          "magnitude": 0.9993846597102112,
+          "pixel_vote": 0.7663371848863342
+        },
+        "32b": {
+          "cortical_panel": "22b",
+          "cortical_count": 2701,
+          "cortical_axis_deg": -44.98288229756337,
+          "count": 777,
+          "mean_axial_error_deg": 0.14809423432064941,
+          "signed_power": -0.9993766297440122,
+          "magnitude": 0.9993767164687534,
+          "pixel_vote": -0.7830370582946135
+        },
+        "33b": {
+          "cortical_panel": "23b",
+          "cortical_count": 3176,
+          "cortical_axis_deg": 22.496415698706315,
+          "count": 895,
+          "mean_axial_error_deg": 0.19631336263404395,
+          "signed_power": 0.9989347164756394,
+          "magnitude": 0.9989347292231516,
+          "pixel_vote": 0.7735489841522408
+        },
+        "34b": {
+          "cortical_panel": "24b",
+          "cortical_count": 3176,
+          "cortical_axis_deg": -22.502064640595542,
+          "count": 895,
+          "mean_axial_error_deg": 44.80483836719301,
+          "signed_power": 0.9989552830114572,
+          "magnitude": 0.9989552984165445,
+          "pixel_vote": 0.7738481123852999
+        }
+      },
+      "pair": {
+        "matched_centers": 895,
+        "unmatched_first": 0,
+        "unmatched_second": 0,
+        "max_center_distance": 0.00018775938824903043,
+        "mean_center_distance": 3.395220681835098e-05,
+        "mean_axial_difference_deg": 0.011532177579536274
+      }
+    }
+  },
+  "cross_version": {
+    "31b": {
+      "matched_centers": 777,
+      "unmatched_first": 0,
+      "unmatched_second": 0,
+      "max_center_distance": 0.0006189388752525245,
+      "mean_center_distance": 0.00047793890667423376,
+      "mean_axial_difference_deg": 0.00421246254112372
+    },
+    "32b": {
+      "matched_centers": 777,
+      "unmatched_first": 0,
+      "unmatched_second": 0,
+      "max_center_distance": 0.0006423249513112511,
+      "mean_center_distance": 0.00047646509522136093,
+      "mean_axial_difference_deg": 0.008689817245165314
+    },
+    "33b": {
+      "matched_centers": 894,
+      "unmatched_first": 0,
+      "unmatched_second": 1,
+      "max_center_distance": 0.0006221531463295112,
+      "mean_center_distance": 0.00047028056079318403,
+      "mean_axial_difference_deg": 0.01070973565424553
+    },
+    "34b": {
+      "matched_centers": 894,
+      "unmatched_first": 0,
+      "unmatched_second": 1,
+      "max_center_distance": 0.002283704748900721,
+      "mean_center_distance": 0.0006803271757191052,
+      "mean_axial_difference_deg": 44.9954182784466
+    }
+  }
+}

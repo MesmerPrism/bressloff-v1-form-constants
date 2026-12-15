@@ -108,6 +108,7 @@ pub(crate) enum PatternPreset {
     Rhombic,
     HexPi,
     Triangle,
+    PatchworkQuilt,
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -139,6 +140,7 @@ impl PatternPreset {
             PatternPreset::Rhombic => "rhombic",
             PatternPreset::HexPi => "hex_pi",
             PatternPreset::Triangle => "triangle",
+            PatternPreset::PatchworkQuilt => "patchwork_quilt",
         }
     }
 }

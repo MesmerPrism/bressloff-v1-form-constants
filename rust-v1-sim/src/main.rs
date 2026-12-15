@@ -153,6 +153,9 @@ struct CalibrationCheck {
 #[derive(Serialize)]
 struct CalibrationRun {
     preset: PaperPresetDetails,
+    selector: &'static str,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    curve_metrics: Option<serde_json::Value>,
     status: &'static str,
     rendered_contour_mode: &'static str,
     rendered_parity: &'static str,
@@ -172,6 +175,8 @@ struct CalibrationRun {
 #[derive(Serialize)]
 struct StabilityCalibrationRun {
     id: &'static str,
+    selector: &'static str,
+    curve_metrics: Option<serde_json::Value>,
     label: &'static str,
     source_key: &'static str,
     source_page: &'static str,
@@ -332,6 +337,9 @@ struct RuleFloquetReport {
 #[derive(Clone, Copy, Debug, Serialize)]
 struct RuleOrbitSummary {
     period_ms: f64,
+    closure_linf: f64,
+    shooting_iterations: usize,
+    closed: bool,
     samples: usize,
     e_min: f64,
     e_max: f64,
@@ -734,6 +742,10 @@ struct OrientationChannelPayload {
 
 #[derive(Serialize)]
 struct BressloffFigureGeometryReport {
+    implementation_status: &'static str,
+    public_claim_level: &'static str,
+    rights_status: &'static str,
+    edge_metric: &'static str,
     format: &'static str,
     model_family: &'static str,
     source_key: &'static str,
@@ -741,7 +753,6 @@ struct BressloffFigureGeometryReport {
     note: &'static str,
     acceptance_policy: BressloffGeometryAcceptancePolicy,
     calibration_claim_allowed: bool,
-    source_profile_dir: String,
     width: usize,
     height: usize,
     still_count: usize,
@@ -752,6 +763,7 @@ struct BressloffFigureGeometryReport {
 
 #[derive(Serialize)]
 struct BressloffFigureStill {
+    geometry: Option<models::bressloff::geometry::GeometryFit>,
     preset: PaperPresetDetails,
     target_mask_status: &'static str,
     target_mask_id: Option<String>,
@@ -848,6 +860,12 @@ struct BressloffGeometryAcceptanceResult {
 
 #[derive(Clone, Debug, Deserialize)]
 struct BressloffSourceProfile {
+    format: String,
+    width: usize,
+    height: usize,
+    binary_mask: String,
+    #[serde(skip)]
+    pixels: Vec<u8>,
     preset_id: String,
     profile_id: Option<String>,
     mask_id: Option<String>,
@@ -1647,7 +1665,7 @@ mod tests {
 
     #[test]
     fn bressloff_stability_reports_cover_source_targets() {
-        let reports = bressloff_stability_reports();
+        let reports = bressloff_stability_reports(&Default::default());
         let ids: Vec<&str> = reports.iter().map(|report| report.id).collect();
         assert_eq!(reports.len(), 5);
         for id in [
@@ -1772,7 +1790,12 @@ mod tests {
         assert_eq!(report.examples.len(), 3);
         for example in &report.examples {
             assert_eq!(example.model_family, MODEL_FAMILY_MACKAY);
-            assert_eq!(example.status, "generated");
+            let expected = if example.fixed_point.converged {
+                "generated"
+            } else {
+                "generated-unconverged"
+            };
+            assert_eq!(example.status, expected);
             assert!(example.fixed_point.residual_linf.is_finite());
             assert!(example.metrics.output_std.is_finite());
             assert!(example.metrics.rendered_target_coverage);
@@ -2302,6 +2325,9 @@ mod tests {
             complex_margin: floquet_mode_margin(&mode, "unstable_complex"),
             orbit: RuleOrbitSummary {
                 period_ms,
+                closure_linf: 0.,
+                shooting_iterations: 0,
+                closed: true,
                 samples: 1,
                 e_min: 0.0,
                 e_max: 0.0,

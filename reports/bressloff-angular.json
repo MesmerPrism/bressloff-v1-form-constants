@@ -1,0 +1,977 @@
+{
+  "format": "bressloff-angular-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2002",
+  "implementation_status": "Dynamics angular sampling controls",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "beta": 3.0,
+  "alpha": 1.0,
+  "r0": 0.064,
+  "dc": 0.0006888524839822127,
+  "max_component": 10,
+  "response": "clipped logistic",
+  "sampled": "exported Rust stencil on the common mode window",
+  "full": "first detected crossing across the full Rust grid",
+  "full_at_crossing": "full grid at the common-window threshold",
+  "balanced": "restore the integrated constant multiplier in each channel",
+  "integral": "polar integration of both wedges at each orientation count",
+  "fixed_subtraction": "polar integral with local angular diagonal shifted by 1/m - 1/12",
+  "references": [
+    {
+      "m": 8,
+      "quadrature_max_abs": 8.465450562766819e-16,
+      "integral": {
+        "critical_mu": 4.280325581593325,
+        "state": 0.32195093910739103,
+        "maximum_rate": 0.2558308473699782,
+        "maximizing_mu": 7.123551791136117,
+        "row_sum": 0.11472307881098481,
+        "largest_eigenvalue": 0.5173828590439543,
+        "unit_slope_centered_mu": 1.9328046581362388
+      },
+      "fixed_subtraction": {
+        "critical_mu": null,
+        "state": null,
+        "maximum_rate": -0.004567274648773156,
+        "maximizing_mu": 5.225635421635915,
+        "row_sum": 0.15638974547765147,
+        "largest_eigenvalue": 0.5590495257106212,
+        "unit_slope_centered_mu": 1.7887502877833161
+      }
+    },
+    {
+      "m": 12,
+      "quadrature_max_abs": 8.049116928532385e-16,
+      "integral": {
+        "critical_mu": 5.0805118922867845,
+        "state": 0.614244943337746,
+        "maximum_rate": 0.0009997548878835083,
+        "maximizing_mu": 5.2288235679717365,
+        "row_sum": 0.15629439068368622,
+        "largest_eigenvalue": 0.5618332776354859,
+        "unit_slope_centered_mu": 1.7798874502567186
+      },
+      "fixed_subtraction": {
+        "critical_mu": 5.0805118922867845,
+        "state": 0.614244943337746,
+        "maximum_rate": 0.0009997548878835083,
+        "maximizing_mu": 5.2288235679717365,
+        "row_sum": 0.15629439068368622,
+        "largest_eigenvalue": 0.5618332776354859,
+        "unit_slope_centered_mu": 1.7798874502567186
+      }
+    },
+    {
+      "m": 16,
+      "quadrature_max_abs": 7.875644580934704e-16,
+      "integral": {
+        "critical_mu": null,
+        "state": null,
+        "maximum_rate": -0.08222364360813528,
+        "maximizing_mu": 4.614470224128933,
+        "row_sum": 0.17710284254849845,
+        "largest_eigenvalue": 0.5837037632481099,
+        "unit_slope_centered_mu": 1.7131977947775174
+      },
+      "fixed_subtraction": {
+        "critical_mu": 4.973569336290258,
+        "state": 0.5962799752387486,
+        "maximum_rate": 0.003007289695490689,
+        "maximizing_mu": 5.229656109199147,
+        "row_sum": 0.15626950921516514,
+        "largest_eigenvalue": 0.5628704299147765,
+        "unit_slope_centered_mu": 1.7766078067938453
+      }
+    },
+    {
+      "m": 24,
+      "quadrature_max_abs": 7.831734392949041e-16,
+      "integral": {
+        "critical_mu": null,
+        "state": null,
+        "maximum_rate": -0.14839854614223202,
+        "maximizing_mu": 4.129099640924045,
+        "row_sum": 0.19792106381955774,
+        "largest_eigenvalue": 0.6052830425970225,
+        "unit_slope_centered_mu": 1.6521196359795711
+      },
+      "fixed_subtraction": {
+        "critical_mu": 4.919931795289626,
+        "state": 0.587320112677821,
+        "maximum_rate": 0.004433662513388281,
+        "maximizing_mu": 5.230161892653783,
+        "row_sum": 0.1562543971528911,
+        "largest_eigenvalue": 0.5636163759303556,
+        "unit_slope_centered_mu": 1.7742564671746992
+      }
+    }
+  ],
+  "rows": [
+    {
+      "n": 24,
+      "m": 8,
+      "sampled": {
+        "critical_mu": 5.362031110413744,
+        "critical_mode": [
+          3,
+          3
+        ],
+        "uniform_rate": -0.6008701283531364,
+        "state_range": [
+          -0.22321744553311595,
+          0.4814783848767577
+        ],
+        "unit_slope_centered_mu": 2.255401416872474,
+        "rms_error": 0.05420453509449739
+      },
+      "full_at_crossing": {
+        "uniform": -0.6008701283531364,
+        "rate": 6.661338147750939e-16,
+        "mode": [
+          3,
+          3
+        ]
+      },
+      "balanced": {
+        "critical_mu": 3.596227015229485,
+        "state": 0.25844171943617145,
+        "maximum_rate": 0.4420893933844363,
+        "maximizing_mu": 7.123551791136177,
+        "row_sum": 0.11472307881098384,
+        "largest_eigenvalue": 0.5941184952645013,
+        "unit_slope_centered_mu": 1.683165913821283,
+        "rms_error": 0.053323589326435106
+      },
+      "full": {
+        "critical_mu": 5.362031110413744,
+        "uniform": -0.6008701283531364,
+        "rate": 6.661338147750939e-16,
+        "mode": [
+          3,
+          3
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        10,
+        14
+      ],
+      "sector_constant_range": [
+        -0.09623173411998304,
+        0.025389726302027366
+      ]
+    },
+    {
+      "n": 32,
+      "m": 8,
+      "sampled": {
+        "critical_mu": 5.6889033631669825,
+        "critical_mode": [
+          0,
+          4
+        ],
+        "uniform_rate": -0.6711355419022542,
+        "state_range": [
+          -0.1859261331614708,
+          1.0133842158946826
+        ],
+        "unit_slope_centered_mu": 2.0503082719794223,
+        "rms_error": 0.04800400800353635
+      },
+      "full_at_crossing": {
+        "uniform": -0.6711355419022542,
+        "rate": 0.0,
+        "mode": [
+          0,
+          4
+        ]
+      },
+      "balanced": {
+        "critical_mu": 3.6125287055844537,
+        "state": 0.2598950361423794,
+        "maximum_rate": 0.436640148162319,
+        "maximizing_mu": 7.123551791136177,
+        "row_sum": 0.11472307881098384,
+        "largest_eigenvalue": 0.5918734906298763,
+        "unit_slope_centered_mu": 1.6895502431369116,
+        "rms_error": 0.05258850961998795
+      },
+      "full": {
+        "critical_mu": 5.6889033631669825,
+        "uniform": -0.6711355419022542,
+        "rate": 0.0,
+        "mode": [
+          0,
+          4
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        18,
+        24
+      ],
+      "sector_constant_range": [
+        -0.0962655846148935,
+        0.054714901256246305
+      ]
+    },
+    {
+      "n": 48,
+      "m": 8,
+      "sampled": {
+        "critical_mu": 4.966473826875529,
+        "critical_mode": [
+          5,
+          0
+        ],
+        "uniform_rate": -0.6291842526258684,
+        "state_range": [
+          -0.06972324887676089,
+          0.830719812472022
+        ],
+        "unit_slope_centered_mu": 1.8520061721124532,
+        "rms_error": 0.039086943931890404
+      },
+      "full_at_crossing": {
+        "uniform": -0.6291842526258684,
+        "rate": 1.1102230246251565e-15,
+        "mode": [
+          5,
+          0
+        ]
+      },
+      "balanced": {
+        "critical_mu": 4.114823935190764,
+        "state": 0.30610914753776053,
+        "maximum_rate": 0.2938155619445628,
+        "maximizing_mu": 7.123551791136177,
+        "row_sum": 0.11472307881098384,
+        "largest_eigenvalue": 0.5330319731485481,
+        "unit_slope_centered_mu": 1.8760600683916475,
+        "rms_error": 0.026016520085043102
+      },
+      "full": {
+        "critical_mu": 4.966473826875529,
+        "uniform": -0.6291842526258684,
+        "rate": 1.1102230246251565e-15,
+        "mode": [
+          5,
+          0
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        42,
+        52
+      ],
+      "sector_constant_range": [
+        -0.06917537964903411,
+        0.0497855285403874
+      ]
+    },
+    {
+      "n": 64,
+      "m": 8,
+      "sampled": {
+        "critical_mu": 4.769122793204722,
+        "critical_mode": [
+          5,
+          0
+        ],
+        "uniform_rate": -0.5934516688497239,
+        "state_range": [
+          0.01871602524120461,
+          0.6399764708905521
+        ],
+        "unit_slope_centered_mu": 1.8620454152687227,
+        "rms_error": 0.03314791576581818
+      },
+      "full_at_crossing": {
+        "uniform": -0.5934516688497239,
+        "rate": 6.661338147750939e-16,
+        "mode": [
+          5,
+          0
+        ]
+      },
+      "balanced": {
+        "critical_mu": 4.227580004438547,
+        "state": 0.31686884661377995,
+        "maximum_rate": 0.26751245009500035,
+        "maximizing_mu": 7.123551791136177,
+        "row_sum": 0.11472307881098384,
+        "largest_eigenvalue": 0.5221954984441883,
+        "unit_slope_centered_mu": 1.9149916132547413,
+        "rms_error": 0.010830816452969683
+      },
+      "full": {
+        "critical_mu": 4.769122793204722,
+        "uniform": -0.5934516688497239,
+        "rate": 6.661338147750939e-16,
+        "mode": [
+          5,
+          0
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        76,
+        92
+      ],
+      "sector_constant_range": [
+        -0.04892021424604979,
+        0.036183733920164204
+      ]
+    },
+    {
+      "n": 24,
+      "m": 12,
+      "sampled": {
+        "critical_mu": 5.344549309548968,
+        "critical_mode": [
+          5,
+          0
+        ],
+        "uniform_rate": -0.6303009613443443,
+        "state_range": [
+          -0.14298856627044218,
+          0.8669777964776851
+        ],
+        "unit_slope_centered_mu": 1.7805366851203488,
+        "rms_error": 0.06062175784574364
+      },
+      "full_at_crossing": {
+        "uniform": -0.6303009613443443,
+        "rate": 2.220446049250313e-16,
+        "mode": [
+          5,
+          0
+        ]
+      },
+      "balanced": {
+        "critical_mu": 4.062240442484639,
+        "state": 0.451874407700027,
+        "maximum_rate": 0.06882488851101853,
+        "maximizing_mu": 5.228823567971771,
+        "row_sum": 0.1562943906836852,
+        "largest_eigenvalue": 0.5999016357379461,
+        "unit_slope_centered_mu": 1.6669399455293836,
+        "rms_error": 0.05285094532611085
+      },
+      "full": {
+        "critical_mu": 5.344549309548968,
+        "uniform": -0.6303009613443443,
+        "rate": 2.220446049250313e-16,
+        "mode": [
+          5,
+          0
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        6,
+        10
+      ],
+      "sector_constant_range": [
+        -0.09124433130799357,
+        0.038084589453041065
+      ]
+    },
+    {
+      "n": 32,
+      "m": 12,
+      "sampled": {
+        "critical_mu": 5.485712158657045,
+        "critical_mode": [
+          0,
+          5
+        ],
+        "uniform_rate": -0.662163583378645,
+        "state_range": [
+          -0.061440004492126686,
+          1.8230391787430282
+        ],
+        "unit_slope_centered_mu": 1.6169069961773486,
+        "rms_error": 0.05496441713039703
+      },
+      "full_at_crossing": {
+        "uniform": -0.662163583378645,
+        "rate": 1.9984014443252818e-15,
+        "mode": [
+          0,
+          5
+        ]
+      },
+      "balanced": {
+        "critical_mu": 4.211763046774793,
+        "state": 0.47458112407220615,
+        "maximum_rate": 0.05133769292555268,
+        "maximizing_mu": 5.228823567971771,
+        "row_sum": 0.1562943906836852,
+        "largest_eigenvalue": 0.5900865599954594,
+        "unit_slope_centered_mu": 1.694666626550001,
+        "rms_error": 0.05391580754510624
+      },
+      "full": {
+        "critical_mu": 5.485712158657045,
+        "uniform": -0.662163583378645,
+        "rate": 1.9984014443252818e-15,
+        "mode": [
+          0,
+          5
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        14,
+        16
+      ],
+      "sector_constant_range": [
+        -0.08234777532021235,
+        0.09148549416483855
+      ]
+    },
+    {
+      "n": 48,
+      "m": 12,
+      "sampled": {
+        "critical_mu": 5.150794637561592,
+        "critical_mode": [
+          0,
+          5
+        ],
+        "uniform_rate": -0.6291728734027215,
+        "state_range": [
+          -0.047676496884002044,
+          2.0349243454361066
+        ],
+        "unit_slope_centered_mu": 1.5304645123242242,
+        "rms_error": 0.05042229816358562
+      },
+      "full_at_crossing": {
+        "uniform": -0.6291728734027215,
+        "rate": -1.6431300764452317e-12,
+        "mode": [
+          0,
+          5
+        ]
+      },
+      "balanced": {
+        "critical_mu": 4.272238174826148,
+        "state": 0.48388475833259964,
+        "maximum_rate": 0.04508552284729528,
+        "maximizing_mu": 5.228823567971771,
+        "row_sum": 0.1562943906836852,
+        "largest_eigenvalue": 0.5865773910968165,
+        "unit_slope_centered_mu": 1.7048048819783896,
+        "rms_error": 0.03934617391796586
+      },
+      "full": {
+        "critical_mu": 5.150794637561592,
+        "uniform": -0.6291728734027215,
+        "rate": -1.6431300764452317e-12,
+        "mode": [
+          0,
+          5
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        30,
+        38
+      ],
+      "sector_constant_range": [
+        -0.08488036238509826,
+        0.10984343164152832
+      ]
+    },
+    {
+      "n": 64,
+      "m": 12,
+      "sampled": {
+        "critical_mu": 4.599063308576708,
+        "critical_mode": [
+          0,
+          5
+        ],
+        "uniform_rate": -0.6273642727264886,
+        "state_range": [
+          0.03472948330428483,
+          1.566228023930756
+        ],
+        "unit_slope_centered_mu": 1.4958352304818228,
+        "rms_error": 0.04549002807314274
+      },
+      "full_at_crossing": {
+        "uniform": -0.6273642727264886,
+        "rate": 0.0,
+        "mode": [
+          0,
+          5
+        ]
+      },
+      "balanced": {
+        "critical_mu": 4.963090533368122,
+        "state": 0.5946726644550734,
+        "maximum_rate": 0.0032418941483469688,
+        "maximizing_mu": 5.228823567971771,
+        "row_sum": 0.1562943906836852,
+        "largest_eigenvalue": 0.5630917279432572,
+        "unit_slope_centered_mu": 1.775909590525489,
+        "rms_error": 0.022385812313847737
+      },
+      "full": {
+        "critical_mu": 4.599063308576708,
+        "uniform": -0.6273642727264886,
+        "rate": 0.0,
+        "mode": [
+          0,
+          5
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        56,
+        58
+      ],
+      "sector_constant_range": [
+        -0.06752024679355237,
+        0.09166261404848573
+      ]
+    },
+    {
+      "n": 24,
+      "m": 16,
+      "sampled": {
+        "critical_mu": 4.857844472397955,
+        "critical_mode": [
+          0,
+          5
+        ],
+        "uniform_rate": -0.6584720952695251,
+        "state_range": [
+          -0.22635375324123644,
+          1.0924621158676693
+        ],
+        "unit_slope_centered_mu": 1.4574886293156877,
+        "rms_error": 0.06957966109003286
+      },
+      "full_at_crossing": {
+        "uniform": -0.6584720952695251,
+        "rate": 0.0,
+        "mode": [
+          0,
+          5
+        ]
+      },
+      "balanced": {
+        "critical_mu": 2.8266672761149203,
+        "state": 0.33004241656306005,
+        "maximum_rate": 0.23814587467434967,
+        "maximizing_mu": 4.614470224128959,
+        "row_sum": 0.17710284254849745,
+        "largest_eigenvalue": 0.7874580789363455,
+        "unit_slope_centered_mu": 1.2699088710230064,
+        "rms_error": 0.07336838705496557
+      },
+      "full": {
+        "critical_mu": 4.857844472397955,
+        "uniform": -0.6584720952695251,
+        "rate": 0.0,
+        "mode": [
+          0,
+          5
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        4,
+        10
+      ],
+      "sector_constant_range": [
+        -0.13787475769830898,
+        0.05077945260405473
+      ]
+    },
+    {
+      "n": 32,
+      "m": 16,
+      "sampled": {
+        "critical_mu": 5.293531799281086,
+        "critical_mode": [
+          0,
+          5
+        ],
+        "uniform_rate": -0.6633120647100031,
+        "state_range": [
+          -0.09797346229382098,
+          2.369875907533438
+        ],
+        "unit_slope_centered_mu": 1.3082093590790616,
+        "rms_error": 0.06246794025573344
+      },
+      "full_at_crossing": {
+        "uniform": -0.6633120647100031,
+        "rate": 1.1324274851176597e-14,
+        "mode": [
+          0,
+          5
+        ]
+      },
+      "balanced": {
+        "critical_mu": null,
+        "state": null,
+        "maximum_rate": -0.025454677621690402,
+        "maximizing_mu": 4.614470224128959,
+        "row_sum": 0.17710284254849745,
+        "largest_eigenvalue": 0.6198087019417369,
+        "unit_slope_centered_mu": 1.6134010330400328,
+        "rms_error": 0.059180759843039984
+      },
+      "full": {
+        "critical_mu": 5.293531799281086,
+        "uniform": -0.6633120647100031,
+        "rate": 1.1324274851176597e-14,
+        "mode": [
+          0,
+          5
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        10,
+        14
+      ],
+      "sector_constant_range": [
+        -0.09886452071722411,
+        0.12198065888645139
+      ]
+    },
+    {
+      "n": 48,
+      "m": 16,
+      "sampled": {
+        "critical_mu": 5.666098512341451,
+        "critical_mode": [
+          2,
+          5
+        ],
+        "uniform_rate": -0.7340195650610783,
+        "state_range": [
+          -0.00873051592226184,
+          3.2807360578340115
+        ],
+        "unit_slope_centered_mu": 1.289409187767004,
+        "rms_error": 0.059656962315487616
+      },
+      "full_at_crossing": {
+        "uniform": -0.7340195650610783,
+        "rate": -4.440892098500626e-16,
+        "mode": [
+          2,
+          5
+        ]
+      },
+      "balanced": {
+        "critical_mu": null,
+        "state": null,
+        "maximum_rate": -0.05570830874171928,
+        "maximizing_mu": 4.614470224128959,
+        "row_sum": 0.17710284254849745,
+        "largest_eigenvalue": 0.6005674584582963,
+        "unit_slope_centered_mu": 1.6650918825456815,
+        "rms_error": 0.0482164857028852
+      },
+      "full": {
+        "critical_mu": 5.666098512341451,
+        "uniform": -0.7340195650610783,
+        "rate": -4.440892098500626e-16,
+        "mode": [
+          2,
+          5
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        22,
+        26
+      ],
+      "sector_constant_range": [
+        -0.08290046805167212,
+        0.16302361168230323
+      ]
+    },
+    {
+      "n": 64,
+      "m": 16,
+      "sampled": {
+        "critical_mu": 5.697912813895249,
+        "critical_mode": [
+          5,
+          -2
+        ],
+        "uniform_rate": -0.6813350667230225,
+        "state_range": [
+          0.005766275531297089,
+          3.2641471329438323
+        ],
+        "unit_slope_centered_mu": 1.316613751505129,
+        "rms_error": 0.056870221934166354
+      },
+      "full_at_crossing": {
+        "uniform": -0.6813350667230225,
+        "rate": 5.773159728050814e-15,
+        "mode": [
+          5,
+          -2
+        ]
+      },
+      "balanced": {
+        "critical_mu": null,
+        "state": null,
+        "maximum_rate": -0.04846469593114189,
+        "maximizing_mu": 4.614470224128959,
+        "row_sum": 0.17710284254849745,
+        "largest_eigenvalue": 0.6051743804252868,
+        "unit_slope_centered_mu": 1.652416282555202,
+        "rms_error": 0.038995934978423616
+      },
+      "full": {
+        "critical_mu": 5.697912813895249,
+        "uniform": -0.6813350667230225,
+        "rate": 5.773159728050814e-15,
+        "mode": [
+          5,
+          -2
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        40,
+        44
+      ],
+      "sector_constant_range": [
+        -0.08523925895354707,
+        0.1582402019572797
+      ]
+    },
+    {
+      "n": 24,
+      "m": 24,
+      "sampled": {
+        "critical_mu": 4.30501736724278,
+        "critical_mode": [
+          5,
+          0
+        ],
+        "uniform_rate": -0.6735585304282445,
+        "state_range": [
+          -0.2755021021963332,
+          1.412858034060808
+        ],
+        "unit_slope_centered_mu": 1.040814038781919,
+        "rms_error": 0.08227752682322449
+      },
+      "full_at_crossing": {
+        "uniform": -0.6735585304282445,
+        "rate": 0.056092337092945366,
+        "mode": [
+          12,
+          12
+        ]
+      },
+      "balanced": {
+        "critical_mu": 2.1986494061447774,
+        "state": 0.27619004615202275,
+        "maximum_rate": 0.3799631467981326,
+        "maximizing_mu": 4.129099640924065,
+        "row_sum": 0.19792106381955676,
+        "largest_eigenvalue": 0.9808206507656283,
+        "unit_slope_centered_mu": 1.0195543897035613,
+        "rms_error": 0.09733093565481392
+      },
+      "full": {
+        "critical_mu": 4.058908019776557,
+        "uniform": -0.6744006374838633,
+        "rate": 2.220446049250313e-16,
+        "mode": [
+          12,
+          12
+        ]
+      },
+      "empty_sectors": 4,
+      "taps_range": [
+        0,
+        10
+      ],
+      "sector_constant_range": [
+        -0.1763279390597993,
+        0.07616917890608213
+      ]
+    },
+    {
+      "n": 32,
+      "m": 24,
+      "sampled": {
+        "critical_mu": 4.9154325710364395,
+        "critical_mode": [
+          3,
+          3
+        ],
+        "uniform_rate": -0.6408867645705516,
+        "state_range": [
+          -0.1758348973266907,
+          3.2496193884878735
+        ],
+        "unit_slope_centered_mu": 0.9207447599446857,
+        "rms_error": 0.0789424468756216
+      },
+      "full_at_crossing": {
+        "uniform": -0.6408867645705516,
+        "rate": 0.026363625880947872,
+        "mode": [
+          0,
+          16
+        ]
+      },
+      "balanced": {
+        "critical_mu": 2.8206281619355473,
+        "state": 0.3804932615494482,
+        "maximum_rate": 0.14914827740017622,
+        "maximizing_mu": 4.129099640924065,
+        "row_sum": 0.19792106381955676,
+        "largest_eigenvalue": 0.8167670012645056,
+        "unit_slope_centered_mu": 1.224339375185109,
+        "rms_error": 0.08668928089002874
+      },
+      "full": {
+        "critical_mu": 4.783042921141898,
+        "uniform": -0.64396737526156,
+        "rate": 2.220446049250313e-16,
+        "mode": [
+          0,
+          16
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        2,
+        14
+      ],
+      "sector_constant_range": [
+        -0.13873564997472593,
+        0.1829709883296771
+      ]
+    },
+    {
+      "n": 48,
+      "m": 24,
+      "sampled": {
+        "critical_mu": 4.962036868886909,
+        "critical_mode": [
+          1,
+          5
+        ],
+        "uniform_rate": -0.8191699641892831,
+        "state_range": [
+          -0.06780436423897777,
+          4.189033677975961
+        ],
+        "unit_slope_centered_mu": 0.9104385004446206,
+        "rms_error": 0.0750575854687573
+      },
+      "full_at_crossing": {
+        "uniform": -0.8191699641892831,
+        "rate": -2.5353052990340075e-12,
+        "mode": [
+          1,
+          5
+        ]
+      },
+      "balanced": {
+        "critical_mu": null,
+        "state": null,
+        "maximum_rate": -0.09093436243066988,
+        "maximizing_mu": 4.129099640924065,
+        "row_sum": 0.19792106381955676,
+        "largest_eigenvalue": 0.6461262043832342,
+        "unit_slope_centered_mu": 1.5476852559393708,
+        "rms_error": 0.05728155343453581
+      },
+      "full": {
+        "critical_mu": 4.962036868886909,
+        "uniform": -0.8191699641892831,
+        "rate": -2.5353052990340075e-12,
+        "mode": [
+          1,
+          5
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        10,
+        22
+      ],
+      "sector_constant_range": [
+        -0.10229287240123408,
+        0.24562347440416685
+      ]
+    },
+    {
+      "n": 64,
+      "m": 24,
+      "sampled": {
+        "critical_mu": 4.825551074487201,
+        "critical_mode": [
+          5,
+          -1
+        ],
+        "uniform_rate": -0.7871940757724925,
+        "state_range": [
+          0.05178412762727979,
+          4.175809081128883
+        ],
+        "unit_slope_centered_mu": 0.9665688816269007,
+        "rms_error": 0.07279667301983159
+      },
+      "full_at_crossing": {
+        "uniform": -0.7871940757724925,
+        "rate": -6.061817714453355e-14,
+        "mode": [
+          5,
+          -1
+        ]
+      },
+      "balanced": {
+        "critical_mu": null,
+        "state": null,
+        "maximum_rate": -0.12622419962224385,
+        "maximizing_mu": 4.129099640924065,
+        "row_sum": 0.19792106381955676,
+        "largest_eigenvalue": 0.6210436497077969,
+        "unit_slope_centered_mu": 1.6101927786726478,
+        "rms_error": 0.04597938411973975
+      },
+      "full": {
+        "critical_mu": 4.825551074487201,
+        "uniform": -0.7871940757724925,
+        "rate": -6.061817714453355e-14,
+        "mode": [
+          5,
+          -1
+        ]
+      },
+      "empty_sectors": 0,
+      "taps_range": [
+        20,
+        38
+      ],
+      "sector_constant_range": [
+        -0.07640756316837896,
+        0.2517249689122403
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "format": "bressloff-guard-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "implementation_status": "Gaussian Chebyshev checks on the translation complement at three shifts",
+  "public_claim_level": "conditional numerical diagnostic",
+  "n": 99,
+  "p": 297,
+  "m": 48,
+  "aperture_nodes": 96,
+  "kind": "even",
+  "cell_degrees": 120,
+  "bias": 0.01,
+  "excess": 0.1,
+  "kernel": "finite",
+  "vertices": [
+    {
+      "index": 0,
+      "shift": [
+        0.07,
+        0.0
+      ],
+      "degree": 1728,
+      "seed": 42133276425537,
+      "start": 686.778886403678,
+      "end": 471.71879302210294,
+      "weighted": 428.2302978810067,
+      "overlap": 4.281275130855396e-14
+    },
+    {
+      "index": 1,
+      "shift": [
+        0.07,
+        0.07
+      ],
+      "degree": 1728,
+      "seed": 190833805439039,
+      "start": 686.1361844115386,
+      "end": 471.900269896876,
+      "weighted": 428.38668613219323,
+      "overlap": 4.061105820148455e-14
+    },
+    {
+      "index": 2,
+      "shift": [
+        0.0,
+        0.07
+      ],
+      "degree": 1728,
+      "seed": 6045622405617,
+      "start": 686.797667814052,
+      "end": 472.0388205151813,
+      "weighted": 428.52685015332816,
+      "overlap": 5.495943298217934e-14
+    }
+  ],
+  "lower": -1.02,
+  "upper": -0.00162,
+  "threshold": -0.0015,
+  "amplification": 9803370720815892.0,
+  "min_slope": 0.6,
+  "assumed_step_error": 1e-09,
+  "ideal_miss_union": 3.152174598094086e-12,
+  "conditional_miss_union": 1.311555740766999e-05
+}

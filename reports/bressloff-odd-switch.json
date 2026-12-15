@@ -1,0 +1,1660 @@
+{
+  "format": "bressloff-odd-switch-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "multi-resolution odd crossing and full physical bordered switch attempt",
+  "public_claim_level": "sampled finite-grid crossing and bounded switch diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "kernel": "finite",
+  "bias": 0.01,
+  "orientations": 48,
+  "crossings": [
+    {
+      "n": 19,
+      "bracket": [
+        0.011400000000000056,
+        0.011487500000000029
+      ],
+      "linear_zero": 0.011455436555961353,
+      "rows": [
+        {
+          "label": "crossing_refinement",
+          "n": 19,
+          "excess": 0.001263327702781518,
+          "amplitudes_real": [
+            -0.02455162588997529,
+            0.011399999999985847,
+            0.011400000000014265
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024551625889975233,
+              -1.947759692324836e-18
+            ],
+            [
+              0.011399999999985814,
+              7.688525101282247e-19
+            ],
+            [
+              0.011400000000014154,
+              -1.986202317831247e-18
+            ]
+          ],
+          "triad_product": [
+            -3.1907293006611725e-06,
+            8.759140482242613e-23
+          ],
+          "product_phase": 3.141592653589793,
+          "stationary_residual_3n": 1.249000902703301e-16,
+          "stationary_residual_5n": 1.6653345369377348e-16,
+          "integration_dimensions": {
+            "retained_n": 19,
+            "angular_modes": 48,
+            "response_3n": 57,
+            "response_5n": 95
+          },
+          "odd": [
+            {
+              "rate": 4.618888733709525e-07,
+              "observed_rate": 4.6188887048441374e-07,
+              "finite_difference_residual": 2.0477620277420218e-13,
+              "eigen_residual": 1.2465396887535138e-15,
+              "phase_share": 0.9972927561700103,
+              "physical_norm": 19.000000000000004
+            },
+            {
+              "rate": -0.006927981484416534,
+              "observed_rate": -0.006927981484414454,
+              "finite_difference_residual": 1.2411308412493244e-12,
+              "eigen_residual": 1.2300621278127202e-12,
+              "phase_share": 3.0734166059547014e-22,
+              "physical_norm": 19.0
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 19,
+          "excess": 0.001280232627720345,
+          "amplitudes_real": [
+            -0.024711805368251388,
+            0.011487499999963714,
+            0.011487500000036342
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024711805368251495,
+              -4.9206560648206384e-18
+            ],
+            [
+              0.011487499999963749,
+              1.8452460243077395e-18
+            ],
+            [
+              0.011487500000036403,
+              -3.075410040512899e-18
+            ]
+          ],
+          "triad_product": [
+            -3.26103547712752e-06,
+            -3.0012774147845314e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 8.326672684688674e-17,
+          "stationary_residual_5n": 1.249000902703301e-16,
+          "integration_dimensions": {
+            "retained_n": 19,
+            "angular_modes": 48,
+            "response_3n": 57,
+            "response_5n": 95
+          },
+          "odd": [
+            {
+              "rate": -2.6714769318925136e-07,
+              "observed_rate": -2.6714769104931695e-07,
+              "finite_difference_residual": 2.0539190721057057e-13,
+              "eigen_residual": 3.2103163601765095e-15,
+              "phase_share": 0.9972347479337792,
+              "physical_norm": 19.0
+            },
+            {
+              "rate": -0.00692556276876255,
+              "observed_rate": -0.006925562768761062,
+              "finite_difference_residual": 1.125548885489079e-12,
+              "eigen_residual": 1.1144942018479744e-12,
+              "phase_share": 2.7188039858185287e-22,
+              "physical_norm": 19.0
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 19,
+          "excess": 0.001263327702781518,
+          "amplitudes_real": [
+            -0.02455162588997529,
+            0.011399999999985847,
+            0.011400000000014265
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024551625889975233,
+              -1.947759692324836e-18
+            ],
+            [
+              0.011399999999985814,
+              7.688525101282247e-19
+            ],
+            [
+              0.011400000000014154,
+              -1.986202317831247e-18
+            ]
+          ],
+          "triad_product": [
+            -3.1907293006611725e-06,
+            8.759140482242613e-23
+          ],
+          "product_phase": 3.141592653589793,
+          "stationary_residual_3n": 1.249000902703301e-16,
+          "stationary_residual_5n": 1.6653345369377348e-16,
+          "integration_dimensions": {
+            "retained_n": 19,
+            "angular_modes": 48,
+            "response_3n": 57,
+            "response_5n": 95
+          },
+          "odd": [
+            {
+              "rate": 4.618888733709525e-07,
+              "observed_rate": 4.6188887048441374e-07,
+              "finite_difference_residual": 2.0477620277420218e-13,
+              "eigen_residual": 1.2465396887535138e-15,
+              "phase_share": 0.9972927561700103,
+              "physical_norm": 19.000000000000004
+            },
+            {
+              "rate": -0.006927981484416534,
+              "observed_rate": -0.006927981484414454,
+              "finite_difference_residual": 1.2411308412493244e-12,
+              "eigen_residual": 1.2300621278127202e-12,
+              "phase_share": 3.0734166059547014e-22,
+              "physical_norm": 19.0
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 19,
+          "excess": 0.0014024105708002226,
+          "amplitudes_real": [
+            -0.02584538830066701,
+            0.012099999999978829,
+            0.012100000000021252
+          ],
+          "amplitudes_complex": [
+            [
+              -0.02584538830066691,
+              -4.9206560648206384e-18
+            ],
+            [
+              0.012099999999978815,
+              1.2814208502137078e-18
+            ],
+            [
+              0.012100000000021207,
+              -1.1020219311837887e-18
+            ]
+          ],
+          "triad_product": [
+            -3.7840233011006485e-06,
+            -7.765365346005795e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 8.326672684688674e-17,
+          "stationary_residual_5n": 9.71445146547012e-17,
+          "integration_dimensions": {
+            "retained_n": 19,
+            "angular_modes": 48,
+            "response_3n": 57,
+            "response_5n": 95
+          },
+          "odd": [
+            {
+              "rate": -5.947235428682696e-06,
+              "observed_rate": -5.947235432128062e-06,
+              "finite_difference_residual": 2.1449142653462475e-13,
+              "eigen_residual": 1.6498669283669243e-15,
+              "phase_share": 0.9968013239343531,
+              "physical_norm": 19.000000000000007
+            },
+            {
+              "rate": -0.006908274660822666,
+              "observed_rate": -0.00690827466082161,
+              "finite_difference_residual": 8.728821418000392e-13,
+              "eigen_residual": 8.537544045011318e-13,
+              "phase_share": 1.830454966895481e-22,
+              "physical_norm": 19.00000000000001
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 19,
+          "excess": 0.0013317749865794134,
+          "amplitudes_real": [
+            -0.025195084227649402,
+            0.011749999999952762,
+            0.011750000000047328
+          ],
+          "amplitudes_complex": [
+            [
+              -0.025195084227649447,
+              -1.640218688273546e-18
+            ],
+            [
+              0.01174999999995273,
+              7.944809271324988e-19
+            ],
+            [
+              0.011750000000047372,
+              -1.3326776842222562e-18
+            ]
+          ],
+          "triad_product": [
+            -3.4784963161798823e-06,
+            -6.712371929769413e-23
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 3.0531133177191805e-16,
+          "stationary_residual_5n": 3.0531133177191805e-16,
+          "integration_dimensions": {
+            "retained_n": 19,
+            "angular_modes": 48,
+            "response_3n": 57,
+            "response_5n": 95
+          },
+          "odd": [
+            {
+              "rate": -2.5755195084409266e-06,
+              "observed_rate": -2.575519515626393e-06,
+              "finite_difference_residual": 2.0776804126384305e-13,
+              "eigen_residual": 2.1834789168057692e-15,
+              "phase_share": 0.9970548836752063,
+              "physical_norm": 19.000000000000007
+            },
+            {
+              "rate": -0.006918225918916776,
+              "observed_rate": -0.006918225918920934,
+              "finite_difference_residual": 1.0124017400742852e-12,
+              "eigen_residual": 9.97780860774127e-13,
+              "phase_share": 2.409845254149234e-22,
+              "physical_norm": 19.000000000000004
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 19,
+          "excess": 0.001297275812174949,
+          "amplitudes_real": [
+            -0.024872450072600652,
+            0.011574999999969778,
+            0.011575000000030398
+          ],
+          "amplitudes_complex": [
+            [
+              -0.02487245007260059,
+              -2.6653553684445124e-18
+            ],
+            [
+              0.01157499999996973,
+              7.175956761196764e-19
+            ],
+            [
+              0.011575000000030377,
+              -1.986202317831247e-18
+            ]
+          ],
+          "triad_product": [
+            -3.332426406008353e-06,
+            8.12411015250494e-24
+          ],
+          "product_phase": 3.141592653589793,
+          "stationary_residual_3n": 9.71445146547012e-17,
+          "stationary_residual_5n": 1.1102230246251565e-16,
+          "integration_dimensions": {
+            "retained_n": 19,
+            "angular_modes": 48,
+            "response_3n": 57,
+            "response_5n": 95
+          },
+          "odd": [
+            {
+              "rate": -1.0161996769619819e-06,
+              "observed_rate": -1.0161996825415213e-06,
+              "finite_difference_residual": 2.0669868426591464e-13,
+              "eigen_residual": 4.840668773480159e-15,
+              "phase_share": 0.9971757687498592,
+              "physical_norm": 19.0
+            },
+            {
+              "rate": -0.006923130255221732,
+              "observed_rate": -0.00692313025523011,
+              "finite_difference_residual": 1.0693781902818518e-12,
+              "eigen_residual": 1.0544181303314297e-12,
+              "phase_share": 2.5489401446783426e-22,
+              "physical_norm": 19.000000000000004
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 19,
+          "excess": 0.001280232627720345,
+          "amplitudes_real": [
+            -0.024711805368251388,
+            0.011487499999963714,
+            0.011487500000036342
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024711805368251495,
+              -4.9206560648206384e-18
+            ],
+            [
+              0.011487499999963749,
+              1.8452460243077395e-18
+            ],
+            [
+              0.011487500000036403,
+              -3.075410040512899e-18
+            ]
+          ],
+          "triad_product": [
+            -3.26103547712752e-06,
+            -3.0012774147845314e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 8.326672684688674e-17,
+          "stationary_residual_5n": 1.249000902703301e-16,
+          "integration_dimensions": {
+            "retained_n": 19,
+            "angular_modes": 48,
+            "response_3n": 57,
+            "response_5n": 95
+          },
+          "odd": [
+            {
+              "rate": -2.6714769318925136e-07,
+              "observed_rate": -2.6714769104931695e-07,
+              "finite_difference_residual": 2.0539190721057057e-13,
+              "eigen_residual": 3.2103163601765095e-15,
+              "phase_share": 0.9972347479337792,
+              "physical_norm": 19.0
+            },
+            {
+              "rate": -0.00692556276876255,
+              "observed_rate": -0.006925562768761062,
+              "finite_difference_residual": 1.125548885489079e-12,
+              "eigen_residual": 1.1144942018479744e-12,
+              "phase_share": 2.7188039858185287e-22,
+              "physical_norm": 19.0
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "linear_zero_correction",
+          "n": 19,
+          "excess": 0.0012740219221844336,
+          "amplitudes_real": [
+            -0.02465305460817661,
+            0.011455436555899397,
+            0.011455436556023218
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024653054608176496,
+              -1.0251366801709664e-18
+            ],
+            [
+              0.011455436555899428,
+              1.3583061012265303e-18
+            ],
+            [
+              0.011455436556023275,
+              -1.2173498077030225e-18
+            ]
+          ],
+          "triad_product": [
+            -3.2351470549994095e-06,
+            -1.743333171989273e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 2.518818487118324e-15,
+          "stationary_residual_5n": 2.5222879340702775e-15,
+          "integration_dimensions": {
+            "retained_n": 19,
+            "angular_modes": 48,
+            "response_3n": 57,
+            "response_5n": 95
+          },
+          "odd": [
+            {
+              "rate": 2.3079846922513525e-09,
+              "observed_rate": 2.307981549163896e-09,
+              "finite_difference_residual": 2.0223586192672073e-13,
+              "eigen_residual": 1.929960796405071e-15,
+              "phase_share": 0.997256116951841,
+              "physical_norm": 19.0
+            },
+            {
+              "rate": -0.006926450710804,
+              "observed_rate": -0.006926450710811082,
+              "finite_difference_residual": 1.1597424057988782e-12,
+              "eigen_residual": 1.1490311457767186e-12,
+              "phase_share": 2.7842917843821524e-22,
+              "physical_norm": 19.000000000000004
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "bracket": [
+        0.011400000000000014,
+        0.01148749999999999
+      ],
+      "linear_zero": 0.011455436556095065,
+      "rows": [
+        {
+          "label": "crossing_refinement",
+          "n": 25,
+          "excess": 0.0012633277027761989,
+          "amplitudes_real": [
+            -0.024551625889905067,
+            0.011400000000003702,
+            0.011399999999996326
+          ],
+          "amplitudes_complex": [
+            [
+              -0.02455162588990462,
+              -6.631732200427602e-18
+            ],
+            [
+              0.011400000000003631,
+              2.5757174171303634e-18
+            ],
+            [
+              0.011399999999996361,
+              -2.8717768903637382e-18
+            ]
+          ],
+          "triad_product": [
+            -3.190729300652002e-06,
+            -7.789962644880205e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 1.249000902703301e-16,
+          "stationary_residual_5n": 1.249000902703301e-16,
+          "integration_dimensions": {
+            "retained_n": 25,
+            "angular_modes": 48,
+            "response_3n": 75,
+            "response_5n": 125
+          },
+          "odd": [
+            {
+              "rate": 4.618888731489079e-07,
+              "observed_rate": 4.6188887294438795e-07,
+              "finite_difference_residual": 2.064666426850061e-13,
+              "eigen_residual": 1.7329873203711256e-15,
+              "phase_share": 0.9972927561700405,
+              "physical_norm": 25.000000000000004
+            },
+            {
+              "rate": -0.006927981484422974,
+              "observed_rate": -0.0069279814844196395,
+              "finite_difference_residual": 2.189119663761624e-13,
+              "eigen_residual": 1.282984796834529e-13,
+              "phase_share": 2.1395145446537972e-24,
+              "physical_norm": 25.000000000000004
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 25,
+          "excess": 0.0012802326277154966,
+          "amplitudes_real": [
+            -0.024711805368183726,
+            0.011487500000046712,
+            0.01148749999995327
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024711805368183567,
+              -4.855375361027351e-18
+            ],
+            [
+              0.011487500000046702,
+              2.6941412064237135e-18
+            ],
+            [
+              0.01148749999995326,
+              -3.9375909940038886e-18
+            ]
+          ],
+          "triad_product": [
+            -3.2610354771185025e-06,
+            -2.8774160327692037e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 8.326672684688674e-17,
+          "stationary_residual_5n": 8.673617379884035e-17,
+          "integration_dimensions": {
+            "retained_n": 25,
+            "angular_modes": 48,
+            "response_3n": 75,
+            "response_5n": 125
+          },
+          "odd": [
+            {
+              "rate": -2.671476913018722e-07,
+              "observed_rate": -2.671476883575973e-07,
+              "finite_difference_residual": 2.0896528476569637e-13,
+              "eigen_residual": 3.614483479273447e-15,
+              "phase_share": 0.997234747933819,
+              "physical_norm": 25.000000000000004
+            },
+            {
+              "rate": -0.006925562768767657,
+              "observed_rate": -0.006925562768762916,
+              "finite_difference_residual": 1.8682920183800288e-13,
+              "eigen_residual": 5.368432033144076e-14,
+              "phase_share": 4.347828172666488e-25,
+              "physical_norm": 25.000000000000007
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 25,
+          "excess": 0.0012633277027761989,
+          "amplitudes_real": [
+            -0.024551625889905067,
+            0.011400000000003702,
+            0.011399999999996326
+          ],
+          "amplitudes_complex": [
+            [
+              -0.02455162588990462,
+              -6.631732200427602e-18
+            ],
+            [
+              0.011400000000003631,
+              2.5757174171303634e-18
+            ],
+            [
+              0.011399999999996361,
+              -2.8717768903637382e-18
+            ]
+          ],
+          "triad_product": [
+            -3.190729300652002e-06,
+            -7.789962644880205e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 1.249000902703301e-16,
+          "stationary_residual_5n": 1.249000902703301e-16,
+          "integration_dimensions": {
+            "retained_n": 25,
+            "angular_modes": 48,
+            "response_3n": 75,
+            "response_5n": 125
+          },
+          "odd": [
+            {
+              "rate": 4.618888731489079e-07,
+              "observed_rate": 4.6188887294438795e-07,
+              "finite_difference_residual": 2.064666426850061e-13,
+              "eigen_residual": 1.7329873203711256e-15,
+              "phase_share": 0.9972927561700405,
+              "physical_norm": 25.000000000000004
+            },
+            {
+              "rate": -0.006927981484422974,
+              "observed_rate": -0.0069279814844196395,
+              "finite_difference_residual": 2.189119663761624e-13,
+              "eigen_residual": 1.282984796834529e-13,
+              "phase_share": 2.1395145446537972e-24,
+              "physical_norm": 25.000000000000004
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 25,
+          "excess": 0.0014024105707951648,
+          "amplitudes_real": [
+            -0.02584538830060193,
+            0.012100000000024907,
+            0.01209999999997501
+          ],
+          "amplitudes_complex": [
+            [
+              -0.02584538830060188,
+              -5.062616992290714e-18
+            ],
+            [
+              0.012100000000024907,
+              2.279657943896988e-18
+            ],
+            [
+              0.012099999999975084,
+              -3.789561257387201e-18
+            ]
+          ],
+          "triad_product": [
+            -3.7840233010911185e-06,
+            -2.6902690089178363e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 9.71445146547012e-17,
+          "stationary_residual_5n": 8.326672684688674e-17,
+          "integration_dimensions": {
+            "retained_n": 25,
+            "angular_modes": 48,
+            "response_3n": 75,
+            "response_5n": 125
+          },
+          "odd": [
+            {
+              "rate": -5.947235428238606e-06,
+              "observed_rate": -5.947235430053224e-06,
+              "finite_difference_residual": 2.1836185645552313e-13,
+              "eigen_residual": 4.178352430148235e-15,
+              "phase_share": 0.9968013239343801,
+              "physical_norm": 25.000000000000014
+            },
+            {
+              "rate": -0.006908274660824887,
+              "observed_rate": -0.006908274660822746,
+              "finite_difference_residual": 1.889018950152851e-13,
+              "eigen_residual": 4.008192062188919e-15,
+              "phase_share": 1.6180184227691175e-28,
+              "physical_norm": 25.00000000000001
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 25,
+          "excess": 0.0013317749865745005,
+          "amplitudes_real": [
+            -0.025195084227582026,
+            0.011750000000013017,
+            0.011749999999986854
+          ],
+          "amplitudes_complex": [
+            [
+              -0.025195084227582244,
+              -3.019806626980426e-18
+            ],
+            [
+              0.011750000000013056,
+              2.1908401019269758e-18
+            ],
+            [
+              0.011749999999986915,
+              -2.901382837687076e-18
+            ]
+          ],
+          "triad_product": [
+            -3.4784963161705645e-06,
+            -2.0657138955723132e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 3.191891195797325e-16,
+          "stationary_residual_5n": 3.191891195797325e-16,
+          "integration_dimensions": {
+            "retained_n": 25,
+            "angular_modes": 48,
+            "response_3n": 75,
+            "response_5n": 125
+          },
+          "odd": [
+            {
+              "rate": -2.575519510439328e-06,
+              "observed_rate": -2.5755195100207807e-06,
+              "finite_difference_residual": 2.127883378382815e-13,
+              "eigen_residual": 3.559492529832797e-15,
+              "phase_share": 0.9970548836752412,
+              "physical_norm": 25.000000000000004
+            },
+            {
+              "rate": -0.006918225918919774,
+              "observed_rate": -0.006918225918917829,
+              "finite_difference_residual": 1.828229027843501e-13,
+              "eigen_residual": 2.688410840403714e-15,
+              "phase_share": 2.7809698830197563e-28,
+              "physical_norm": 25.00000000000001
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 25,
+          "excess": 0.0012972758121698295,
+          "amplitudes_real": [
+            -0.02487245007253064,
+            0.01157500000001667,
+            0.011574999999983234
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024872450072530715,
+              -5.3290705182007515e-18
+            ],
+            [
+              0.011575000000016628,
+              2.4276876805136756e-18
+            ],
+            [
+              0.011574999999983323,
+              -3.6119255734471764e-18
+            ]
+          ],
+          "triad_product": [
+            -3.3324264059989462e-06,
+            -3.730517558963017e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 9.71445146547012e-17,
+          "stationary_residual_5n": 9.71445146547012e-17,
+          "integration_dimensions": {
+            "retained_n": 25,
+            "angular_modes": 48,
+            "response_3n": 75,
+            "response_5n": 125
+          },
+          "odd": [
+            {
+              "rate": -1.0161996822910524e-06,
+              "observed_rate": -1.0161996822725424e-06,
+              "finite_difference_residual": 2.048992706386791e-13,
+              "eigen_residual": 3.666473416515448e-15,
+              "phase_share": 0.9971757687498997,
+              "physical_norm": 25.000000000000004
+            },
+            {
+              "rate": -0.006923130255230392,
+              "observed_rate": -0.006923130255225915,
+              "finite_difference_residual": 1.8113398477985665e-13,
+              "eigen_residual": 1.808209988221076e-14,
+              "phase_share": 9.806629461402488e-26,
+              "physical_norm": 25.000000000000007
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 25,
+          "excess": 0.0012802326277154966,
+          "amplitudes_real": [
+            -0.024711805368183726,
+            0.011487500000046712,
+            0.01148749999995327
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024711805368183567,
+              -4.855375361027351e-18
+            ],
+            [
+              0.011487500000046702,
+              2.6941412064237135e-18
+            ],
+            [
+              0.01148749999995326,
+              -3.9375909940038886e-18
+            ]
+          ],
+          "triad_product": [
+            -3.2610354771185025e-06,
+            -2.8774160327692037e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 8.326672684688674e-17,
+          "stationary_residual_5n": 8.673617379884035e-17,
+          "integration_dimensions": {
+            "retained_n": 25,
+            "angular_modes": 48,
+            "response_3n": 75,
+            "response_5n": 125
+          },
+          "odd": [
+            {
+              "rate": -2.671476913018722e-07,
+              "observed_rate": -2.671476883575973e-07,
+              "finite_difference_residual": 2.0896528476569637e-13,
+              "eigen_residual": 3.614483479273447e-15,
+              "phase_share": 0.997234747933819,
+              "physical_norm": 25.000000000000004
+            },
+            {
+              "rate": -0.006925562768767657,
+              "observed_rate": -0.006925562768762916,
+              "finite_difference_residual": 1.8682920183800288e-13,
+              "eigen_residual": 5.368432033144076e-14,
+              "phase_share": 4.347828172666488e-25,
+              "physical_norm": 25.000000000000007
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "linear_zero_correction",
+          "n": 25,
+          "excess": 0.0012740219222031302,
+          "amplitudes_real": [
+            -0.024653054608319798,
+            0.011455436556115426,
+            0.011455436556074675
+          ],
+          "amplitudes_complex": [
+            [
+              -0.02465305460831968,
+              -4.440892098500626e-18
+            ],
+            [
+              0.01145543655611546,
+              2.4868995751603506e-18
+            ],
+            [
+              0.011455436556074682,
+              -2.5165055224836883e-18
+            ]
+          ],
+          "triad_product": [
+            -3.2351470550937274e-06,
+            -5.7440400585731395e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 2.5396351688300456e-15,
+          "stationary_residual_5n": 2.5326962749261384e-15,
+          "integration_dimensions": {
+            "retained_n": 25,
+            "angular_modes": 48,
+            "response_3n": 75,
+            "response_5n": 125
+          },
+          "odd": [
+            {
+              "rate": 2.3079795852254392e-09,
+              "observed_rate": 2.307982317360381e-09,
+              "finite_difference_residual": 2.0694023967432955e-13,
+              "eigen_residual": 3.514413733206321e-15,
+              "phase_share": 0.9972561169517926,
+              "physical_norm": 25.00000000000001
+            },
+            {
+              "rate": -0.006926450710809218,
+              "observed_rate": -0.006926450710806679,
+              "finite_difference_residual": 1.947612660515223e-13,
+              "eigen_residual": 7.351595929767437e-14,
+              "phase_share": 7.854789981226956e-25,
+              "physical_norm": 25.000000000000007
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "bracket": [
+        0.011399999999999973,
+        0.011487499999999963
+      ],
+      "linear_zero": 0.01145543655593796,
+      "rows": [
+        {
+          "label": "crossing_refinement",
+          "n": 31,
+          "excess": 0.0012633277027804923,
+          "amplitudes_real": [
+            -0.02455162588996195,
+            0.011400000000001397,
+            0.011399999999998548
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024551625889961664,
+              -2.2672348447730174e-18
+            ],
+            [
+              0.01140000000000139,
+              1.6197972935586418e-18
+            ],
+            [
+              0.011399999999998602,
+              -3.3358678289335478e-18
+            ]
+          ],
+          "triad_product": [
+            -3.1907293006594158e-06,
+            1.8565862792601268e-22
+          ],
+          "product_phase": 3.141592653589793,
+          "stationary_residual_3n": 1.3877787807814457e-16,
+          "stationary_residual_5n": 1.249000902703301e-16,
+          "integration_dimensions": {
+            "retained_n": 31,
+            "angular_modes": 48,
+            "response_3n": 93,
+            "response_5n": 155
+          },
+          "odd": [
+            {
+              "rate": 4.61888868041882e-07,
+              "observed_rate": 4.6188886695654296e-07,
+              "finite_difference_residual": 2.0589756480707344e-13,
+              "eigen_residual": 5.040572633828677e-15,
+              "phase_share": 0.9972927561700201,
+              "physical_norm": 31.000000000000004
+            },
+            {
+              "rate": -0.006927981484416534,
+              "observed_rate": -0.006927981484418121,
+              "finite_difference_residual": 1.9573242326909756e-13,
+              "eigen_residual": 8.007739331509159e-14,
+              "phase_share": 1.3802059377057169e-24,
+              "physical_norm": 31.000000000000004
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 31,
+          "excess": 0.0012802326277168978,
+          "amplitudes_real": [
+            -0.02471180536820273,
+            0.011487500000025888,
+            0.011487499999974038
+          ],
+          "amplitudes_complex": [
+            [
+              -0.02471180536820283,
+              -3.98571221119333e-18
+            ],
+            [
+              0.011487500000026026,
+              2.099960087117259e-18
+            ],
+            [
+              0.011487499999974065,
+              -2.491070131995831e-18
+            ]
+          ],
+          "triad_product": [
+            -3.2610354771210804e-06,
+            -4.1493807734975543e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 1.0408340855860843e-16,
+          "stationary_residual_5n": 9.71445146547012e-17,
+          "integration_dimensions": {
+            "retained_n": 31,
+            "angular_modes": 48,
+            "response_3n": 93,
+            "response_5n": 155
+          },
+          "odd": [
+            {
+              "rate": -2.671476904136938e-07,
+              "observed_rate": -2.6714768837256457e-07,
+              "finite_difference_residual": 2.0647375904914097e-13,
+              "eigen_residual": 1.3998516117754253e-15,
+              "phase_share": 0.9972347479338078,
+              "physical_norm": 31.00000000000001
+            },
+            {
+              "rate": -0.006925562768763993,
+              "observed_rate": -0.0069255627687637425,
+              "finite_difference_residual": 1.953193701039119e-13,
+              "eigen_residual": 7.837494044111849e-14,
+              "phase_share": 1.1042371666593547e-24,
+              "physical_norm": 31.000000000000004
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 31,
+          "excess": 0.0012633277027804923,
+          "amplitudes_real": [
+            -0.02455162588996195,
+            0.011400000000001397,
+            0.011399999999998548
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024551625889961664,
+              -2.2672348447730174e-18
+            ],
+            [
+              0.01140000000000139,
+              1.6197972935586418e-18
+            ],
+            [
+              0.011399999999998602,
+              -3.3358678289335478e-18
+            ]
+          ],
+          "triad_product": [
+            -3.1907293006594158e-06,
+            1.8565862792601268e-22
+          ],
+          "product_phase": 3.141592653589793,
+          "stationary_residual_3n": 1.3877787807814457e-16,
+          "stationary_residual_5n": 1.249000902703301e-16,
+          "integration_dimensions": {
+            "retained_n": 31,
+            "angular_modes": 48,
+            "response_3n": 93,
+            "response_5n": 155
+          },
+          "odd": [
+            {
+              "rate": 4.61888868041882e-07,
+              "observed_rate": 4.6188886695654296e-07,
+              "finite_difference_residual": 2.0589756480707344e-13,
+              "eigen_residual": 5.040572633828677e-15,
+              "phase_share": 0.9972927561700201,
+              "physical_norm": 31.000000000000004
+            },
+            {
+              "rate": -0.006927981484416534,
+              "observed_rate": -0.006927981484418121,
+              "finite_difference_residual": 1.9573242326909756e-13,
+              "eigen_residual": 8.007739331509159e-14,
+              "phase_share": 1.3802059377057169e-24,
+              "physical_norm": 31.000000000000004
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 31,
+          "excess": 0.001402410570799398,
+          "amplitudes_real": [
+            -0.02584538830065704,
+            0.012100000000004373,
+            0.012099999999995427
+          ],
+          "amplitudes_complex": [
+            [
+              -0.025845388300657184,
+              -2.6763961224921396e-18
+            ],
+            [
+              0.012100000000004435,
+              1.4753874308342458e-18
+            ],
+            [
+              0.012099999999995555,
+              -5.042311040126827e-18
+            ]
+          ],
+          "triad_product": [
+            -3.7840233010992158e-06,
+            7.236300049301492e-22
+          ],
+          "product_phase": 3.141592653589793,
+          "stationary_residual_3n": 1.1102230246251565e-16,
+          "stationary_residual_5n": 1.249000902703301e-16,
+          "integration_dimensions": {
+            "retained_n": 31,
+            "angular_modes": 48,
+            "response_3n": 93,
+            "response_5n": 155
+          },
+          "odd": [
+            {
+              "rate": -5.947235434455855e-06,
+              "observed_rate": -5.947235428190598e-06,
+              "finite_difference_residual": 2.2184049898896578e-13,
+              "eigen_residual": 5.4509815195364825e-15,
+              "phase_share": 0.9968013239343477,
+              "physical_norm": 31.00000000000001
+            },
+            {
+              "rate": -0.006908274660820335,
+              "observed_rate": -0.006908274660817135,
+              "finite_difference_residual": 2.0757022046471567e-13,
+              "eigen_residual": 8.283191248327461e-14,
+              "phase_share": 8.323791833126167e-25,
+              "physical_norm": 31.000000000000018
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 31,
+          "excess": 0.0013317749865797866,
+          "amplitudes_real": [
+            -0.025195084227654804,
+            0.011750000000007973,
+            0.011749999999992218
+          ],
+          "amplitudes_complex": [
+            [
+              -0.025195084227654634,
+              -4.924376318901904e-18
+            ],
+            [
+              0.011750000000007808,
+              2.5729023875396557e-18
+            ],
+            [
+              0.011749999999992064,
+              -4.1156810876452866e-18
+            ]
+          ],
+          "triad_product": [
+            -3.47849631618053e-06,
+            -2.231440438249959e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 3.3306690738754696e-16,
+          "stationary_residual_5n": 3.0531133177191805e-16,
+          "integration_dimensions": {
+            "retained_n": 31,
+            "angular_modes": 48,
+            "response_3n": 93,
+            "response_5n": 155
+          },
+          "odd": [
+            {
+              "rate": -2.5755195116605734e-06,
+              "observed_rate": -2.5755195097514246e-06,
+              "finite_difference_residual": 2.122507381688947e-13,
+              "eigen_residual": 2.136927597872389e-15,
+              "phase_share": 0.9970548836752062,
+              "physical_norm": 31.0
+            },
+            {
+              "rate": -0.006918225918919774,
+              "observed_rate": -0.006918225918915154,
+              "finite_difference_residual": 2.0115372031230624e-13,
+              "eigen_residual": 7.843610812739886e-14,
+              "phase_share": 9.11133205361843e-25,
+              "physical_norm": 31.000000000000007
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 31,
+          "excess": 0.0012972758121748075,
+          "amplitudes_real": [
+            -0.024872450072598265,
+            0.011575000000003872,
+            0.011574999999996347
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024872450072598196,
+              -3.754656430834296e-18
+            ],
+            [
+              0.011575000000003778,
+              2.840060633579788e-18
+            ],
+            [
+              0.011574999999996283,
+              -2.811178661034909e-18
+            ]
+          ],
+          "triad_product": [
+            -3.332426406008019e-06,
+            -5.113662950008206e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 9.71445146547012e-17,
+          "stationary_residual_5n": 1.0408340855860843e-16,
+          "integration_dimensions": {
+            "retained_n": 31,
+            "angular_modes": 48,
+            "response_3n": 93,
+            "response_5n": 155
+          },
+          "odd": [
+            {
+              "rate": -1.016199679182428e-06,
+              "observed_rate": -1.0161996782870878e-06,
+              "finite_difference_residual": 2.0888247412139387e-13,
+              "eigen_residual": 2.761830761636461e-15,
+              "phase_share": 0.9971757687498711,
+              "physical_norm": 31.0
+            },
+            {
+              "rate": -0.006923130255225396,
+              "observed_rate": -0.006923130255223857,
+              "finite_difference_residual": 1.9788821517957887e-13,
+              "eigen_residual": 7.767964176303453e-14,
+              "phase_share": 1.0476539767376104e-24,
+              "physical_norm": 31.00000000000001
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "crossing_refinement",
+          "n": 31,
+          "excess": 0.0012802326277168978,
+          "amplitudes_real": [
+            -0.02471180536820273,
+            0.011487500000025888,
+            0.011487499999974038
+          ],
+          "amplitudes_complex": [
+            [
+              -0.02471180536820283,
+              -3.98571221119333e-18
+            ],
+            [
+              0.011487500000026026,
+              2.099960087117259e-18
+            ],
+            [
+              0.011487499999974065,
+              -2.491070131995831e-18
+            ]
+          ],
+          "triad_product": [
+            -3.2610354771210804e-06,
+            -4.1493807734975543e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 1.0408340855860843e-16,
+          "stationary_residual_5n": 9.71445146547012e-17,
+          "integration_dimensions": {
+            "retained_n": 31,
+            "angular_modes": 48,
+            "response_3n": 93,
+            "response_5n": 155
+          },
+          "odd": [
+            {
+              "rate": -2.671476904136938e-07,
+              "observed_rate": -2.6714768837256457e-07,
+              "finite_difference_residual": 2.0647375904914097e-13,
+              "eigen_residual": 1.3998516117754253e-15,
+              "phase_share": 0.9972347479338078,
+              "physical_norm": 31.00000000000001
+            },
+            {
+              "rate": -0.006925562768763993,
+              "observed_rate": -0.0069255627687637425,
+              "finite_difference_residual": 1.953193701039119e-13,
+              "eigen_residual": 7.837494044111849e-14,
+              "phase_share": 1.1042371666593547e-24,
+              "physical_norm": 31.000000000000004
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        },
+        {
+          "label": "linear_zero_correction",
+          "n": 31,
+          "excess": 0.0012740219221790499,
+          "amplitudes_real": [
+            -0.0246530546081216,
+            0.011455436555986373,
+            0.01145543655588931
+          ],
+          "amplitudes_complex": [
+            [
+              -0.024653054608121592,
+              -2.3611012555438747e-18
+            ],
+            [
+              0.011455436555986501,
+              2.7534147159451506e-18
+            ],
+            [
+              0.011455436555889414,
+              -2.818399154171129e-18
+            ]
+          ],
+          "triad_product": [
+            -3.235147054978991e-06,
+            -2.914879445962986e-22
+          ],
+          "product_phase": -3.141592653589793,
+          "stationary_residual_3n": 2.525757381022231e-15,
+          "stationary_residual_5n": 2.5153490401663703e-15,
+          "integration_dimensions": {
+            "retained_n": 31,
+            "angular_modes": 48,
+            "response_3n": 93,
+            "response_5n": 155
+          },
+          "odd": [
+            {
+              "rate": 2.3079840261175377e-09,
+              "observed_rate": 2.307979166180626e-09,
+              "finite_difference_residual": 2.0505306287223412e-13,
+              "eigen_residual": 1.4132650404355714e-15,
+              "phase_share": 0.9972561169518565,
+              "physical_norm": 31.000000000000004
+            },
+            {
+              "rate": -0.00692645071080511,
+              "observed_rate": -0.006926450710811501,
+              "finite_difference_residual": 1.971635014974073e-13,
+              "eigen_residual": 7.871169874107009e-14,
+              "phase_share": 9.966163701335866e-25,
+              "physical_norm": 31.000000000000004
+            }
+          ],
+          "inversion_odd_distance": 0.0
+        }
+      ]
+    }
+  ],
+  "switches": [
+    {
+      "alpha": -0.01,
+      "excess": 0.0012740976614181816,
+      "iterations": 2,
+      "residual_history": [
+        8.687770849946652e-10,
+        3.694683448074443e-13
+      ],
+      "unbordered_residual_3n": 3.694683448074443e-13,
+      "unbordered_residual_5n": 3.694822225952521e-13,
+      "independent_residual": 3.6945446701963647e-13,
+      "gauge_residual_inf": 7.862287210169683e-14,
+      "inversion_odd_distance": 0.0018199937539420442,
+      "relative_inversion_odd_distance": 0.00033123717784944574,
+      "distance_to_translated_base": 0.0018202779511214636,
+      "product_phase": -3.134622120896479,
+      "product_modulus": 3.235448282045723e-06,
+      "invariant_phase": -3.134622120896479,
+      "integration_dimensions": {
+        "retained_n": 19,
+        "angular_modes": 48,
+        "response_3n": 57,
+        "response_5n": 95
+      },
+      "gmres_codes": [
+        0
+      ],
+      "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+      "dropped_translation_rows": [],
+      "translation_gauge_rank": 2,
+      "status": "nontrivial_stationary_candidate",
+      "n": 19
+    },
+    {
+      "alpha": -0.005,
+      "excess": 0.0012740808921910735,
+      "iterations": 2,
+      "residual_history": [
+        2.1702064451067926e-10,
+        2.680911048713597e-13
+      ],
+      "unbordered_residual_3n": 2.680911048713597e-13,
+      "unbordered_residual_5n": 2.6814661602259093e-13,
+      "independent_residual": 2.681188604469753e-13,
+      "gauge_residual_inf": 1.6652998424682153e-13,
+      "inversion_odd_distance": 0.0009100018785179745,
+      "relative_inversion_odd_distance": 0.00016562061519991914,
+      "distance_to_translated_base": 0.0009103266430120303,
+      "product_phase": -3.1381073711558147,
+      "product_modulus": 3.2353890262060134e-06,
+      "invariant_phase": -3.1381073711558147,
+      "integration_dimensions": {
+        "retained_n": 19,
+        "angular_modes": 48,
+        "response_3n": 57,
+        "response_5n": 95
+      },
+      "gmres_codes": [
+        0
+      ],
+      "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+      "dropped_translation_rows": [],
+      "translation_gauge_rank": 2,
+      "status": "nontrivial_stationary_candidate",
+      "n": 19
+    },
+    {
+      "alpha": 0.005,
+      "excess": 0.0012740808924934616,
+      "iterations": 2,
+      "residual_history": [
+        2.1702064451067926e-10,
+        2.6824376053724563e-13
+      ],
+      "unbordered_residual_3n": 2.6824376053724563e-13,
+      "unbordered_residual_5n": 2.682992716884769e-13,
+      "independent_residual": 2.682992716884769e-13,
+      "gauge_residual_inf": 1.5862831881374717e-13,
+      "inversion_odd_distance": 0.0009100018784050864,
+      "relative_inversion_odd_distance": 0.00016562061515908958,
+      "distance_to_translated_base": 0.0009103266461836398,
+      "product_phase": 3.1381073711562903,
+      "product_modulus": 3.2353890274641576e-06,
+      "invariant_phase": 3.1381073711562903,
+      "integration_dimensions": {
+        "retained_n": 19,
+        "angular_modes": 48,
+        "response_3n": 57,
+        "response_5n": 95
+      },
+      "gmres_codes": [
+        0
+      ],
+      "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+      "dropped_translation_rows": [],
+      "translation_gauge_rank": 2,
+      "status": "nontrivial_stationary_candidate",
+      "n": 19
+    },
+    {
+      "alpha": 0.01,
+      "excess": 0.0012740976612030052,
+      "iterations": 2,
+      "residual_history": [
+        8.687770849946652e-10,
+        3.702316231368741e-13
+      ],
+      "unbordered_residual_3n": 3.702316231368741e-13,
+      "unbordered_residual_5n": 3.702732565002975e-13,
+      "independent_residual": 3.7031488986372096e-13,
+      "gauge_residual_inf": 4.177040657804554e-14,
+      "inversion_odd_distance": 0.0018199937541073265,
+      "relative_inversion_odd_distance": 0.00033123717790838747,
+      "distance_to_translated_base": 0.0018202779497436708,
+      "product_phase": 3.1346221208957896,
+      "product_modulus": 3.2354482811557402e-06,
+      "invariant_phase": 3.1346221208957896,
+      "integration_dimensions": {
+        "retained_n": 19,
+        "angular_modes": 48,
+        "response_3n": 57,
+        "response_5n": 95
+      },
+      "gmres_codes": [
+        0
+      ],
+      "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+      "dropped_translation_rows": [],
+      "translation_gauge_rank": 2,
+      "status": "nontrivial_stationary_candidate",
+      "n": 19
+    },
+    {
+      "alpha": -0.005,
+      "excess": 0.0012740785343256873,
+      "iterations": 2,
+      "residual_history": [
+        1.283586639755363e-10,
+        2.336325577445564e-13
+      ],
+      "unbordered_residual_3n": 2.336325577445564e-13,
+      "unbordered_residual_5n": 2.336325577445564e-13,
+      "independent_residual": 2.336325577445564e-13,
+      "gauge_residual_inf": 1.0652069504235584e-14,
+      "inversion_odd_distance": 0.000691601961946189,
+      "relative_inversion_odd_distance": 9.566263187524412e-05,
+      "distance_to_translated_base": 0.0006919915221379186,
+      "product_phase": 3.138943837222466,
+      "product_modulus": 3.235380696599509e-06,
+      "invariant_phase": 3.138943837222466,
+      "integration_dimensions": {
+        "retained_n": 25,
+        "angular_modes": 48,
+        "response_3n": 75,
+        "response_5n": 125
+      },
+      "gmres_codes": [
+        0
+      ],
+      "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+      "dropped_translation_rows": [],
+      "translation_gauge_rank": 2,
+      "status": "nontrivial_stationary_candidate",
+      "n": 25
+    },
+    {
+      "alpha": 0.005,
+      "excess": 0.0012740785328769605,
+      "iterations": 2,
+      "residual_history": [
+        1.283586639755363e-10,
+        2.3406276916659863e-13
+      ],
+      "unbordered_residual_3n": 2.3406276916659863e-13,
+      "unbordered_residual_5n": 2.340488913787908e-13,
+      "independent_residual": 2.340488913787908e-13,
+      "gauge_residual_inf": 3.248529917287968e-14,
+      "inversion_odd_distance": 0.000691601962348985,
+      "relative_inversion_odd_distance": 9.566263198709167e-05,
+      "distance_to_translated_base": 0.0006919915027700262,
+      "product_phase": -3.138943837220763,
+      "product_modulus": 3.2353806905663457e-06,
+      "invariant_phase": -3.138943837220763,
+      "integration_dimensions": {
+        "retained_n": 25,
+        "angular_modes": 48,
+        "response_3n": 75,
+        "response_5n": 125
+      },
+      "gmres_codes": [
+        0
+      ],
+      "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+      "dropped_translation_rows": [],
+      "translation_gauge_rank": 2,
+      "status": "nontrivial_stationary_candidate",
+      "n": 25
+    },
+    {
+      "alpha": -0.005,
+      "excess": 0.001274077404672238,
+      "iterations": 2,
+      "residual_history": [
+        8.407712720481797e-11,
+        2.295386103412511e-13
+      ],
+      "unbordered_residual_3n": 2.295386103412511e-13,
+      "unbordered_residual_5n": 2.295247325534433e-13,
+      "independent_residual": 2.2956636591686674e-13,
+      "gauge_residual_inf": 6.167375637966543e-14,
+      "inversion_odd_distance": 0.0005577437242318776,
+      "relative_inversion_odd_distance": 6.22156027077154e-05,
+      "distance_to_translated_base": 0.0005582051131091142,
+      "product_phase": -3.139456510693678,
+      "product_modulus": 3.235376704604552e-06,
+      "invariant_phase": -3.139456510693678,
+      "integration_dimensions": {
+        "retained_n": 31,
+        "angular_modes": 48,
+        "response_3n": 93,
+        "response_5n": 155
+      },
+      "gmres_codes": [
+        0
+      ],
+      "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+      "dropped_translation_rows": [],
+      "translation_gauge_rank": 2,
+      "status": "nontrivial_stationary_candidate",
+      "n": 31
+    },
+    {
+      "alpha": 0.005,
+      "excess": 0.0012740774055675476,
+      "iterations": 2,
+      "residual_history": [
+        8.407712720481797e-11,
+        2.3003821070233244e-13
+      ],
+      "unbordered_residual_3n": 2.3003821070233244e-13,
+      "unbordered_residual_5n": 2.29996577338909e-13,
+      "independent_residual": 2.300243329145246e-13,
+      "gauge_residual_inf": 7.543531771458944e-14,
+      "inversion_odd_distance": 0.000557743724028098,
+      "relative_inversion_odd_distance": 6.22156026624239e-05,
+      "distance_to_translated_base": 0.0005582051277093911,
+      "product_phase": 3.1394565106945374,
+      "product_modulus": 3.235376708330988e-06,
+      "invariant_phase": 3.1394565106945374,
+      "integration_dimensions": {
+        "retained_n": 31,
+        "angular_modes": 48,
+        "response_3n": 93,
+        "response_5n": 155
+      },
+      "gmres_codes": [
+        0
+      ],
+      "gain_column_preconditioner": "physical field-block preconditioner with bordered GMRES",
+      "dropped_translation_rows": [],
+      "translation_gauge_rank": 2,
+      "status": "nontrivial_stationary_candidate",
+      "n": 31
+    }
+  ],
+  "limits": [
+    "No global branch-existence or exclusion theorem",
+    "Switch attempts use finite signed odd amplitudes and bounded bordered-GMRES budgets",
+    "Unbordered residual and translation-distance checks are required for a candidate"
+  ]
+}

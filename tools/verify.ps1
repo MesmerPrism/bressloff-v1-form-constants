@@ -61,6 +61,14 @@ try {
         }
     }
 
+    Invoke-Step "viewer JavaScript tests" {
+        node --test tools/test_experiments.cjs tools/test_coupled.cjs
+    }
+    foreach ($script in @("viewer/app.js","viewer/deep-dive.js","viewer/experiments.js","viewer/validation.js","viewer/temporal.js","viewer/reproduction.js","viewer/field.js","viewer/coupled-core.js","viewer/field-renderer.js")) {
+        Invoke-Step "node --check $script" {
+            node --check $script
+        }
+    }
     Invoke-Step "repo git diff --check" {
         git diff --check
     }
@@ -79,10 +87,8 @@ try {
                 "scripts\bressloff-calibration-panel.js"
             )
             foreach ($script in $jsChecks) {
-                if (Test-Path $script) {
-                    Invoke-Step "node --check $script" {
-                        node --check $script
-                    }
+                Invoke-Step "node --check $script" {
+                    node --check $script
                 }
             }
             Invoke-Step "website git diff --check" {
@@ -98,6 +104,7 @@ try {
             @("reports\rule-2011-sweep.json", "assets\bressloff-v1\deep-dive\rule-2011-sweep.json"),
             @("reports\rule-2011-sweep-dense.json", "assets\bressloff-v1\deep-dive\rule-2011-sweep-dense.json"),
             @("reports\rule-2011-floquet.json", "assets\bressloff-v1\deep-dive\rule-2011-floquet.json"),
+            @("reports\rule-2011-figure8.json", "assets\bressloff-v1\deep-dive\rule-2011-figure8.json"),
             @("reports\source-curves\rule-2011-fig8-source-curves.json", "assets\bressloff-v1\deep-dive\rule-2011-fig8-source-curves.json"),
             @("reports\driven-neural-fields-registry.json", "assets\bressloff-v1\driven\driven-neural-fields-registry.json"),
             @("reports\mackay-localized-input.json", "assets\bressloff-v1\driven\mackay-localized-input.json"),
@@ -107,6 +114,9 @@ try {
 
         foreach ($pair in $pairs) {
             Assert-HashPair -Report $pair[0] -Asset $pair[1]
+        }
+        foreach ($name in @("field.html","field.css","field.js","field-renderer.js","coupled-core.js","laboratory.json")) {
+            Assert-HashPair -Report "viewer\$name" -Asset "assets\bressloff-v1\laboratory\$name"
         }
     }
 }

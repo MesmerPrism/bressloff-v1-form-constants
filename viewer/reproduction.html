@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bressloff · Reproduction atlas</title>
+  <link rel="stylesheet" href="reproduction.css">
+</head>
+<body>
+  <nav><strong>V1 <span>/</span> Reproduction atlas</strong><a href="index.html">Simulator</a><a href="validation.html">Other models</a><a href="https://doi.org/10.1098/rstb.2000.0769" target="_blank" rel="noopener noreferrer">2001 paper ↗</a></nav>
+  <main>
+    <header>
+      <span class="over">Bressloff et al. · 2001–2002 &nbsp; / &nbsp; Study 01</span>
+      <h1>Which patterns emerge from noise?</h1>
+      <p>The paper illustrates several possible patterns on each lattice. Starting from a small random perturbation lets us test which ones the equations select under a given set of conditions.</p>
+    </header>
+    <p id="status" role="status">Reading numerical results…</p>
+    <article id="results" hidden>
+      <div id="tabs" role="group" aria-label="View">
+        <button data-page="noise" aria-pressed="true">From noise</button>
+        <button data-page="transient" aria-pressed="false">Transient squares</button>
+        <button data-page="wide" aria-pressed="false">Larger domains</button>
+        <button data-page="sensitivity" aria-pressed="false">Grid &amp; period</button>
+        <button data-page="solvers" aria-pressed="false">Solver comparison</button>
+        <button data-page="figures" aria-pressed="false">Figure comparisons</button>
+        <button data-page="papers" aria-pressed="false">Figures 34 &amp; 38</button>
+        <button data-page="robustness" aria-pressed="false">Robustness</button>
+        <button data-page="people" aria-pressed="false">Human images</button>
+        <button data-page="claims" aria-pressed="false">Evidence</button>
+      </div>
+      <section id="noise">
+        <div class="controls">
+          <label>Domain<select id="domain"></select></label>
+          <label>Experiment<select id="study"></select></label>
+          <label>Seed<select id="seed"></select></label>
+        </div>
+        <div class="workspace">
+          <div class="pictures">
+            <figure><figcaption>Cortical field</figcaption><canvas width="420" height="420" id="cortex" aria-label="Generated cortical pattern"></canvas></figure>
+            <figure><figcaption>Visual field projection</figcaption><canvas width="420" height="420" id="retina" aria-label="Log-polar projection from the same field"></canvas></figure>
+          </div>
+          <aside>
+            <span class="over">Observed at final time</span><h2 id="family"></h2>
+            <p id="compare" aria-live="polite"></p>
+            <dl id="readout"></dl>
+            <p class="small" id="convention"></p>
+          </aside>
+        </div>
+        <p class="small" id="display"></p>
+        <div class="graphs">
+          <div><h3>Spatial amplitude over time</h3><div id="trace"></div><p class="small">RMS across position and orientation after removing each channel’s spatial mean. Vertical scale is logarithmic.</p></div>
+          <div><h3>Strength by wave direction</h3><div id="waves"></div><p class="small" id="shares"></p></div>
+        </div>
+        <h2>Same conditions, different starts</h2>
+        <div id="seeds"></div>
+        <p>These simulations use periodic domains. The boundary permits particular directions and spacings. In a larger square, several nearby waves can compete. A roll can project to rings, rays or spirals depending on how the axes are aligned.</p>
+        <p class="small">The baseline uses a centered tanh response, the wrapped local Gaussian and 1.2% excess gain. The 60° spread favors even modes and zero spread favors odd modes. Bulk is a scalar comparison. The plotted projection is illustrative and has no visual-degree calibration.</p>
+      </section>
+      <section id="transient" hidden>
+        <h2>Can a square appear before stripes win?</h2>
+        <p>Two perpendicular waves can grow together for a while. Once one pulls ahead, the field looks increasingly striped. Each example below follows one random start through the longest square-like episode we observed for that field at 1.2% above onset.</p>
+        <div class="controls">
+          <label>Field<select id="episodeField"></select></label>
+          <label>Observation<select id="episodeFrame"></select></label>
+          <button type="button" id="episodeNext">Next frame →</button>
+        </div>
+        <div class="workspace">
+          <div class="pictures">
+            <figure><figcaption>Cortical field</figcaption><canvas width="420" height="420" id="episodeCortex" aria-label="Cortical activity at the selected time"></canvas></figure>
+            <figure><figcaption>Visual field projection</figcaption><canvas width="420" height="420" id="episodeRetina" aria-label="Corresponding visual field"></canvas></figure>
+          </div>
+          <aside>
+            <span class="over">Wave balance</span><h2 id="episodeBalance" aria-live="polite"></h2>
+            <div class="bar"><span id="episodeFill"></span></div>
+            <dl id="episodeStats"></dl><p class="small">Balance is the weaker wave’s amplitude divided by the stronger one. Display contrast is scaled separately at each observation.</p>
+          </aside>
+        </div>
+        <h3>Which random starts reach a square?</h3>
+        <p id="episodeSummary"></p>
+        <div id="episodeTable"></div>
+        <p id="episodeSensitivity"></p>
+        <p class="small">Every ten model time units we require spatial RMS of at least 0.05, two perpendicular modes carrying at least 80% of spatial power and balance of at least 80%. These are descriptive thresholds. The projections illustrate the geometry. The counts describe simulations. They cannot predict how often someone sees a square.</p>
+      </section>
+      <section id="solvers" hidden>
+        <h2>Do two implementations give the same field?</h2>
+        <p>Here Rust and Python start with identical noise. Both evolve the centered periodic model. The error uses every position and orientation channel before projection or image scaling.</p>
+        <div class="controls">
+          <label>Matched experiment<select id="matchTrial"></select></label>
+          <label>Display<select id="matchProjection"><option value="cortex">Cortex</option><option value="visual">Visual field</option></select></label>
+        </div>
+        <div class="workspace">
+          <div class="pictures">
+            <figure><figcaption>Python · reference</figcaption><canvas width="420" height="420" id="refField" aria-label="Python field"></canvas></figure>
+            <figure><figcaption>Rust · spectral</figcaption><canvas width="420" height="420" id="rustField" aria-label="Rust field"></canvas></figure>
+          </div>
+          <aside><span class="over">Relative field error</span><h2 id="matchError"></h2><dl id="matchStats"></dl></aside>
+        </div>
+        <p id="bridgeSummary"></p>
+        <p>The older Dynamics simulator uses a different response and samples spatial connections on a grid. We checked its time integration separately using its own exported weights. Its gain scale remains distinct.</p>
+        <div id="liveLab" hidden>
+          <h2>Try a new random start in Rust</h2>
+          <p>Change the domain or gain and run an unforced simulation. This live solver uses its own random generator, so seed numbers here are separate from the matched experiments above.</p>
+          <form id="liveForm" class="controls">
+            <label>Domain<select id="liveDomain" name="domain"></select></label>
+            <label>Cells per side<select name="cells"><option>1</option><option>3</option></select></label>
+            <label>Gain relative to onset<select name="excess"><option value="-0.012">−1.2%</option><option value="0.012" selected>+1.2%</option><option value="0.024">+2.4%</option></select></label>
+            <label>Time<select name="steps"><option>400</option><option>900</option><option selected>1800</option><option>2400</option></select></label>
+            <label>Seed<input name="seed" aria-label="Random seed" type="number" min="0" max="4294967295" step="1" value="11" required></label>
+            <button type="submit" id="runSpectral">Run Rust field</button>
+          </form>
+          <p id="liveFeedback" role="status">Results appear here when the calculation finishes.</p>
+          <div class="workspace" id="liveOutput" hidden>
+            <div class="pictures">
+              <figure><figcaption>Live cortex</figcaption><canvas width="420" height="420" id="liveField" aria-label="Live cortical field"></canvas></figure>
+              <figure><figcaption>Live projection</figcaption><canvas width="420" height="420" id="liveRetina" aria-label="Live visual field projection"></canvas></figure>
+            </div>
+            <aside><span class="over">Spatial RMS</span><h2 id="liveRms"></h2><dl id="liveStats"></dl></aside>
+          </div>
+        </div>
+      </section>
+      <section id="wide" hidden>
+        <h2>Do the waves change direction or spacing?</h2>
+        <p>These domains span three times the distance along each axis. Compare the power in the original waves with the power at nearby spatial frequencies in any direction. Change the bandwidth to see how much the answer depends on the cutoff.</p>
+        <div class="controls">
+          <label>Domain<select id="wideDomain"></select></label>
+          <label>Model time<select id="wideTime"><option value="1800">1,800</option><option value="12000">12,000</option></select></label>
+          <label>Frequency band<select id="band"><option value="5">Within ±5%</option><option value="10" selected>Within ±10%</option><option value="15">Within ±15%</option></select></label>
+          <label>Seed<select id="wideSeed"></select></label>
+        </div>
+        <div class="workspace">
+          <div class="pictures">
+            <figure><figcaption>Cortical field</figcaption><canvas width="420" height="420" id="wideField" aria-label="Final cortical field"></canvas></figure>
+            <figure><figcaption>Local wave direction</figcaption><canvas width="420" height="420" id="wideAxes" aria-label="Dominant gradient directions"></canvas></figure>
+          </div>
+          <aside>
+            <span class="over">Power inside the band</span><h2 id="bandPower" aria-live="polite"></h2>
+            <div class="bar"><span id="bandBar"></span></div>
+            <dl id="wideStats"></dl>
+          </aside>
+        </div>
+        <p class="small">Both windows show the same periodic field at the selected time. Gold marks follow the strongest local change across the waves, perpendicular to stripes. Brighter marks indicate more consistent direction. The green marks in angular fields show preferred cortical orientation, a separate quantity.</p>
+        <div class="graphs">
+          <div><h3>Power by spatial frequency</h3><div id="shells"></div></div>
+          <div><h3>Why the bandwidth matters</h3><p id="bandTip"></p><p class="small">Each bar combines all directions at a given frequency, relative to the predicted peak. The shaded band uses the selected tolerance. The statistics include the full spectrum.</p></div>
+        </div>
+        <h3>How the original waves compete over time</h3>
+        <div id="wideHistory"></div>
+        <p class="small">Amplitudes refer to the original directions at the predicted frequency. Other waves can dominate even when these amplitudes are small. Change measures the relative difference in the full field over the preceding 200 time units.</p>
+        <h2>Can longer waves disrupt a two-wave state?</h2>
+        <p>In a separate experiment, we repeat a stationary two-wave pattern on a hexagonal lattice at 1.2% above onset. We then let a small disturbance vary across cells. Each entry is the fastest growth rate among the new disturbances. A negative rate means decay.</p>
+        <div id="stabilityTable"></div>
+        <p id="stabilityResult"></p>
+        <h3>Did the spontaneous fields approach the stationary pair?</h3>
+        <p>We compared the entire orientation field against a stationary solution after aligning its rotation and translation. Each percentage is the size of the remaining difference relative to the simulated field. We kept the predicted amplitude fixed.</p>
+        <div id="matchedStates"></div>
+        <p class="small">These four comparisons use the tripled hexagonal domain. A small difference supports a close match under these conditions. It leaves the general probability of reaching that solution open.</p>
+        <p class="small">These rates measure local stability of a specific solution with a centered tanh response. They cannot establish how often noise will lead to that solution.</p>
+      </section>
+      <section id="sensitivity" hidden>
+        <h2>Which pattern wins when the domain changes?</h2>
+        <p>These fields start from the same spatial noise on a tripled 120° lattice. Shorten the repeating length by 5% and the field takes a different shape on both grids. The original two-wave solution still resists small disturbances.</p>
+        <div class="controls">
+          <label>Period<select id="periodFactor"><option value="1">Original</option><option selected value=".95">5% shorter</option><option value="1.05">5% longer</option></select></label>
+          <label>Field<select id="periodKind"><option value="odd">Odd</option><option value="even">Even</option></select></label>
+          <label>Display<select id="periodView"><option value="cortex">Cortex</option><option value="visual">Visual field</option></select></label>
+          <label>Seed<select id="periodSeed"><option>11</option><option>23</option></select></label>
+        </div>
+        <div class="workspace">
+          <div class="pictures">
+            <figure><figcaption>27 × 27 · Time 12,000</figcaption><canvas width="420" height="420" id="periodCoarse" aria-label="Coarse grid"></canvas></figure>
+            <figure><figcaption>39 × 39 · Time 12,000</figcaption><canvas width="420" height="420" id="periodFine" aria-label="Finer grid"></canvas></figure>
+          </div>
+          <aside aria-live="polite">
+            <span class="over">Fine grid · Distance to reference</span>
+            <h2 id="periodError"></h2><dl id="periodStats"></dl>
+            <p class="small">A negative growth rate means that small disturbances decay. A field growing from noise can still select another pattern.</p>
+          </aside>
+        </div>
+        <p>Each distance compares all 24 orientations to a stationary two-wave solution at the selected period. We rotate and translate the reference to align the waves, keeping their amplitudes fixed. The off-cell fraction measures how much of the field fails to repeat every third of the domain.</p>
+        <div id="periodTrace"></div>
+        <div id="periodExtension">
+          <h3>Which waves persist?</h3>
+          <p>For the two altered periods we followed the finer grid to time 36,000. Each wave includes its opposite direction. The angle is the smaller angle between the two strongest wave axes. The shares measure spatial power across all orientations.</p>
+          <div id="periodWaves"></div>
+          <div id="oblique">
+            <h3>A second stationary pattern</h3>
+            <p>The shorter domain admits a pair of waves 40.9° apart. After seeing the new directions we solved for that shape separately. Here the reference follows the observed orientation and position. Its amplitude stays fixed.</p>
+            <div class="workspace">
+              <div class="pictures">
+                <figure><figcaption>From noise · Time 36,000</figcaption><canvas width="420" height="420" id="longField" aria-label="Field at time 36,000"></canvas></figure>
+                <figure><figcaption>Stationary · 40.9°</figcaption><canvas width="420" height="420" id="secondField" aria-label="Oblique stationary solution"></canvas></figure>
+              </div>
+              <aside><span class="over">Fine grid · Distance to 40.9° solution</span><h2 id="secondError"></h2><dl id="secondStats"></dl><p class="small">The remaining waves exclude the two used for alignment. The growth rate excludes two near-neutral translations.</p></aside>
+            </div>
+            <div id="alignedTrace"></div>
+          </div>
+          <div id="thirdCase" hidden>
+            <h3>The third wave persists</h3>
+            <p>Odd seed 11 on the longer domain keeps three strong directions. We used its state at time 36,000 to find a stationary solution across the whole domain. At 72,000 the simulated shape is closer still.</p>
+            <div class="workspace">
+              <div class="pictures">
+                <figure><figcaption>From noise · Time 72,000</figcaption><canvas width="420" height="420" id="thirdField" aria-label="Spontaneous field at 72000"></canvas></figure>
+                <figure><figcaption>Stationary · Aligned</figcaption><canvas width="420" height="420" id="thirdTarget" aria-label="Aligned stationary field"></canvas></figure>
+              </div>
+              <aside><span class="over">Full-field distance</span><h2 id="thirdError"></h2><dl id="thirdStats"></dl><p class="small">Shape disturbances decay on both grids. Small positive rates for shifts leave the long-term position uncertain.</p></aside>
+            </div>
+            <div id="thirdTrace"></div>
+          </div>
+        </div>
+        <button id="showThird" type="button">Compare the longer domain · Odd seed 11</button>
+        <h3>Do temporary squares depend on grid size?</h3>
+        <p>In a separate experiment on a single square cell, the same 24 of 96 starts passed the square test in each setting. All 384 runs ended in stripes. Changing the period shifted the duration of individual episodes by up to 140 time units.</p>
+        <div id="episodeGrid"></div>
+        <p class="small">The median uses the longest span for each qualifying run, sampled every ten units. One shorter-period run qualified for a single sample. Requiring two consecutive samples would lower that count to 23.</p>
+      </section>
+      <section id="figures" hidden>
+        <div class="controls">
+          <label>Published figure pair<select id="panel"></select></label>
+          <div class="arrows"><button id="prev" aria-label="Previous figure">←</button><button id="next" aria-label="Next figure">→</button></div>
+        </div>
+        <div class="workspace">
+          <div class="pictures">
+            <figure><figcaption>Fixed conventions</figcaption><canvas id="fixed" width="192" height="192" aria-label="Generated from cortical measurements"></canvas></figure>
+            <figure><figcaption>After fitting</figcaption><canvas id="fitted" width="192" height="192" aria-label="Generated with retinal alignment"></canvas></figure>
+          </div>
+          <aside><span class="over" id="pair"></span><h2 id="title"></h2><p id="score" aria-live="polite"></p><dl id="scores"></dl><p id="exception" class="small"></p></aside>
+        </div>
+        <p>Both images are generated. The left reconstruction uses cortical measurements and fixed drawing conventions. The right uses information from the corresponding visual-field illustration. Scores on the right measure the quality of that fit.</p>
+        <h3>Six checks for this panel</h3><div id="criteria"></div>
+        <p class="small">Dice measures foreground overlap from 0 to 1. The six checks assess profiles, coverage, edges and angle separately. An aligned image cannot establish that the dynamics select that solution.</p>
+        <h2>All 16 visual-field panels</h2><div id="gallery"></div>
+      </section>
+      <section id="papers" hidden>
+        <h2>Figure 34b differs between versions</h2>
+        <p>Both captions call this an odd roll. The <a href="https://www.asc.ohio-state.edu/golubitsky.4/reprintweb-0.5/output/papers/final.pdf#page=55" target="_blank" rel="noopener noreferrer">author manuscript</a> shows the predicted zigzags. The <a href="https://doi.org/10.1098/rstb.2000.0769" target="_blank" rel="noopener noreferrer">journal version</a> shows nearly the same spiral as its even roll in Figure 33b. The images here are model reconstructions.</p>
+        <div class="workspace">
+          <div class="pictures">
+            <figure><figcaption>Odd · Fit to author 34b</figcaption><img id="authorFit" width="768" height="768" alt="Generated zigzag roll"></figure>
+            <figure><figcaption>Even · Fit to journal 33b</figcaption><img id="journalFit" width="768" height="768" alt="Generated spiral roll"></figure>
+          </div>
+          <aside><span class="over">34b · Direction change</span><h2 id="editionAngle"></h2><dl id="editionStats"></dl>
+            <p class="small">These angles compare corresponding strokes. The illustrations establish a difference between versions. They cannot tell us how it arose.</p></aside>
+        </div>
+        <h3>How closely do the directions match the cortical examples?</h3>
+        <p>We carried each stroke back into cortical coordinates. The first three controls agree closely in both versions. The last row isolates the discrepancy.</p>
+        <div id="editionTable"></div>
+        <p id="editionFit"></p>
+        <h2>Figure 38 · When do stripes become stable?</h2>
+        <p>The schematic in <a href="https://www.asc.ohio-state.edu/golubitsky.4/reprintweb-0.5/output/papers/final.pdf#page=64" target="_blank" rel="noopener noreferrer">section 6.3</a> predicts that stripes gain stability as the gain increases. A positive rate means that a disturbance grows. For a stable shape, every shape disturbance must decay.</p>
+        <div class="controls">
+          <label>Field and angular kernel<select id="exchangeKind"><option value="finite">Contours · Finite interval</option><option value="wrapped">Contours · Wrapped</option><option value="bulk">Scalar approximation</option></select></label>
+        </div>
+        <h3 id="rateTitle" aria-live="polite"></h3>
+        <div id="exchangeTable"></div>
+        <p id="exchangeNote"></p>
+        <p class="small">The roll table uses a shifted logistic response with bias 0.01 and 33 spatial samples per axis. The gain is measured above each field’s own onset. The scalar approximation averages over orientation. The original schematic gives no numerical crossing to fit.</p>
+        <h3>What happens to the hexagons?</h3>
+        <p id="hexNote"></p>
+        <div id="hexTable"></div>
+        <p class="small">These rates measure changes in shape on one periodic cell. Two translations are excluded. The fields use 19 spatial samples per axis for contours and 25 for the scalar approximation.</p>
+        <div id="rectangles">
+          <h3>When one wave is weaker than the other two</h3>
+          <p>Each point represents a stationary solution with three waves on the finite-interval contoured field. Two waves have equal amplitude. The vertical axis compares the third with either of those two. At a ratio of one the waves form a regular hexagonal pattern.</p>
+          <div class="workspace">
+            <svg id="rectanglePlot" viewBox="0 0 510 298" role="img" aria-label="Wave amplitude ratio against gain above onset"></svg>
+            <aside><span class="over">Select a computed solution</span>
+              <label>Wave ratio<select id="rectangleRatio"></select></label>
+              <dl id="rectangleStats"></dl>
+              <p class="small">Mint circles mark decay of shape disturbances. Gold crosses mark growth. The dashed lines locate the hexagon crossing.</p>
+            </aside>
+          </div>
+          <p id="rectangleNote"></p>
+        </div>
+      </section>
+      <section id="robustness" hidden>
+        <h2>How large a domain can the pattern withstand?</h2>
+        <p>Two unequal three-wave patterns in the Figure 38 calculation resist small changes within one repeating cell. A gradual change across many cells can grow. Select the relative strength X/Y of the first wave against the two equal waves.</p>
+        <div class="controls">
+          <label>Wave ratio X/Y<select id="fieldRatio"><option value="0.25">0.25 · weaker first wave</option><option value="0.5">0.50 · half amplitude</option></select></label>
+        </div>
+        <div class="graphs">
+          <div>
+            <h3>Repeating the cell</h3>
+            <div id="growthTable"></div>
+            <p id="growthNote"></p>
+            <p class="small">All new disturbance directions decay on 2 × 2 through 8 × 8 repetitions. For larger domains the table follows just the (2,1) direction on a 19 × 19 grid with 48 orientations. Positive rates mean linear growth. The offset is 0.01.</p>
+          </div>
+          <div>
+            <h3>Changing the response curve</h3>
+            <div id="biasTable"></div>
+            <p id="biasNote"></p>
+            <p class="small">For each offset the gain follows the chosen unequal solution. All three shapes use that gain on one cell. The finite and wrapped kernels agree on the signs in these comparisons.</p>
+          </div>
+        </div>
+        <h3>Which directions grow first?</h3>
+        <div class="graphs">
+          <figure>
+            <figcaption>Long waves · angles from the first wave</figcaption>
+            <svg id="directionPlot" viewBox="0 0 480 262" role="img" aria-label="Growing disturbance directions"></svg>
+          </figure>
+          <aside>
+            <p id="firstSize"></p>
+            <p id="firstAngle"></p>
+            <p class="small">The shaded sectors show the long-wave limit. Only certain angles and wavelengths fit an integer number of cells. The complete search uses 13 × 13 sites and 24 orientations per cell. At the transition we also checked 19 × 19 sites and 48 orientations.</p>
+          </aside>
+        </div>
+        <h2>Where do the solutions meet?</h2>
+        <p>Following the stationary fields at offset 0.01 gives two different paths. Values are percentages above the onset of pattern formation in each model.</p>
+        <div id="branchTable"></div>
+        <p>The scalar branch meets the equal hexagon twice. In the orientation field a negative first wave connects to a roll that still has another growing disturbance. The positive branch turns back in gain and meets a hexagon. Its connection to a roll remains unresolved.</p>
+        <h3>What looks like a branch ending?</h3>
+        <div class="graphs">
+          <div>
+            <p>A small first wave can be mistaken for a missing wave. Follow the projected ratio X/Y on both positive branches as the number of spatial sites increases.</p>
+            <div class="controls"><label>Gain above onset<select id="beyondGain"><option value="0.06">6%</option><option value="0.10" selected>10%</option><option value="0.15">15%</option></select></label></div>
+            <div id="beyondTable"></div>
+            <p id="beyondNote"></p>
+          </div>
+          <div>
+            <p>A sampled roll can also appear to gain stability. Here we shift the orientation samples by half a bin and compare the leading transverse rate at five times onset on 41 spatial sites.</p>
+            <div id="rollLimitTable"></div>
+            <p>With 24 orientations the shifted grid predicts decay. With 48 and 72 it predicts growth. A stability threshold that moves with sampling cannot settle the schematic in Figure 38.</p>
+          </div>
+        </div>
+        <h2>Which pair wins from noise?</h2>
+        <p>Here the response offset is zero. Each row counts six starts in each of two orientation fields. The two strongest waves need 90% of spatial power together and at least 20% each. A 60° pair has two dominant directions, while a hexagon needs three.</p>
+        <div class="controls"><label>Time in model units<select id="basinTime"><option>1800</option><option>3000</option><option selected>6000</option></select></label></div>
+        <div id="basinTable"></div>
+        <p id="basinNote"></p>
+        <p>At 6,000 time units, doubling orientation samples preserves all 12 control classifications. Sliding opposite periodic edges by a third of a period changes 11 of them. These counts describe the tested starts and stopping time.</p>
+        <h2>Which changes belong to the solver?</h2>
+        <div class="graphs">
+          <div>
+            <h3>Original Rust Dynamics</h3>
+            <p>Compare the onset gain on the full Rust grid with the common set of 441 modes. Spatial integration and the fixed-term control use those same 441 modes.</p>
+            <div class="controls"><label>Spatial grid<select id="angularSize"></select></label></div>
+            <div id="angularTable"></div>
+            <p id="edgeNote"></p>
+            <p>The original solver skips angular self-coupling. The omitted weight changes with the number of orientations. The last column fixes this subtraction at its 12-channel value in the integrated model. “None” means no crossing on the tested uniform branch.</p>
+          </div>
+          <div>
+            <h3>Uniform periodic input</h3>
+            <p>In a separate extension of the spectral model, compare the predicted growth rate with the simulated even field at 1.2% above onset. Periods use model time units.</p>
+            <div class="controls"><label>What stays constant?<select id="periodicProtocol"><option value="fixed_input">Input amplitude · 0.25</option><option value="fixed_orbit">Response amplitude · 0.15</option></select></label></div>
+            <div id="periodicTable"></div>
+            <p id="periodicNote"></p>
+            <p>Zero input reproduces all eight reference trajectories. Physical frequency and human perception require separate evidence.</p>
+          </div>
+        </div>
+      </section>
+      <section id="people" hidden>
+        <h2>Do edges line up around the center?</h2>
+        <p>We compared 16 fixed model patterns with archived images people made after seeing flicker. A positive score means the edges follow a more consistent angle around the true center than around eight nearby points. Rings and spirals can both score highly.</p>
+        <div class="controls"><label>Comparison<select id="centerMetric">
+          <option value="primary">Center advantage · 30% shift</option>
+          <option value="adjusted">Subtract randomized control</option>
+          <option value="random">Randomized phases alone</option>
+          <option value="near">Smaller shift · 15%</option>
+          <option value="far">Larger shift · 45%</option>
+          <option value="smooth">Twice the smoothing</option>
+        </select></label></div>
+        <div class="workspace">
+          <figure><figcaption>Mean difference · human 95% intervals</figcaption><svg id="centerPlot" viewBox="0 0 530 188" role="img" aria-label="Model and image recreation scores"></svg></figure>
+          <aside><h3>Estimated advantage</h3><div id="centerTable" aria-live="polite"></div><p class="small">The model point averages a fixed set of illustrations. The human intervals resample people 10,000 times within each method.</p></aside>
+        </div>
+        <p id="centerNote"></p>
+        <h3>Do the comparison images show it too?</h3>
+        <div id="conditionTable"></div>
+        <p>Yes. The primary score averages three images at each of 11 and 40 Hz per person. The single 80 Hz comparison trial also shows a center advantage in both tasks. An interface or a drawing habit can favor the center. This unforced model makes no prediction about flicker frequency.</p>
+        <p>We fixed this measurement and the model prediction before calculating the scores on these images. Earlier analyses used the same data for other questions. This exploratory comparison measures a shared geometric feature and leaves the neural mechanism open.</p>
+        <div class="links"><a href="https://doi.org/10.31234/osf.io/2gtsy_v1" target="_blank" rel="noopener noreferrer">Hewitt et al. · preprint ↗</a><a href="https://osf.io/md4bs/" target="_blank" rel="noopener noreferrer">Study data ↗</a></div>
+      </section>
+      <section id="claims" hidden>
+        <h2>What did the reconstruction establish?</h2>
+        <p id="population"></p><div id="outcomes"></div>
+        <h3>Linear onset and nonlinear selection</h3>
+        <p>For each domain we predict the growth rate of small perturbations, then measure the simulated rate over 32 time units. The scalar reduction follows Figure 18. The two angular fields evolve all sampled orientations, with the lateral weights from Figures 16 and 17.</p>
+        <p id="onset"></p>
+        <p>In the primary runs the square lattice selects rolls. A square solution can still be drawn. Its instability near onset explains why it loses the competition. The rhombic lattice permits two balanced wave directions. In the longer angular runs on the hexagonal lattice the third direction weakens.</p>
+        <p><b>The distance from onset matters.</b> At 0.0001% above onset a third wave can invade the two-wave state. At 1.2% above onset it decays for both parities. See Larger domains for a separate test of disturbances that vary across cells.</p>
+        <p>The original Rust simulator uses a separate finite grid and a different response function. Its measured growth rates agree with its own linearization in 12 probes. The onset changes with grid size, so the two sets of gain values are not interchangeable.</p>
+        <h3>Which claims need more evidence?</h3>
+        <p><b>Figure 34b.</b> The author manuscript agrees with the odd cortical example. The journal illustration differs by about 45°. All original journal scores remain in Figure comparisons.</p>
+        <p><b>Figure 38.</b> The scalar roll gains stability. The contoured roll retains a growing disturbance at every sampled setting. See Figures 34 &amp; 38 for the measured rates.</p>
+        <p><b>Figure 40.</b> The paper allows either triangles or hexagons depending on higher-order terms. The older project preset requests a triangle. A result can disagree with that preset and remain consistent with the paper.</p>
+        <h3>How close are the images?</h3>
+        <p id="registration"></p>
+        <p>These tests concern a mathematical model and published illustrations. Predicting an individual observer’s hallucinations is a separate question.</p>
+        <div class="links"><a href="https://www.asc.ohio-state.edu/golubitsky.4/reprintweb-0.5/output/papers/final.pdf" target="_blank" rel="noopener noreferrer">Author manuscript ↗</a><a href="https://case.edu/artsci/math/thomas/BressloffCowanGolubitskyThomas2001Nonlinearity.pdf" target="_blank" rel="noopener noreferrer">Symmetry and branching ↗</a><a href="https://case.edu/artsci/math/thomas/BressloffCowanGolubitskyThomasWiener2002NeuralComp.pdf" target="_blank" rel="noopener noreferrer">2002 model ↗</a></div>
+      </section>
+    </article>
+    <footer>Reproduction atlas 1.6 &nbsp; · &nbsp; 12 December 2026 &nbsp; · &nbsp; Numerical diagnostics</footer>
+  </main>
+  <script src="reproduction.js"></script>
+</body>
+</html>

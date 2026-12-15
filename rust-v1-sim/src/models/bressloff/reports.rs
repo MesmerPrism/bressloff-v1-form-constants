@@ -5,6 +5,8 @@ use std::{
 
 use base64::{engine::general_purpose, Engine as _};
 
+use super::geometry::{self, SIDE};
+use super::planform::stability::Diagnostics;
 use super::planform::{cell_mm_for, planform_details};
 use super::presets::{
     apply_paper_preset, paper_preset_catalog, PaperPreset, PAPER_PRESET_REGISTRY,
@@ -44,6 +46,7 @@ pub(crate) fn calibrate_command(args: &[String]) -> Result<(), Box<dyn std::erro
         .or_insert_with(|| "18".to_string());
 
     let state = ServerState::default();
+    let diagnostics = Diagnostics::load(&raw)?;
     let mut runs = Vec::new();
     for preset in paper_preset_catalog()
         .into_iter()
@@ -58,14 +61,32 @@ pub(crate) fn calibrate_command(args: &[String]) -> Result<(), Box<dyn std::erro
             .calibration
             .as_ref()
             .ok_or("calibration report missing for paper preset")?;
+        let plan = payload.planform.as_ref().ok_or("missing planform")?;
+        let mut checks = calibration.checks.clone();
+        let (selector, selected_family, selected_pattern) = diagnostics.selection(
+            &plan.branch_selection,
+            &mut checks,
+            matches!(
+                preset,
+                PaperPreset::Fig36TriangleOdd | PaperPreset::Fig36HexZeroOdd
+            ),
+        );
         runs.push(CalibrationRun {
             preset: calibration.preset,
-            status: calibration.status,
+            selector,
+            curve_metrics: diagnostics.metrics(calibration.preset.id, params, plan),
+            status: if selector == "normalized_cubic" {
+                calibration.status
+            } else if checks.iter().all(|c| c.passed) {
+                "conditional"
+            } else {
+                "review"
+            },
             rendered_contour_mode: calibration.rendered_contour_mode,
             rendered_parity: calibration.rendered_parity,
             rendered_pattern: calibration.rendered_pattern,
-            selected_family: calibration.selected_family,
-            selected_pattern: calibration.selected_pattern,
+            selected_family,
+            selected_pattern,
             selected_scope: calibration.selected_scope,
             global_selected_family: calibration.global_selected_family,
             global_selected_pattern: calibration.global_selected_pattern,
@@ -73,7 +94,7 @@ pub(crate) fn calibrate_command(args: &[String]) -> Result<(), Box<dyn std::erro
             critical_q: calibration.critical_q,
             critical_branch: calibration.critical_branch,
             dominant_cycles: calibration.dominant_cycles,
-            checks: calibration.checks.clone(),
+            checks,
         });
     }
 
@@ -85,7 +106,8 @@ pub(crate) fn calibrate_command(args: &[String]) -> Result<(), Box<dyn std::erro
         "format": "bressloff-paper-calibration-v4",
         "model_family": MODEL_FAMILY_BRESSLOFF,
         "runs": runs,
-        "stability_reports": bressloff_stability_reports(),
+        "stability_reports": bressloff_stability_reports(&diagnostics),
+        "calibration_claim_allowed": false,
     });
     fs::write(&out, serde_json::to_vec_pretty(&body)?)?;
     println!("wrote {} presets={run_count}", out.display());
@@ -96,7 +118,8 @@ pub(crate) fn bressloff_geometry_command(
     args: &[String],
 ) -> Result<(), Box<dyn std::error::Error>> {
     let mut out = PathBuf::from("reports/figure-targets/bressloff-generated-stills.json");
-    let mut source_profile_dir = PathBuf::from("private/figure-targets/derived");
+    let mut source_profile_dir = PathBuf::from("private/figure-targets/derived-v2");
+    let mut fit = false;
     let mut preset_set = "figures29-36".to_string();
     let mut preset_override: Option<Vec<PaperPreset>> = None;
     let mut raw = HashMap::new();
@@ -104,6 +127,7 @@ pub(crate) fn bressloff_geometry_command(
     while let Some(arg) = iter.next() {
         match arg.as_str() {
             "--out" => out = PathBuf::from(iter.next().ok_or("--out requires a value")?),
+            "--fit-geometry" => fit = true,
             "--source-profile-dir" => {
                 source_profile_dir =
                     PathBuf::from(iter.next().ok_or("--source-profile-dir requires a value")?);
@@ -152,19 +176,37 @@ pub(crate) fn bressloff_geometry_command(
             .as_ref()
             .ok_or("geometry still missing Bressloff calibration metadata")?;
         let frame_index = payload.frame_count.saturating_sub(1);
-        let frame = payload_frame_u8(&payload, frame_index)?;
-        let metrics = bressloff_still_metrics(&frame, payload.width, payload.height);
-        let source_profile =
-            load_bressloff_source_profile(&source_profile_dir, calibration.preset.id)?;
-        let source_comparison =
-            bressloff_source_comparison(calibration.preset.id, &metrics, source_profile.as_ref());
+        let visual = calibration.preset.render_domain == "visual_field";
+        let source_profile = if visual {
+            load_bressloff_source_profile(&source_profile_dir, calibration.preset.id)?
+        } else {
+            None
+        };
+        let (frame, geometry, width) = if visual {
+            let (mask, details) = geometry::render(&payload, source_profile.as_ref(), fit)?;
+            (mask, Some(details), SIDE)
+        } else {
+            (
+                payload_frame_u8(&payload, frame_index)?,
+                None,
+                payload.width,
+            )
+        };
+        let metrics = bressloff_still_metrics(&frame, width, width);
+        let source_comparison = bressloff_source_comparison(
+            calibration.preset.id,
+            &metrics,
+            &frame,
+            source_profile.as_ref(),
+        );
         let acceptance = evaluate_bressloff_geometry_acceptance(&source_comparison);
         stills.push(BressloffFigureStill {
+            geometry,
             preset: calibration.preset,
             target_mask_status: source_comparison.status,
             target_mask_id: source_comparison.source_mask_id.clone(),
-            width: payload.width,
-            height: payload.height,
+            width,
+            height: width,
             frame_index,
             rendered_contour_mode: calibration.rendered_contour_mode,
             rendered_pattern: calibration.rendered_pattern,
@@ -172,7 +214,11 @@ pub(crate) fn bressloff_geometry_command(
             image: BressloffStillImage {
                 format: "u8-frame-v1",
                 encoding: "base64",
-                color_space: "normalized-luma",
+                color_space: if visual {
+                    "binary-mask"
+                } else {
+                    "normalized-luma"
+                },
                 data_base64: general_purpose::STANDARD.encode(frame),
             },
             metrics,
@@ -197,7 +243,11 @@ pub(crate) fn bressloff_geometry_command(
     let height = stills.first().map(|still| still.height).unwrap_or(0);
     let acceptance_policy = bressloff_geometry_acceptance_policy();
     let report = BressloffFigureGeometryReport {
-        format: "bressloff-generated-figure-stills-v2",
+        format: "bressloff-generated-figure-stills-v3",
+        implementation_status: "visual-field geometry diagnostics",
+        public_claim_level: "source-target-diagnostic",
+        rights_status: "generated images and derived measurements only",
+        edge_metric: "Dice coefficient of coincident horizontal and vertical binary transitions, zero pixel tolerance",
         model_family: MODEL_FAMILY_BRESSLOFF,
         source_key: "bressloff-2001-2002",
         status: if compared_still_count > 0 {
@@ -208,7 +258,6 @@ pub(crate) fn bressloff_geometry_command(
         note: "Bressloff figure stills and public-safe geometry metrics. Private source scans/crops stay out of the report; comparisons use only derived numeric masks/profiles when available.",
         acceptance_policy,
         calibration_claim_allowed: acceptance_policy.calibration_claim_allowed,
-        source_profile_dir: source_profile_dir.display().to_string(),
         width,
         height,
         still_count,
@@ -405,7 +454,7 @@ pub(crate) fn dominant_profile_angle_degrees(profile: &[f64]) -> f64 {
     let (index, _) = profile
         .iter()
         .enumerate()
-        .max_by(|(_, a), (_, b)| a.total_cmp(b))
+        .max_by(|(i, a), (j, b)| a.total_cmp(b).then_with(|| j.cmp(i)))
         .unwrap_or((0, &0.0));
     (index as f64 + 0.5) * 360.0 / profile.len() as f64
 }
@@ -419,7 +468,17 @@ pub(crate) fn load_bressloff_source_profile(
         return Ok(None);
     }
     let body = fs::read_to_string(path)?;
-    let profile = serde_json::from_str::<BressloffSourceProfile>(&body)?;
+    let mut profile = serde_json::from_str::<BressloffSourceProfile>(&body)?;
+    profile.pixels = general_purpose::STANDARD.decode(&profile.binary_mask)?;
+    if profile.format != "bressloff-source-profile-v2"
+        || (profile.width, profile.height) != (SIDE, SIDE)
+        || profile.pixels.len() != SIDE * SIDE
+        || profile.pixels.iter().any(|&p| p != 0 && p != 255)
+        || profile.radial_profile.as_ref().map(Vec::len) != Some(16)
+        || profile.angular_profile.as_ref().map(Vec::len) != Some(24)
+    {
+        return Err(format!("invalid mask dimensions, bins or format for {preset_id}").into());
+    }
     if profile.preset_id != preset_id {
         return Err(format!(
             "source profile preset mismatch: expected {preset_id}, found {}",
@@ -433,6 +492,7 @@ pub(crate) fn load_bressloff_source_profile(
 pub(crate) fn bressloff_source_comparison(
     preset_id: &str,
     metrics: &BressloffStillMetrics,
+    frame: &[u8],
     source_profile: Option<&BressloffSourceProfile>,
 ) -> BressloffSourceComparison {
     let Some(source) = source_profile else {
@@ -465,9 +525,7 @@ pub(crate) fn bressloff_source_comparison(
     let edge_density_error = source
         .edge_density
         .map(|value| (metrics.edge_density - value).abs());
-    let edge_overlap = source
-        .edge_density
-        .map(|value| edge_overlap_from_densities(metrics.edge_density, value));
+    let edge_overlap = geometry::edge_dice(frame, &source.pixels, SIDE);
     let lattice_angle_error_degrees = source
         .lattice_angle_degrees
         .map(|value| angular_difference_degrees(metrics.dominant_angle_degrees, value, 180.0));
@@ -492,7 +550,7 @@ pub(crate) fn bressloff_source_comparison(
 
 pub(crate) fn bressloff_geometry_acceptance_policy() -> BressloffGeometryAcceptancePolicy {
     BressloffGeometryAcceptancePolicy {
-        policy_id: "bressloff-figure-geometry-diagnostic-v1",
+        policy_id: "bressloff-figure-geometry-diagnostic-v2",
         claim_level: "source-target-diagnostic",
         calibration_claim_allowed: false,
         radial_profile_error_max: 0.12,
@@ -586,8 +644,8 @@ pub(crate) fn evaluate_bressloff_geometry_acceptance(
 }
 
 pub(crate) fn mean_absolute_profile_error(generated: &[f64], source: &[f64]) -> Option<f64> {
-    let len = generated.len().min(source.len());
-    if len == 0 {
+    let len = generated.len();
+    if len == 0 || len != source.len() {
         return None;
     }
     Some(
@@ -601,11 +659,6 @@ pub(crate) fn mean_absolute_profile_error(generated: &[f64], source: &[f64]) -> 
     )
 }
 
-pub(crate) fn edge_overlap_from_densities(generated: f64, source: f64) -> f64 {
-    let denom = generated.max(source).max(1.0e-9);
-    1.0 - ((generated - source).abs() / denom).clamp(0.0, 1.0)
-}
-
 pub(crate) fn angular_difference_degrees(a: f64, b: f64, period: f64) -> f64 {
     let mut delta = (a - b).abs().rem_euclid(period);
     if delta > period * 0.5 {
@@ -614,7 +667,10 @@ pub(crate) fn angular_difference_degrees(a: f64, b: f64, period: f64) -> f64 {
     delta
 }
 
-pub(crate) fn bressloff_stability_reports() -> Vec<StabilityCalibrationRun> {
+pub(crate) fn bressloff_stability_reports(
+    diagnostics: &Diagnostics,
+) -> Vec<StabilityCalibrationRun> {
+    let stability_report_for = |spec| stability_report_for(spec, diagnostics);
     vec![
         stability_report_for(StabilityReportSpec {
             id: "fig37_even_coefficients",
@@ -679,7 +735,10 @@ pub(crate) fn bressloff_stability_reports() -> Vec<StabilityCalibrationRun> {
     ]
 }
 
-pub(crate) fn stability_report_for(spec: StabilityReportSpec) -> StabilityCalibrationRun {
+fn stability_report_for(
+    spec: StabilityReportSpec,
+    diagnostics: &Diagnostics,
+) -> StabilityCalibrationRun {
     let planform = planform_details(spec.params, cell_mm_for(spec.params));
     let branch = &planform.branch_selection;
     let mut checks = Vec::new();
@@ -705,13 +764,39 @@ pub(crate) fn stability_report_for(spec: StabilityReportSpec) -> StabilityCalibr
             passed: branch.selected_pattern == spec.expected_pattern,
         });
     }
-    let status = if checks.iter().all(|check| check.passed) {
+    let (selector, selected_family, selected_pattern) =
+        diagnostics.selection(branch, &mut checks, spec.id == "fig40_odd_hex_bifurcation");
+    let curve_metrics = diagnostics.metrics(spec.id, spec.params, &planform);
+    if let Some(metrics) = &curve_metrics {
+        if let Some(agrees) = metrics["sign_agrees"].as_bool() {
+            checks.push(CalibrationCheck {
+                name: "coefficient-sign",
+                expected: "true",
+                actual: agrees.to_string(),
+                passed: agrees,
+            });
+        }
+        if spec.id == "fig38_even_hex_bifurcation" {
+            let exchange = metrics["exchange"]["status"].as_str().unwrap_or("missing");
+            checks.push(CalibrationCheck {
+                name: "positive-roll-exchange",
+                expected: "normalized-jacobian",
+                actual: exchange.to_string(),
+                passed: exchange == "normalized-jacobian",
+            });
+        }
+    }
+    let status = if checks.iter().any(|check| !check.passed) {
+        "review"
+    } else if selector == "normalized_cubic" {
         "pass"
     } else {
-        "review"
+        "conditional"
     };
     StabilityCalibrationRun {
         id: spec.id,
+        selector,
+        curve_metrics,
         label: spec.label,
         source_key: spec.source_key,
         source_page: spec.source_page,
@@ -721,8 +806,8 @@ pub(crate) fn stability_report_for(spec: StabilityReportSpec) -> StabilityCalibr
         rendered_parity: planform.parity,
         critical_q: planform.stability.critical_q,
         critical_branch: planform.stability.critical_branch,
-        selected_family: branch.selected_family,
-        selected_pattern: branch.selected_pattern,
+        selected_family,
+        selected_pattern,
         global_selected_family: branch.global_selected_family,
         global_selected_pattern: branch.global_selected_pattern,
         eta_hex: branch.eta_hex,

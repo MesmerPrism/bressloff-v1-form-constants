@@ -1,0 +1,763 @@
+{
+  "format": "bressloff-continuum-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "implementation_status": "wider spatial Fourier cutoffs and held-out rate predictions",
+  "public_claim_level": "conditional numerical diagnostic",
+  "references": [
+    "bressloff-spatial-rates-v1",
+    "bressloff-bandwidth-v1"
+  ],
+  "kind": "even",
+  "kernel": "finite",
+  "bias": 0.01,
+  "excess": 0.1,
+  "cell_degrees": 120,
+  "m": 48,
+  "aperture_nodes": 96,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "seed": 42,
+  "solver_tolerance": 2e-11,
+  "rate_benchmark": 0.001,
+  "field_limits": {
+    "field": 0.001,
+    "wave": 0.01,
+    "projection": 0.01
+  },
+  "sign_rule": "unresolved within ten times the larger eigenpair or finite difference residual",
+  "shift_magnitude": 0.0078125,
+  "relative_change_denominator": "finer rate magnitude",
+  "new": [
+    {
+      "field": {
+        "n": 189,
+        "m": 48,
+        "p": 567,
+        "mu": 0.9953930048807454,
+        "key": "n189-m48-p567",
+        "source": "n171-m48-p513",
+        "history": [
+          0.0003500761006284825,
+          4.4529633826118076e-06,
+          1.7375378358330806e-09,
+          2.914335439641036e-15
+        ],
+        "field": {
+          "excess": 0.1,
+          "x": 0.0036531976492034726,
+          "native_y": -0.21089155409914373,
+          "y": 0.21089155409914373,
+          "ratio": 0.01732263610464951,
+          "residual": 2.914335439641036e-15,
+          "collocation_residual": 0.0007018470314141823,
+          "mode_rms": 0.0037211012869641505,
+          "mirror_relative_l2": 0.0006133748312643398,
+          "yz_difference": 1.7341360378231307e-07
+        },
+        "independent_residual": 2.6922908347160046e-15,
+        "q": 1.0036017573926368,
+        "aperture_nodes": 96,
+        "newton": [
+          {
+            "iterations": 136,
+            "residual": 1.6640537468072953e-15
+          },
+          {
+            "iterations": 120,
+            "residual": 7.312548989924593e-16
+          },
+          {
+            "iterations": 80,
+            "residual": 8.694316312846185e-16
+          }
+        ],
+        "source_sha256": "b9af9847e560fe675b2bd3b2a45358ede9975cd895a81d1fd69c309db140d2a1",
+        "sha256": "db37c72d62d843802cc83f52a34c5a99c7696971e11324fe882cd48f9bff2b94"
+      },
+      "rate": {
+        "n": 189,
+        "p": 567,
+        "m": 48,
+        "degrees": 26.446656757652363,
+        "shift": [
+          0.009003755154396532,
+          0.004017676080134898
+        ],
+        "rate": -3.897755813664361e-07,
+        "eigen_residual": 1.1996172348713758e-12,
+        "finite_difference_residual": 1.5696208253388442e-12,
+        "observed_rate": -3.897755795695311e-07,
+        "rate_error": 1.7969050116676925e-15,
+        "imaginary_residual": 7.172862279780784e-13,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "sign": "negative",
+        "slopes": {
+          "minimum": 0.6448693975854614,
+          "maximum": 1.0001000100008999
+        },
+        "sha256": "db37c72d62d843802cc83f52a34c5a99c7696971e11324fe882cd48f9bff2b94"
+      },
+      "adjacent": {
+        "coarse": 171,
+        "fine": 189,
+        "change": {
+          "field": 0.0003451466673700977,
+          "wave": 0.0005991631133986069,
+          "projection": 0.0006095869073654968,
+          "within": true
+        }
+      },
+      "wide": {
+        "coarse": 153,
+        "fine": 189,
+        "change": {
+          "field": 0.0006527070831655751,
+          "wave": 0.000636209342673492,
+          "projection": 0.000647379277134107,
+          "within": true
+        }
+      }
+    },
+    {
+      "field": {
+        "n": 207,
+        "m": 48,
+        "p": 621,
+        "mu": 0.9953930048807454,
+        "key": "n207-m48-p621",
+        "source": "n171-m48-p513",
+        "history": [
+          0.0006282375089305681,
+          1.5018626259855061e-05,
+          1.8271077012466108e-08,
+          3.422262473407045e-14
+        ],
+        "field": {
+          "excess": 0.1,
+          "x": 0.003652306502008169,
+          "native_y": -0.21089157644009313,
+          "y": 0.21089157644009313,
+          "ratio": 0.01731840865178255,
+          "residual": 3.422262473407045e-14,
+          "collocation_residual": 0.0007256624270802481,
+          "mode_rms": 0.003720227063954732,
+          "mirror_relative_l2": 0.0005066420445227288,
+          "yz_difference": 1.236777723012672e-07
+        },
+        "independent_residual": 3.4083846855992306e-14,
+        "q": 1.0036017573926368,
+        "aperture_nodes": 96,
+        "newton": [
+          {
+            "iterations": 141,
+            "residual": 1.4958976104670671e-15
+          },
+          {
+            "iterations": 125,
+            "residual": 7.211940799014065e-16
+          },
+          {
+            "iterations": 92,
+            "residual": 8.753918629138624e-16
+          }
+        ],
+        "source_sha256": "b9af9847e560fe675b2bd3b2a45358ede9975cd895a81d1fd69c309db140d2a1",
+        "sha256": "2741da5a878d76266040141fae901d58d67fe6ea86d36d7ec68f68d85b7bf943"
+      },
+      "rate": {
+        "n": 207,
+        "p": 621,
+        "m": 48,
+        "degrees": 26.446656757652363,
+        "shift": [
+          0.009003755154396532,
+          0.004017676080134898
+        ],
+        "rate": -3.8929883861005266e-07,
+        "eigen_residual": 9.771299151357519e-12,
+        "finite_difference_residual": 9.82863491210409e-12,
+        "observed_rate": -3.89298837712985e-07,
+        "rate_error": 8.970676599046447e-16,
+        "imaginary_residual": 7.532603036415603e-13,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "sign": "negative",
+        "slopes": {
+          "minimum": 0.6448682379420942,
+          "maximum": 1.0001000100009998
+        },
+        "sha256": "2741da5a878d76266040141fae901d58d67fe6ea86d36d7ec68f68d85b7bf943"
+      },
+      "adjacent": {
+        "coarse": 189,
+        "fine": 207,
+        "change": {
+          "field": 0.00027902099272626544,
+          "wave": 0.0002398048776182981,
+          "projection": 0.00024399573113963194,
+          "within": true
+        }
+      },
+      "wide": {
+        "coarse": 171,
+        "fine": 207,
+        "change": {
+          "field": 0.0005170597255016087,
+          "wave": 0.0003595032072987653,
+          "projection": 0.0003657399128290207,
+          "within": true
+        }
+      }
+    },
+    {
+      "field": {
+        "n": 225,
+        "m": 48,
+        "p": 675,
+        "mu": 0.9953930048807454,
+        "key": "n225-m48-p675",
+        "source": "n171-m48-p513",
+        "history": [
+          0.000731900016633702,
+          3.192108787714032e-05,
+          9.057355523922617e-08,
+          7.778777622036159e-13,
+          4.524158825347513e-15
+        ],
+        "field": {
+          "excess": 0.1,
+          "x": 0.0036524294114584554,
+          "native_y": -0.2108915851115204,
+          "y": 0.2108915851115204,
+          "ratio": 0.017318990748383986,
+          "residual": 4.524158825347513e-15,
+          "collocation_residual": 0.0005292769782827,
+          "mode_rms": 0.003720347948482196,
+          "mirror_relative_l2": 0.0004399046057181794,
+          "yz_difference": 9.356607721944243e-08
+        },
+        "independent_residual": 4.4200754167889045e-15,
+        "q": 1.0036017573926368,
+        "aperture_nodes": 96,
+        "newton": [
+          {
+            "iterations": 145,
+            "residual": 1.8191973771523046e-15
+          },
+          {
+            "iterations": 128,
+            "residual": 7.841689967106945e-16
+          },
+          {
+            "iterations": 102,
+            "residual": 9.891286908529016e-16
+          },
+          {
+            "iterations": 35,
+            "residual": 7.862131950877496e-16
+          }
+        ],
+        "source_sha256": "b9af9847e560fe675b2bd3b2a45358ede9975cd895a81d1fd69c309db140d2a1",
+        "sha256": "c7d65c6f1f1396553bd81ca273e500176fda319c6d3fb59d181cc4395785ac18"
+      },
+      "rate": {
+        "n": 225,
+        "p": 675,
+        "m": 48,
+        "degrees": 26.446656757652363,
+        "shift": [
+          0.009003755154396532,
+          0.004017676080134898
+        ],
+        "rate": -3.8886473363586305e-07,
+        "eigen_residual": 1.081510478315281e-11,
+        "finite_difference_residual": 1.0870247347281113e-11,
+        "observed_rate": -3.888647357220768e-07,
+        "rate_error": 2.0862137734836087e-15,
+        "imaginary_residual": 7.756793149398336e-13,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "sign": "negative",
+        "slopes": {
+          "minimum": 0.6448695844770913,
+          "maximum": 1.0001000100009982
+        },
+        "sha256": "c7d65c6f1f1396553bd81ca273e500176fda319c6d3fb59d181cc4395785ac18"
+      },
+      "adjacent": {
+        "coarse": 207,
+        "fine": 225,
+        "change": {
+          "field": 0.00022849694257854832,
+          "wave": 3.317795068759932e-05,
+          "projection": 3.365142387166272e-05,
+          "within": true
+        }
+      },
+      "wide": {
+        "coarse": 189,
+        "fine": 225,
+        "change": {
+          "field": 0.0004213781340004322,
+          "wave": 0.00020666180930744885,
+          "projection": 0.00021033609646419775,
+          "within": true
+        }
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "coarse": 171,
+      "fine": 189,
+      "field_change": 0.0003451466673700977,
+      "field_within": true,
+      "rate_change": 0.0016100165248279482,
+      "interval": [
+        0.0015990614441894148,
+        0.001620971689443633
+      ],
+      "within": false
+    },
+    {
+      "coarse": 153,
+      "fine": 189,
+      "field_change": 0.0006527070831655751,
+      "field_within": true,
+      "rate_change": 0.003458353164384519,
+      "interval": [
+        0.00343543103668269,
+        0.0034812754677979708
+      ],
+      "within": false
+    },
+    {
+      "coarse": 189,
+      "fine": 207,
+      "field_change": 0.00027902099272626544,
+      "field_within": true,
+      "rate_change": 0.0012246190049926332,
+      "interval": [
+        0.0011894867655220566,
+        0.0012597534408298006
+      ],
+      "within": false
+    },
+    {
+      "coarse": 171,
+      "fine": 207,
+      "field_change": 0.0005170597255016087,
+      "field_within": true,
+      "rate_change": 0.002836607186655238,
+      "interval": [
+        0.0027981372521200427,
+        0.002875079526220122
+      ],
+      "within": false
+    },
+    {
+      "coarse": 207,
+      "fine": 225,
+      "field_change": 0.00022849694257854832,
+      "field_within": true,
+      "rate_change": 0.001116339273378565,
+      "interval": [
+        0.001050375194811892,
+        0.0011823079214641596
+      ],
+      "within": false
+    },
+    {
+      "coarse": 189,
+      "fine": 225,
+      "field_change": 0.0004213781340004322,
+      "field_within": true,
+      "rate_change": 0.002342325368661397,
+      "interval": [
+        0.002303768600126001,
+        0.00238088480813357
+      ],
+      "within": false
+    }
+  ],
+  "predictions": [
+    {
+      "training": [
+        135,
+        171
+      ],
+      "power": 1,
+      "limit": -3.8405548449804705e-07,
+      "radius_from_rates": 1.8292855540550332e-11,
+      "heldout": [
+        {
+          "n": 189,
+          "predicted": -3.897985891605187e-07,
+          "actual": -3.897755813664361e-07,
+          "change": 5.902831060367042e-05,
+          "interval": [
+            4.4287227916172966e-05,
+            7.376950629020158e-05
+          ]
+        },
+        {
+          "n": 207,
+          "predicted": -3.892991887550864e-07,
+          "actual": -3.8929883861005266e-07,
+          "change": 8.994248095195445e-07,
+          "interval": [
+            0.0,
+            4.621627156184226e-05
+          ]
+        },
+        {
+          "n": 225,
+          "predicted": -3.8887969241452323e-07,
+          "actual": -3.8886473363586305e-07,
+          "change": 3.846782021166284e-05,
+          "interval": [
+            0.0,
+            8.98171152263174e-05
+          ]
+        }
+      ],
+      "relative_to_last": 0.012367408823242498
+    },
+    {
+      "training": [
+        135,
+        171
+      ],
+      "power": 2,
+      "limit": -3.876026962013384e-07,
+      "radius_from_rates": 9.620391836647045e-12,
+      "heldout": [
+        {
+          "n": 189,
+          "predicted": -3.898951119279552e-07,
+          "actual": -3.897755813664361e-07,
+          "change": 0.00030666508430332584,
+          "interval": [
+            0.0002925284893379762,
+            0.0003208017876340519
+          ]
+        },
+        {
+          "n": 207,
+          "predicted": -3.8951376488836677e-07,
+          "actual": -3.8929883861005266e-07,
+          "change": 0.0005520855882372722,
+          "interval": [
+            0.0005081018813636414,
+            0.0005960720448457809
+          ]
+        },
+        {
+          "n": 225,
+          "predicted": -3.892202247380392e-07,
+          "actual": -3.8886473363586305e-07,
+          "change": 0.0009141767597495853,
+          "interval": [
+            0.0008649416107241849,
+            0.0009634153194336006
+          ]
+        }
+      ],
+      "relative_to_last": 0.0032454407030554355
+    },
+    {
+      "training": [
+        135,
+        171
+      ],
+      "power": 3,
+      "limit": -3.88763379709304e-07,
+      "radius_from_rates": 6.7826740919714574e-12,
+      "heldout": [
+        {
+          "n": 189,
+          "predicted": -3.8997782989742475e-07,
+          "actual": -3.897755813664361e-07,
+          "change": 0.0005188845598784741,
+          "interval": [
+            0.0005052659981011378,
+            0.0005325032260499438
+          ]
+        },
+        {
+          "n": 207,
+          "predicted": -3.8968776724872915e-07,
+          "actual": -3.8929883861005266e-07,
+          "change": 0.000999049059753565,
+          "interval": [
+            0.0009561441147647225,
+            0.0010419566870360298
+          ]
+        },
+        {
+          "n": 225,
+          "predicted": -3.894831891936039e-07,
+          "actual": -3.8886473363586305e-07,
+          "change": 0.0015904130774686553,
+          "interval": [
+            0.0015428077588047087,
+            0.0016380216938880656
+          ]
+        }
+      ],
+      "relative_to_last": 0.0002606405718806881
+    },
+    {
+      "training": [
+        189,
+        225
+      ],
+      "power": 1,
+      "limit": -3.840827830503546e-07,
+      "radius_from_rates": 9.202069725452071e-11,
+      "heldout": [],
+      "relative_to_last": 0.012297208185472308
+    },
+    {
+      "training": [
+        189,
+        225
+      ],
+      "power": 2,
+      "limit": -3.866816692381309e-07,
+      "radius_from_rates": 4.932923968727572e-11,
+      "heldout": [],
+      "relative_to_last": 0.005613942867280897
+    },
+    {
+      "training": [
+        189,
+        225
+      ],
+      "power": 3,
+      "limit": -3.875392526753293e-07,
+      "radius_from_rates": 3.524186368299941e-11,
+      "heldout": [],
+      "relative_to_last": 0.003408591332365374
+    }
+  ],
+  "aperture": {
+    "node": 48,
+    "angle": 0.01704496734795606,
+    "weight": 0.01627530724618164,
+    "projection_target": 1.0034559722554026,
+    "operator_limsup_lower": 0.0019324203201353913,
+    "orders": [
+      192,
+      384,
+      768
+    ],
+    "modes": [
+      {
+        "i": 42,
+        "j": 85,
+        "wave_number": 73.87899664617794,
+        "projection": 0.7574470780070968,
+        "native": 0.002903352955451285,
+        "exact_range": [
+          0.0021599767106315775,
+          0.0021727527737377163
+        ],
+        "absolute_lower": 0.0007306001817135688,
+        "orders": [
+          0.0017216325089759133,
+          0.0021626872590428774,
+          0.002160262642352511
+        ]
+      },
+      {
+        "i": 47,
+        "j": 94,
+        "wave_number": 81.69959401536467,
+        "projection": 1.3924994826902406,
+        "native": 0.002469056350666987,
+        "exact_range": [
+          0.001953215485141362,
+          0.001962647343028656
+        ],
+        "absolute_lower": 0.0005064090076383311,
+        "orders": [
+          0.0025656645310860923,
+          0.0019753848281331716,
+          0.0019534269307200196
+        ]
+      },
+      {
+        "i": 51,
+        "j": 103,
+        "wave_number": 89.52330194185603,
+        "projection": 1.0240959151179894,
+        "native": 0.0023152660692172884,
+        "exact_range": [
+          0.0017825181678867862,
+          0.0017896783225904355
+        ],
+        "absolute_lower": 0.0005255877466268529,
+        "orders": [
+          0.001478355099934533,
+          0.001758853770493036,
+          0.0017826786344254933
+        ]
+      },
+      {
+        "i": 55,
+        "j": 112,
+        "wave_number": 97.34937046708576,
+        "projection": 0.655692347545731,
+        "native": 0.002250394487591017,
+        "exact_range": [
+          0.001639218737572899,
+          0.0016447819687879096
+        ],
+        "absolute_lower": 0.0006056125188031072,
+        "orders": [
+          0.0010330077944924298,
+          0.0016587659666755907,
+          0.00163933918880648
+        ]
+      },
+      {
+        "i": 249,
+        "j": 512,
+        "wave_number": 445.05749378119737,
+        "projection": 0.5604862275888252,
+        "native": 0.00199010808977172,
+        "exact_range": [
+          0.0003585534776750108,
+          0.00035861141747065467
+        ],
+        "absolute_lower": 0.0016314966723010654,
+        "orders": [
+          9.18390254419761e-06,
+          0.00038085308172315196,
+          0.00030954164172227795
+        ]
+      },
+      {
+        "i": 498,
+        "j": 1024,
+        "wave_number": 890.1149875623947,
+        "projection": 1.1209724551776503,
+        "native": 0.001725189609440763,
+        "exact_range": [
+          0.0001792767388375054,
+          0.00017928397999774596
+        ],
+        "absolute_lower": 0.001545905629443017,
+        "orders": [
+          1.5596700647677235e-12,
+          2.5906645967598394e-05,
+          0.0002789980289549059
+        ]
+      }
+    ]
+  },
+  "control": {
+    "n": 99,
+    "m": 48,
+    "p": 297,
+    "q": 1.0036017573926368,
+    "mu": 0.9953930048807454,
+    "key": "locked-n99-m48-p297",
+    "sha256": "dc8e4d8439bc90ea4fa9d31a9f589d7cf19cef51446b8f961df5822f8e4926ab",
+    "aperture_nodes": 768,
+    "slopes": {
+      "minimum": 0.6448030339340325,
+      "maximum": 1.000100010001
+    },
+    "rate": -3.949024122151812e-07,
+    "eigen_residual": 1.0833872138938072e-11,
+    "shift": [
+      0.009003755154396532,
+      0.004017676080134898
+    ],
+    "degrees": 26.446656757652363,
+    "observed_rate": -3.949024176370261e-07,
+    "rate_error": 5.421844925182772e-15,
+    "imaginary_residual": 6.020357556955764e-13,
+    "finite_difference_residual": 1.086858854244187e-11,
+    "diagonal_change": 1.2835481982831354e-10,
+    "verification_order": 1024,
+    "sign": "negative"
+  },
+  "control_change": {
+    "change": 0.00014689715590664618,
+    "interval": [
+      7.853603668313039e-05,
+      0.00021526294662741304
+    ]
+  },
+  "aperture_defect": {
+    "n": 225,
+    "m": 48,
+    "p": 675,
+    "nodes": 2101,
+    "mu": 0.9953930048807454,
+    "q": 1.0036017573926368,
+    "projected_rms": 0.40509215947200045,
+    "diagonal_change": 0.001900863340826797,
+    "original_max": 4.524158825347513e-15,
+    "original_rms": 2.418868522585415e-16,
+    "corrected_max": 4.695329660409087e-06,
+    "corrected_rms": 9.578907654125214e-07,
+    "field_rms": 0.444072080131271,
+    "closure_max": 9.911104193158394e-16,
+    "sha256": "c7d65c6f1f1396553bd81ca273e500176fda319c6d3fb59d181cc4395785ac18",
+    "rms_radius": 4.028703064829009e-09
+  },
+  "schedules": [
+    {
+      "n": 99,
+      "max_wave_number": 86.04531710128832,
+      "h": 0.024748507069394896,
+      "nodes": 909,
+      "tolerance": 1e-08,
+      "bound": 9.968741109965275e-09
+    },
+    {
+      "n": 171,
+      "max_wave_number": 148.62372953858892,
+      "h": 0.014520837520537105,
+      "nodes": 1588,
+      "tolerance": 1e-08,
+      "bound": 9.995140722533812e-09
+    },
+    {
+      "n": 189,
+      "max_wave_number": 164.26833264791406,
+      "h": 0.013137900613819286,
+      "nodes": 1759,
+      "tolerance": 1e-08,
+      "bound": 9.973421501083017e-09
+    },
+    {
+      "n": 207,
+      "max_wave_number": 179.9129357572392,
+      "h": 0.01204855179416632,
+      "nodes": 1930,
+      "tolerance": 1e-08,
+      "bound": 9.985072844445786e-09
+    },
+    {
+      "n": 225,
+      "max_wave_number": 195.55753886656436,
+      "h": 0.01123116105570746,
+      "nodes": 2101,
+      "tolerance": 1e-08,
+      "bound": 9.99118123647528e-09
+    }
+  ]
+}

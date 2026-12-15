@@ -1,0 +1,150 @@
+{
+  "format": "bressloff-bandwidth-stability-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "comparison of one-cell rates at two spatial Fourier cutoffs",
+  "public_claim_level": "conditional numerical diagnostic",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated summary metrics only",
+  "m": 48,
+  "kind": "even",
+  "bias": 0.01,
+  "kernel": "finite",
+  "cell_degrees": 120,
+  "excess": 0.1,
+  "reference": "bressloff-bandwidth-v1",
+  "baseline": "bressloff-oversample-stability-v1",
+  "seed": 42,
+  "max_perturbation": 1e-05,
+  "eigen_tolerance": 2e-11,
+  "sign_rule": "unresolved within ten times the larger spectral or finite difference residual",
+  "comparison": {
+    "even_rate_change": 1.4475891021992204e-05,
+    "decay_relative_change": -0.009307120902394828
+  },
+  "rows": [
+    {
+      "name": "cutoff",
+      "n": 117,
+      "p": 351,
+      "field": {
+        "x": 0.0036628074956532035,
+        "native_y": -0.21089124059212655,
+        "y": 0.21089124059212655,
+        "ratio": 0.017368229639927263,
+        "mode_rms": 0.0037305289155063264,
+        "residual": 4.558853294867049e-14
+      },
+      "translations": {
+        "residuals": [
+          1.0148323663942419e-11,
+          2.1321830415754644e-11
+        ],
+        "rates": [
+          1.9297860939561725e-13,
+          1.1147490803885576e-12
+        ]
+      },
+      "full": [
+        {
+          "rate": 1.1151080059335072e-12,
+          "eigen_residual": 3.098299557010104e-12,
+          "translation_share": 0.9999999999999154,
+          "inversion_even_share": 6.1919860382674884e-21,
+          "lift_error": 7.101489715572275e-16,
+          "finite_difference_residual": 1.754541188085485e-10,
+          "sign": "unresolved"
+        },
+        {
+          "rate": 1.9095836023552692e-13,
+          "eigen_residual": 1.1320881771651499e-13,
+          "translation_share": 0.9999999999998886,
+          "inversion_even_share": 8.773510603113347e-24,
+          "lift_error": 8.108380563649359e-16,
+          "finite_difference_residual": 1.160154293067102e-10,
+          "sign": "unresolved"
+        },
+        {
+          "rate": -0.0015553565032390138,
+          "eigen_residual": 7.316415175472767e-15,
+          "translation_share": 5.089649701660456e-25,
+          "inversion_even_share": 1.0000000000000084,
+          "lift_error": 8.277290655182785e-16,
+          "finite_difference_residual": 2.6124986604171484e-10,
+          "sign": "negative"
+        }
+      ],
+      "even": {
+        "rate": -0.0015553565032412342,
+        "eigen_residual": 1.0865699725671034e-11,
+        "translation_share": 1.5808593694819e-33,
+        "inversion_even_share": 1.0000000000000058,
+        "lift_error": 7.288944526266594e-16,
+        "finite_difference_residual": 2.5842115174484587e-10,
+        "sign": "negative"
+      }
+    },
+    {
+      "name": "cutoff",
+      "n": 135,
+      "p": 405,
+      "field": {
+        "x": 0.003646923850007433,
+        "native_y": -0.21089149191691026,
+        "y": 0.21089149191691026,
+        "ratio": 0.017292892268239515,
+        "mode_rms": 0.003714940290617417,
+        "residual": 7.074549279728615e-14
+      },
+      "translations": {
+        "residuals": [
+          6.147654577509218e-12,
+          1.2464678196838205e-11
+        ],
+        "rates": [
+          -2.2091377610297423e-13,
+          3.0414972844626916e-13
+        ]
+      },
+      "full": [
+        {
+          "rate": 3.055333763768431e-13,
+          "eigen_residual": 6.748866610629745e-12,
+          "translation_share": 0.999999999999855,
+          "inversion_even_share": 2.672795152770683e-19,
+          "lift_error": 7.849918657706767e-16,
+          "finite_difference_residual": 2.079901652776399e-10,
+          "sign": "unresolved"
+        },
+        {
+          "rate": -2.2115642650533118e-13,
+          "eigen_residual": 2.065483721848176e-12,
+          "translation_share": 1.0000000000001275,
+          "inversion_even_share": 2.5022266629672185e-20,
+          "lift_error": 8.3133625245122e-16,
+          "finite_difference_residual": 1.5236101448660935e-10,
+          "sign": "unresolved"
+        },
+        {
+          "rate": -0.001540880612219242,
+          "eigen_residual": 9.214029479222972e-15,
+          "translation_share": 3.21624843783315e-27,
+          "inversion_even_share": 0.999999999999994,
+          "lift_error": 8.035324518286776e-16,
+          "finite_difference_residual": 2.5820349370770116e-10,
+          "sign": "negative"
+        }
+      ],
+      "even": {
+        "rate": -0.001540880612219242,
+        "eigen_residual": 1.0017458195533492e-11,
+        "translation_share": 2.470409683465084e-33,
+        "inversion_even_share": 1.0000000000000018,
+        "lift_error": 7.096208752053905e-16,
+        "finite_difference_residual": 2.5250813173545634e-10,
+        "sign": "negative"
+      }
+    }
+  ]
+}

@@ -5,10 +5,11 @@ use crate::*;
 
 #[derive(Clone, Copy, Debug)]
 pub(super) struct RuleOrbitStep {
-    dt: f64,
-    time_ms: f64,
-    ue: f64,
-    ui: f64,
+    pub(super) dt: f64,
+    pub(super) ue: f64,
+    pub(super) ui: f64,
+    slope_e: f64,
+    slope_i: f64,
 }
 
 pub(crate) fn rule_floquet_report(params: FrameParams, mode_cycles: &[f64]) -> RuleFloquetReport {
@@ -76,21 +77,59 @@ pub(super) fn rule_floquet_orbit_steps(
         time_ms += step;
     }
 
-    let mut steps = Vec::new();
-    let orbit_end = warmup_end + period;
-    while time_ms + 1.0e-12 < orbit_end {
-        let step = dt.min(orbit_end - time_ms);
-        steps.push(RuleOrbitStep {
-            dt: step,
-            time_ms,
-            ue,
-            ui,
-        });
-        (ue, ui) = rule_homogeneous_step(orbit_params, ue, ui, time_ms, step);
-        time_ms += step;
-    }
+    // Warmup provides a seed only. Shoot for P(u) - u = 0, using the
+    // uniform variational mode for the exact discrete return-map derivative.
+    let cycle = |(mut ue, mut ui): (f64, f64)| {
+        let mut time_ms = warmup_end;
+        let mut steps = Vec::new();
+        let orbit_end = warmup_end + period;
+        while time_ms + 1.0e-12 < orbit_end {
+            let step = dt.min(orbit_end - time_ms);
+            let (input_e, input_i) = rule_homogeneous_inputs(orbit_params, ue, ui, time_ms);
+            steps.push(RuleOrbitStep {
+                dt: step,
+                ue,
+                ui,
+                slope_e: rule_sigmoid_derivative(input_e),
+                slope_i: rule_sigmoid_derivative(input_i),
+            });
+            (ue, ui) = rule_homogeneous_step(orbit_params, ue, ui, time_ms, step);
+            time_ms += step;
+        }
 
-    let orbit = summarize_rule_orbit(period, &steps);
+        let residual = (ue - steps[0].ue, ui - steps[0].ui);
+        let norm = residual.0.abs().max(residual.1.abs());
+        (steps, residual, norm)
+    };
+    let mut current = cycle((ue, ui));
+    let mut iterations = 0;
+    while current.2 > 1e-12 && iterations < 12 {
+        let [a, b, c, d] = monodromy(orbit_params, &current.0, 1., 1.);
+        let det = (1. - a) * (1. - d) - b * c;
+        if !det.is_finite() || det.abs() < 1e-14 {
+            break;
+        }
+        let (re, ri) = current.1;
+        let de = ((1. - d) * re + b * ri) / det;
+        let di = (c * re + (1. - a) * ri) / det;
+        let first = current.0[0];
+        let Some(next) = (0..10).find_map(|k| {
+            let scale = 0.5_f64.powi(k);
+            let e = first.ue + scale * de;
+            let i = first.ui + scale * di;
+            if !(0.0..=1.0).contains(&e) || !(0.0..=1.0).contains(&i) {
+                return None;
+            }
+            let trial = cycle((e, i));
+            (trial.2 < current.2).then_some(trial)
+        }) else {
+            break;
+        };
+        current = next;
+        iterations += 1;
+    }
+    let (steps, _, error) = current;
+    let orbit = summarize_rule_orbit(period, &steps, error, iterations);
     (orbit_params, orbit, steps)
 }
 
@@ -102,7 +141,9 @@ pub(crate) fn rule_floquet_grid_point_for(
     let plus_margin = max_floquet_margin(&report.modes, "plus_one_to_one");
     let minus_margin = max_floquet_margin(&report.modes, "minus_period_doubling");
     let complex_margin = max_floquet_margin(&report.modes, "unstable_complex");
-    let crossing_hint = if minus_margin > 0.0 {
+    let crossing_hint = if !report.orbit.closed {
+        "unclosed_orbit"
+    } else if minus_margin > 0.0 {
         "minus_period_doubling"
     } else if plus_margin > 0.0 {
         "plus_one_to_one"
@@ -143,7 +184,7 @@ pub(crate) fn floquet_mode_margin(mode: &RuleFloquetMode, kind: &'static str) ->
     }
 }
 
-fn rule_homogeneous_step(
+pub(super) fn rule_homogeneous_step(
     params: FrameParams,
     ue: f64,
     ui: f64,
@@ -168,19 +209,12 @@ fn rule_homogeneous_inputs(params: FrameParams, ue: f64, ui: f64, time_ms: f64) 
     )
 }
 
-fn summarize_rule_orbit(period_ms: f64, steps: &[RuleOrbitStep]) -> RuleOrbitSummary {
-    if steps.is_empty() {
-        return RuleOrbitSummary {
-            period_ms,
-            samples: 0,
-            e_min: 0.0,
-            e_max: 0.0,
-            e_mean: 0.0,
-            i_min: 0.0,
-            i_max: 0.0,
-            i_mean: 0.0,
-        };
-    }
+fn summarize_rule_orbit(
+    period_ms: f64,
+    steps: &[RuleOrbitStep],
+    closure_linf: f64,
+    shooting_iterations: usize,
+) -> RuleOrbitSummary {
     let mut e_min = f64::INFINITY;
     let mut e_max = f64::NEG_INFINITY;
     let mut e_sum = 0.0;
@@ -197,6 +231,9 @@ fn summarize_rule_orbit(period_ms: f64, steps: &[RuleOrbitStep]) -> RuleOrbitSum
     }
     RuleOrbitSummary {
         period_ms,
+        closure_linf,
+        shooting_iterations,
+        closed: closure_linf <= 1e-9,
         samples: steps.len(),
         e_min,
         e_max,
@@ -214,15 +251,26 @@ pub(super) fn rule_floquet_mode(
 ) -> RuleFloquetMode {
     let gain_e = rule_kernel_mode_gain(params.rule_sigma_e, beta_cycles, 0.0, params.n);
     let gain_i = rule_kernel_mode_gain(params.rule_sigma_i, beta_cycles, 0.0, params.n);
+    let [m00, m01, m10, m11] = monodromy(params, steps, gain_e, gain_i);
+    floquet_mode_from_matrix(
+        beta_cycles,
+        rule_wave_number_for_cycles(beta_cycles, params.n),
+        m00,
+        m01,
+        m10,
+        m11,
+    )
+}
+
+fn monodromy(params: FrameParams, steps: &[RuleOrbitStep], gain_e: f64, gain_i: f64) -> [f64; 4] {
     let mut m00 = 1.0;
     let mut m01 = 0.0;
     let mut m10 = 0.0;
     let mut m11 = 1.0;
 
     for step in steps {
-        let (input_e, input_i) = rule_homogeneous_inputs(params, step.ue, step.ui, step.time_ms);
-        let slope_e = rule_sigmoid_derivative(input_e);
-        let slope_i = rule_sigmoid_derivative(input_i);
+        let slope_e = step.slope_e;
+        let slope_i = step.slope_i;
         let j00 = (-1.0 + slope_e * params.rule_aee * gain_e) / params.rule_tau_e_ms;
         let j01 = (-slope_e * params.rule_aie * gain_i) / params.rule_tau_e_ms;
         let j10 = (slope_i * params.rule_aei * gain_e) / params.rule_tau_i_ms;
@@ -241,14 +289,7 @@ pub(super) fn rule_floquet_mode(
         m11 = next11;
     }
 
-    floquet_mode_from_matrix(
-        beta_cycles,
-        rule_wave_number_for_cycles(beta_cycles, params.n),
-        m00,
-        m01,
-        m10,
-        m11,
-    )
+    [m00, m01, m10, m11]
 }
 
 pub(crate) fn floquet_mode_from_matrix(

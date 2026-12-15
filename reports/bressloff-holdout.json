@@ -1,0 +1,669 @@
+{
+  "format": "bressloff-holdout-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "cortical-to-retinal transfer",
+  "public_claim_level": "diagnostic",
+  "calibration_claim_allowed": false,
+  "rights_status": "summary metrics only",
+  "panels": [
+    {
+      "cortical_figure": "19a",
+      "retinal_figure": "29a",
+      "modes": [
+        {
+          "kx": -18.050590743694308,
+          "ky": 3,
+          "response": 0.19466950572914218,
+          "rust_v3_response": 0.0006267239172845535,
+          "adjacent": 0.01787484635945002
+        },
+        {
+          "kx": 3.0084957425251444,
+          "ky": 18,
+          "response": 0.1928445353576412,
+          "rust_v3_response": 0.03291560202130137,
+          "adjacent": 0.018562284669380563
+        }
+      ]
+    },
+    {
+      "cortical_figure": "19b",
+      "retinal_figure": "29b",
+      "modes": [
+        {
+          "kx": -2.2661046942817897e-05,
+          "ky": 36,
+          "response": 0.28519521557082866,
+          "rust_v3_response": 0.27084392121583883,
+          "adjacent": 0.035160185359755104
+        }
+      ]
+    },
+    {
+      "cortical_figure": "20a",
+      "retinal_figure": "30a",
+      "modes": [
+        {
+          "kx": 22.110715193842793,
+          "ky": 18,
+          "response": 0.18750339379023015,
+          "rust_v3_response": 0.008453371346292643,
+          "adjacent": 0.0035963877796303077
+        },
+        {
+          "kx": -28.287330601141395,
+          "ky": 3,
+          "response": 0.18840894644455855,
+          "rust_v3_response": 0.15031786703951378,
+          "adjacent": 0.003965236190720478
+        }
+      ]
+    },
+    {
+      "cortical_figure": "20b",
+      "retinal_figure": "30b",
+      "modes": [
+        {
+          "kx": 13.893348564687015,
+          "ky": 18,
+          "response": 0.16234940758928795,
+          "rust_v3_response": 0.00618823112026949,
+          "adjacent": 0.009611808106193057
+        },
+        {
+          "kx": -8.68427910832495,
+          "ky": 21,
+          "response": 0.16220863826285345,
+          "rust_v3_response": 0.0011878784676147365,
+          "adjacent": 0.010573512523029257
+        },
+        {
+          "kx": -22.57823871293158,
+          "ky": 3,
+          "response": 0.16295459671911522,
+          "rust_v3_response": 0.09262142644855705,
+          "adjacent": 0.010024607678314132
+        }
+      ]
+    },
+    {
+      "cortical_figure": "21a",
+      "retinal_figure": "31a",
+      "modes": [
+        {
+          "kx": 17.99973155829274,
+          "ky": 18,
+          "response": 0.999420622139705,
+          "adjacent": 0.011206425066475522
+        }
+      ],
+      "axes": 2,
+      "mean_axial_error_deg": 0.10127207535695458,
+      "without_transport_deg": 21.615837161034555
+    },
+    {
+      "cortical_figure": "21b",
+      "retinal_figure": "31b",
+      "modes": [
+        {
+          "kx": 1.4303003226245892e-12,
+          "ky": 36,
+          "response": 0.9988244961559737,
+          "adjacent": 0.014131616842171586
+        }
+      ],
+      "axes": 2,
+      "mean_axial_error_deg": 0.10700142933023972,
+      "without_transport_deg": 21.624317523447512
+    },
+    {
+      "cortical_figure": "22a",
+      "retinal_figure": "32a",
+      "modes": [
+        {
+          "kx": -17.997853248891147,
+          "ky": 18,
+          "response": 0.9993768730315733,
+          "adjacent": 0.027167198257353437
+        }
+      ],
+      "axes": 2,
+      "mean_axial_error_deg": 0.12748981144040517,
+      "without_transport_deg": 21.704947012719845
+    },
+    {
+      "cortical_figure": "22b",
+      "retinal_figure": "32b",
+      "modes": [
+        {
+          "kx": 2.220446049250313e-16,
+          "ky": 36,
+          "response": 0.9988579531494166,
+          "adjacent": 0.013698168774175876
+        }
+      ],
+      "axes": 2,
+      "mean_axial_error_deg": 0.14809423432064941,
+      "without_transport_deg": 21.634328074286152
+    },
+    {
+      "cortical_figure": "23a",
+      "retinal_figure": "33a",
+      "modes": [
+        {
+          "kx": 9.607191893162836e-06,
+          "ky": 36,
+          "response": 0.9989130313276766,
+          "adjacent": 0.013557921573934088
+        }
+      ],
+      "axes": 4,
+      "mean_axial_error_deg": 0.1332561091314425,
+      "without_transport_deg": 10.814376306226007
+    },
+    {
+      "cortical_figure": "23b",
+      "retinal_figure": "33b",
+      "modes": [
+        {
+          "kx": 43.45225388152338,
+          "ky": 18,
+          "response": 0.998043915167015,
+          "adjacent": 0.029414781347544383
+        }
+      ],
+      "axes": 2,
+      "mean_axial_error_deg": 0.19631336263404395,
+      "without_transport_deg": 22.22856609274319,
+      "roll_control": {
+        "cortical_axis_deg": 22.496415698706315,
+        "cortical_normal_deg": 22.501673723449844,
+        "source_shift_45_error_deg": 44.803686637365956,
+        "rust_v3_cross_magnitude": 0.3780160236349984,
+        "rust_v3_axis_deg": 2.5714575665714426e-18,
+        "rust_v3_error_deg": 22.503972851642533,
+        "normal_corrected_error_deg": 0.19608107168459304,
+        "normal_corrected_shift_45_error_deg": 44.803918928315404
+      }
+    },
+    {
+      "cortical_figure": "24a",
+      "retinal_figure": "34a",
+      "modes": [
+        {
+          "kx": -4.2325781768326465e-11,
+          "ky": 36,
+          "response": 0.9989164877434157,
+          "adjacent": 0.014224733795931453
+        }
+      ],
+      "axes": 4,
+      "mean_axial_error_deg": 0.1435375509408042,
+      "without_transport_deg": 10.826248596570386
+    },
+    {
+      "cortical_figure": "24b",
+      "retinal_figure": "34b",
+      "modes": [
+        {
+          "kx": 43.45261041584453,
+          "ky": 18,
+          "response": 0.9980837522491551,
+          "adjacent": 0.029160963978625408
+        }
+      ],
+      "axes": 2,
+      "mean_axial_error_deg": 44.80483836719301,
+      "without_transport_deg": 22.771908014283298,
+      "roll_control": {
+        "cortical_axis_deg": -22.502064640595542,
+        "cortical_normal_deg": 22.501507501258452,
+        "source_shift_45_error_deg": 0.19516163280699791,
+        "rust_v3_cross_magnitude": 0.4357773312884074,
+        "rust_v3_axis_deg": -44.06285827539924,
+        "rust_v3_error_deg": 23.433108056159913,
+        "normal_corrected_error_deg": 44.064925502412954,
+        "normal_corrected_shift_45_error_deg": 0.9350744975870426
+      }
+    },
+    {
+      "cortical_figure": "25a",
+      "retinal_figure": "35a",
+      "modes": [
+        {
+          "kx": 62.353001804251114,
+          "ky": 36,
+          "response": 0.995285520598599,
+          "adjacent": 0.05760027243802596
+        }
+      ],
+      "axes": 3,
+      "mean_axial_error_deg": 0.1603054808452163,
+      "without_transport_deg": 14.853958942339348
+    },
+    {
+      "cortical_figure": "25b",
+      "retinal_figure": "35b",
+      "modes": [
+        {
+          "kx": -62.351317914484,
+          "ky": 36,
+          "response": 0.9952828961544395,
+          "adjacent": 0.06480550543833018
+        }
+      ],
+      "axes": 3,
+      "mean_axial_error_deg": 0.2435313240093042,
+      "without_transport_deg": 14.868166767219053
+    },
+    {
+      "cortical_figure": "26a",
+      "retinal_figure": "36a",
+      "modes": [
+        {
+          "kx": -41.5654081259412,
+          "ky": 72,
+          "response": 0.9939183104653543,
+          "adjacent": 0.06774603051901715
+        }
+      ],
+      "axes": 6,
+      "mean_axial_error_deg": 0.21856311457287025,
+      "without_transport_deg": 7.7608513826299275
+    },
+    {
+      "cortical_figure": "26b",
+      "retinal_figure": "36b",
+      "modes": [
+        {
+          "kx": -31.173914252937347,
+          "ky": 18,
+          "response": 0.9989773894583784,
+          "adjacent": 0.03184532674643223
+        }
+      ],
+      "axes": 3,
+      "mean_axial_error_deg": 0.0859145747840015,
+      "without_transport_deg": 15.29578338783527
+    }
+  ],
+  "roll_pair": {
+    "cortical_23b_24b": {
+      "matched_centers": 3176,
+      "mean_center_distance": 0.0070064870126400735,
+      "max_center_distance": 0.008124019678618226,
+      "mean_axial_difference_deg": 45.001499284414116
+    },
+    "retinal_33b_34b": {
+      "matched_centers": 895,
+      "mean_center_distance": 3.395220681835098e-05,
+      "max_center_distance": 0.00018775938824903043,
+      "mean_axial_difference_deg": 0.011532177579536274
+    }
+  },
+  "branches": {
+    "model_family": "bressloff_orientation_hypercolumn",
+    "source_key": "bressloff-2001",
+    "implementation_status": "independent numerical controls",
+    "public_claim_level": "conditional near onset",
+    "calibration_claim_allowed": false,
+    "rights_status": "generated numerical results only",
+    "fig16a_17_max_abs_diff_vs_rust": {
+      "fig16_odd": 4.440892098500626e-16,
+      "fig17_even": 4.440892098500626e-16
+    },
+    "fig16b_18_columns": [
+      "even",
+      "odd",
+      "bulk"
+    ],
+    "fig16b_18": [
+      {
+        "A_lat": 0.0,
+        "critical_q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minimum_mu": [
+          0.8333333333333334,
+          0.8333333333333334,
+          0.8333333333333334
+        ]
+      },
+      {
+        "A_lat": 0.1,
+        "critical_q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minimum_mu": [
+          0.8474576271186441,
+          0.8474576271186441,
+          0.8474576271186441
+        ]
+      },
+      {
+        "A_lat": 0.1111111111111111,
+        "critical_q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minimum_mu": [
+          0.8490566037735848,
+          0.8490566037735848,
+          0.8490566037735848
+        ]
+      },
+      {
+        "A_lat": 0.12,
+        "critical_q": [
+          0.149,
+          0.176,
+          0.161
+        ],
+        "minimum_mu": [
+          0.8503087848214113,
+          0.8502961611077566,
+          0.8503035007331811
+        ]
+      },
+      {
+        "A_lat": 0.25,
+        "critical_q": [
+          0.491,
+          0.59,
+          0.538
+        ],
+        "minimum_mu": [
+          0.8648882619974548,
+          0.8629164729184873,
+          0.8640245195303516
+        ]
+      },
+      {
+        "A_lat": 0.5,
+        "critical_q": [
+          0.6900000000000001,
+          0.836,
+          0.767
+        ],
+        "minimum_mu": [
+          0.8863006420677656,
+          0.8766419166421976,
+          0.8818604356625086
+        ]
+      },
+      {
+        "A_lat": 0.75,
+        "critical_q": [
+          0.801,
+          0.969,
+          0.897
+        ],
+        "minimum_mu": [
+          0.9052516558314556,
+          0.885799532463127,
+          0.8960111560415319
+        ]
+      },
+      {
+        "A_lat": 1.0,
+        "critical_q": [
+          0.888,
+          1.064,
+          0.996
+        ],
+        "minimum_mu": [
+          0.9233197061206516,
+          0.8929239530902378,
+          0.9084976443343146
+        ]
+      },
+      {
+        "A_lat": 1.25,
+        "critical_q": [
+          0.967,
+          1.1400000000000001,
+          1.082
+        ],
+        "minimum_mu": [
+          0.9409688306030313,
+          0.8988551031587646,
+          0.9199742820215869
+        ]
+      },
+      {
+        "A_lat": 1.5,
+        "critical_q": [
+          1.049,
+          1.204,
+          1.161
+        ],
+        "minimum_mu": [
+          0.958355462340954,
+          0.9039850309164978,
+          0.9307371286357322
+        ]
+      }
+    ],
+    "fig38_two_gamma_hex_minus_gamma0": -0.003053276919483261,
+    "fig38_relative_gamma_hex_change_to_degeneracy": 0.00816832862571748,
+    "fig40_two_gamma_hex_minus_gamma0": -0.01322157404289781,
+    "fig40_relative_gamma_hex_change_to_degeneracy": 0.0358387736858885,
+    "fig40_conditional_checks": [
+      {
+        "radius": 0.1,
+        "eta": -0.1,
+        "pattern": "zero_hexagon",
+        "collective_phase_eigenvalue": 6.000000000000002e-05,
+        "unstable_modes": 1,
+        "neutral_modes": 2,
+        "eigenvalues": [
+          -0.022439520408240748,
+          -0.00024443148134747797,
+          -0.0002444314813474745,
+          -3.8214005169498835e-13,
+          -3.8214004054311735e-13,
+          5.999999961785998e-05
+        ]
+      },
+      {
+        "radius": 0.1,
+        "eta": -0.1,
+        "pattern": "triangle",
+        "collective_phase_eigenvalue": -6.000000000000002e-05,
+        "unstable_modes": 0,
+        "neutral_modes": 2,
+        "eigenvalues": [
+          -0.022359520408240657,
+          -0.00028443148134752345,
+          -0.0002844314813475193,
+          -6.000000038213925e-05,
+          -3.821392243323164e-13,
+          -3.821392131804454e-13
+        ]
+      },
+      {
+        "radius": 0.1,
+        "eta": 0.0,
+        "pattern": "zero_hexagon",
+        "collective_phase_eigenvalue": -0.0,
+        "unstable_modes": 0,
+        "neutral_modes": 3,
+        "eigenvalues": [
+          -0.022399520408240645,
+          -0.00026443148134750285,
+          -0.00026443148134749927,
+          -3.8213963243771687e-13,
+          -3.8213963243771687e-13,
+          -3.8213963243771687e-13
+        ]
+      },
+      {
+        "radius": 0.1,
+        "eta": 0.0,
+        "pattern": "triangle",
+        "collective_phase_eigenvalue": 0.0,
+        "unstable_modes": 0,
+        "neutral_modes": 3,
+        "eigenvalues": [
+          -0.022399520408240645,
+          -0.00026443148134750507,
+          -0.0002644314813475,
+          -3.8213963243771687e-13,
+          -3.8213963243771687e-13,
+          -3.8213963243771687e-13
+        ]
+      },
+      {
+        "radius": 0.1,
+        "eta": 0.1,
+        "pattern": "zero_hexagon",
+        "collective_phase_eigenvalue": -6.000000000000002e-05,
+        "unstable_modes": 0,
+        "neutral_modes": 2,
+        "eigenvalues": [
+          -0.022359520408240657,
+          -0.00028443148134752345,
+          -0.0002844314813475193,
+          -6.000000038213925e-05,
+          -3.821392243323164e-13,
+          -3.821392131804454e-13
+        ]
+      },
+      {
+        "radius": 0.1,
+        "eta": 0.1,
+        "pattern": "triangle",
+        "collective_phase_eigenvalue": 6.000000000000002e-05,
+        "unstable_modes": 1,
+        "neutral_modes": 2,
+        "eigenvalues": [
+          -0.022439520408240748,
+          -0.00024443148134747797,
+          -0.0002444314813474745,
+          -3.8214005169498835e-13,
+          -3.8214004054311735e-13,
+          5.999999961785998e-05
+        ]
+      },
+      {
+        "radius": 0.05,
+        "eta": -0.1,
+        "pattern": "zero_hexagon",
+        "collective_phase_eigenvalue": 3.7500000000000014e-06,
+        "unstable_modes": 1,
+        "neutral_modes": 2,
+        "eigenvalues": [
+          -0.005602380102060152,
+          -6.48578703368668e-05,
+          -6.485787033686637e-05,
+          -9.553471747257418e-14,
+          -9.553471677558225e-14,
+          3.7499999044652847e-06
+        ]
+      },
+      {
+        "radius": 0.05,
+        "eta": -0.1,
+        "pattern": "triangle",
+        "collective_phase_eigenvalue": -3.7500000000000014e-06,
+        "unstable_modes": 0,
+        "neutral_modes": 2,
+        "eigenvalues": [
+          -0.005597380102060161,
+          -6.735787033688333e-05,
+          -6.735787033688293e-05,
+          -3.750000095535101e-06,
+          -9.553509969444639e-14,
+          -9.553509870687228e-14
+        ]
+      },
+      {
+        "radius": 0.05,
+        "eta": 0.0,
+        "pattern": "zero_hexagon",
+        "collective_phase_eigenvalue": -0.0,
+        "unstable_modes": 0,
+        "neutral_modes": 3,
+        "eigenvalues": [
+          -0.005599880102060161,
+          -6.610787033687571e-05,
+          -6.610787033687482e-05,
+          -9.553490810942922e-14,
+          -9.553490810942922e-14,
+          -9.553490810942922e-14
+        ]
+      },
+      {
+        "radius": 0.05,
+        "eta": 0.0,
+        "pattern": "triangle",
+        "collective_phase_eigenvalue": 0.0,
+        "unstable_modes": 0,
+        "neutral_modes": 3,
+        "eigenvalues": [
+          -0.005599880102060161,
+          -6.610787033687627e-05,
+          -6.6107870336875e-05,
+          -9.553490810942922e-14,
+          -9.553490810942922e-14,
+          -9.553490810942922e-14
+        ]
+      },
+      {
+        "radius": 0.05,
+        "eta": 0.1,
+        "pattern": "zero_hexagon",
+        "collective_phase_eigenvalue": -3.7500000000000014e-06,
+        "unstable_modes": 0,
+        "neutral_modes": 2,
+        "eigenvalues": [
+          -0.005597380102060161,
+          -6.735787033688333e-05,
+          -6.735787033688293e-05,
+          -3.750000095535101e-06,
+          -9.553509969444639e-14,
+          -9.553509870687228e-14
+        ]
+      },
+      {
+        "radius": 0.05,
+        "eta": 0.1,
+        "pattern": "triangle",
+        "collective_phase_eigenvalue": 3.7500000000000014e-06,
+        "unstable_modes": 1,
+        "neutral_modes": 2,
+        "eigenvalues": [
+          -0.005602380102060151,
+          -6.485787033686701e-05,
+          -6.485787033686587e-05,
+          -9.553471747257418e-14,
+          -9.553471677558225e-14,
+          3.7499999044652847e-06
+        ]
+      }
+    ],
+    "reference_residuals": {
+      "fig16b_even_q": {
+        "rms": 0.007818514975552382,
+        "max_abs": 0.07343534408699448,
+        "count": 89
+      },
+      "fig16b_odd_q": {
+        "rms": 0.009156095385555217,
+        "max_abs": 0.08590536422779348,
+        "count": 89
+      },
+      "fig18_bulk_mu": {
+        "rms": 0.0013933717413675854,
+        "max_abs": 0.0031695017984100238,
+        "count": 197
+      }
+    }
+  }
+}

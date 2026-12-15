@@ -4,7 +4,11 @@ use std::{
     io::{Read, Write},
     net::{TcpListener, TcpStream},
     path::{Path, PathBuf},
-    sync::Arc,
+    sync::{
+        atomic::{AtomicUsize, Ordering},
+        Arc,
+    },
+    time::Duration,
 };
 
 use serde::Serialize;
@@ -17,6 +21,27 @@ use crate::{
     },
     payload_cache_key, ServerState,
 };
+
+pub(crate) fn cache_insert<K: Clone + Eq + std::hash::Hash, V>(
+    map: &mut HashMap<K, V>,
+    key: K,
+    value: V,
+    limit: usize,
+) {
+    if map.len() >= limit && !map.contains_key(&key) {
+        if let Some(old) = map.keys().next().cloned() {
+            map.remove(&old);
+        }
+    }
+    map.insert(key, value);
+}
+
+struct Connection(Arc<AtomicUsize>);
+impl Drop for Connection {
+    fn drop(&mut self) {
+        self.0.fetch_sub(1, Ordering::Relaxed);
+    }
+}
 
 pub(crate) fn serve_command(args: &[String]) -> Result<(), Box<dyn std::error::Error>> {
     let mut host = "127.0.0.1".to_string();
@@ -32,14 +57,25 @@ pub(crate) fn serve_command(args: &[String]) -> Result<(), Box<dyn std::error::E
         }
     }
 
+    let root = root.canonicalize()?;
     let listener = TcpListener::bind((host.as_str(), port))?;
+    let active = Arc::new(AtomicUsize::new(0));
     let state = Arc::new(ServerState::default());
     println!("Serving Bressloff V1 viewer on http://{host}:{port}/viewer/index.html");
     for stream in listener.incoming() {
-        let stream = stream?;
+        let mut stream = stream?;
+        stream.set_read_timeout(Some(Duration::from_secs(10)))?;
+        stream.set_write_timeout(Some(Duration::from_secs(15)))?;
+        if active.load(Ordering::Relaxed) >= 8 {
+            let _ = write_response(&mut stream, 503, "text/plain", b"busy, retry later");
+            continue;
+        }
+        active.fetch_add(1, Ordering::Relaxed);
+        let connection = Connection(active.clone());
         let root = root.clone();
         let state = Arc::clone(&state);
         std::thread::spawn(move || {
+            let _connection = connection;
             if let Err(error) = handle_connection(stream, &root, &state) {
                 eprintln!("request error: {error}");
             }
@@ -125,7 +161,7 @@ fn handle_connection(
                 "rule_presets": rule_preset_catalog(),
                 "driven_examples": driven_example_catalog(),
                 "generator_options": ["dynamics", "planform", "rule_flicker"],
-                "pattern_options": ["auto", "rings", "rays", "spiral", "cobweb", "honeycomb", "rhombic", "hex_pi", "triangle"],
+                "pattern_options": ["auto", "rings", "rays", "spiral", "cobweb", "honeycomb", "rhombic", "hex_pi", "triangle", "patchwork_quilt"],
                 "contour_mode_options": ["contoured", "noncontoured"],
                 "parity_options": ["even", "odd"],
                 "resolution_options": [32, 40, 48, 64, 80, 96],
@@ -137,6 +173,16 @@ fn handle_connection(
             });
             write_json(&mut stream, &body)?;
         }
+        "/api/spectral" => {
+            let _permit = state
+                .generation
+                .lock()
+                .map_err(|_| "generation unavailable")?;
+            match crate::models::bressloff::spectral::live(&query) {
+                Ok(payload) => write_json(&mut stream, &payload)?,
+                Err(reason) => write_response(&mut stream, 400, "text/plain", reason.as_bytes())?,
+            }
+        }
         "/api/generate" => {
             let params = coerce_params(&query);
             let cache_key = payload_cache_key(params);
@@ -144,12 +190,19 @@ fn handle_connection(
             let payload = if let Some(payload) = cached {
                 payload
             } else {
-                let payload = Arc::new(generate_payload(params, state)?);
-                state
-                    .payloads
+                let _permit = state
+                    .generation
                     .lock()
-                    .unwrap()
-                    .insert(cache_key, Arc::clone(&payload));
+                    .map_err(|_| "generation unavailable")?;
+                let payload = Arc::new(generate_payload(params, state)?);
+                if payload.orientation_channels.is_none() {
+                    cache_insert(
+                        &mut state.payloads.lock().unwrap(),
+                        cache_key,
+                        Arc::clone(&payload),
+                        8,
+                    );
+                }
                 payload
             };
             write_json(&mut stream, payload.as_ref())?;
@@ -208,20 +261,42 @@ fn decode_uri_component(value: &str) -> String {
     String::from_utf8_lossy(&out).into_owned()
 }
 
+fn public_asset(root: &Path, path: &str) -> Option<PathBuf> {
+    let relative = if path == "/" {
+        "viewer/index.html"
+    } else {
+        path.strip_prefix('/')?
+    };
+    let (dir, _) = relative.split_once('/')?;
+    if !matches!(dir, "viewer" | "reports")
+        || relative.split('/').any(|p| {
+            p.starts_with('.')
+                || p.is_empty()
+                || !p
+                    .bytes()
+                    .all(|c| c.is_ascii_alphanumeric() || b"-_.".contains(&c))
+        })
+    {
+        return None;
+    }
+    let root = root.canonicalize().ok()?;
+    let resolved = root.join(relative).canonicalize().ok()?;
+    let ext = resolved.extension()?.to_str()?;
+    if !resolved.starts_with(root.join(dir))
+        || !(ext == "json" || (dir == "viewer" && matches!(ext, "css" | "html" | "js" | "png")))
+    {
+        return None;
+    }
+    Some(resolved)
+}
+
 fn serve_static(
     stream: &mut TcpStream,
     root: &Path,
     path: &str,
 ) -> Result<(), Box<dyn std::error::Error>> {
-    let safe_path = path.trim_start_matches('/').replace('\\', "/");
-    if safe_path.contains("..") {
-        write_response(stream, 400, "text/plain", b"bad path")?;
-        return Ok(());
-    }
-    let path = if safe_path.is_empty() {
-        root.join("viewer/index.html")
-    } else {
-        root.join(safe_path)
+    let Some(path) = public_asset(root, path) else {
+        return write_response(stream, 404, "text/plain", b"not found");
     };
     match fs::read(&path) {
         Ok(body) => write_response(stream, 200, content_type(&path), &body)?,
@@ -265,6 +340,7 @@ fn write_response(
         404 => "Not Found",
         405 => "Method Not Allowed",
         500 => "Internal Server Error",
+        503 => "Service Unavailable",
         _ => "OK",
     };
     write!(
@@ -274,4 +350,36 @@ fn write_response(
     )?;
     stream.write_all(body)?;
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn serve_public_assets_only() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap();
+        for path in ["/", "/viewer/app.js", "/reports/paper-calibration.json"] {
+            assert!(public_asset(root, path).is_some(), "{path}");
+        }
+        for path in [
+            "/private/data.json",
+            "/AGENTS.md",
+            "/viewer/../AGENTS.md",
+            "/rust-v1-sim/Cargo.toml",
+            "/viewer/.env",
+            "/reports/raw.pdf",
+        ] {
+            assert!(public_asset(root, path).is_none());
+        }
+    }
+
+    #[test]
+    fn bounded_cache_evicts_when_full() {
+        let mut map = HashMap::new();
+        for i in 0..10 {
+            cache_insert(&mut map, i, i, 3);
+            assert!(map.len() <= 3);
+            assert_eq!(map[&i], i);
+        }
+    }
 }

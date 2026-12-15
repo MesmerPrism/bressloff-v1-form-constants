@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare experiments · Bressloff V1</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {overflow:auto}
+    .topbar, .tools {display:flex; flex-wrap:wrap; gap:1rem}
+    main {width:min(1060px,94%); margin:2rem auto}
+    p {color:var(--muted); line-height:1.55}
+    h2 {text-transform:capitalize; color:var(--accent-2); margin:1em 0; overflow-wrap:anywhere}
+    #comparison {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(12px,3vw,40px); margin-block:2rem}
+    select {width:100%; min-width:0}
+    figure {margin:1rem 0; background:#080808; aspect-ratio:1; display:grid; align-items:center}
+    canvas {display:block; width:100%; height:auto; image-rendering:pixelated}
+    .profile {height:28%}
+    pre {white-space:pre-wrap; overflow-wrap:anywhere; color:var(--muted); font-size:.86rem}
+    summary, a {cursor:pointer; color:var(--accent)}
+    details {margin:1rem 0}
+    @media(max-width:640px) {#comparison {grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><h1>Bressloff V1</h1>
+    <nav class="topnav"><a href="index.html">Lab</a><a href="experiments.html" aria-current="page">Compare</a><a href="deep-dive.html">Deep dive</a></nav>
+  </header>
+  <main>
+    <h1>Compare experiments</h1>
+    <p><a href="field.html">Open the paired field laboratory and form atlas →</a></p>
+    <p><a href="validation.html">Explore independent checks</a> · <a target="_blank" rel="noopener noreferrer" href="https://michaelerule.github.io/neuralfield/gpu/wilson_cowan/wilson_cowan_gpu_v12c_zero_boundary_region_partly_sanitized_for_teaching.html">Open Rule’s original simulator ↗</a></p>
+    <p>Select two generated fields, or save up to four frames from the lab on this device. The exported comparison includes each frame and its measurements.</p>
+    <div class="tools"><button id="download">Export comparison</button><button id="clear" class="secondary" hidden>Clear saved frames</button></div>
+    <p id="message" role="status">Reading reports…</p>
+    <section id="comparison" aria-label="Experiment pair">
+      <article><select aria-label="First experiment"></select><figure><canvas></canvas></figure><h2></h2><p></p><a hidden>Open in lab</a><details><summary>Measurements</summary><pre></pre></details></article>
+      <article><select aria-label="Second experiment"></select><figure><canvas></canvas></figure><h2></h2><p></p><a hidden>Open in lab</a><details><summary>Measurements</summary><pre></pre></details></article>
+    </section>
+  </main>
+  <script src="experiments.js"></script>
+</body>
+</html>

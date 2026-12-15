@@ -53,9 +53,11 @@ Bressloff, Cowan, Golubitsky, Thomas, and Wiener geometric hallucination model.
 - `calibrate` command that writes a v4 JSON side-by-side report comparing all 24
   named presets against rendered contour mode, parity, rendered planform,
   same-lattice branch selection, and global score winner.
-- `bressloff-geometry` command that writes generated-only still targets for
-  Figures 29-36, with normalized frame data plus radial, angular, and edge
-  metrics for later private source-mask comparison.
+- `bressloff-geometry --fit-geometry` projects Figures 29–36 into visual-field
+  coordinates and compares binary foreground and edge locations on a common
+  grid. See [the measurement protocol](../reports/figure-targets/README.md).
+- Dynamics overlays use the first axial Fourier moment of the sampled
+  orientation channels. A single angle cannot resolve competing peaks.
 - Non-rendering stability reports for the Fig 37-40 coefficient/bifurcation
   targets and the current rhombic-angle diagnostic.
 - Separate Rule 2011 scalar E/I flicker track under
@@ -84,11 +86,8 @@ Bressloff, Cowan, Golubitsky, Thomas, and Wiener geometric hallucination model.
 
 ## Still Missing
 
-- Private/source-derived masks for exact digitized figure geometry and parameter
-  values. Generated comparison stills now exist; source masks are not committed.
-- Efficient compact-basis export for orientation channels when the full tensor is
-  too large.
-- Dynamics-to-contour overlay from simulated orientation channels.
+- Independent checks of fitted geometry, contour placement and phase choices.
+- Higher angular harmonics for reconstructing multiple simultaneous peaks.
 - Public side-by-side figure comparison panels with generated animations and
   DOI/source links. Direct reproduction of paper figures needs permission or a
   confirmed compatible license.

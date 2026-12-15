@@ -1,0 +1,269 @@
+import base64
+import json
+import re
+import unittest
+
+from bressloff_release import bundle, ROOT, STUDIES, sources
+
+
+def load(stem):
+    return json.loads((ROOT/"reports"/f"bressloff-{stem}.json").read_bytes())
+
+
+class AtlasTest(unittest.TestCase):
+    def test_self_contained_lab(self):
+        from bressloff_release import orientation_lab
+        page=orientation_lab().decode()
+        self.assertNotRegex(page,r"<script[^>]*src=|href=.style.css")
+        self.assertEqual(page.count("<script>"),3)
+        for file in ("model.js","gpu.js","app.js"):
+            self.assertIn((ROOT/"viewer"/"orientation-gpu"/file).read_text(encoding="utf-8"),page)
+
+    def test_manuscript_table(self):
+        paper=(ROOT/"manuscript"/"paper-I.tex").read_text(encoding="utf-8")
+        data=[r for r in load("scaling")["rows"] if r["n"]==33]
+        self.assertEqual(len(data),15)
+        for b in sorted({r["bias"] for r in data}):
+            ratios={(r["kind"],r["kernel"]):r["ratio"] for r in data if r["bias"]==b}
+            values=[ratios[k] for k in (("even","finite"),("even","wrapped"),("bulk","finite"))]
+            self.assertIn(f"{b:.6f} & "+" & ".join(f"{r:.4f}" for r in values),paper)
+
+    def test_endpoint_in_source_package(self):
+        self.assertIn("endpoint",STUDIES)
+        self.assertIn("paths",STUDIES)
+        self.assertIn("arc",STUDIES)
+        self.assertIn("arc-grid",STUDIES)
+        self.assertIn("arc-refinement",STUDIES)
+        self.assertIn("arc-stability",STUDIES)
+        self.assertIn("arc-mirror",STUDIES)
+        self.assertIn("arc-turn99",STUDIES)
+        self.assertIn("oversample",STUDIES)
+        self.assertIn("oversample-stability",STUDIES)
+        self.assertIn("bandwidth",STUDIES)
+        self.assertIn("bandwidth-stability",STUDIES)
+        self.assertIn("double",STUDIES)
+        self.assertIn("sectors",STUDIES)
+        self.assertIn("longwave",STUDIES)
+        self.assertIn("translations",STUDIES)
+        self.assertIn("orientation-stability",STUDIES)
+        for study in ("gaps","neutrality","spatial-rates","figure38","filter"):
+            self.assertIn(study,STUDIES)
+        for study in ("continuum","closure","connection","annulus","guard","joint",
+                      "crosscheck","aperture","aperture-runs","triad","scaling","wider"):
+            self.assertIn(study,STUDIES)
+
+    def test_figure38_followup_manifest(self):
+        completed=("phase-bridge","roll-bridge","odd-switch","tail-control",
+                   "resolvent","tail-trial")
+        self.assertTrue(all(study in STUDIES for study in completed))
+        archive = set(sources())
+        for study in completed:
+            report=ROOT/"reports"/f"bressloff-{study}.json"
+            self.assertTrue(report.is_file())
+            self.assertFalse(json.loads(report.read_bytes()).get("calibration_claim_allowed",False))
+            self.assertIn(report.relative_to(ROOT).as_posix(), archive)
+        for study in ("odd-trace", "translation-form", "phase-path"):
+            self.assertNotIn(study,STUDIES)
+            for prefix in ("", "test_"):
+                self.assertNotIn(f"tools/{prefix}bressloff_{study.replace('-', '_')}.py", archive)
+
+    def test_followup_doc_is_relative_and_scope_limited(self):
+        doc=(ROOT/"docs"/"BRESSLOFF_FIGURE38_FOLLOWUP.md").read_text(encoding="utf-8")
+        for link in ("BRESSLOFF_CONNECTION.md","BRESSLOFF_PHASE_BRIDGE.md",
+                     "BRESSLOFF_ROLL_BRIDGE.md","BRESSLOFF_ODD_SWITCH.md",
+                     "BRESSLOFF_TAIL_CONTROL.md","BRESSLOFF_RESOLVENT.md",
+                     "BRESSLOFF_TAIL_TRIAL.md"):
+            self.assertIn(f"]({link})",doc)
+        self.assertNotRegex(doc,r"[A-Za-z]:[\\/]|/Users/|/home/")
+        self.assertIn("open questions",doc.lower())
+
+    def test_export(self):
+        page=bundle().decode()
+        self.assertNotIn("script src=",page)
+        self.assertNotIn("private/",page)
+        self.assertNotIn("index.html",page)
+        data=json.loads(re.search('id="atlasData">(.+?)</script>',page).group(1))
+        main,late,geometry,wide,stability,extended,bridge,squares,match,period,episodes,rates,competition,oblique=data[:14]
+        alignment,third,retinal,editions,exchange=data[14:19]
+        self.assertIn('id="hexTable"',page)
+        self.assertIn('id="rectanglePlot"',page)
+        for png in [editions["journal_33b_png"],editions["author_fit"]["34b"]["preview_png"]]:
+            self.assertTrue(base64.b64decode(png,validate=True).startswith(b"\x89PNG"))
+        hexagon,rectangle=data[19:21]
+        center,basin,multicell,bias,continuation,angular,periodic=data[21:28]
+        first,curvature,beyond,roll_limit=data[28:]
+        self.assertEqual([r["first"] for r in first["fields"]],[91,63])
+        self.assertEqual(len(curvature["rows"]),4)
+        self.assertGreaterEqual(len(beyond["tracks"]),3)
+        self.assertGreater(len(roll_limit["rows"]),4)
+        self.assertIn('id="directionPlot"',page)
+        self.assertIn('id="beyondTable"',page)
+        self.assertIn('id="rollLimitTable"',page)
+        self.assertEqual(len(angular["rows"]),16)
+        self.assertEqual(len(periodic["rows"]),54)
+        self.assertIn('id="angularTable"',page)
+        self.assertIn('id="periodicTable"',page)
+        for element in ("centerPlot","centerMetric","basinTable","fieldRatio","growthTable","biasTable","branchTable"):
+            self.assertIn(f'id="{element}"',page)
+        self.assertEqual(len(center["model"]["panels"]),16)
+        self.assertEqual(sum(r["images"] for r in center["studies"].values()),763)
+        self.assertEqual(sum(len(t["runs"]) for t in basin["trials"]),84)
+        self.assertEqual([f["ratio"] for f in multicell["fields"]],[.25,.5])
+        self.assertEqual(len(bias["crossings"]),16)
+        self.assertEqual({t["kind"] for t in continuation["tracks"]},{"even","bulk"})
+        self.assertEqual(len(hexagon["crossings"]),6)
+        for r in hexagon["crossings"]:
+            self.assertLess(abs(r["leading_rate"]),1.e-8)
+        finite=[r for r in rectangle["rows"] if r["kind"]=="even"]
+        self.assertTrue(any(r["leading_rate"]<0 for r in finite))
+        self.assertTrue(any(r["leading_rate"]>0 for r in finite))
+        self.assertTrue(all(r["residual"]<1.e-11 for r in finite))
+        self.assertIn('data-page="papers"',page)
+        self.assertIn('id="thirdField"',page)
+        self.assertIn('id="authorFit"',page)
+        self.assertEqual(len(alignment["trials"]),4)
+        self.assertEqual(sum(r["matched"] for r in alignment["trials"]),12)
+        for t in alignment["trials"]:
+            for run in t["runs"]:
+                end=run["trace"][-1]
+                self.assertEqual(end["time"],36000)
+                self.assertLess(end["relative_l2"],.00026 if t["domain"]["n"]==39 else .00064)
+                self.assertLess(end["other_bins_l2"],.007)
+                self.assertEqual(len(base64.b64decode(run["target"]["xy_i8"])),2*t["domain"]["n"]**2)
+        self.assertEqual(third["trace"][-1]["time"],72000)
+        self.assertGreater(third["trace"][-1]["peaks"][2]["share"],.18)
+        self.assertLess(third["trace"][-1]["relative_l2"],.0011)
+        self.assertEqual(len(base64.b64decode(third["target"]["xy_i8"])),2*39**2)
+        self.assertGreater(retinal["versions"]["journal"]["panels"]["34b"]["signed_power"],.99)
+        self.assertLess(retinal["versions"]["author"]["panels"]["34b"]["signed_power"],-.99)
+        for score in editions["author_fit"]["34b"]["scores"]:
+            self.assertEqual(score["passed_metric_count"],6)
+            self.assertGreater(score["pixel_dice"],.86)
+        for row in editions["trials"]:
+            if row["panel"]=="34b":
+                self.assertEqual(max(row["axis_controls"],key=row["axis_controls"].get),
+                                 "90" if row["version"]=="author" else "45")
+        self.assertEqual(len([r for r in exchange["rows"] if r["kind"]=="even" and r["transverse_rate"]>0]),72)
+        self.assertEqual(len(oblique["trials"]),4)
+        for row in oblique["trials"]:
+            self.assertLess(row["stability"]["leading"],0)
+            self.assertLess(max(map(abs,row["stability"]["translations"])),1.e-6)
+            self.assertLess(row["residuals"][-1],5.e-12)
+            self.assertEqual({tuple(w["mode"]) for w in row["peaks"][:2]}, {(3,3),(3,1)})
+        self.assertIn('data-page="sensitivity"',page)
+        self.assertEqual(period["matched_checkpoints"],20)
+        self.assertEqual(len(period["trials"]),12)
+        for row in period["trials"]:
+            for run in row["runs"]:
+                self.assertEqual(len(base64.b64decode(run["field"]["xy_i8"])),2*row["domain"]["n"]**2)
+                end=run["trace"][-1]
+                if row["period_factor"]==1:
+                    self.assertLess(end["relative_l2"],.004)
+                if row["period_factor"]==.95:
+                    self.assertGreater(end["off_cell_l2"],.7)
+        self.assertEqual(len(rates["trials"]),12)
+        for row in rates["trials"]:
+            self.assertLess(row["leading"],0)
+            self.assertLess(row["probe"]["absolute_error"],1.e-7)
+        self.assertEqual(len(episodes["totals"]),4)
+        for row in episodes["totals"].values():
+            self.assertEqual((row["ever"],row["rolls"],row["disagreements"]),(24,96,0))
+        self.assertEqual(len(competition["trials"]),4)
+        for row in competition["trials"]:
+            for run in row["runs"]:
+                self.assertEqual(run["trace"][-1]["time"],36000)
+                end=run["trace"][-1]
+                if row["period_factor"]==.95:
+                    target=next(t for t in oblique["trials"] if t["kind"]==row["kind"] and t["domain"]["n"]==39)
+                    for step in run["trace"][1:]:
+                        self.assertAlmostEqual(step["separation_deg"],40.89339465,places=6)
+                    for wave,ref in zip(end["peaks"][:2],target["peaks"][:2]):
+                        self.assertLess(abs(wave["share"]-ref["share"]),6.e-7)
+                elif row["kind"]=="odd" and run["seed"]==11:
+                    self.assertGreater(end["peaks"][2]["share"],.18)
+                else:
+                    self.assertGreater(sum(w["share"] for w in end["peaks"][:2]),.99)
+                for step in run["trace"]:
+                    self.assertLessEqual(sum(w["share"] for w in step["peaks"]),1.0000001)
+        self.assertIn('data-page="solvers"',page)
+        self.assertIn('data-page="transient"',page)
+        self.assertEqual(len(bridge["trials"]),26)
+        for row in bridge["trials"]+bridge["finite_controls"]:
+            self.assertLess(row["relative_l2"],1e-7)
+        self.assertEqual(len(squares["trials"]),9)
+        for trial in match["trials"]:
+            for run in trial["runs"]:
+                self.assertLess(run["trace"][-1]["relative_l2"], run["trace"][0]["relative_l2"])
+        self.assertIn('id="wideTime"',page)
+        self.assertEqual(len(extended["trials"]),len(wide["trials"]))
+        for short,long in zip(wide["trials"],extended["trials"]):
+            self.assertEqual(short["domain"],long["domain"])
+            self.assertEqual(len(short["runs"]),len(long["runs"]))
+            for start,end in zip(short["runs"],long["runs"]):
+                self.assertEqual(start["seed"],end["seed"])
+                self.assertEqual(end["trace"][-1]["time"],12000)
+                self.assertAlmostEqual(start["trace"][-1]["rms"],end["trace"][0]["rms"])
+                self.assertAlmostEqual(sum(power for _,power in end["radial_q_share"]),1.)
+        self.assertIn('data-page="wide"',page)
+        self.assertEqual(len(wide["trials"]),5)
+        self.assertEqual(len(stability["fields"]),2)
+        for t in wide["trials"]:
+            for run in t["runs"]:
+                self.assertEqual(len(base64.b64decode(run["local_xy_i8"],validate=True)),2*t["domain"]["n"]**2)
+                self.assertAlmostEqual(sum(power for _,power in run["radial_q_share"]),1.)
+                if t["domain"]["angle"]==90:
+                    self.assertTrue(run["reference_match"])
+                    self.assertGreater(run["trace"][-1]["ring_share"],.92)
+        for f in stability["fields"]:
+            for row in f["scan"]:
+                self.assertEqual(sum(r["multiplicity"] for r in row["sectors"]),row["cells"]**2-1)
+                self.assertEqual(row["leading"],max(r["rate"] for r in row["sectors"]))
+                self.assertLess(row["leading"],0.)
+            self.assertTrue(all(p["absolute_error"]<1.e-7 for p in f["probes"]))
+        self.assertEqual(len(geometry["panels"]),16)
+        for row in geometry["panels"]:
+            for name in ["independent_mask","generated_mask"]:
+                self.assertEqual(len(base64.b64decode(row[name],validate=True)),4608)
+        self.assertEqual(sum(r["registered"]["passed_metric_count"]==6 for r in geometry["panels"]),5)
+        for row in main["trials"]+late["trials"]:
+            for sample in row["runs"]:
+                self.assertEqual(len(base64.b64decode(sample["field"]["xy_i8"])),2*row["domain"]["n"]**2)
+        for s in STUDIES:
+            self.assertFalse(load(s).get("calibration_claim_allowed",False))
+
+    def test_predictions(self):
+        x=load("emergence")["trials"]
+        self.assertEqual(sum(len(t["runs"]) for t in x),204)
+        baseline={}
+        for t in x:
+            c=t["domain"]
+            for run in t["runs"]:
+                key=c["kind"],c["angle"],run["seed"]
+                if t["test"] in ("primary","below"):
+                    self.assertLess(abs(run["early_rate"]-t["excess"]),4.e-7)
+                    self.assertEqual(run["dominant"]["parity"],c["kind"])
+                    self.assertEqual(run["rms"][-1]>.001,t["test"]=="primary")
+                if t["test"]=="primary":
+                    baseline[key]=run
+        for t in x:
+            if t["test"] in ("space","time","orientation","finite","detuned"):
+                c=t["domain"]
+                for run in t["runs"]:
+                    ref=baseline[c["kind"],c["angle"],run["seed"]]
+                    self.assertEqual(run["family"],ref["family"])
+        self.assertEqual(len(baseline),36)
+
+    def test_stationary_and_transient_claims_separate(self):
+        trials=load("late")["trials"]
+        self.assertEqual(sum(len(t["runs"]) for t in trials),20)
+        for t in trials:
+            if t["domain"]["bias"]==0:
+                for run in t["runs"]:
+                    a,b,c=sorted(run["amplitudes"])
+                    self.assertLess(a,.01*c)
+                    self.assertGreater(b,.99*c)
+        probes=[p for row in load("stencil")["rows"] for p in row["probes"]]
+        self.assertEqual(len(probes),12)
+        for p in probes:
+            self.assertLess(p["absolute_error"],2e-7)
+            self.assertEqual(p["fraction"]>1,p["observed"]>0)

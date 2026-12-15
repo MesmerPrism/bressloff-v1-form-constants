@@ -12,6 +12,8 @@
       <h1>Bressloff V1</h1>
       <nav class="topnav" aria-label="Site">
         <a href="index.html" aria-current="page">Lab</a>
+        <a href="reproduction.html">Atlas</a>
+        <a href="experiments.html">Compare</a>
         <a href="deep-dive.html">Deep dive</a>
       </nav>
       <div class="stats" id="stats">Loading frames...</div>
@@ -89,6 +91,7 @@
               <option value="rhombic">Rhombic lattice</option>
               <option value="hex_pi">Hex π</option>
               <option value="triangle">Triangle</option>
+              <option value="patchwork_quilt">Patchwork quilt (odd, experimental)</option>
             </select>
           </label>
 
@@ -470,6 +473,14 @@
           </div>
         </form>
 
+        <section class="control-group" aria-label="Experiment">
+          <h2>Experiment</h2>
+          <div class="actions">
+            <button type="button" class="secondary" id="keepRun">Save frame</button>
+            <button type="button" class="secondary" id="exportRun">Export run</button>
+          </div>
+          <a href="experiments.html" id="compareLink">Compare saved frames and reference runs</a>
+        </section>
         <section class="control-group" aria-label="Render controls">
           <h2>Render</h2>
 
@@ -573,6 +584,7 @@
       </aside>
     </section>
   </main>
+  <script src="experiments.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

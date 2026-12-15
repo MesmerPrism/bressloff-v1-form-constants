@@ -2,6 +2,9 @@ use rayon::prelude::*;
 
 use crate::*;
 
+#[path = "stability.rs"]
+pub(crate) mod stability;
+
 pub(crate) fn generate_planform_frames(
     params: FrameParams,
 ) -> (Vec<f32>, Vec<f64>, Option<Vec<f32>>) {
@@ -174,7 +177,10 @@ pub(crate) fn pattern_family(pattern: PatternPreset) -> &'static str {
         PatternPreset::Auto => "branch-selected",
         PatternPreset::Rings | PatternPreset::Rays | PatternPreset::Spiral => "roll",
         PatternPreset::Cobweb => "square",
-        PatternPreset::Honeycomb | PatternPreset::HexPi | PatternPreset::Triangle => "hexagonal",
+        PatternPreset::Honeycomb
+        | PatternPreset::HexPi
+        | PatternPreset::Triangle
+        | PatternPreset::PatchworkQuilt => "hexagonal",
         PatternPreset::Rhombic => "rhombic",
     }
 }
@@ -459,7 +465,10 @@ fn branch_target_lattice(pattern: PatternPreset) -> &'static str {
         PatternPreset::Auto => "global",
         PatternPreset::Cobweb => "square",
         PatternPreset::Rhombic => "rhombic",
-        PatternPreset::Honeycomb | PatternPreset::HexPi | PatternPreset::Triangle => "hexagonal",
+        PatternPreset::Honeycomb
+        | PatternPreset::HexPi
+        | PatternPreset::Triangle
+        | PatternPreset::PatchworkQuilt => "hexagonal",
         PatternPreset::Rings | PatternPreset::Rays | PatternPreset::Spiral => "roll",
     }
 }
@@ -640,6 +649,11 @@ pub(crate) fn planform_modes(
             planform_mode_with_phase(2.0 * PI / 3.0, 1.0, -PI / 2.0, 1.0),
             planform_mode_with_phase(-2.0 * PI / 3.0, 1.0, -PI / 2.0, 1.0),
         ],
+        // Odd rectangular axial branch (0, x, -x) on a hexagonal lattice.
+        PatternPreset::PatchworkQuilt => vec![
+            planform_mode(2.0 * PI / 3.0, 1.0, 1.0),
+            planform_mode(-2.0 * PI / 3.0, 1.0, -1.0),
+        ],
     }
 }
 
@@ -686,7 +700,7 @@ fn planform_value(
     best
 }
 
-fn planform_scalar_activity(
+pub(super) fn planform_scalar_activity(
     x: f64,
     y: f64,
     wave_number: f64,
@@ -724,7 +738,7 @@ fn orientation_planform_activity(
         .sum()
 }
 
-fn orientation_eigen_value(delta: f64, eigen: &OrientationEigenDetails) -> f64 {
+pub(super) fn orientation_eigen_value(delta: f64, eigen: &OrientationEigenDetails) -> f64 {
     let cos_part = eigen
         .cos_coefficients
         .iter()

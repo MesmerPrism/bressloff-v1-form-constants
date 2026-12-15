@@ -1,0 +1,174 @@
+{
+  "format": "bressloff-sampling-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2002",
+  "implementation_status": "finite sector sampling controls",
+  "public_claim_level": "numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "m": 12,
+  "max_component": 10,
+  "widths": [
+    0.062005220084455935,
+    0.06610401402237953
+  ],
+  "beta": 3.0,
+  "dc": 0.0006888524839822127,
+  "quadrature_max_abs": 8.049116928532385e-16,
+  "integral": {
+    "rms_error": 0.0,
+    "critical_mu": 5.080511892289327,
+    "critical_mode": [
+      2,
+      -4
+    ],
+    "uniform_rate": -0.5519107509723811,
+    "state_range": [
+      0.6142449433381707,
+      0.6142449433381727
+    ],
+    "unit_slope_centered_mu": 1.7798874502567186
+  },
+  "rows": [
+    {
+      "n": 24,
+      "sampled": {
+        "rms_error": 0.06062175784574364,
+        "critical_mu": 5.344549309548968,
+        "critical_mode": [
+          5,
+          0
+        ],
+        "uniform_rate": -0.6303009613443443,
+        "state_range": [
+          -0.14298856627044218,
+          0.8669777964776851
+        ],
+        "unit_slope_centered_mu": 1.7805366851203488
+      },
+      "balanced": {
+        "rms_error": 0.05285094532611085,
+        "critical_mu": 4.062240442485686,
+        "critical_mode": [
+          5,
+          1
+        ],
+        "uniform_rate": -0.5803454492256136,
+        "state_range": [
+          0.4518744077001845,
+          0.45187440770018483
+        ],
+        "unit_slope_centered_mu": 1.6669399455293836
+      },
+      "sector_constant_range": [
+        -0.09124433130799357,
+        0.038084589453041065
+      ]
+    },
+    {
+      "n": 32,
+      "sampled": {
+        "rms_error": 0.05496441713039703,
+        "critical_mu": 5.485712158657045,
+        "critical_mode": [
+          0,
+          5
+        ],
+        "uniform_rate": -0.662163583378645,
+        "state_range": [
+          -0.061440004492126686,
+          1.8230391787430282
+        ],
+        "unit_slope_centered_mu": 1.6169069961773486
+      },
+      "balanced": {
+        "rms_error": 0.05391580754510624,
+        "critical_mu": 4.21176304677495,
+        "critical_mode": [
+          5,
+          -2
+        ],
+        "uniform_rate": -0.5733652170346974,
+        "state_range": [
+          0.47458112407222997,
+          0.4745811240722307
+        ],
+        "unit_slope_centered_mu": 1.6946666265500003
+      },
+      "sector_constant_range": [
+        -0.08234777532021235,
+        0.09148549416483855
+      ]
+    },
+    {
+      "n": 48,
+      "sampled": {
+        "rms_error": 0.05042229816358562,
+        "critical_mu": 5.150794637561592,
+        "critical_mode": [
+          0,
+          5
+        ],
+        "uniform_rate": -0.6291728734027215,
+        "state_range": [
+          -0.047676496884002044,
+          2.0349243454361066
+        ],
+        "unit_slope_centered_mu": 1.5304645123242242
+      },
+      "balanced": {
+        "rms_error": 0.03934617391796586,
+        "critical_mu": 4.272238174826173,
+        "critical_mode": [
+          3,
+          4
+        ],
+        "uniform_rate": -0.5708128965153902,
+        "state_range": [
+          0.48388475833260347,
+          0.48388475833260375
+        ],
+        "unit_slope_centered_mu": 1.7048048819783903
+      },
+      "sector_constant_range": [
+        -0.08488036238509825,
+        0.10984343164152832
+      ]
+    },
+    {
+      "n": 64,
+      "sampled": {
+        "rms_error": 0.04549002807314274,
+        "critical_mu": 4.599063308576708,
+        "critical_mode": [
+          0,
+          5
+        ],
+        "uniform_rate": -0.6273642727264886,
+        "state_range": [
+          0.03472948330428483,
+          1.566228023930756
+        ],
+        "unit_slope_centered_mu": 1.4958352304818228
+      },
+      "balanced": {
+        "rms_error": 0.022385812313847737,
+        "critical_mu": 4.963090533368144,
+        "critical_mode": [
+          2,
+          4
+        ],
+        "uniform_rate": -0.5529121829334176,
+        "state_range": [
+          0.594672664455075,
+          0.5946726644550793
+        ],
+        "unit_slope_centered_mu": 1.7759095905254894
+      },
+      "sector_constant_range": [
+        -0.06752024679355237,
+        0.09166261404848573
+      ]
+    }
+  ]
+}

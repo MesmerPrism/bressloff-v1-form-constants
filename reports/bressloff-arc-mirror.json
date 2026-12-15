@@ -1,0 +1,149 @@
+{
+  "format": "bressloff-arc-mirror-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "reflection predictor and fixed-gain Newton correction",
+  "public_claim_level": "conditional numerical diagnostic",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated summary metrics only",
+  "reference": "bressloff-arc-refinement-v1",
+  "m": 48,
+  "kind": "even",
+  "bias": 0.01,
+  "kernel": "finite",
+  "cell_degrees": 120,
+  "excess": 0.1,
+  "reflection": "(i,j,k) -> (i,-i-j,-k)",
+  "rows": [
+    {
+      "n": 85,
+      "field": {
+        "excess": 0.1,
+        "x": 0.004262372264118874,
+        "y": 0.21088574190630088,
+        "ratio": 0.020211761238996886,
+        "residual": 6.147859998861804e-15,
+        "yz_difference": 1.1878720301478074e-05,
+        "mirror_relative_l2": 0.003361749996754344,
+        "mode_rms": 0.004322315577015405,
+        "lower_bounds": {
+          "no_x_wave": 0.013765143842920852,
+          "equal": 0.5372768061917298,
+          "roll": 0.6717195109778371
+        }
+      },
+      "initial_residual": 8.167028391581344e-05,
+      "correction": 0.00012891029621887545,
+      "reflection_bound": 0.0001287206554612907,
+      "separation": {
+        "lower": {
+          "excess": 0.1,
+          "previous_n": 85,
+          "n": 85,
+          "wave_energy_fraction": 0.26917245130332,
+          "field": 0.00897236065228129,
+          "wave": 0.5050945791142033,
+          "projection": 0.5190752015501632,
+          "within": false,
+          "translation_lower_bound": 0.008576517164386078
+        },
+        "restart": {
+          "excess": 0.1,
+          "previous_n": 85,
+          "n": 85,
+          "wave_energy_fraction": 0.11306404324404522,
+          "field": 0.0020313070561909013,
+          "wave": 0.0517050756378142,
+          "projection": 0.04284577247782432,
+          "within": false,
+          "translation_lower_bound": 0.0019563482056585008
+        },
+        "returned": {
+          "excess": 0.1,
+          "previous_n": 85,
+          "n": 85,
+          "wave_energy_fraction": 0.05177100894208758,
+          "field": 0.003258519384761877,
+          "wave": 0.05396350714597655,
+          "projection": 0.0018876150513519277,
+          "within": false,
+          "translation_lower_bound": 0.002978758024554942
+        }
+      },
+      "restart_return_cosine": 0.8997624072675888,
+      "restart_mirror_cosine": -0.8841394139265819
+    },
+    {
+      "n": 99,
+      "field": {
+        "excess": 0.1,
+        "x": 0.0035665558676859616,
+        "y": 0.21089225300579445,
+        "native_y": -0.21089225300579445,
+        "ratio": 0.016911744347422604,
+        "residual": 2.155220446553585e-14,
+        "aligned_residual": 0.0035929608364353993,
+        "yz_difference": 7.551543816458617e-06,
+        "mirror_relative_l2": 0.0027383460436898343,
+        "mode_rms": 0.003637207457941778,
+        "lower_bounds": {
+          "no_x_wave": 0.011583280374257961,
+          "equal": 0.5391020716848716,
+          "roll": 0.6717047904316085
+        }
+      },
+      "initial_residual": 6.131730632030763e-05,
+      "correction": 0.00010850207460333749,
+      "reflection_bound": 0.00010836159331763587,
+      "separation": {
+        "lower": {
+          "excess": 0.1,
+          "previous_n": 99,
+          "n": 99,
+          "wave_energy_fraction": 0.22030971685783207,
+          "field": 0.003342690056138991,
+          "wave": 0.15574531008219175,
+          "projection": 0.15685154633805984,
+          "within": false,
+          "translation_lower_bound": 0.003241656482826522
+        },
+        "restart": {
+          "excess": 0.1,
+          "previous_n": 99,
+          "n": 99,
+          "wave_energy_fraction": 0.04781487015085576,
+          "field": 0.0013559734774616986,
+          "wave": 0.025397050957016623,
+          "projection": 0.008458697702722605,
+          "within": false,
+          "translation_lower_bound": 0.001305399383478413
+        },
+        "returned": {
+          "excess": 0.1,
+          "previous_n": 99,
+          "n": 99,
+          "wave_energy_fraction": 0.04378448905773179,
+          "field": 0.0027842682249641505,
+          "wave": 0.05009297829921121,
+          "projection": 0.004195050980019098,
+          "within": false,
+          "translation_lower_bound": 0.0025581576272951725
+        }
+      },
+      "restart_return_cosine": -0.7962673643591014,
+      "restart_mirror_cosine": 0.8128486703824775,
+      "vs_direct": {
+        "excess": 0.1,
+        "previous_n": 99,
+        "n": 99,
+        "wave_energy_fraction": 0.12465137415433047,
+        "field": 0.004819452383065014,
+        "wave": 0.171156203985588,
+        "projection": 0.1731140921966535,
+        "within": false,
+        "translation_lower_bound": 0.0040725639860725886
+      }
+    }
+  ]
+}

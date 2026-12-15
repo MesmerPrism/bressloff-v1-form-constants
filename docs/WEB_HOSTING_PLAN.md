@@ -1,5 +1,10 @@
 # Web Hosting Plan
 
+**December 2026 update.** The [paired field laboratory](COUPLED_LAB.md)
+runs entirely on a static server. The Rust API requirement below applies
+to the original full parameter viewer. The browser comparison uses a
+separate reduced model and its own fixed benchmark.
+
 Updated: 2026-05-23
 
 The current viewer can be hosted as a real web app, but not as a fully static
@@ -16,7 +21,7 @@ container-capable host.
 The container:
 
 - builds `rust-v1-sim` in release mode;
-- serves `viewer/`, `reports/`, and the public project metadata;
+- serves allowlisted viewer assets and report JSON only;
 - binds to `0.0.0.0:$PORT`;
 - excludes `private/`, local build output, logs, and large orientation exports
   through `.dockerignore`.
@@ -36,7 +41,11 @@ http://127.0.0.1:8080/viewer/index.html
 
 ## Public-Safety Notes
 
-The API already clamps grid sizes, frame counts, and parameter ranges, but a
+The Rust server bounds connections at eight, serializes generation, retains
+up to two connectivity structures and eight ordinary payloads, and excludes
+full orientation tensors from the response cache. It sets read and write
+timeouts. These limits do not bound computation time. The API already
+clamps grid sizes, frame counts, and parameter ranges, but a
 public deployment should still be treated as CPU-bound interactive compute.
 Before pointing high traffic at it, add or configure:
 

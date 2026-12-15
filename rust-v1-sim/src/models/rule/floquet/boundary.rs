@@ -65,7 +65,8 @@ fn find_rule_floquet_point(
     stim_i_fraction: f64,
 ) -> Option<&RuleFloquetGridPoint> {
     points.iter().find(|point| {
-        (point.period_ms - period_ms).abs() < 1.0e-6
+        point.orbit.closed
+            && (point.period_ms - period_ms).abs() < 1.0e-6
             && (point.amplitude - amplitude).abs() < 1.0e-6
             && (point.stim_i_fraction - stim_i_fraction).abs() < 1.0e-6
     })
@@ -140,7 +141,7 @@ fn rule_floquet_beta_boundary_candidates(
         "unstable_complex",
     ];
     let mut candidates = Vec::new();
-    for point in points {
+    for point in points.iter().filter(|p| p.orbit.closed) {
         let mut modes = point.modes.clone();
         modes.sort_by(|a, b| a.beta_cycles.total_cmp(&b.beta_cycles));
         for pair in modes.windows(2) {
@@ -201,7 +202,7 @@ pub(super) fn rule_floquet_beta_boundary_curves(
         "unstable_complex",
     ];
     let mut refined_points = Vec::new();
-    for point in points {
+    for point in points.iter().filter(|p| p.orbit.closed) {
         let params = rule_sweep_params(
             raw,
             grid,
@@ -235,7 +236,8 @@ pub(super) fn rule_floquet_beta_boundary_curves(
             }
         }
     }
-    rule_floquet_boundary_curves_from_points(refined_points)
+    let periods = sorted_unique_f64(&points.iter().map(|p| p.period_ms).collect::<Vec<_>>());
+    rule_floquet_boundary_curves_from_points(refined_points, &periods)
 }
 
 fn refine_rule_floquet_beta_boundary(
@@ -248,10 +250,14 @@ fn refine_rule_floquet_beta_boundary(
     max_steps: usize,
 ) -> Option<RuleFloquetBoundaryCurvePoint> {
     let eval = |beta: f64| floquet_mode_margin(&rule_floquet_mode(params, steps, beta), kind);
-    let (beta_cycles, margin, iterations) =
-        refine_scalar_sign_change(beta_low, beta_high, tolerance, max_steps, eval)?;
-    let bracket_low_beta_cycles = beta_low.min(beta_high);
-    let bracket_high_beta_cycles = beta_low.max(beta_high);
+    let (beta_cycles, margin, iterations, bracket_low_beta_cycles, bracket_high_beta_cycles) =
+        bisect_root(beta_low, beta_high, tolerance, max_steps, eval)?;
+    // det(M) = 1 also holds for reciprocal real multipliers off the circle.
+    if kind == "unstable_complex"
+        && rule_floquet_mode(params, steps, beta_cycles).multiplier_1_imag == 0.
+    {
+        return None;
+    }
     Some(RuleFloquetBoundaryCurvePoint {
         kind,
         branch_label: rule_floquet_branch_label(kind),
@@ -291,13 +297,27 @@ pub(crate) fn rule_floquet_branch_periodicity(kind: &str) -> &'static str {
     }
 }
 
+#[cfg(test)]
 pub(crate) fn refine_scalar_sign_change<F>(
     low: f64,
     high: f64,
     tolerance: f64,
     max_iterations: usize,
-    mut eval: F,
+    eval: F,
 ) -> Option<(f64, f64, usize)>
+where
+    F: FnMut(f64) -> f64,
+{
+    bisect_root(low, high, tolerance, max_iterations, eval).map(|(x, y, i, _, _)| (x, y, i))
+}
+
+fn bisect_root<F>(
+    low: f64,
+    high: f64,
+    tolerance: f64,
+    max_iterations: usize,
+    mut eval: F,
+) -> Option<(f64, f64, usize, f64, f64)>
 where
     F: FnMut(f64) -> f64,
 {
@@ -305,20 +325,26 @@ where
     let mut hi = low.max(high);
     let mut f_lo = eval(lo);
     let f_hi = eval(hi);
+    if f_lo == 0. {
+        return Some((lo, 0., 0, lo, lo));
+    }
+    if f_hi == 0. {
+        return Some((hi, 0., 0, hi, hi));
+    }
     if !floquet_margins_cross(f_lo, f_hi) {
         return None;
     }
-    let mut best_x = lo;
-    let mut best_f = f_lo;
     for iteration in 1..=max_iterations {
         let mid = 0.5 * (lo + hi);
         let f_mid = eval(mid);
-        if f_mid.abs() < best_f.abs() {
-            best_x = mid;
-            best_f = f_mid;
+        if !f_mid.is_finite() {
+            return None;
         }
-        if f_mid.abs() <= tolerance || (hi - lo).abs() <= tolerance {
-            return Some((best_x, best_f, iteration));
+        if f_mid == 0. {
+            return Some((mid, f_mid, iteration, mid, mid));
+        }
+        if (hi - lo).abs() <= tolerance || iteration == max_iterations {
+            return Some((mid, f_mid, iteration, lo, hi));
         }
         if floquet_margins_cross(f_lo, f_mid) {
             hi = mid;
@@ -327,7 +353,7 @@ where
             f_lo = f_mid;
         }
     }
-    Some((best_x, best_f, max_iterations))
+    None
 }
 
 fn floquet_margins_cross(from: f64, to: f64) -> bool {
@@ -336,6 +362,7 @@ fn floquet_margins_cross(from: f64, to: f64) -> bool {
 
 fn rule_floquet_boundary_curves_from_points(
     mut points: Vec<RuleFloquetBoundaryCurvePoint>,
+    periods: &[f64],
 ) -> Vec<RuleFloquetBoundaryCurve> {
     points.sort_by(|a, b| {
         a.kind
@@ -361,7 +388,7 @@ fn rule_floquet_boundary_curves_from_points(
         {
             index += 1;
         }
-        let branches = split_rule_floquet_boundary_branches(points[start..index].to_vec());
+        let branches = split_rule_floquet_boundary_branches(points[start..index].to_vec(), periods);
         for (branch_index, branch_points) in branches.into_iter().enumerate() {
             if let Some(point) = branch_points.first().copied() {
                 curves.push(RuleFloquetBoundaryCurve {
@@ -434,6 +461,7 @@ fn rule_floquet_boundary_curves_from_points(
 
 fn split_rule_floquet_boundary_branches(
     mut points: Vec<RuleFloquetBoundaryCurvePoint>,
+    periods: &[f64],
 ) -> Vec<Vec<RuleFloquetBoundaryCurvePoint>> {
     points.sort_by(|a, b| {
         a.period_ms
@@ -448,34 +476,38 @@ fn split_rule_floquet_boundary_branches(
         while index < points.len() && (points[index].period_ms - period).abs() < 1.0e-9 {
             index += 1;
         }
-        let mut period_points = points[start..index].to_vec();
-        period_points.sort_by(|a, b| a.beta_cycles.total_cmp(&b.beta_cycles));
-        let mut available = (0..branches.len()).collect::<Vec<_>>();
-        for point in period_points {
-            if available.is_empty() {
-                branches.push(vec![point]);
+        // A missing root ends a track. Predict with the previous secant, then
+        // assign closest pairs first, using each track and root at most once.
+        let previous = periods.iter().rev().find(|t| **t < period - 1e-9);
+        let roots = &points[start..index];
+        let mut costs = Vec::new();
+        for (i, branch) in branches.iter().enumerate() {
+            let last = branch.last().unwrap();
+            if previous.is_none_or(|t| (last.period_ms - t).abs() > 1e-9) {
                 continue;
             }
-            let best_available_index = available
-                .iter()
-                .enumerate()
-                .min_by(|(_, a), (_, b)| {
-                    let a_last = branches[**a]
-                        .last()
-                        .map(|last| last.beta_cycles)
-                        .unwrap_or(0.0);
-                    let b_last = branches[**b]
-                        .last()
-                        .map(|last| last.beta_cycles)
-                        .unwrap_or(0.0);
-                    (a_last - point.beta_cycles)
-                        .abs()
-                        .total_cmp(&(b_last - point.beta_cycles).abs())
-                })
-                .map(|(available_index, _)| available_index)
-                .unwrap_or(0);
-            let branch_index = available.remove(best_available_index);
-            branches[branch_index].push(point);
+            let mut prediction = last.beta_cycles;
+            if branch.len() >= 2 {
+                let prev = &branch[branch.len() - 2];
+                let ratio = (period - last.period_ms) / (last.period_ms - prev.period_ms);
+                prediction += ratio.min(2.) * (last.beta_cycles - prev.beta_cycles);
+            }
+            for (j, p) in roots.iter().enumerate() {
+                costs.push(((prediction - p.beta_cycles).abs(), i, j));
+            }
+        }
+        costs.sort_by(|a, b| a.0.total_cmp(&b.0));
+        let mut matched = vec![false; roots.len()];
+        for (_, i, j) in costs {
+            if !matched[j] && branches[i].last().unwrap().period_ms < period - 1e-9 {
+                matched[j] = true;
+                branches[i].push(roots[j]);
+            }
+        }
+        for (j, root) in roots.iter().enumerate() {
+            if !matched[j] {
+                branches.push(vec![*root]);
+            }
         }
     }
     branches.sort_by(|a, b| {
@@ -676,7 +708,7 @@ fn update_rule_floquet_curve_quality(curve: &mut RuleFloquetBoundaryCurve) {
     if gaps.is_empty() {
         curve.mean_period_gap_ms = 0.0;
         curve.max_period_gap_ms = 0.0;
-        curve.continuity_score = 1.0;
+        curve.continuity_score = 0.0;
         return;
     }
 
@@ -702,8 +734,11 @@ fn rule_floquet_nearest_boundary_candidates(
     let mut candidates = Vec::new();
     for kind in KINDS {
         let mut scored = Vec::new();
-        for point in points {
+        for point in points.iter().filter(|p| p.orbit.closed) {
             for mode in &point.modes {
+                if kind == "unstable_complex" && mode.multiplier_1_imag == 0. {
+                    continue;
+                }
                 let margin = floquet_mode_margin(mode, kind);
                 if !margin.is_finite() {
                     continue;
@@ -745,4 +780,105 @@ fn rule_floquet_nearest_boundary_candidates(
         );
     }
     candidates
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn source_params(period: f64) -> FrameParams {
+        let mut raw = HashMap::new();
+        apply_rule_parameter_set(&mut raw, "rule_fig8_source_like");
+        FrameParams {
+            n: 32,
+            rule_stim_period_ms: period,
+            rule_stim_amplitude: 0.6,
+            rule_stim_i_fraction: 0.,
+            preview_step: 0.1,
+            ..coerce_params(&raw)
+        }
+    }
+
+    #[test]
+    fn complex_crossing_requires_nonreal_multipliers() {
+        let (p, _, steps) = rule_floquet_orbit_steps(source_params(36.2));
+        if let Some(point) =
+            refine_rule_floquet_beta_boundary(p, &steps, "unstable_complex", 0., 2.4, 1e-8, 40)
+        {
+            let mode = rule_floquet_mode(p, &steps, point.beta_cycles);
+            assert_ne!(mode.multiplier_1_imag, 0.);
+        }
+    }
+
+    #[test]
+    fn short_period_orbit_closes() {
+        for period in [20., 24.2, 29., 36.2, 60., 110.] {
+            let (p, _, steps) = rule_floquet_orbit_steps(source_params(period));
+            let mut end = (steps[0].ue, steps[0].ui);
+            let mut time = 14. * period;
+            for step in &steps {
+                end = super::super::dynamics::rule_homogeneous_step(p, end.0, end.1, time, step.dt);
+                time += step.dt;
+            }
+            assert!(
+                (end.0 - steps[0].ue).abs().max((end.1 - steps[0].ui).abs()) < 1e-9,
+                "{period} ms"
+            );
+        }
+    }
+
+    #[test]
+    fn root_handles_endpoints_and_nonfinite_interior() {
+        assert_eq!(
+            refine_scalar_sign_change(0., 1., 1e-8, 24, |x| x - 1.)
+                .unwrap()
+                .0,
+            1.
+        );
+        assert!(refine_scalar_sign_change(-1., 1., 1e-8, 24, |x| 1. / x).is_none());
+    }
+
+    #[test]
+    fn tracker_never_bridges_a_missing_period() {
+        let point = |period_ms: f64, beta_cycles: f64| RuleFloquetBoundaryCurvePoint {
+            period_ms,
+            beta_cycles,
+            kind: "plus_one_to_one",
+            axis: "beta",
+            branch_label: "+1",
+            branch_periodicity: "T",
+            amplitude: 0.6,
+            stim_i_fraction: 0.,
+            stimulus_frequency_hz: 1000. / period_ms,
+            wave_number_radians: 1.,
+            bracket_low_beta_cycles: 0.,
+            bracket_high_beta_cycles: 3.,
+            bracket_width_beta_cycles: 3.,
+            margin: 0.,
+            condition_value: 0.,
+            iterations: 1,
+            residual_abs: 0.,
+        };
+        let curves = split_rule_floquet_boundary_branches(
+            vec![
+                point(20., 1.),
+                point(20., 2.),
+                point(30., 1.4),
+                point(30., 1.6),
+                point(40., 1.2),
+                point(40., 1.8),
+                point(60., 1.),
+            ],
+            &[20., 30., 40., 50., 60.],
+        );
+        assert_eq!(curves.len(), 3);
+        assert_eq!(
+            curves
+                .iter()
+                .find(|c| c[0].period_ms == 20. && c[0].beta_cycles == 1.)
+                .unwrap()[2]
+                .beta_cycles,
+            1.8
+        );
+    }
 }

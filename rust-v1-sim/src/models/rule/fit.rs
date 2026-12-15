@@ -10,6 +10,7 @@ use super::{
     sweep::{rule_sweep_grid_defaults, rule_sweep_grid_details},
 };
 use crate::*;
+
 pub(crate) fn rule_fit_command(args: &[String]) -> Result<(), Box<dyn std::error::Error>> {
     let mut out = PathBuf::from("reports/rule-2011-fit-search.json");
     let mut grid = rule_sweep_grid_defaults("dense");
@@ -192,12 +193,12 @@ pub(crate) fn rule_fit_command(args: &[String]) -> Result<(), Box<dyn std::error
             }
             "--modes" | "--mode-cycles" => {
                 mode_cycles =
-                    parse_f64_csv(iter.next().ok_or("--modes requires a value")?, 0.5, 32.0)?;
+                    parse_f64_csv(iter.next().ok_or("--modes requires a value")?, 0., 32.0)?;
             }
             "--mode-min" => {
                 mode_min = Some(parse_clamped_f64(
                     iter.next().ok_or("--mode-min requires a value")?,
-                    0.05,
+                    0.0,
                     32.0,
                 )?);
             }
@@ -330,21 +331,35 @@ pub(crate) fn rule_fit_command(args: &[String]) -> Result<(), Box<dyn std::error
     };
 
     let trial_specs = default_rule_figure8_fit_trials(&raw, max_trials);
-    let mut trials = trial_specs
-        .iter()
-        .map(|spec| {
-            rule_figure8_fit_trial(RuleFigure8FitTrialConfig {
-                spec,
-                baseline_raw: &raw,
-                grid: &grid,
-                mode_cycles: &mode_cycles,
-                curve_refinement,
-                wave_number_normalization,
-                source_curves: source_curves.as_ref(),
-                source_curve_file: source_curve_file.as_ref(),
-            })
+    let evaluate = |spec: &RuleFigure8FitTrialSpec| {
+        rule_figure8_fit_trial(RuleFigure8FitTrialConfig {
+            spec,
+            baseline_raw: &raw,
+            grid: &grid,
+            mode_cycles: &mode_cycles,
+            curve_refinement,
+            wave_number_normalization,
+            source_curves: source_curves.as_ref(),
+            source_curve_file: source_curve_file.as_ref(),
         })
-        .collect::<Vec<_>>();
+    };
+    let mut trials = trial_specs.iter().map(evaluate).collect::<Vec<_>>();
+    if trials.len() < max_trials {
+        let mut ranked = trials
+            .iter()
+            .filter(|t| t.parameter_changes.len() == 1 && trial_score(t).is_some())
+            .collect::<Vec<_>>();
+        ranked.sort_by(|a, b| trial_score(a).unwrap().total_cmp(&trial_score(b).unwrap()));
+        let ordered = ranked
+            .iter()
+            .map(|t| RuleFigure8FitTrialSpec {
+                trial_id: t.trial_id.clone(),
+                parameter_changes: t.parameter_changes.clone(),
+            })
+            .collect::<Vec<_>>();
+        let pairs = pairwise_specs(&ordered, max_trials - trials.len());
+        trials.extend(pairs.iter().map(evaluate));
+    }
     trials.sort_by(|a, b| {
         trial_score(a)
             .unwrap_or(f64::INFINITY)
@@ -367,11 +382,11 @@ pub(crate) fn rule_fit_command(args: &[String]) -> Result<(), Box<dyn std::error
         } else {
             "source-comparison-unavailable"
         },
-        note: "Small one-parameter-at-a-time Rule Figure 8 calibration search. Trials are scored against digitized source curves with the configured zero-offset domain beta normalization; identity, scale-only, and affine generated-beta-to-source-beta fits remain diagnostics, and the baseline preset is not modified by this report.",
+        note: "Bounded Figure 8C search at amplitude 0.6 with no inhibitory drive. After baseline and individual perturbations, remaining budget pairs ranked changes to distinct parameters. All scores are in-sample diagnostics. The baseline preset is unchanged.",
         baseline_parameter_set: parameter_set,
         source_curve_file: source_curve_file
             .as_ref()
-            .map(|path| path.display().to_string()),
+            .map(|path| path.to_string_lossy().replace('\\',"/")),
         wave_number_normalization,
         grid: rule_sweep_grid_details(&grid),
         mode_source_betas: rule_source_betas_for_modes(&mode_cycles, wave_number_normalization),
@@ -398,6 +413,35 @@ pub(crate) fn rule_fit_command(args: &[String]) -> Result<(), Box<dyn std::error
     Ok(())
 }
 
+fn pairwise_specs(
+    ranked: &[RuleFigure8FitTrialSpec],
+    budget: usize,
+) -> Vec<RuleFigure8FitTrialSpec> {
+    let mut result = Vec::new();
+    // Expand the shortlist one rank at a time, keeping both values in
+    // their original per-parameter bounds.
+    for (i, b) in ranked.iter().enumerate() {
+        for a in &ranked[..i] {
+            if result.len() == budget {
+                return result;
+            }
+            if a.parameter_changes.len() != 1
+                || b.parameter_changes.len() != 1
+                || a.parameter_changes.keys().eq(b.parameter_changes.keys())
+            {
+                continue;
+            }
+            let mut parameter_changes = a.parameter_changes.clone();
+            parameter_changes.extend(b.parameter_changes.clone());
+            result.push(RuleFigure8FitTrialSpec {
+                trial_id: format!("{}__{}", a.trial_id, b.trial_id),
+                parameter_changes,
+            });
+        }
+    }
+    result
+}
+
 fn default_rule_figure8_fit_trials(
     baseline_raw: &HashMap<String, String>,
     max_trials: usize,
@@ -407,6 +451,9 @@ fn default_rule_figure8_fit_trials(
         parameter_changes: BTreeMap::new(),
     }];
     for scan in rule_figure8_fit_parameter_scans() {
+        if trials.len() >= max_trials {
+            break;
+        }
         let Some(base_value) = raw_f64(baseline_raw, scan.key) else {
             continue;
         };
@@ -474,26 +521,26 @@ fn rule_figure8_fit_parameter_scans() -> Vec<RuleFigure8FitParameterScan> {
         RuleFigure8FitParameterScan {
             key: "rule_sigma_e",
             factors: [0.85, 1.15],
-            min: 0.25,
-            max: 20.0,
+            min: 0.4,
+            max: 10.0,
         },
         RuleFigure8FitParameterScan {
             key: "rule_sigma_i",
             factors: [0.85, 1.15],
-            min: 0.25,
-            max: 25.0,
+            min: 0.4,
+            max: 16.0,
         },
         RuleFigure8FitParameterScan {
             key: "rule_theta_e",
             factors: [0.9, 1.1],
             min: 0.0,
-            max: 10.0,
+            max: 8.0,
         },
         RuleFigure8FitParameterScan {
             key: "rule_theta_i",
             factors: [0.9, 1.1],
             min: 0.0,
-            max: 10.0,
+            max: 8.0,
         },
         RuleFigure8FitParameterScan {
             key: "rule_stim_threshold",
@@ -586,4 +633,27 @@ fn format_rule_fit_value(value: f64) -> String {
 
 fn format_rule_fit_factor(factor: f64) -> String {
     format!("{factor:.2}").replace('.', "p")
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn fit_trial_budget_includes_baseline_and_distinct_pairs() {
+        let mut raw = HashMap::new();
+        apply_rule_parameter_set(&mut raw, "rule_fig8_source_like");
+        assert_eq!(default_rule_figure8_fit_trials(&raw, 1).len(), 1);
+        let singles = default_rule_figure8_fit_trials(&raw, 100);
+        let pairs = pairwise_specs(&singles, 16);
+        assert_eq!(pairs.len(), 16);
+        assert!(pairs.iter().all(|trial| trial.parameter_changes.len() == 2));
+        assert_eq!(
+            pairs
+                .iter()
+                .map(|t| &t.parameter_changes)
+                .collect::<std::collections::BTreeSet<_>>()
+                .len(),
+            16
+        );
+    }
 }

@@ -1,0 +1,5335 @@
+{
+  "format": "bressloff-episode-grid-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "paired_square_episode_sensitivity",
+  "public_claim_level": "diagnostic",
+  "rights_status": "generated metrics only",
+  "calibration_claim_allowed": false,
+  "end": 1800,
+  "dt": 1.0,
+  "sample_interval": 10,
+  "excess": 0.012,
+  "noise_sd": 0.0001,
+  "thresholds": {
+    "rms": 0.05,
+    "star_share": 0.8,
+    "balance": 0.8
+  },
+  "totals": {
+    "primary": {
+      "count": 96,
+      "ever": 24,
+      "through_end": 0,
+      "rolls": 96,
+      "endpoints": {
+        "roll": 96
+      },
+      "median_longest_span": 160.0,
+      "both": 24,
+      "lost": 0,
+      "gained": 0,
+      "disagreements": 0,
+      "endpoint_disagreements": 0,
+      "median_span_delta": 0.0,
+      "max_abs_span_delta": 0
+    },
+    "refined": {
+      "count": 96,
+      "ever": 24,
+      "through_end": 0,
+      "rolls": 96,
+      "endpoints": {
+        "roll": 96
+      },
+      "median_longest_span": 160.0,
+      "both": 24,
+      "lost": 0,
+      "gained": 0,
+      "disagreements": 0,
+      "endpoint_disagreements": 0,
+      "median_span_delta": 0.0,
+      "max_abs_span_delta": 0
+    },
+    "shorter": {
+      "count": 96,
+      "ever": 24,
+      "through_end": 0,
+      "rolls": 96,
+      "endpoints": {
+        "roll": 96
+      },
+      "median_longest_span": 180.0,
+      "both": 24,
+      "lost": 0,
+      "gained": 0,
+      "disagreements": 0,
+      "endpoint_disagreements": 0,
+      "median_span_delta": 0.0,
+      "max_abs_span_delta": 140
+    },
+    "longer": {
+      "count": 96,
+      "ever": 24,
+      "through_end": 0,
+      "rolls": 96,
+      "endpoints": {
+        "roll": 96
+      },
+      "median_longest_span": 170.0,
+      "both": 24,
+      "lost": 0,
+      "gained": 0,
+      "disagreements": 0,
+      "endpoint_disagreements": 0,
+      "median_span_delta": 0.0,
+      "max_abs_span_delta": 110
+    }
+  },
+  "trials": [
+    {
+      "test": "primary",
+      "kind": "bulk",
+      "n": 9,
+      "period_factor": 1.0,
+      "mu": 0.9193996078862506,
+      "fundamental_q": 0.9963205775924944,
+      "linear_rate": 0.01200000000000001,
+      "growth_times": 21.59948624320628,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982296880562774,
+            "star_share": 0.9963419226849165,
+            "balance": 4.5393317638503374e-05
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1598184701423726,
+            "star_share": 0.9963500104704259,
+            "balance": 0.0009244752804981208
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982242228447696,
+            "star_share": 0.9963429655064286,
+            "balance": 0.00010098358961315843
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1598231376754283,
+            "star_share": 0.9963413742568339,
+            "balance": 0.000609725568988275
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982063639026364,
+            "star_share": 0.9963463636399776,
+            "balance": 0.00022893471164971117
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15981867441585434,
+            "star_share": 0.9963500057100506,
+            "balance": 0.0004920267671007241
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [
+            {
+              "first": 640,
+              "last": 710,
+              "span": 70,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982334194195771,
+            "star_share": 0.9963406352307543,
+            "balance": 0.0009740778279373983
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1598228507620041,
+            "star_share": 0.9963421426331137,
+            "balance": 0.00011149307609078615
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15981947145905973,
+            "star_share": 0.9963485119624058,
+            "balance": 0.0004334447569148858
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982363332452446,
+            "star_share": 0.9963404398506422,
+            "balance": 0.0005897398827840191
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1598233637227647,
+            "star_share": 0.9963407677453786,
+            "balance": 0.0008121705004955844
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15981908196163047,
+            "star_share": 0.9963492578378972,
+            "balance": 0.0004350929935553911
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1598233642380929,
+            "star_share": 0.9963410264799571,
+            "balance": 0.00047925069892165186
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [
+            {
+              "first": 690,
+              "last": 850,
+              "span": 160,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1598213806798191,
+            "star_share": 0.9963414761818455,
+            "balance": 0.00240313334226723
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982399844966078,
+            "star_share": 0.9963399156493753,
+            "balance": 0.00023910403861225285
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [
+            {
+              "first": 700,
+              "last": 890,
+              "span": 190,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15981966272187784,
+            "star_share": 0.9963425116536766,
+            "balance": 0.003079437523506266
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15981922402382145,
+            "star_share": 0.9963490979769497,
+            "balance": 0.00011236877499627467
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1598227195727851,
+            "star_share": 0.9963421731974038,
+            "balance": 0.0006118110000985517
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 670,
+              "last": 690,
+              "span": 20,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1598220356333744,
+            "star_share": 0.9963430393955252,
+            "balance": 0.0010493607785134695
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982251226726268,
+            "star_share": 0.9963427798339287,
+            "balance": 0.00017761232318087522
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982146492335975,
+            "star_share": 0.9963447856182052,
+            "balance": 0.00018769932846554504
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15981879021910972,
+            "star_share": 0.9963499321583061,
+            "balance": 9.853397717895489e-05
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1598235821861649,
+            "star_share": 0.9963405427177795,
+            "balance": 0.0005827172661440096
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982270855046088,
+            "star_share": 0.9963423843100215,
+            "balance": 0.00025083736072522585
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [
+            {
+              "first": 720,
+              "last": 870,
+              "span": 150,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1598214510597761,
+            "star_share": 0.9963404223810101,
+            "balance": 0.002707102680519022
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [
+            {
+              "first": 640,
+              "last": 1140,
+              "span": 500,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597306645315914,
+            "star_share": 0.9963118920345186,
+            "balance": 0.018792891170041726
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982206630287957,
+            "star_share": 0.9963435167846937,
+            "balance": 0.0004723938842819152
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982198430843475,
+            "star_share": 0.9963437777016833,
+            "balance": 0.00023390827827140327
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15981865525163,
+            "star_share": 0.9963499383563401,
+            "balance": 0.0006374849570757994
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15981868745334826,
+            "star_share": 0.996349758154821,
+            "balance": 0.0007708435903276574
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15982075564788709,
+            "star_share": 0.9963461578473853,
+            "balance": 0.0001264854824302711
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1598225323065789,
+            "star_share": 0.9963427400356929,
+            "balance": 0.00018381980578279378
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 6,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 155.0,
+        "both": 6,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": 0.0,
+        "max_abs_span_delta": 0
+      }
+    },
+    {
+      "test": "refined",
+      "kind": "bulk",
+      "n": 13,
+      "period_factor": 1.0,
+      "mu": 0.9193996078862506,
+      "fundamental_q": 0.9963205775924944,
+      "linear_rate": 0.01200000000000001,
+      "growth_times": 21.59948624320628,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979695346318662,
+            "star_share": 0.9963912039220834,
+            "balance": 4.48343127028849e-05
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597967735750266,
+            "star_share": 0.9963910936725171,
+            "balance": 0.0008753295657192206
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979697022945571,
+            "star_share": 0.9963911672812403,
+            "balance": 9.866874941158548e-05
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979686420500208,
+            "star_share": 0.9963911563446235,
+            "balance": 0.0006074264812983635
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.159796967507413,
+            "star_share": 0.9963911500107218,
+            "balance": 0.0002179222778125787
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979689702591837,
+            "star_share": 0.9963911869516562,
+            "balance": 0.00046031493655626345
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [
+            {
+              "first": 640,
+              "last": 710,
+              "span": 70,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979672451638263,
+            "star_share": 0.9963910778523718,
+            "balance": 0.000975112045375519
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597969509610436,
+            "star_share": 0.9963912026882599,
+            "balance": 0.00011003762464956522
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597969310587033,
+            "star_share": 0.9963911485230021,
+            "balance": 0.00040885691349331173
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979686011167582,
+            "star_share": 0.9963911755786082,
+            "balance": 0.0005913857997896047
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979679800682675,
+            "star_share": 0.9963911100228265,
+            "balance": 0.0008124084441006785
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979692174836482,
+            "star_share": 0.9963911665734114,
+            "balance": 0.00040828900411664517
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.159796894433951,
+            "star_share": 0.9963911817251621,
+            "balance": 0.00047858036087770504
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [
+            {
+              "first": 690,
+              "last": 850,
+              "span": 160,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597954399703616,
+            "star_share": 0.9963907018318887,
+            "balance": 0.002394259409489546
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979696138606514,
+            "star_share": 0.9963911554623482,
+            "balance": 0.00024086180144184543
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [
+            {
+              "first": 700,
+              "last": 890,
+              "span": 190,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597944603100746,
+            "star_share": 0.9963904498224649,
+            "balance": 0.003054491192246212
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979695861196383,
+            "star_share": 0.996391188857588,
+            "balance": 0.00010378950523807264
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597968616795759,
+            "star_share": 0.9963911620216518,
+            "balance": 0.0006062301401496599
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 670,
+              "last": 690,
+              "span": 20,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979666485849556,
+            "star_share": 0.9963911186393994,
+            "balance": 0.0010363596856809625
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979696697385232,
+            "star_share": 0.9963911612390811,
+            "balance": 0.00017420677529671403
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597969460487533,
+            "star_share": 0.9963911997980817,
+            "balance": 0.00018095658571870007
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597969517891196,
+            "star_share": 0.9963912034822278,
+            "balance": 9.01131641232808e-05
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597968623923998,
+            "star_share": 0.9963911764378255,
+            "balance": 0.0005839134771566056
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979695157231938,
+            "star_share": 0.9963911723167543,
+            "balance": 0.0002473693164974428
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [
+            {
+              "first": 720,
+              "last": 870,
+              "span": 150,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979501002637794,
+            "star_share": 0.9963905812937438,
+            "balance": 0.002706920433210677
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [
+            {
+              "first": 640,
+              "last": 1140,
+              "span": 500,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15970735861713067,
+            "star_share": 0.9963630283949225,
+            "balance": 0.018657577689005497
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597968997969761,
+            "star_share": 0.9963911801012918,
+            "balance": 0.0004631331483859722
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979693969693906,
+            "star_share": 0.9963912005571643,
+            "balance": 0.00022778673719039928
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1597968804464503,
+            "star_share": 0.9963911309443092,
+            "balance": 0.0005995842837791608
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979683552709031,
+            "star_share": 0.9963911150337837,
+            "balance": 0.000728534885146718
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979696799845275,
+            "star_share": 0.9963911688202373,
+            "balance": 0.00011967383314073917
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15979695774910535,
+            "star_share": 0.9963911775540198,
+            "balance": 0.00018043648985858766
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 6,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 155.0,
+        "both": 6,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": 0.0,
+        "max_abs_span_delta": 0
+      }
+    },
+    {
+      "test": "shorter",
+      "kind": "bulk",
+      "n": 9,
+      "period_factor": 0.95,
+      "mu": 0.9193996078862506,
+      "fundamental_q": 1.0487585027289414,
+      "linear_rate": 0.011772818179343947,
+      "growth_times": 21.19058751353689,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15807012513798596,
+            "star_share": 0.9967031394763822,
+            "balance": 3.984175700823812e-05
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806693227358518,
+            "star_share": 0.9967084627583731,
+            "balance": 0.0008376671635171309
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806974421036588,
+            "star_share": 0.9967038224990972,
+            "balance": 8.765265154855317e-05
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15807021770797539,
+            "star_share": 0.9967027791436659,
+            "balance": 0.0005576421467033907
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806849885040014,
+            "star_share": 0.9967060480012471,
+            "balance": 0.00020043026092795847
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806712248240454,
+            "star_share": 0.9967084389875689,
+            "balance": 0.0004331931773587942
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [
+            {
+              "first": 650,
+              "last": 720,
+              "span": 70,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15807030913348089,
+            "star_share": 0.9967022939645486,
+            "balance": 0.0009078540733579918
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1580700424924405,
+            "star_share": 0.9967032833701942,
+            "balance": 9.868802303113347e-05
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806768090730075,
+            "star_share": 0.9967074583834045,
+            "balance": 0.0003801629316035306
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15807056445557313,
+            "star_share": 0.9967021655484355,
+            "balance": 0.0005406556510422319
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15807035024248148,
+            "star_share": 0.9967023811541436,
+            "balance": 0.0007520635023811132
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806740928230095,
+            "star_share": 0.9967079468835871,
+            "balance": 0.0003833172081014252
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15807038717404368,
+            "star_share": 0.9967025505159527,
+            "balance": 0.0004334067527795244
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [
+            {
+              "first": 710,
+              "last": 870,
+              "span": 160,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1580684283411642,
+            "star_share": 0.99670284173024,
+            "balance": 0.002325867570435684
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1580708409220972,
+            "star_share": 0.9967018213383052,
+            "balance": 0.00021397009011311577
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [
+            {
+              "first": 710,
+              "last": 900,
+              "span": 190,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806680929094447,
+            "star_share": 0.996703535154803,
+            "balance": 0.0030037862178334206
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1580675181339501,
+            "star_share": 0.9967078362658139,
+            "balance": 9.608120699522088e-05
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806992590533434,
+            "star_share": 0.9967033038192168,
+            "balance": 0.0005598250314573099
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 680,
+              "last": 710,
+              "span": 30,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806938638327728,
+            "star_share": 0.9967038782583713,
+            "balance": 0.0009761987870748861
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806980644123006,
+            "star_share": 0.9967036999247164,
+            "balance": 0.00015571712927919066
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1580690764274687,
+            "star_share": 0.9967050145291156,
+            "balance": 0.00016456331305090915
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806721709358149,
+            "star_share": 0.9967083807593665,
+            "balance": 8.339545467650814e-05
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15807052944085426,
+            "star_share": 0.996702233073788,
+            "balance": 0.0005341183769638347
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806994110165812,
+            "star_share": 0.9967034408499487,
+            "balance": 0.00022410415940729805
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [
+            {
+              "first": 730,
+              "last": 880,
+              "span": 150,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1580682810955673,
+            "star_share": 0.9967021248771807,
+            "balance": 0.0026452622798658933
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [
+            {
+              "first": 650,
+              "last": 1150,
+              "span": 500,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15795739023691394,
+            "star_share": 0.9966798281496022,
+            "balance": 0.019637151381652212
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806948286889078,
+            "star_share": 0.996704184004482,
+            "balance": 0.00042810344837192714
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806943762063905,
+            "star_share": 0.9967043537436447,
+            "balance": 0.00020545226339396637
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806709730721136,
+            "star_share": 0.9967084009244808,
+            "balance": 0.0005673739437250805
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806710297600646,
+            "star_share": 0.9967082883441328,
+            "balance": 0.0006974866507888936
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15806858392747503,
+            "star_share": 0.9967059124988135,
+            "balance": 0.00010713777703883965
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1580698203409506,
+            "star_share": 0.9967036736745294,
+            "balance": 0.000161680819172586
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 6,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 155.0,
+        "both": 6,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": 0.0,
+        "max_abs_span_delta": 10
+      }
+    },
+    {
+      "test": "longer",
+      "kind": "bulk",
+      "n": 9,
+      "period_factor": 1.05,
+      "mu": 0.9193996078862506,
+      "fundamental_q": 0.9488767405642803,
+      "linear_rate": 0.011792316929674751,
+      "growth_times": 21.225682856377443,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855930148519715,
+            "star_share": 0.99612608027706,
+            "balance": 7.975126768976158e-05
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855359356739185,
+            "star_share": 0.9961358347900765,
+            "balance": 0.0015660409830288906
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855863309314122,
+            "star_share": 0.9961274227139661,
+            "balance": 0.00017897565307235146
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1585593850366767,
+            "star_share": 0.9961252708105228,
+            "balance": 0.0010199172857724241
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855644228719903,
+            "star_share": 0.9961317798160165,
+            "balance": 0.00040325970191628274
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855399798317016,
+            "star_share": 0.9961362694721185,
+            "balance": 0.0008634735770084876
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [
+            {
+              "first": 650,
+              "last": 720,
+              "span": 70,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855946770625276,
+            "star_share": 0.9961242244436581,
+            "balance": 0.0015991092964667102
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1585591567137509,
+            "star_share": 0.9961263546228242,
+            "balance": 0.00019280556237007075
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1585549820853127,
+            "star_share": 0.9961344177203425,
+            "balance": 0.0007610458107155145
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1585599973066188,
+            "star_share": 0.9961240931117994,
+            "balance": 0.0009831463276478562
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855957646813856,
+            "star_share": 0.9961244432830826,
+            "balance": 0.001341890158209829
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855450862664705,
+            "star_share": 0.9961353689904039,
+            "balance": 0.000763036785247097
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1585597047763065,
+            "star_share": 0.9961248623459729,
+            "balance": 0.0008093340150915104
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [
+            {
+              "first": 700,
+              "last": 870,
+              "span": 170,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855589418541854,
+            "star_share": 0.9961242587934639,
+            "balance": 0.003814949033331417
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1585605355920471,
+            "star_share": 0.9961234759119815,
+            "balance": 0.00040694455651446614
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [
+            {
+              "first": 710,
+              "last": 900,
+              "span": 190,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855299597519762,
+            "star_share": 0.9961245255937908,
+            "balance": 0.004853406135034884
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1585547384325922,
+            "star_share": 0.9961353427809985,
+            "balance": 0.0002042974002730815
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855887785513617,
+            "star_share": 0.9961262804446791,
+            "balance": 0.001023777585060026
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 680,
+              "last": 710,
+              "span": 30,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855784488902552,
+            "star_share": 0.996127142051814,
+            "balance": 0.0017281462929974447
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855873547851104,
+            "star_share": 0.996127170501067,
+            "balance": 0.0003105377245977035
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855745757902484,
+            "star_share": 0.9961297574413903,
+            "balance": 0.0003300636801094457
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855420963971303,
+            "star_share": 0.9961364269899186,
+            "balance": 0.00018193929807296284
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855993748181046,
+            "star_share": 0.9961242256774585,
+            "balance": 0.0009717102932943465
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855896488134047,
+            "star_share": 0.9961266478791233,
+            "balance": 0.00042964262100623227
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [
+            {
+              "first": 730,
+              "last": 880,
+              "span": 150,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855561182668512,
+            "star_share": 0.9961228871188261,
+            "balance": 0.00426132765043504
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [
+            {
+              "first": 650,
+              "last": 1160,
+              "span": 510,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1583899137102311,
+            "star_share": 0.9960315640759494,
+            "balance": 0.027664746868494686
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855812827596366,
+            "star_share": 0.996128038397714,
+            "balance": 0.0008002928327532974
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855808308016667,
+            "star_share": 0.99612844631619,
+            "balance": 0.00040872347287503464
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855393120042452,
+            "star_share": 0.996136059209274,
+            "balance": 0.0011009110646461471
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855392493975437,
+            "star_share": 0.9961356963930779,
+            "balance": 0.0013111537965674073
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855659747055692,
+            "star_share": 0.9961315470822951,
+            "balance": 0.00023166945066099997
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.15855875678723935,
+            "star_share": 0.9961271228066765,
+            "balance": 0.00032061895310454716
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 6,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 160.0,
+        "both": 6,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": 5.0,
+        "max_abs_span_delta": 10
+      }
+    },
+    {
+      "test": "primary",
+      "kind": "odd",
+      "n": 9,
+      "period_factor": 1.0,
+      "mu": 0.9030800595214467,
+      "fundamental_q": 1.050438622264408,
+      "linear_rate": 0.011999999999999567,
+      "growth_times": 21.59948624320548,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786846796647247,
+            "star_share": 0.9981370723544407,
+            "balance": 0.0001474373833135939
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [
+            {
+              "first": 800,
+              "last": 930,
+              "span": 130,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786748810597748,
+            "star_share": 0.9981366692779071,
+            "balance": 0.0018144402662246448
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [
+            {
+              "first": 790,
+              "last": 880,
+              "span": 90,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278677106823513,
+            "star_share": 0.9981372973451504,
+            "balance": 0.0013068491707987362
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278685505444852,
+            "star_share": 0.9981368531232768,
+            "balance": 0.00036946046198562776
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786813061320382,
+            "star_share": 0.9981376636726994,
+            "balance": 0.00012455047791317807
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786859319086566,
+            "star_share": 0.9981367642983364,
+            "balance": 0.00039839638711232887
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786838250178365,
+            "star_share": 0.9981369411398712,
+            "balance": 0.0006698045561004828
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786857767565335,
+            "star_share": 0.9981368649710738,
+            "balance": 0.00021618397856273564
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278681566079073,
+            "star_share": 0.9981376273261391,
+            "balance": 4.5746913457616166e-05
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [
+            {
+              "first": 860,
+              "last": 1020,
+              "span": 160,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278624843094815,
+            "star_share": 0.9981369971391719,
+            "balance": 0.004085855006235801
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786839105583112,
+            "star_share": 0.9981370352516213,
+            "balance": 0.0005312886091972112
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [
+            {
+              "first": 780,
+              "last": 920,
+              "span": 140,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278675335355404,
+            "star_share": 0.9981367357055781,
+            "balance": 0.001750565767595925
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786808687906587,
+            "star_share": 0.9981377482472995,
+            "balance": 5.2893155815123347e-05
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786864197433667,
+            "star_share": 0.9981367523011905,
+            "balance": 0.00021881458643875705
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786811883993063,
+            "star_share": 0.9981376898873034,
+            "balance": 8.279671235258451e-05
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.127867821508255,
+            "star_share": 0.9981376888712389,
+            "balance": 0.0008955264439802997
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [
+            {
+              "first": 810,
+              "last": 1230,
+              "span": 420,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1277003996130205,
+            "star_share": 0.998118769162606,
+            "balance": 0.02363745542856454
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [
+            {
+              "first": 800,
+              "last": 1140,
+              "span": 340,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12783004393390582,
+            "star_share": 0.9981335850459142,
+            "balance": 0.010845891672260362
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 820,
+              "last": 1090,
+              "span": 270,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12785124788811258,
+            "star_share": 0.9981361627141244,
+            "balance": 0.007094867183025402
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [
+            {
+              "first": 760,
+              "last": 940,
+              "span": 180,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786706934186584,
+            "star_share": 0.9981371593364231,
+            "balance": 0.0019157189895817096
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [
+            {
+              "first": 770,
+              "last": 780,
+              "span": 10,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278681620790154,
+            "star_share": 0.9981372789112137,
+            "balance": 0.0007211480345897625
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786809274421088,
+            "star_share": 0.9981377284161943,
+            "balance": 0.00013155283067688544
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786865604804357,
+            "star_share": 0.9981367576146013,
+            "balance": 5.356526410460127e-05
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [
+            {
+              "first": 790,
+              "last": 1130,
+              "span": 340,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278360158162386,
+            "star_share": 0.9981344797372551,
+            "balance": 0.009908799021222823
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786811799073794,
+            "star_share": 0.9981376845679334,
+            "balance": 0.0001304834389494302
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278682492488079,
+            "star_share": 0.9981373924598923,
+            "balance": 0.00033728179111785144
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786835092709853,
+            "star_share": 0.9981372893926513,
+            "balance": 4.178434591862081e-05
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786848127490857,
+            "star_share": 0.9981370211250973,
+            "balance": 0.00025308209661484017
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786807597455205,
+            "star_share": 0.9981376030898359,
+            "balance": 0.0005026349796883418
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [
+            {
+              "first": 830,
+              "last": 950,
+              "span": 120,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786658749437302,
+            "star_share": 0.9981372033772539,
+            "balance": 0.00221864323412332
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786858240942484,
+            "star_share": 0.998136878657925,
+            "balance": 0.00011639894702496675
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786802318895749,
+            "star_share": 0.9981376187058942,
+            "balance": 0.0006080202403012043
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 11,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 160,
+        "both": 11,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": 0,
+        "max_abs_span_delta": 0
+      }
+    },
+    {
+      "test": "refined",
+      "kind": "odd",
+      "n": 13,
+      "period_factor": 1.0,
+      "mu": 0.9030800595214467,
+      "fundamental_q": 1.050438622264408,
+      "linear_rate": 0.011999999999999567,
+      "growth_times": 21.59948624320548,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786253241004789,
+            "star_share": 0.9981469842480439,
+            "balance": 0.00014766275917977442
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [
+            {
+              "first": 800,
+              "last": 930,
+              "span": 130,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786137972772807,
+            "star_share": 0.9981468832753865,
+            "balance": 0.001816602435031621
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [
+            {
+              "first": 790,
+              "last": 880,
+              "span": 90,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786193434892487,
+            "star_share": 0.9981469326180641,
+            "balance": 0.0013079572262586713
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786249078723602,
+            "star_share": 0.9981469811709341,
+            "balance": 0.00037005902538710393
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278625349218726,
+            "star_share": 0.9981469840745552,
+            "balance": 0.00012464756938834412
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786248301648062,
+            "star_share": 0.9981469801097628,
+            "balance": 0.0003990651199896809
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786237846432863,
+            "star_share": 0.9981469722918025,
+            "balance": 0.0006707052214993935
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786252309900037,
+            "star_share": 0.9981469839932618,
+            "balance": 0.00021655996320410823
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786253944153822,
+            "star_share": 0.9981469850897888,
+            "balance": 4.5786173028797255e-05
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [
+            {
+              "first": 860,
+              "last": 1020,
+              "span": 160,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278568075034713,
+            "star_share": 0.99814646270723,
+            "balance": 0.00408844232830954
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278624389492122,
+            "star_share": 0.9981469760089058,
+            "balance": 0.00053198870590658
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [
+            {
+              "first": 780,
+              "last": 920,
+              "span": 140,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786145887366215,
+            "star_share": 0.9981468908180233,
+            "balance": 0.0017526344357926614
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786253947747134,
+            "star_share": 0.9981469845962244,
+            "balance": 5.293037558251452e-05
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786252261253558,
+            "star_share": 0.9981469840639072,
+            "balance": 0.00021922498799018702
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278625372387661,
+            "star_share": 0.9981469857379307,
+            "balance": 8.285918560466423e-05
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278622539342154,
+            "star_share": 0.9981469605323946,
+            "balance": 0.0008960445245470351
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [
+            {
+              "first": 810,
+              "last": 1230,
+              "span": 420,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12769488034557014,
+            "star_share": 0.9981280219563676,
+            "balance": 0.02364865175763066
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [
+            {
+              "first": 800,
+              "last": 1140,
+              "span": 340,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12782432547574357,
+            "star_share": 0.99814315911114,
+            "balance": 0.010851268646290324
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 820,
+              "last": 1090,
+              "span": 270,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12784571876470974,
+            "star_share": 0.9981453786347271,
+            "balance": 0.007097918861906445
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [
+            {
+              "first": 760,
+              "last": 940,
+              "span": 180,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278612489353435,
+            "star_share": 0.9981468718343357,
+            "balance": 0.001917399551774526
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [
+            {
+              "first": 770,
+              "last": 780,
+              "span": 10,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786235413969585,
+            "star_share": 0.9981469688116186,
+            "balance": 0.0007218969796768795
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786253423811791,
+            "star_share": 0.998146984097012,
+            "balance": 0.00013164467569412206
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786253935298852,
+            "star_share": 0.9981469847302862,
+            "balance": 5.367959403565452e-05
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [
+            {
+              "first": 790,
+              "last": 1130,
+              "span": 340,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12783043532482724,
+            "star_share": 0.9981438053985415,
+            "balance": 0.00991260171041644
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278625341712017,
+            "star_share": 0.9981469843024222,
+            "balance": 0.00013057874681816
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786249937834854,
+            "star_share": 0.9981469812172272,
+            "balance": 0.0003376261105208414
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786253993215171,
+            "star_share": 0.9981469845053778,
+            "balance": 4.184329729274796e-05
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786251655361414,
+            "star_share": 0.9981469837730746,
+            "balance": 0.00025345789362108887
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278624489694061,
+            "star_share": 0.9981469780291636,
+            "balance": 0.0005030032654934438
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [
+            {
+              "first": 830,
+              "last": 950,
+              "span": 120,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786081471200703,
+            "star_share": 0.9981468333573574,
+            "balance": 0.0022203982002762302
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12786253513490375,
+            "star_share": 0.9981469849557061,
+            "balance": 0.00011661400540700322
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1278624070657345,
+            "star_share": 0.9981469747182623,
+            "balance": 0.0006084562870618992
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 11,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 160,
+        "both": 11,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": 0,
+        "max_abs_span_delta": 0
+      }
+    },
+    {
+      "test": "shorter",
+      "kind": "odd",
+      "n": 9,
+      "period_factor": 0.95,
+      "mu": 0.9030800595214467,
+      "fundamental_q": 1.105724865541482,
+      "linear_rate": 0.011714645840673832,
+      "growth_times": 21.085884440213334,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618242541034336,
+            "star_share": 0.9983582714339876,
+            "balance": 0.00017761628721637085
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [
+            {
+              "first": 820,
+              "last": 980,
+              "span": 160,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12617945302258332,
+            "star_share": 0.998357868221208,
+            "balance": 0.002885365566965033
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [
+            {
+              "first": 810,
+              "last": 900,
+              "span": 90,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.126181383880411,
+            "star_share": 0.998358334465692,
+            "balance": 0.0016025538648940815
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618245842723128,
+            "star_share": 0.9983581123703421,
+            "balance": 0.000440265446924741
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1261822199333138,
+            "star_share": 0.9983586090233166,
+            "balance": 0.00015128181324800715
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618247868277818,
+            "star_share": 0.9983580530948216,
+            "balance": 0.00048450782967636094
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618230767804203,
+            "star_share": 0.9983580841962593,
+            "balance": 0.0007828346569055391
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618251150335313,
+            "star_share": 0.9983581079296079,
+            "balance": 0.0002629792559095865
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618225776899453,
+            "star_share": 0.9983585610318706,
+            "balance": 5.506283034371972e-05
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [
+            {
+              "first": 880,
+              "last": 1080,
+              "span": 200,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12616700279667536,
+            "star_share": 0.9983573910601367,
+            "balance": 0.0065379385919686625
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618234275979703,
+            "star_share": 0.9983581708352275,
+            "balance": 0.0006260422731111542
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [
+            {
+              "first": 800,
+              "last": 950,
+              "span": 150,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618060121402225,
+            "star_share": 0.9983579622815758,
+            "balance": 0.0022758025366287392
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618220319655077,
+            "star_share": 0.998358648603755,
+            "balance": 6.280456424701173e-05
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1261825477151816,
+            "star_share": 0.9983580484681222,
+            "balance": 0.0002657812333469086
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618223053635347,
+            "star_share": 0.9983586006330996,
+            "balance": 9.797180210892377e-05
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618179395826956,
+            "star_share": 0.998358593378936,
+            "balance": 0.0010557813088670836
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [
+            {
+              "first": 830,
+              "last": 1120,
+              "span": 290,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12615094099084093,
+            "star_share": 0.998356067802273,
+            "balance": 0.009491657954003446
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [
+            {
+              "first": 820,
+              "last": 1300,
+              "span": 480,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12560324084926341,
+            "star_share": 0.9982960114858268,
+            "balance": 0.04554566480877489
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 840,
+              "last": 1190,
+              "span": 350,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1260864659134373,
+            "star_share": 0.9983504490632207,
+            "balance": 0.017069906450220662
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [
+            {
+              "first": 780,
+              "last": 970,
+              "span": 190,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12617991393043634,
+            "star_share": 0.998358191297025,
+            "balance": 0.0025691617318727433
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [
+            {
+              "first": 790,
+              "last": 790,
+              "span": 0,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1261820755233212,
+            "star_share": 0.9983583731349114,
+            "balance": 0.0008651380372099381
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618221008279532,
+            "star_share": 0.9983586236093892,
+            "balance": 0.00015795797858456567
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618256861981741,
+            "star_share": 0.9983580583209387,
+            "balance": 6.534176620182018e-05
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [
+            {
+              "first": 810,
+              "last": 1180,
+              "span": 370,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12609846733317925,
+            "star_share": 0.9983515073489742,
+            "balance": 0.015902615407283518
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1261822172481836,
+            "star_share": 0.9983586122730572,
+            "balance": 0.00015584925550574938
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1261822348455492,
+            "star_share": 0.9983584896272238,
+            "balance": 0.0004108342287288481
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1261823722681778,
+            "star_share": 0.9983583766843628,
+            "balance": 4.833487284257535e-05
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618247706173186,
+            "star_share": 0.9983581479571267,
+            "balance": 0.0003038240306103222
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618210067491176,
+            "star_share": 0.9983585781395177,
+            "balance": 0.0006053925048447343
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [
+            {
+              "first": 850,
+              "last": 940,
+              "span": 90,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618051483433596,
+            "star_share": 0.9983583079955877,
+            "balance": 0.0022023730862074944
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.126182526031756,
+            "star_share": 0.9983581179624531,
+            "balance": 0.00013426557696556983
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12618202615267363,
+            "star_share": 0.9983585640248096,
+            "balance": 0.0007586298674190908
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 11,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 190,
+        "both": 11,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": 10,
+        "max_abs_span_delta": 140
+      }
+    },
+    {
+      "test": "longer",
+      "kind": "odd",
+      "n": 9,
+      "period_factor": 1.05,
+      "mu": 0.9030800595214467,
+      "fundamental_q": 1.0004177354899124,
+      "linear_rate": 0.011740543514909607,
+      "growth_times": 21.132497085523653,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1265501965264581,
+            "star_share": 0.9980198641049252,
+            "balance": 0.00022989143144837383
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [
+            {
+              "first": 820,
+              "last": 920,
+              "span": 100,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654865745521365,
+            "star_share": 0.9980192797212211,
+            "balance": 0.0023094702114243556
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [
+            {
+              "first": 800,
+              "last": 900,
+              "span": 100,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654864595179,
+            "star_share": 0.9980201776216935,
+            "balance": 0.0020122700590462874
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12655022500063492,
+            "star_share": 0.998019631724826,
+            "balance": 0.0005820861961106667
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654977158376332,
+            "star_share": 0.9980206715464988,
+            "balance": 0.0001921498254392352
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12655027012733944,
+            "star_share": 0.9980195035252531,
+            "balance": 0.0006162336472974406
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1265497760197411,
+            "star_share": 0.9980199274648828,
+            "balance": 0.0010772109580160787
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12655028328998286,
+            "star_share": 0.9980196345095372,
+            "balance": 0.000333907886228082
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654977987369917,
+            "star_share": 0.9980206719390213,
+            "balance": 7.100854043783902e-05
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [
+            {
+              "first": 880,
+              "last": 1020,
+              "span": 140,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654134640930398,
+            "star_share": 0.9980195221887643,
+            "balance": 0.0051716617511930255
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1265499132369199,
+            "star_share": 0.9980199536084857,
+            "balance": 0.0008474545775801084
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [
+            {
+              "first": 800,
+              "last": 940,
+              "span": 140,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654817666994705,
+            "star_share": 0.9980192811867014,
+            "balance": 0.0025803072834147504
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654970900373064,
+            "star_share": 0.9980208168650712,
+            "balance": 8.301070223621074e-05
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12655036983334675,
+            "star_share": 0.9980194967380044,
+            "balance": 0.00033793177917841013
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1265497329095938,
+            "star_share": 0.9980207629744439,
+            "balance": 0.00013065202744853418
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1265490551998074,
+            "star_share": 0.9980206914032281,
+            "balance": 0.001428025334433271
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [
+            {
+              "first": 830,
+              "last": 1360,
+              "span": 530,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12504720138122366,
+            "star_share": 0.9977557248675816,
+            "balance": 0.08270720674779594
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [
+            {
+              "first": 820,
+              "last": 1100,
+              "span": 280,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1265212237823503,
+            "star_share": 0.9980169492779547,
+            "balance": 0.00964523122671504
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 840,
+              "last": 1070,
+              "span": 230,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1265328316852329,
+            "star_share": 0.9980189360563454,
+            "balance": 0.007327170664226533
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [
+            {
+              "first": 780,
+              "last": 950,
+              "span": 170,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654756642260603,
+            "star_share": 0.9980199373561653,
+            "balance": 0.0027536455583361424
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [
+            {
+              "first": 790,
+              "last": 800,
+              "span": 10,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1265496196971657,
+            "star_share": 0.9980201455314395,
+            "balance": 0.0011315984111942069
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654969792372706,
+            "star_share": 0.9980208025756243,
+            "balance": 0.00020515431404961531
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12655040599217524,
+            "star_share": 0.9980195166387739,
+            "balance": 8.217069856472348e-05
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [
+            {
+              "first": 810,
+              "last": 1130,
+              "span": 320,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12650338030285327,
+            "star_share": 0.998015125056459,
+            "balance": 0.012360936387745039
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654974400107072,
+            "star_share": 0.9980207009205174,
+            "balance": 0.00020491224521948013
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654993023438038,
+            "star_share": 0.998020218466796,
+            "balance": 0.0005207738624757088
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1265500353037584,
+            "star_share": 0.9980202062509539,
+            "balance": 6.705096363816394e-05
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12655008964383166,
+            "star_share": 0.9980199694369319,
+            "balance": 0.0003966742056915548
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654962852497806,
+            "star_share": 0.9980205564454898,
+            "balance": 0.0007842737754657654
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [
+            {
+              "first": 850,
+              "last": 1000,
+              "span": 150,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654416167916113,
+            "star_share": 0.9980196107026769,
+            "balance": 0.004261606351543309
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1265503046973665,
+            "star_share": 0.9980195941781863,
+            "balance": 0.00018823378884167858
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12654951166178696,
+            "star_share": 0.9980206343634604,
+            "balance": 0.0009207825945827331
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 11,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 150,
+        "both": 11,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": -10,
+        "max_abs_span_delta": 110
+      }
+    },
+    {
+      "test": "primary",
+      "kind": "even",
+      "n": 9,
+      "period_factor": 1.0,
+      "mu": 0.9158519474233181,
+      "fundamental_q": 1.0058471725331024,
+      "linear_rate": 0.011999999999999789,
+      "growth_times": 21.59948624320588,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [
+            {
+              "first": 790,
+              "last": 1040,
+              "span": 250,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980456771117846,
+            "star_share": 0.9968719827894453,
+            "balance": 0.007993548312021287
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298188408587378,
+            "star_share": 0.99688018859809,
+            "balance": 0.00025523826929405935
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298208444455627,
+            "star_share": 0.9968758437944979,
+            "balance": 0.001159021148068166
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12981882027309513,
+            "star_share": 0.9968716544806668,
+            "balance": 0.001013791296689699
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12982020299800412,
+            "star_share": 0.9968740536598193,
+            "balance": 0.00010299588789997052
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298205015488475,
+            "star_share": 0.99687427460673,
+            "balance": 0.00032978040267020534
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12981876018514807,
+            "star_share": 0.9968808782186901,
+            "balance": 0.0002392176063110101
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298196352886022,
+            "star_share": 0.9968783708940815,
+            "balance": 0.0008680807604467753
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12982166883949217,
+            "star_share": 0.9968669467562967,
+            "balance": 0.00015042393380712896
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12982034114160415,
+            "star_share": 0.9968770813715641,
+            "balance": 0.0001734357475583709
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.129819659857255,
+            "star_share": 0.996874968245961,
+            "balance": 0.0010382305230209308
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12981988306097994,
+            "star_share": 0.9968789645173469,
+            "balance": 0.0002461206108175071
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12981777927929955,
+            "star_share": 0.9968791023923945,
+            "balance": 0.002101667064093196
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12981800957786918,
+            "star_share": 0.9968776679647507,
+            "balance": 0.0019102172343095883
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12982114303396003,
+            "star_share": 0.9968760336959258,
+            "balance": 0.0005186057478017638
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298193936398694,
+            "star_share": 0.9968762860578363,
+            "balance": 0.0021117066251055004
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298186257656048,
+            "star_share": 0.9968813523706389,
+            "balance": 0.0004991643664781629
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12981979067438956,
+            "star_share": 0.9968770255788866,
+            "balance": 0.0006126980518820345
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 820,
+              "last": 980,
+              "span": 160,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298127104019391,
+            "star_share": 0.9968790560086372,
+            "balance": 0.005079555380835468
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298213355464551,
+            "star_share": 0.9968706423424106,
+            "balance": 0.00011134754630135839
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [
+            {
+              "first": 820,
+              "last": 1100,
+              "span": 280,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1297831195228238,
+            "star_share": 0.9968670075125226,
+            "balance": 0.012326350888011983
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.129820767683893,
+            "star_share": 0.9968763173010904,
+            "balance": 0.00017072797207264386
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298211685980697,
+            "star_share": 0.9968761704820008,
+            "balance": 0.00014034712542589645
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298186064983544,
+            "star_share": 0.996881120095699,
+            "balance": 0.000707509783184114
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [
+            {
+              "first": 840,
+              "last": 860,
+              "span": 20,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12981816869141263,
+            "star_share": 0.9968758132554297,
+            "balance": 0.002656044613194125
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [
+            {
+              "first": 810,
+              "last": 1010,
+              "span": 200,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298110729452302,
+            "star_share": 0.996871894649043,
+            "balance": 0.0062590451000606685
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12981956016250548,
+            "star_share": 0.9968582598985852,
+            "balance": 0.0004914306853442237
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298212111452349,
+            "star_share": 0.9968756162246047,
+            "balance": 0.0006865916125582272
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [
+            {
+              "first": 820,
+              "last": 950,
+              "span": 130,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298159386908482,
+            "star_share": 0.9968768129673604,
+            "balance": 0.004010167735092399
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12981949242087948,
+            "star_share": 0.9968797222263934,
+            "balance": 0.0003574153913806053
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [
+            {
+              "first": 810,
+              "last": 1100,
+              "span": 290,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12978626444176736,
+            "star_share": 0.9968630193029102,
+            "balance": 0.01198277665373625
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298212701566673,
+            "star_share": 0.9968758831250665,
+            "balance": 0.00022266689292297335
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 7,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 200,
+        "both": 7,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": 0,
+        "max_abs_span_delta": 0
+      }
+    },
+    {
+      "test": "refined",
+      "kind": "even",
+      "n": 13,
+      "period_factor": 1.0,
+      "mu": 0.9158519474233181,
+      "fundamental_q": 1.0058471725331024,
+      "linear_rate": 0.011999999999999789,
+      "growth_times": 21.59948624320588,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [
+            {
+              "first": 790,
+              "last": 1040,
+              "span": 250,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12978957792361,
+            "star_share": 0.9969042400709603,
+            "balance": 0.00798549580933576
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980491491530877,
+            "star_share": 0.9969099612690956,
+            "balance": 0.0002521020482771886
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980454519470253,
+            "star_share": 0.9969108101556206,
+            "balance": 0.001162562276276009
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298050202149687,
+            "star_share": 0.9969011281566039,
+            "balance": 0.0010043527559040267
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980505954358193,
+            "star_share": 0.9969064671410018,
+            "balance": 0.00010254073019636383
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980499500694997,
+            "star_share": 0.9969074913310818,
+            "balance": 0.00032932155827264473
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980488661734083,
+            "star_share": 0.9969105370575972,
+            "balance": 0.00023622994969455657
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980472911340307,
+            "star_share": 0.9969102916065596,
+            "balance": 0.0008645643824857221
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980523907986286,
+            "star_share": 0.9969021536039017,
+            "balance": 0.00015116366276975184
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298049170330799,
+            "star_share": 0.9969101304681479,
+            "balance": 0.00017305869999633753
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980478271463933,
+            "star_share": 0.9969068147283167,
+            "balance": 0.0010341188210056165
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980486696732163,
+            "star_share": 0.996911124878165,
+            "balance": 0.0002449324089769159
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980387486727774,
+            "star_share": 0.9969088537094895,
+            "balance": 0.0020872389241373326
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980413359101783,
+            "star_share": 0.9969073464836642,
+            "balance": 0.0018963879118221842
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980481450329479,
+            "star_share": 0.9969110631251188,
+            "balance": 0.0005205183592974844
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298038248055963,
+            "star_share": 0.9969096618598305,
+            "balance": 0.0021112093716803776
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980483422956351,
+            "star_share": 0.9969108352570129,
+            "balance": 0.0004935196830880709
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298048746100355,
+            "star_share": 0.9969089626436525,
+            "balance": 0.0006099769149991158
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 820,
+              "last": 980,
+              "span": 160,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12979864811659145,
+            "star_share": 0.9969092360216456,
+            "balance": 0.005058473933484926
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980511007028683,
+            "star_share": 0.9969054152506089,
+            "balance": 0.00011175254168288379
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [
+            {
+              "first": 820,
+              "last": 1100,
+              "span": 280,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12976898336646633,
+            "star_share": 0.9968976608355172,
+            "balance": 0.012300446363208192
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980490682912296,
+            "star_share": 0.9969103207609687,
+            "balance": 0.0001708844530027395
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980487640728475,
+            "star_share": 0.9969111205089984,
+            "balance": 0.00014091438221536858
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980476868363963,
+            "star_share": 0.9969107061386742,
+            "balance": 0.0007003552216976314
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [
+            {
+              "first": 840,
+              "last": 860,
+              "span": 20,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980326827321134,
+            "star_share": 0.9969077385324416,
+            "balance": 0.0026493396394521073
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [
+            {
+              "first": 810,
+              "last": 1010,
+              "span": 200,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12979546769104172,
+            "star_share": 0.9969053997664654,
+            "balance": 0.006263001046330048
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298057623372526,
+            "star_share": 0.9968876633505237,
+            "balance": 0.00048587114829820203
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980476771211077,
+            "star_share": 0.9969108949638754,
+            "balance": 0.0006894622693662275
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [
+            {
+              "first": 820,
+              "last": 950,
+              "span": 130,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980100483291424,
+            "star_share": 0.9969088397652621,
+            "balance": 0.004002837304892937
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12980485466315222,
+            "star_share": 0.996911055270175,
+            "balance": 0.00035497362693713824
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [
+            {
+              "first": 810,
+              "last": 1100,
+              "span": 290,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12977086845799068,
+            "star_share": 0.9968962008780804,
+            "balance": 0.011990423515784714
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1298048719462294,
+            "star_share": 0.9969110641739511,
+            "balance": 0.0002236832471183584
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 7,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 200,
+        "both": 7,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": 0,
+        "max_abs_span_delta": 0
+      }
+    },
+    {
+      "test": "shorter",
+      "kind": "even",
+      "n": 9,
+      "period_factor": 0.95,
+      "mu": 0.9158519474233181,
+      "fundamental_q": 1.0587864974032657,
+      "linear_rate": 0.011758972038340643,
+      "growth_times": 21.165666164680392,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [
+            {
+              "first": 810,
+              "last": 1060,
+              "span": 250,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12833361898323503,
+            "star_share": 0.9971971508730717,
+            "balance": 0.00838678957562414
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835182243762766,
+            "star_share": 0.9972024978844782,
+            "balance": 0.0002499101830932536
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835301506352542,
+            "star_share": 0.9971993806358611,
+            "balance": 0.0012119706687262826
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1283515283594209,
+            "star_share": 0.997200441587015,
+            "balance": 0.001028190614637838
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835268712071665,
+            "star_share": 0.9971999388631574,
+            "balance": 0.00010179732577499251
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835291129424686,
+            "star_share": 0.9971996581574037,
+            "balance": 0.00032890141839636024
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835175032090124,
+            "star_share": 0.9972027811023245,
+            "balance": 0.0002357117246641132
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835224316274094,
+            "star_share": 0.9972012814903355,
+            "balance": 0.0008808415346580594
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835361724907382,
+            "star_share": 0.9971970279038815,
+            "balance": 0.0001494882580545652
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835279477069028,
+            "star_share": 0.9972005682552361,
+            "balance": 0.0001731728954514183
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1283522322111157,
+            "star_share": 0.9972002631249829,
+            "balance": 0.0010601395743190492
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1283525738253522,
+            "star_share": 0.9972012295723666,
+            "balance": 0.0002469555662651928
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835053186437997,
+            "star_share": 0.9972021356772593,
+            "balance": 0.002145032994355587
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835072366945316,
+            "star_share": 0.9972017486972271,
+            "balance": 0.002002016839427362
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835336367803715,
+            "star_share": 0.9971994647253819,
+            "balance": 0.0005221495303400456
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835144411024996,
+            "star_share": 0.9972000924905772,
+            "balance": 0.002275253767780384
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835165636805235,
+            "star_share": 0.9972029212726721,
+            "balance": 0.0005116843995254345
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835244567420173,
+            "star_share": 0.9972007913881231,
+            "balance": 0.0006187782266216209
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 830,
+              "last": 1000,
+              "span": 170,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1283436086940663,
+            "star_share": 0.9972011141988933,
+            "balance": 0.005513860792229632
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835344424634393,
+            "star_share": 0.9971981429890127,
+            "balance": 0.00011089655630512762
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [
+            {
+              "first": 840,
+              "last": 1120,
+              "span": 280,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1283026581042826,
+            "star_share": 0.9971918121900601,
+            "balance": 0.013727784831232052
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835318604983567,
+            "star_share": 0.9971998061036591,
+            "balance": 0.00017348144343869287
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835343617653042,
+            "star_share": 0.9971994865141351,
+            "balance": 0.00013766902522601758
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835160287038658,
+            "star_share": 0.9972028426661669,
+            "balance": 0.0007172965245557332
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [
+            {
+              "first": 850,
+              "last": 870,
+              "span": 20,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1283503752972862,
+            "star_share": 0.9972004396767484,
+            "balance": 0.0027444771222223203
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [
+            {
+              "first": 830,
+              "last": 1030,
+              "span": 200,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1283401362780682,
+            "star_share": 0.9971971553262844,
+            "balance": 0.006897951580453279
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835189266090763,
+            "star_share": 0.9971970827340613,
+            "balance": 0.0004874175226117262
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1283534276034067,
+            "star_share": 0.9971991683130345,
+            "balance": 0.0006916909496744813
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [
+            {
+              "first": 830,
+              "last": 960,
+              "span": 130,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12834804310755626,
+            "star_share": 0.9972002610002136,
+            "balance": 0.0040380091734023875
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835225990391272,
+            "star_share": 0.9972018166570656,
+            "balance": 0.0003585253569683628
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [
+            {
+              "first": 830,
+              "last": 1130,
+              "span": 300,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12829084099652116,
+            "star_share": 0.9971872914409201,
+            "balance": 0.015422499384918166
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12835347382451567,
+            "star_share": 0.9971993758878749,
+            "balance": 0.00022581867140604418
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 7,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 200,
+        "both": 7,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": 0,
+        "max_abs_span_delta": 10
+      }
+    },
+    {
+      "test": "longer",
+      "kind": "even",
+      "n": 9,
+      "period_factor": 1.05,
+      "mu": 0.9158519474233181,
+      "fundamental_q": 0.9579496881267642,
+      "linear_rate": 0.011779905283805459,
+      "growth_times": 21.203343427350426,
+      "runs": [
+        {
+          "seed": 11,
+          "windows": [
+            {
+              "first": 810,
+              "last": 1070,
+              "span": 260,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12865822030518714,
+            "star_share": 0.996671716833851,
+            "balance": 0.012225607321378777
+          }
+        },
+        {
+          "seed": 23,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1286886288817384,
+            "star_share": 0.9966911875496142,
+            "balance": 0.00041265720492241956
+          }
+        },
+        {
+          "seed": 37,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12869101340182115,
+            "star_share": 0.9966803672272352,
+            "balance": 0.0017774059062458853
+          }
+        },
+        {
+          "seed": 53,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1286885698548695,
+            "star_share": 0.9966761643527635,
+            "balance": 0.0015928777261136199
+          }
+        },
+        {
+          "seed": 54,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12869032384842052,
+            "star_share": 0.9966833759055433,
+            "balance": 0.00016517235314269762
+          }
+        },
+        {
+          "seed": 55,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12869063983621631,
+            "star_share": 0.9966837035315808,
+            "balance": 0.0005255183105385087
+          }
+        },
+        {
+          "seed": 56,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12868852039985135,
+            "star_share": 0.9966933744607895,
+            "balance": 0.0003848834864866284
+          }
+        },
+        {
+          "seed": 57,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12868944165439472,
+            "star_share": 0.9966901679070099,
+            "balance": 0.0013625084663856839
+          }
+        },
+        {
+          "seed": 58,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12869219545117572,
+            "star_share": 0.9966721873417576,
+            "balance": 0.00024078449038139122
+          }
+        },
+        {
+          "seed": 59,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1286905856336964,
+            "star_share": 0.9966862334124247,
+            "balance": 0.00027630747462579125
+          }
+        },
+        {
+          "seed": 60,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12868935356452404,
+            "star_share": 0.9966845009910492,
+            "balance": 0.0016229744458271561
+          }
+        },
+        {
+          "seed": 61,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12868981553811623,
+            "star_share": 0.99669101180221,
+            "balance": 0.00039017099409416296
+          }
+        },
+        {
+          "seed": 62,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12868638059347653,
+            "star_share": 0.9966891190888072,
+            "balance": 0.0032842715089386586
+          }
+        },
+        {
+          "seed": 63,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1286869078096739,
+            "star_share": 0.9966868856050438,
+            "balance": 0.0029215294658610125
+          }
+        },
+        {
+          "seed": 64,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12869143921483994,
+            "star_share": 0.9966852335811658,
+            "balance": 0.0008202985274925834
+          }
+        },
+        {
+          "seed": 65,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12868853908540587,
+            "star_share": 0.9966859801674719,
+            "balance": 0.00317180104772463
+          }
+        },
+        {
+          "seed": 66,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12868829887587135,
+            "star_share": 0.99669367855115,
+            "balance": 0.0007772455975759336
+          }
+        },
+        {
+          "seed": 67,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12868971239725469,
+            "star_share": 0.9966860972010729,
+            "balance": 0.0009665236600225881
+          }
+        },
+        {
+          "seed": 68,
+          "windows": [
+            {
+              "first": 830,
+              "last": 1000,
+              "span": 170,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1286766083381628,
+            "star_share": 0.996689296217354,
+            "balance": 0.007539891880522439
+          }
+        },
+        {
+          "seed": 69,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12869169379514495,
+            "star_share": 0.9966792977772808,
+            "balance": 0.0001775520658642293
+          }
+        },
+        {
+          "seed": 70,
+          "windows": [
+            {
+              "first": 840,
+              "last": 1120,
+              "span": 280,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12862146421420603,
+            "star_share": 0.9966548196165553,
+            "balance": 0.017975239367127145
+          }
+        },
+        {
+          "seed": 71,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12869087261306916,
+            "star_share": 0.9966877808124757,
+            "balance": 0.0002678059478847309
+          }
+        },
+        {
+          "seed": 72,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12869145332021653,
+            "star_share": 0.9966866610613319,
+            "balance": 0.00022699891008697742
+          }
+        },
+        {
+          "seed": 73,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12868825253789537,
+            "star_share": 0.9966926975213732,
+            "balance": 0.0011112954309479904
+          }
+        },
+        {
+          "seed": 74,
+          "windows": [
+            {
+              "first": 850,
+              "last": 880,
+              "span": 30,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1286863750218819,
+            "star_share": 0.9966841274898968,
+            "balance": 0.004111773201033703
+          }
+        },
+        {
+          "seed": 75,
+          "windows": [
+            {
+              "first": 820,
+              "last": 1030,
+              "span": 210,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1286723483250282,
+            "star_share": 0.9966784031169948,
+            "balance": 0.009203864034578138
+          }
+        },
+        {
+          "seed": 76,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1286899059151773,
+            "star_share": 0.9966536660465007,
+            "balance": 0.0007864487085258195
+          }
+        },
+        {
+          "seed": 77,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12869132003069964,
+            "star_share": 0.9966869349832784,
+            "balance": 0.0010858393711299403
+          }
+        },
+        {
+          "seed": 78,
+          "windows": [
+            {
+              "first": 830,
+              "last": 970,
+              "span": 140,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12868130864275493,
+            "star_share": 0.9966816510342882,
+            "balance": 0.006349844584918555
+          }
+        },
+        {
+          "seed": 79,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.1286893330552659,
+            "star_share": 0.9966930610525099,
+            "balance": 0.0005666745248420919
+          }
+        },
+        {
+          "seed": 80,
+          "windows": [
+            {
+              "first": 830,
+              "last": 1100,
+              "span": 270,
+              "through_end": false
+            }
+          ],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12863816769938813,
+            "star_share": 0.9966613066306559,
+            "balance": 0.015718291345171873
+          }
+        },
+        {
+          "seed": 81,
+          "windows": [],
+          "final": {
+            "time": 1800,
+            "family": "roll",
+            "rms": 0.12869159268141553,
+            "star_share": 0.9966865748145839,
+            "balance": 0.00034972199610585063
+          }
+        }
+      ],
+      "summary": {
+        "count": 32,
+        "ever": 7,
+        "through_end": 0,
+        "rolls": 32,
+        "endpoints": {
+          "roll": 32
+        },
+        "median_longest_span": 210,
+        "both": 7,
+        "lost": 0,
+        "gained": 0,
+        "disagreements": 0,
+        "endpoint_disagreements": 0,
+        "median_span_delta": 10,
+        "max_abs_span_delta": 20
+      }
+    }
+  ]
+}

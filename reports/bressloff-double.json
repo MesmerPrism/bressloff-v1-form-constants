@@ -1,0 +1,50 @@
+{
+  "format": "bressloff-double-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "one antiperiodic sector of the oversampled Jacobian",
+  "public_claim_level": "conditional numerical diagnostic",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated summary metrics only",
+  "kind": "even",
+  "kernel": "finite",
+  "bias": 0.01,
+  "cell_degrees": 120,
+  "cells": [
+    2,
+    1
+  ],
+  "shift": [
+    0.5,
+    0.0
+  ],
+  "excess": 0.1,
+  "n": 99,
+  "p": 297,
+  "m": 48,
+  "retained": [
+    199,
+    99
+  ],
+  "response": [
+    594,
+    297
+  ],
+  "field": {
+    "x": 0.0036341462471354427,
+    "native_y": -0.21089128542347102,
+    "y": 0.21089128542347102,
+    "ratio": 0.017232320623576523,
+    "mode_rms": 0.00370239292836255,
+    "residual": 5.3484994211316916e-14
+  },
+  "rate": -0.0018639487160286691,
+  "eigen_residual": 5.92158354407309e-14,
+  "lift_error": 1.1364006920749562e-15,
+  "base_residual": 6.551703624069205e-14,
+  "finite_difference_residual": 2.400903219696337e-10,
+  "seed": 42,
+  "amplitude": 1e-05,
+  "reference": "bressloff-oversample-stability-v1"
+}

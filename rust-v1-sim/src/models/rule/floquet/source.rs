@@ -49,7 +49,8 @@ pub(crate) fn apply_rule_figure8_source_comparison(
         };
         return RuleFloquetSourceCurveComparisonSummary {
             status,
-            source_curve_file: source_curve_file.map(|path| path.display().to_string()),
+            source_curve_file: source_curve_file
+                .map(|path| path.to_string_lossy().replace('\\', "/")),
             source_curve_count: 0,
             compared_curve_count: 0,
             mean_rms_wave_number_error: None,
@@ -99,7 +100,7 @@ pub(crate) fn apply_rule_figure8_source_comparison(
         } else {
             "no-overlapping-source-curves"
         },
-        source_curve_file: source_curve_file.map(|path| path.display().to_string()),
+        source_curve_file: source_curve_file.map(|path| path.to_string_lossy().replace('\\', "/")),
         source_curve_count: source.curves.len(),
         compared_curve_count,
         mean_rms_wave_number_error,

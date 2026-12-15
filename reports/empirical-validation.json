@@ -1,0 +1,832 @@
+{
+  "format": "empirical-validation-v1",
+  "model_family": "rule_flicker_ei",
+  "source_key": "amaya_2023_pearson_2016_gulbinaite_2024",
+  "implementation_status": "independent_comparisons",
+  "public_claim_level": "diagnostic",
+  "rights_status": "aggregates_and_generated_metrics_only",
+  "calibration_claim_allowed": false,
+  "amaya": {
+    "observed": {
+      "cells": [
+        {
+          "mode": "R",
+          "hz": 3,
+          "score": 13.2125,
+          "sem": 3.55873069292084,
+          "n": 20
+        },
+        {
+          "mode": "R",
+          "hz": 8,
+          "score": 42.8125,
+          "sem": 5.081891063011464,
+          "n": 20
+        },
+        {
+          "mode": "R",
+          "hz": 10,
+          "score": 58.95,
+          "sem": 4.909396200413201,
+          "n": 20
+        },
+        {
+          "mode": "R",
+          "hz": 18,
+          "score": 57.90625,
+          "sem": 3.793496371475098,
+          "n": 20
+        },
+        {
+          "mode": "N",
+          "hz": 3,
+          "score": 13.1,
+          "sem": 2.5988294429770127,
+          "n": 20
+        },
+        {
+          "mode": "N",
+          "hz": 8,
+          "score": 37.83125,
+          "sem": 4.216960146632818,
+          "n": 20
+        },
+        {
+          "mode": "N",
+          "hz": 10,
+          "score": 44.48125,
+          "sem": 4.871466963686551,
+          "n": 20
+        },
+        {
+          "mode": "N",
+          "hz": 18,
+          "score": 45.15625,
+          "sem": 4.015490922910135,
+          "n": 20
+        },
+        {
+          "mode": "F",
+          "hz": 3,
+          "score": 14.93125,
+          "sem": 3.413191261681037,
+          "n": 20
+        },
+        {
+          "mode": "F",
+          "hz": 8,
+          "score": 26.09375,
+          "sem": 4.831357236503064,
+          "n": 20
+        },
+        {
+          "mode": "F",
+          "hz": 10,
+          "score": 24.13125,
+          "sem": 5.214790098654625,
+          "n": 20
+        },
+        {
+          "mode": "F",
+          "hz": 18,
+          "score": 36.31875,
+          "sem": 4.004525349280026,
+          "n": 20
+        }
+      ],
+      "workbook_sha256": "c75c497b541aae246b3cc9cd2fa41eb5004e89e15ae44127d9dc28d499257f7b"
+    },
+    "probes": [
+      {
+        "dt_ms": 0.5,
+        "effective_drive": 0.6,
+        "mean_contrast": [
+          4.748632904537897e-05,
+          0.10287873881703499,
+          4.776871398272972e-05,
+          0.14525154693517073,
+          1.4131869210747038e-06,
+          1.0245973697751018e-06,
+          9.924476572424422e-10,
+          6.427953793448039e-05,
+          2.5623327656039873e-07,
+          1.3246807208791524e-06,
+          1.027101562147636e-06,
+          7.461388622147134e-07
+        ],
+        "seed_sd": [
+          1.5754769135545725e-05,
+          0.0028823408824296803,
+          2.292023010921023e-05,
+          1.2959859952970155e-13,
+          8.95770507766728e-07,
+          1.749140884075908e-06,
+          1.0609714605849668e-09,
+          6.954762727868546e-05,
+          1.759855387258898e-07,
+          1.3072291141471992e-06,
+          1.7707347972736926e-06,
+          9.184315258577788e-07
+        ],
+        "rank_correlation": 0.3846153846153847,
+        "agreement_count": 7,
+        "comparison_count": 8
+      },
+      {
+        "dt_ms": 0.25,
+        "effective_drive": 0.6,
+        "mean_contrast": [
+          2.2465089111592887e-05,
+          0.07550342843055508,
+          1.2104487512005576e-05,
+          0.13919341882545186,
+          1.2992311655585791e-06,
+          8.966791312078539e-07,
+          1.480031151885435e-09,
+          5.022642633168007e-05,
+          1.2453434409329861e-07,
+          1.179613530301685e-06,
+          3.9731099247164166e-07,
+          4.223247172397725e-07
+        ],
+        "seed_sd": [
+          7.5159947941489966e-06,
+          0.012809939351147366,
+          3.673812780402423e-06,
+          3.340482365400157e-13,
+          5.732569154941415e-07,
+          1.5531706889743642e-06,
+          1.1060152614624787e-09,
+          5.5673816255787734e-05,
+          8.051705889782678e-08,
+          1.673334841446303e-06,
+          5.301092534984745e-07,
+          5.541951141663305e-07
+        ],
+        "rank_correlation": 0.34965034965034975,
+        "agreement_count": 7,
+        "comparison_count": 8
+      },
+      {
+        "dt_ms": 0.5,
+        "effective_drive": 0.36,
+        "mean_contrast": [
+          1.8185315878673388e-06,
+          0.00031690244483996487,
+          2.8262573677925633e-09,
+          0.1292992922445247,
+          5.389869863037654e-06,
+          3.9662829557431765e-07,
+          1.4819405401541848e-06,
+          8.476552592354466e-05,
+          1.4893178026232073e-06,
+          6.854014960304692e-06,
+          3.3381955078866345e-07,
+          2.46138671219312e-06
+        ],
+        "seed_sd": [
+          6.300136742454295e-07,
+          0.0001525607926220605,
+          6.623418800591311e-10,
+          1.0654803048235207e-10,
+          4.41772696304163e-06,
+          1.1512029384935869e-07,
+          1.5044695683736354e-06,
+          9.514642165859598e-05,
+          1.3623273243233068e-06,
+          3.5855866591435043e-06,
+          2.4290044790610864e-07,
+          1.893886186193224e-06
+        ],
+        "rank_correlation": 0.08391608391608392,
+        "agreement_count": 4,
+        "comparison_count": 8
+      }
+    ]
+  },
+  "pearson": {
+    "reported_mm_s": 56,
+    "projection": "Horton-Hoyt",
+    "rows": [
+      {
+        "radius_deg": 6.19,
+        "reported_deg_s": 34,
+        "path_mm": 96.95208429249863,
+        "full_turn_at_56mm_s": 1.731287219508904,
+        "half_turn_at_56mm_s": 0.865643609754452,
+        "mm_s_from_visual_arc": 84.75504322766571,
+        "probes": [
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 0,
+            "contrast": 0.00011040286245148058,
+            "fundamental": 0.17398661231293702,
+            "spacing_cells": 48.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 8.392412348297502e-05,
+              "sideband_asymmetry": 1.3398755624917098e-05,
+              "speed_mm_s": null
+            }
+          },
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 1,
+            "contrast": 5.128773265087512e-05,
+            "fundamental": 0.17399018610204658,
+            "spacing_cells": 48.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 3.5399338767012724e-05,
+              "sideband_asymmetry": 0.00020578001805628598,
+              "speed_mm_s": null
+            }
+          },
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 2,
+            "contrast": 5.7745370798634104e-05,
+            "fundamental": 0.17398986329083266,
+            "spacing_cells": 48.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 4.045912282585599e-05,
+              "sideband_asymmetry": 0.00028739829174258204,
+              "speed_mm_s": null
+            }
+          },
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 3,
+            "contrast": 9.563375572342535e-05,
+            "fundamental": 0.17398806741427073,
+            "spacing_cells": 48.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 7.122108660847511e-05,
+              "sideband_asymmetry": 2.678653393537046e-05,
+              "speed_mm_s": null
+            }
+          }
+        ]
+      },
+      {
+        "radius_deg": 7.96,
+        "reported_deg_s": 33,
+        "path_mm": 99.33925169702485,
+        "full_turn_at_56mm_s": 1.7739152088754437,
+        "half_turn_at_56mm_s": 0.8869576044377219,
+        "mm_s_from_visual_arc": 65.54535017221583,
+        "probes": [
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 0,
+            "contrast": 0.00011514410421623878,
+            "fundamental": 0.17398631982018975,
+            "spacing_cells": 49.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 8.7665859582463e-05,
+              "sideband_asymmetry": 3.8018600923853725e-06,
+              "speed_mm_s": null
+            }
+          },
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 1,
+            "contrast": 5.654973252784378e-05,
+            "fundamental": 0.17398971429162366,
+            "spacing_cells": 49.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 4.068852829293466e-05,
+              "sideband_asymmetry": 0.00013070264058668272,
+              "speed_mm_s": null
+            }
+          },
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 2,
+            "contrast": 6.697170756530846e-05,
+            "fundamental": 0.17399030991286438,
+            "spacing_cells": 49.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 4.859109227891399e-05,
+              "sideband_asymmetry": 0.000181891286759875,
+              "speed_mm_s": null
+            }
+          },
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 3,
+            "contrast": 8.47212462483206e-05,
+            "fundamental": 0.1739876987482374,
+            "spacing_cells": 49.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 6.315249848637698e-05,
+              "sideband_asymmetry": 2.8638046742519766e-05,
+              "speed_mm_s": null
+            }
+          }
+        ]
+      },
+      {
+        "radius_deg": 9.67,
+        "reported_deg_s": 33,
+        "path_mm": 100.87527382182152,
+        "full_turn_at_56mm_s": 1.80134417538967,
+        "half_turn_at_56mm_s": 0.900672087694835,
+        "mm_s_from_visual_arc": 54.788867562380034,
+        "probes": [
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 0,
+            "contrast": 0.00010879452804347696,
+            "fundamental": 0.17398639459515097,
+            "spacing_cells": 50.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 8.278307454819643e-05,
+              "sideband_asymmetry": 4.316660174682835e-06,
+              "speed_mm_s": null
+            }
+          },
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 1,
+            "contrast": 4.332371333422076e-05,
+            "fundamental": 0.17399083919396144,
+            "spacing_cells": 50.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 2.8027171630413126e-05,
+              "sideband_asymmetry": 0.0002692814886636514,
+              "speed_mm_s": null
+            }
+          },
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 2,
+            "contrast": 6.893813054359217e-05,
+            "fundamental": 0.17399035695597584,
+            "spacing_cells": 50.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 4.9814651035860795e-05,
+              "sideband_asymmetry": 0.00015945693987608358,
+              "speed_mm_s": null
+            }
+          },
+          {
+            "hz": 10,
+            "mode": "R",
+            "seed": 3,
+            "contrast": 0.00010143741228665308,
+            "fundamental": 0.1739893906216299,
+            "spacing_cells": 50.5,
+            "propagation": {
+              "cycles": 2,
+              "peak_hz": -10.0,
+              "peak_rms": 7.493863911182982e-05,
+              "sideband_asymmetry": 2.721122385662973e-05,
+              "speed_mm_s": null
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "mouse": {
+    "reported_hz": [
+      8,
+      15,
+      33
+    ],
+    "reported_spacing_mm_at_30hz": 1.0,
+    "ring_resonances_hz": [
+      3,
+      8,
+      11,
+      21,
+      26
+    ],
+    "responses": [
+      {
+        "hz": 2,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 4.599232826311013e-06,
+        "fundamental": 0.044160593169145626,
+        "spacing_cells": null
+      },
+      {
+        "hz": 3,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 3.5418565948391015e-05,
+        "fundamental": 0.053956909092284136,
+        "spacing_cells": 16.0
+      },
+      {
+        "hz": 4,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.030129015655609357,
+        "fundamental": 0.053328667714123826,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 5,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 2.588796919758393e-07,
+        "fundamental": 0.05331956513910245,
+        "spacing_cells": null
+      },
+      {
+        "hz": 6,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 9.536777278519416e-08,
+        "fundamental": 0.10053630836345186,
+        "spacing_cells": null
+      },
+      {
+        "hz": 7,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.002409740436173788,
+        "fundamental": 0.11385863239074125,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 8,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.10586920388540816,
+        "fundamental": 0.1318915456832598,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 9,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.039764780330422106,
+        "fundamental": 0.1299760921422766,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 10,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 4.4526239529571525e-05,
+        "fundamental": 0.1739839620947051,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 11,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 8.09830056878454e-14,
+        "fundamental": 0.2789267171501771,
+        "spacing_cells": null
+      },
+      {
+        "hz": 12,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 2.996981344923411e-12,
+        "fundamental": 0.26843358448098453,
+        "spacing_cells": null
+      },
+      {
+        "hz": 13,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 2.3374991547952657e-09,
+        "fundamental": 0.24812025463385953,
+        "spacing_cells": null
+      },
+      {
+        "hz": 14,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 6.084674059572971e-06,
+        "fundamental": 0.22423418408775897,
+        "spacing_cells": null
+      },
+      {
+        "hz": 15,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.04797892965502472,
+        "fundamental": 0.19596209665991043,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 16,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.11985768473951429,
+        "fundamental": 0.15824103810153234,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 17,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.13731832388287718,
+        "fundamental": 0.13314589724855985,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 18,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.14525154693527478,
+        "fundamental": 0.111422921655171,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 19,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.1457708531056451,
+        "fundamental": 0.09281414267062943,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 20,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.13959751106735505,
+        "fundamental": 0.07797938179252278,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 21,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.11647016924371432,
+        "fundamental": 0.10328698396442688,
+        "spacing_cells": 32.0
+      },
+      {
+        "hz": 22,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.11106845567286014,
+        "fundamental": 0.09425424678061038,
+        "spacing_cells": 32.0
+      },
+      {
+        "hz": 23,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.10292731067010824,
+        "fundamental": 0.08516582308271639,
+        "spacing_cells": 32.0
+      },
+      {
+        "hz": 24,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0927851061650066,
+        "fundamental": 0.07618579878337531,
+        "spacing_cells": 32.0
+      },
+      {
+        "hz": 25,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.09424241507777137,
+        "fundamental": 0.07855659456065849,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 26,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 1.6658602725935987e-07,
+        "fundamental": 0.07945606440608437,
+        "spacing_cells": null
+      },
+      {
+        "hz": 27,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 1.2554295451046077e-05,
+        "fundamental": 0.07249350375654386,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 28,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0002290067877884964,
+        "fundamental": 0.06501667513603307,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 29,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0017095344700090915,
+        "fundamental": 0.057359293826035634,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 30,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.010718176992662054,
+        "fundamental": 0.049820804832352246,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 31,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.016859475007776903,
+        "fundamental": 0.043191318592816746,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 32,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 1.3352012360532433e-05,
+        "fundamental": 0.03803158852107141,
+        "spacing_cells": 21.333333333333332
+      },
+      {
+        "hz": 33,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.00011799547923489324,
+        "fundamental": 0.03542458801891385,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 34,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.00020187211272855397,
+        "fundamental": 0.03381807743102329,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 35,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.00029797107590611983,
+        "fundamental": 0.03213936891499971,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 36,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.00041574944838871627,
+        "fundamental": 0.03088458878594337,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 37,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0005259971137014194,
+        "fundamental": 0.029633954519107455,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 38,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0006105496504292308,
+        "fundamental": 0.02844122137973972,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 39,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0007114281232122404,
+        "fundamental": 0.027431882331916957,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 40,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0011593991930818274,
+        "fundamental": 0.026592101973645362,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 41,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0008657064475909521,
+        "fundamental": 0.025612927781123066,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 42,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0011260103993115174,
+        "fundamental": 0.024792059074843983,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 43,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0027445821926035748,
+        "fundamental": 0.024047401648596575,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 44,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.001363130888987112,
+        "fundamental": 0.02324791837553877,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 45,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.001415185233330487,
+        "fundamental": 0.022585967023578887,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 46,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0018865315830895219,
+        "fundamental": 0.02195648803140415,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 47,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.002045073420024699,
+        "fundamental": 0.021359009587088352,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 48,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.00207758642914547,
+        "fundamental": 0.020786321807030814,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 49,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0023355151503813903,
+        "fundamental": 0.020257958400237835,
+        "spacing_cells": 64.0
+      },
+      {
+        "hz": 50,
+        "mode": "R",
+        "seed": 0,
+        "contrast": 0.0023457945203444112,
+        "fundamental": 0.01985507760668909,
+        "spacing_cells": 64.0
+      }
+    ]
+  }
+}

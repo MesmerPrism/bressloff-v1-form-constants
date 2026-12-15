@@ -1,0 +1,406 @@
+{
+  "format": "temporal-observations-v1",
+  "model_family": "rule_orientation_reduced_hybrid",
+  "source_key": "hewitt_2026_osf_2np9g",
+  "implementation_status": "paired_observation_check",
+  "public_claim_level": "diagnostic",
+  "rights_status": "group_statistics_only",
+  "calibration_claim_allowed": false,
+  "frequencies_hz": [
+    2.5,
+    5,
+    8,
+    11,
+    16,
+    24,
+    40,
+    80
+  ],
+  "bootstrap": {
+    "unit": "participant",
+    "replicates": 10000,
+    "seed": 20261212,
+    "interval": "paired percentile 95 percent",
+    "ties": "divide one unit equally among group maxima in a resample"
+  },
+  "samples": {
+    "included": {
+      "metrics": {
+        "geometric": {
+          "n": 51,
+          "square_means": [
+            2.300653594771242,
+            3.3464052287581696,
+            4.0392156862745106,
+            4.183006535947712,
+            4.431372549019608,
+            4.143790849673202,
+            3.790849673202613,
+            1.3137254901960784
+          ],
+          "sine_11_mean": 4.0849673202614385,
+          "waveform_11_square_minus_sine": {
+            "mean": 0.09803921568627452,
+            "paired_ci95": [
+              -0.24836601307189546,
+              0.4509803921568627
+            ],
+            "positive": 18,
+            "tied": 16,
+            "negative": 17
+          },
+          "individual_peaks": {
+            "sole_count": [
+              1,
+              0,
+              4,
+              3,
+              5,
+              1,
+              2,
+              0
+            ],
+            "including_ties_count": [
+              6,
+              12,
+              20,
+              24,
+              34,
+              22,
+              16,
+              0
+            ],
+            "people_with_tie": 35
+          },
+          "group_peak_bootstrap": {
+            "fractional_mass": [
+              0.0,
+              0.0,
+              0.00215,
+              0.07035,
+              0.91335,
+              0.01405,
+              0.0001,
+              0.0
+            ],
+            "tie_fraction": 0.0081
+          },
+          "square_contrasts": {
+            "11_minus_40": {
+              "mean": 0.392156862745098,
+              "paired_ci95": [
+                0.026143790849673155,
+                0.7712418300653594
+              ],
+              "positive": 27,
+              "tied": 9,
+              "negative": 15
+            },
+            "11_minus_80": {
+              "mean": 2.869281045751634,
+              "paired_ci95": [
+                2.522875816993464,
+                3.1895424836601305
+              ],
+              "positive": 48,
+              "tied": 1,
+              "negative": 2
+            },
+            "16_minus_24": {
+              "mean": 0.28758169934640526,
+              "paired_ci95": [
+                0.013071895424836603,
+                0.5620915032679739
+              ],
+              "positive": 20,
+              "tied": 20,
+              "negative": 11
+            }
+          }
+        },
+        "detail": {
+          "n": 51,
+          "square_means": [
+            1.594771241830065,
+            2.176470588235294,
+            2.8758169934640514,
+            3.0,
+            3.2091503267973853,
+            2.712418300653595,
+            2.366013071895425,
+            1.2352941176470589
+          ],
+          "sine_11_mean": 2.5228758169934644,
+          "waveform_11_square_minus_sine": {
+            "mean": 0.47712418300653586,
+            "paired_ci95": [
+              0.11111111111111108,
+              0.8300653594771242
+            ],
+            "positive": 29,
+            "tied": 8,
+            "negative": 14
+          },
+          "individual_peaks": {
+            "sole_count": [
+              0,
+              2,
+              5,
+              7,
+              13,
+              1,
+              0,
+              1
+            ],
+            "including_ties_count": [
+              3,
+              7,
+              16,
+              21,
+              23,
+              10,
+              6,
+              2
+            ],
+            "people_with_tie": 22
+          },
+          "group_peak_bootstrap": {
+            "fractional_mass": [
+              0.0,
+              0.0,
+              0.01625,
+              0.118,
+              0.86455,
+              0.0012,
+              0.0,
+              0.0
+            ],
+            "tie_fraction": 0.0082
+          },
+          "square_contrasts": {
+            "11_minus_40": {
+              "mean": 0.6339869281045752,
+              "paired_ci95": [
+                0.34640522875817,
+                0.9281045751633986
+              ],
+              "positive": 32,
+              "tied": 10,
+              "negative": 9
+            },
+            "11_minus_80": {
+              "mean": 1.764705882352941,
+              "paired_ci95": [
+                1.4183006535947715,
+                2.117647058823529
+              ],
+              "positive": 44,
+              "tied": 5,
+              "negative": 2
+            },
+            "16_minus_24": {
+              "mean": 0.4967320261437909,
+              "paired_ci95": [
+                0.12418300653594773,
+                0.8758169934640521
+              ],
+              "positive": 27,
+              "tied": 13,
+              "negative": 11
+            }
+          }
+        }
+      },
+      "sha256": "818c3e55e2b5b6ad6647b7ed589100bed45f52d28ece780ca7149708f3fdc14e"
+    },
+    "all": {
+      "metrics": {
+        "geometric": {
+          "n": 55,
+          "square_means": [
+            2.290909090909091,
+            3.3212121212121217,
+            4.030303030303031,
+            4.145454545454545,
+            4.442424242424242,
+            4.175757575757576,
+            3.6969696969696955,
+            1.290909090909091
+          ],
+          "sine_11_mean": 4.096969696969697,
+          "waveform_11_square_minus_sine": {
+            "mean": 0.048484848484848464,
+            "paired_ci95": [
+              -0.27893939393939393,
+              0.38787878787878793
+            ],
+            "positive": 19,
+            "tied": 17,
+            "negative": 19
+          },
+          "individual_peaks": {
+            "sole_count": [
+              1,
+              0,
+              5,
+              3,
+              5,
+              1,
+              2,
+              0
+            ],
+            "including_ties_count": [
+              6,
+              13,
+              22,
+              25,
+              37,
+              25,
+              16,
+              0
+            ],
+            "people_with_tie": 38
+          },
+          "group_peak_bootstrap": {
+            "fractional_mass": [
+              0.0,
+              0.0,
+              0.0013,
+              0.0297,
+              0.9537,
+              0.0153,
+              0.0,
+              0.0
+            ],
+            "tie_fraction": 0.005
+          },
+          "square_contrasts": {
+            "11_minus_40": {
+              "mean": 0.4484848484848484,
+              "paired_ci95": [
+                0.07272727272727271,
+                0.8424242424242423
+              ],
+              "positive": 29,
+              "tied": 10,
+              "negative": 16
+            },
+            "11_minus_80": {
+              "mean": 2.854545454545454,
+              "paired_ci95": [
+                2.527121212121212,
+                3.163636363636363
+              ],
+              "positive": 52,
+              "tied": 1,
+              "negative": 2
+            },
+            "16_minus_24": {
+              "mean": 0.26666666666666666,
+              "paired_ci95": [
+                0.018181818181818174,
+                0.5151515151515151
+              ],
+              "positive": 20,
+              "tied": 24,
+              "negative": 11
+            }
+          }
+        },
+        "detail": {
+          "n": 55,
+          "square_means": [
+            1.636363636363636,
+            2.1030303030303026,
+            2.927272727272727,
+            3.0060606060606063,
+            3.23030303030303,
+            2.8181818181818183,
+            2.315151515151515,
+            1.2424242424242424
+          ],
+          "sine_11_mean": 2.4727272727272727,
+          "waveform_11_square_minus_sine": {
+            "mean": 0.5333333333333333,
+            "paired_ci95": [
+              0.17575757575757572,
+              0.8969696969696969
+            ],
+            "positive": 32,
+            "tied": 8,
+            "negative": 15
+          },
+          "individual_peaks": {
+            "sole_count": [
+              0,
+              2,
+              6,
+              7,
+              14,
+              1,
+              0,
+              1
+            ],
+            "including_ties_count": [
+              4,
+              7,
+              19,
+              22,
+              24,
+              12,
+              6,
+              2
+            ],
+            "people_with_tie": 24
+          },
+          "group_peak_bootstrap": {
+            "fractional_mass": [
+              0.0,
+              0.0,
+              0.03253333333333334,
+              0.08646666666666668,
+              0.8766666666666666,
+              0.004333333333333334,
+              0.0,
+              0.0
+            ],
+            "tie_fraction": 0.0083
+          },
+          "square_contrasts": {
+            "11_minus_40": {
+              "mean": 0.6909090909090909,
+              "paired_ci95": [
+                0.3939393939393941,
+                1.0060606060606059
+              ],
+              "positive": 35,
+              "tied": 10,
+              "negative": 10
+            },
+            "11_minus_80": {
+              "mean": 1.7636363636363637,
+              "paired_ci95": [
+                1.4181818181818182,
+                2.1151515151515152
+              ],
+              "positive": 47,
+              "tied": 5,
+              "negative": 3
+            },
+            "16_minus_24": {
+              "mean": 0.41212121212121205,
+              "paired_ci95": [
+                0.060606060606060566,
+                0.7698484848484829
+              ],
+              "positive": 28,
+              "tied": 13,
+              "negative": 14
+            }
+          }
+        }
+      },
+      "sha256": "7612841bb3d30db9aa954dd09ddea471684af029327f2e8230045e3f5e6f014f"
+    }
+  }
+}

@@ -1,0 +1,3414 @@
+{
+  "format": "bressloff-period-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "paired grid and period sensitivity",
+  "public_claim_level": "conditional numerical diagnostic",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated fields and metrics only",
+  "excess": 0.012,
+  "dt": 1.0,
+  "reference_grids": [
+    16,
+    20
+  ],
+  "matched_checkpoints": 20,
+  "trials": [
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0,
+        "kernel": "wrapped",
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "n": 13,
+      "kind": "odd",
+      "period_factor": 1.0,
+      "mu": 0.9030800595214467,
+      "linear_rate": 0.011999999999999567,
+      "stationary_residuals": [
+        6.689093723366568e-15,
+        6.772360450213455e-15
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.4726566682320074,
+                2.99764499978068
+              ],
+              "amplitudes": [
+                0.07143009574051716,
+                0.059314945454900916,
+                0.0223115495418533
+              ],
+              "pair_share": 0.9335265927796533,
+              "third_ratio": 0.3123550278149433,
+              "balance": 0.8303915155087187,
+              "reference_delta": 3.027569888282921e-05,
+              "field_rhs": 0.00022644833263640003,
+              "target_rhs": 5.009856555306288e-05,
+              "relative_l2": 0.25919521337882473,
+              "gain": 0.9611996269394485,
+              "gain_adjusted_l2": 0.256241458928079,
+              "off_cell_l2": 0.03734370378432582,
+              "max_abs": 0.09799029269883903
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.45764350544675675,
+                2.9783965484251027
+              ],
+              "amplitudes": [
+                0.0678369629662528,
+                0.06662877508293918,
+                0.01308228375805566
+              ],
+              "pair_share": 0.9700872157595597,
+              "third_ratio": 0.19284890104180769,
+              "balance": 0.9821898294014922,
+              "reference_delta": 2.930943279692719e-05,
+              "field_rhs": 6.908838227876378e-05,
+              "target_rhs": 5.009653948799051e-05,
+              "relative_l2": 0.13930038379451593,
+              "gain": 0.9893185899535116,
+              "gain_adjusted_l2": 0.1388894384359809,
+              "off_cell_l2": 0.0028820697664913653,
+              "max_abs": 0.05127296426264075
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.4571707623017402,
+                2.977878276455104
+              ],
+              "amplitudes": [
+                0.06790200431352045,
+                0.06790072131256354,
+                0.003076192442417872
+              ],
+              "pair_share": 0.9875281051746037,
+              "third_ratio": 0.04530341149009867,
+              "balance": 0.9999811051091956,
+              "reference_delta": 2.9287184441328627e-05,
+              "field_rhs": 1.587216630618785e-05,
+              "target_rhs": 5.009651401697995e-05,
+              "relative_l2": 0.032589453482616736,
+              "gain": 0.9994125393820157,
+              "gain_adjusted_l2": 0.03258415764335351,
+              "off_cell_l2": 1.5249030490427936e-05,
+              "max_abs": 0.011818220895566233
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.4571829721891078,
+                2.977882059916042
+              ],
+              "amplitudes": [
+                0.06793791125230914,
+                0.06793789497073877,
+                0.0007135619011985117
+              ],
+              "pair_share": 0.9884931273906774,
+              "third_ratio": 0.010503147477532414,
+              "balance": 0.9999997603463211,
+              "reference_delta": 2.928744007100368e-05,
+              "field_rhs": 3.678882767810433e-06,
+              "target_rhs": 5.0096510722432156e-05,
+              "relative_l2": 0.00756178567923846,
+              "gain": 0.9999644853512588,
+              "gain_adjusted_l2": 0.007561702278653413,
+              "off_cell_l2": 9.149973217731184e-08,
+              "max_abs": 0.0027350563480182492
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.457193284990001,
+                2.9778913639422213
+              ],
+              "amplitudes": [
+                0.06793987827339125,
+                0.0679398537698145,
+                0.00016639179021054424
+              ],
+              "pair_share": 0.9885450234806613,
+              "third_ratio": 0.0024491034490962847,
+              "balance": 0.9999996393344031,
+              "reference_delta": 2.9287856356342344e-05,
+              "field_rhs": 8.512463115414071e-07,
+              "target_rhs": 5.009651045314624e-05,
+              "relative_l2": 0.0017776299736305772,
+              "gain": 0.9999941346615061,
+              "gain_adjusted_l2": 0.0017776202970992813,
+              "off_cell_l2": 5.5138810978759e-10,
+              "max_abs": 0.0006375083206496424
+            }
+          ],
+          "field": {
+            "scale": 0.14058363599638726,
+            "xy_i8": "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"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7894229385665437,
+                2.3058470272000346
+              ],
+              "amplitudes": [
+                0.07197997240144018,
+                0.051538310425895344,
+                0.03448517538378145
+              ],
+              "pair_share": 0.8546878410024085,
+              "third_ratio": 0.47909403453857774,
+              "balance": 0.7160090328801538,
+              "reference_delta": 3.051814945610591e-05,
+              "field_rhs": 0.00017794357040469688,
+              "target_rhs": 5.012984665800853e-05,
+              "relative_l2": 0.4139822657447879,
+              "gain": 0.9068181728003545,
+              "gain_adjusted_l2": 0.40316073341493625,
+              "off_cell_l2": 0.0683644733560149,
+              "max_abs": 0.1696429737628649
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7805431640807093,
+                2.320584829593117
+              ],
+              "amplitudes": [
+                0.06778366699903561,
+                0.06247857452919529,
+                0.02563167540267327
+              ],
+              "pair_share": 0.9174942670063262,
+              "third_ratio": 0.37813940345006625,
+              "balance": 0.9217349443500039,
+              "reference_delta": 3.1214829730138956e-05,
+              "field_rhs": 0.00012498318095530145,
+              "target_rhs": 5.0131373179914947e-05,
+              "relative_l2": 0.27787290037636625,
+              "gain": 0.9576257398006082,
+              "gain_adjusted_l2": 0.2745960451773934,
+              "off_cell_l2": 0.00590507306226402,
+              "max_abs": 0.09986841565637886
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7800631523161964,
+                2.321078225448706
+              ],
+              "amplitudes": [
+                0.06777490490557135,
+                0.06776327420885678,
+                0.006466887499712522
+              ],
+              "pair_share": 0.9840403529117752,
+              "third_ratio": 0.09541713866987543,
+              "balance": 0.9998283922827959,
+              "reference_delta": 3.1244343931396534e-05,
+              "field_rhs": 3.324716157688698e-05,
+              "target_rhs": 5.013138618674566e-05,
+              "relative_l2": 0.06854640683460135,
+              "gain": 0.9974147081514626,
+              "gain_adjusted_l2": 0.06849761298796905,
+              "off_cell_l2": 3.7365650981732286e-06,
+              "max_abs": 0.024744713153748075
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7800368856403721,
+                2.321079294088813
+              ],
+              "amplitudes": [
+                0.06793082752742283,
+                0.06793073036949483,
+                0.001501960916245985
+              ],
+              "pair_share": 0.9883048552655,
+              "third_ratio": 0.022110151913572112,
+              "balance": 0.9999985697520326,
+              "reference_delta": 3.124503893979285e-05,
+              "field_rhs": 7.757295733053545e-06,
+              "target_rhs": 5.0131381226098275e-05,
+              "relative_l2": 0.0159113092076061,
+              "gain": 0.9998568774228315,
+              "gain_adjusted_l2": 0.015910665477918976,
+              "off_cell_l2": 2.2003686469017637e-08,
+              "max_abs": 0.005749723238040624
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7800191311556706,
+                2.32109152545662
+              ],
+              "amplitudes": [
+                0.06793950907371435,
+                0.06793946894684064,
+                0.00034801467851131013
+              ],
+              "pair_share": 0.9885349315024486,
+              "third_ratio": 0.005122419682687349,
+              "balance": 0.999999409373511,
+              "reference_delta": 3.124591874859612e-05,
+              "field_rhs": 1.7955279379835959e-06,
+              "target_rhs": 5.013138039101887e-05,
+              "relative_l2": 0.003693545410921501,
+              "gain": 0.9999884470038505,
+              "gain_adjusted_l2": 0.0036935273424676413,
+              "off_cell_l2": 1.3248508799606457e-10,
+              "max_abs": 0.0013361065712050486
+            }
+          ],
+          "field": {
+            "scale": 0.14089790224838802,
+            "xy_i8": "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"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0,
+        "kernel": "wrapped",
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "n": 13,
+      "kind": "even",
+      "period_factor": 1.0,
+      "mu": 0.9158519474233181,
+      "linear_rate": 0.011999999999999789,
+      "stationary_residuals": [
+        3.0531133177191805e-16,
+        3.608224830031759e-16
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.2795916494312082,
+                -2.5135745469415887
+              ],
+              "amplitudes": [
+                0.07231103740436783,
+                0.045756860752534996,
+                0.04193438341008213
+              ],
+              "pair_share": 0.7840285369459841,
+              "third_ratio": 0.5799167722568056,
+              "balance": 0.6327783751277108,
+              "reference_delta": 6.420746034779046e-05,
+              "field_rhs": 0.0004260911673083076,
+              "target_rhs": 1.4575325756386694e-05,
+              "relative_l2": 0.532341236911494,
+              "gain": 0.8356381429785517,
+              "gain_adjusted_l2": 0.5045273541058479,
+              "off_cell_l2": 0.08221329143111993,
+              "max_abs": 0.25224266187860933
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.21728001463762975,
+                -2.3490247614801145
+              ],
+              "amplitudes": [
+                0.0751979355875612,
+                0.058810703817303564,
+                0.018633230883733056
+              ],
+              "pair_share": 0.9316717475043319,
+              "third_ratio": 0.24778912796131675,
+              "balance": 0.7820787014667951,
+              "reference_delta": 6.621041627459638e-05,
+              "field_rhs": 0.0003786957429268508,
+              "target_rhs": 1.4578867200758494e-05,
+              "relative_l2": 0.2372026240366541,
+              "gain": 0.9629353034385117,
+              "gain_adjusted_l2": 0.23423233412348338,
+              "off_cell_l2": 0.013261079368186312,
+              "max_abs": 0.09055817945158906
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.21647751134879017,
+                -2.34784185458827
+              ],
+              "amplitudes": [
+                0.06933207856580144,
+                0.06932649502939403,
+                5.265442087582603e-05
+              ],
+              "pair_share": 0.9641343860438429,
+              "third_ratio": 0.0007594525069063516,
+              "balance": 0.9999194667674343,
+              "reference_delta": 6.61248614250132e-05,
+              "field_rhs": 1.113461624199674e-06,
+              "target_rhs": 1.4578769475185941e-05,
+              "relative_l2": 0.0005594355072164324,
+              "gain": 0.9999985987943217,
+              "gain_adjusted_l2": 0.0005594337524249553,
+              "off_cell_l2": 2.8227203079110422e-05,
+              "max_abs": 0.00023697084243580555
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.21649993794141253,
+                -2.347865381938667
+              ],
+              "amplitudes": [
+                0.06932936381026397,
+                0.06932923588870799,
+                1.5069282040997424e-07
+              ],
+              "pair_share": 0.964134638163775,
+              "third_ratio": 2.173578583850566e-06,
+              "balance": 0.9999981548719192,
+              "reference_delta": 6.612682793338942e-05,
+              "field_rhs": 8.283843891625286e-09,
+              "target_rhs": 1.4578770675706398e-05,
+              "relative_l2": 8.476309672077157e-05,
+              "gain": 0.9999988082901659,
+              "gain_adjusted_l2": 8.475471898361143e-05,
+              "off_cell_l2": 1.5948852161880862e-07,
+              "max_abs": 6.173523704705586e-05
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.21652237922296774,
+                -2.347888894200307
+              ],
+              "amplitudes": [
+                0.06932936454054303,
+                0.06932923517591241,
+                1.0540887567641739e-07
+              ],
+              "pair_share": 0.9641346381503906,
+              "third_ratio": 1.5204073537234783e-06,
+              "balance": 0.9999981340571708,
+              "reference_delta": 6.612879384408727e-05,
+              "field_rhs": 7.83147515398649e-09,
+              "target_rhs": 1.457877187185818e-05,
+              "relative_l2": 8.475667386352015e-05,
+              "gain": 0.9999988084197945,
+              "gain_adjusted_l2": 8.474829731415113e-05,
+              "off_cell_l2": 9.032703313755231e-10,
+              "max_abs": 6.159228246212928e-05
+            }
+          ],
+          "field": {
+            "scale": 0.1341174354999867,
+            "xy_i8": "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"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9005696408656184,
+                -0.7955509759948877
+              ],
+              "amplitudes": [
+                0.07012886490936956,
+                0.06836165230020715,
+                0.0008010672348076603
+              ],
+              "pair_share": 0.9625851237714912,
+              "third_ratio": 0.011422789116049614,
+              "balance": 0.9748004960375979,
+              "reference_delta": 6.79206304514801e-05,
+              "field_rhs": 0.00010225672825867978,
+              "target_rhs": 1.4559244533368881e-05,
+              "relative_l2": 0.04373159298816797,
+              "gain": 0.9987160186993471,
+              "gain_adjusted_l2": 0.043712727366757034,
+              "off_cell_l2": 0.04075335854048984,
+              "max_abs": 0.02387515604116979
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9005409501519797,
+                -0.7957009344178222
+              ],
+              "amplitudes": [
+                0.06936120919907754,
+                0.06929575749065238,
+                4.25104310379078e-05
+              ],
+              "pair_share": 0.9641158189465528,
+              "third_ratio": 0.000612884803030123,
+              "balance": 0.9990563643687741,
+              "reference_delta": 6.791931149002621e-05,
+              "field_rhs": 7.996196465446936e-06,
+              "target_rhs": 1.4559198215909944e-05,
+              "relative_l2": 0.004524560710194009,
+              "gain": 0.9999866661057957,
+              "gain_adjusted_l2": 0.0045245410625161745,
+              "off_cell_l2": 0.0044737667368392065,
+              "max_abs": 0.002263926043819902
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9005401646156477,
+                -0.7956988665114754
+              ],
+              "amplitudes": [
+                0.06932938203967397,
+                0.06932923630575431,
+                3.5363882355944917e-07
+              ],
+              "pair_share": 0.9641346214492309,
+              "third_ratio": 5.100850651706057e-06,
+              "balance": 0.999997897948671,
+              "reference_delta": 6.791932624759861e-05,
+              "field_rhs": 4.344909174670384e-08,
+              "target_rhs": 1.4559198551392042e-05,
+              "relative_l2": 8.812448439037255e-05,
+              "gain": 0.9999989471794098,
+              "gain_adjusted_l2": 8.811819514463632e-05,
+              "off_cell_l2": 2.5159747528899384e-05,
+              "max_abs": 7.312689570398989e-05
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9005396859137839,
+                -0.7956964174197003
+              ],
+              "amplitudes": [
+                0.06932937373289316,
+                0.0693292446635139,
+                3.330287529847543e-07
+              ],
+              "pair_share": 0.9641346220407006,
+              "third_ratio": 4.8035736521697375e-06,
+              "balance": 0.9999981383160943,
+              "reference_delta": 6.791934505298956e-05,
+              "field_rhs": 6.470326786335386e-10,
+              "target_rhs": 1.4559199064597172e-05,
+              "relative_l2": 8.44459994778899e-05,
+              "gain": 0.9999989475575767,
+              "gain_adjusted_l2": 8.443944096476462e-05,
+              "off_cell_l2": 1.4249452406741683e-07,
+              "max_abs": 6.689909660020921e-05
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9005392081186648,
+                -0.7956939692303665
+              ],
+              "amplitudes": [
+                0.06932937373082941,
+                0.06932924466568721,
+                3.330124344226791e-07
+              ],
+              "pair_share": 0.964134622040692,
+              "third_ratio": 4.803338274994326e-06,
+              "balance": 0.9999981383772093,
+              "reference_delta": 6.79193638487412e-05,
+              "field_rhs": 5.982666297710926e-10,
+              "target_rhs": 1.4559199577805466e-05,
+              "relative_l2": 8.444588248565959e-05,
+              "gain": 0.9999989475583501,
+              "gain_adjusted_l2": 8.443932397308472e-05,
+              "off_cell_l2": 8.070338360815453e-10,
+              "max_abs": 6.686380903860034e-05
+            }
+          ],
+          "field": {
+            "scale": 0.13400257611586067,
+            "xy_i8": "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"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 27,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0,
+        "kernel": "wrapped",
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "n": 9,
+      "kind": "odd",
+      "period_factor": 1.0,
+      "mu": 0.9030800595214467,
+      "linear_rate": 0.011999999999999567,
+      "stationary_residuals": [
+        6.689093723366568e-15,
+        6.772360450213455e-15
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.4740198473208231,
+                2.9967483034668434
+              ],
+              "amplitudes": [
+                0.07139750590419193,
+                0.05933512032047693,
+                0.02232416509230438
+              ],
+              "pair_share": 0.9334607262547777,
+              "third_ratio": 0.31267429876697794,
+              "balance": 0.8310531239018142,
+              "reference_delta": 3.160929480963146e-05,
+              "field_rhs": 0.00022641733720748562,
+              "target_rhs": 0.0003112975349412387,
+              "relative_l2": 0.25923592520054844,
+              "gain": 0.961103848479824,
+              "gain_adjusted_l2": 0.25626740460482683,
+              "off_cell_l2": 0.0374248368650959,
+              "max_abs": 0.09688185641982051
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.4605551416140216,
+                2.9757561095083114
+              ],
+              "amplitudes": [
+                0.06781773738882159,
+                0.06663146136641172,
+                0.013104303684963185
+              ],
+              "pair_share": 0.9700353367093216,
+              "third_ratio": 0.19322826430837503,
+              "balance": 0.9825078796774279,
+              "reference_delta": 3.154008498040397e-05,
+              "field_rhs": 6.911319783913044e-05,
+              "target_rhs": 0.0003113497264042366,
+              "relative_l2": 0.13955391751119509,
+              "gain": 0.9891906414433905,
+              "gain_adjusted_l2": 0.13913374028007416,
+              "off_cell_l2": 0.0028818269433688393,
+              "max_abs": 0.05047397443202038
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.46107581276462767,
+                2.9725061760008877
+              ],
+              "amplitudes": [
+                0.06789821050668783,
+                0.06789404879077464,
+                0.003060633944681301
+              ],
+              "pair_share": 0.9875519620762364,
+              "third_ratio": 0.04507679836981617,
+              "balance": 0.999938706544957,
+              "reference_delta": 3.151858517228751e-05,
+              "field_rhs": 1.6001326866057067e-05,
+              "target_rhs": 0.0003113737347296599,
+              "relative_l2": 0.032459324387202615,
+              "gain": 0.9993306855192168,
+              "gain_adjusted_l2": 0.03245242101822248,
+              "off_cell_l2": 1.5204906887061562e-05,
+              "max_abs": 0.011763492651667378
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.46080386382787025,
+                2.9712791794733278
+              ],
+              "amplitudes": [
+                0.0679342810818896,
+                0.067931021580706,
+                0.0006743478223637974
+              ],
+              "pair_share": 0.988512585890939,
+              "third_ratio": 0.009926473227131416,
+              "balance": 0.9999520197883647,
+              "reference_delta": 3.151295489186169e-05,
+              "field_rhs": 3.7384746701577596e-06,
+              "target_rhs": 0.0003113796848012657,
+              "relative_l2": 0.0072754912949035975,
+              "gain": 0.999882411740839,
+              "gain_adjusted_l2": 0.007274540814584023,
+              "off_cell_l2": 9.126116760935173e-08,
+              "max_abs": 0.0026172218429613182
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.46023914313722664,
+                2.970409481436713
+              ],
+              "amplitudes": [
+                0.06793586828407751,
+                0.06793311005695372,
+                0.0001186741612058062
+              ],
+              "pair_share": 0.9885600291419787,
+              "third_ratio": 0.0017468557362005557,
+              "balance": 0.9999593995455796,
+              "reference_delta": 3.1510675933258036e-05,
+              "field_rhs": 9.016820756422279e-07,
+              "target_rhs": 0.000311381625633346,
+              "relative_l2": 0.001857677719991506,
+              "gain": 0.9999101798398046,
+              "gain_adjusted_l2": 0.0018555046290656067,
+              "off_cell_l2": 5.504181372076905e-10,
+              "max_abs": 0.0008769091262625858
+            }
+          ],
+          "field": {
+            "scale": 0.14013106895929406,
+            "xy_i8": "xpTBktiWB6Y5wVHSRckar+ebxpTBktiWB6Y5wVHSRckar+ebxpTBktiWB6Y5wVHSRckar+ebv5rYoAuxPcxS3UXVGLjiocOZv5rYoAuxPcxS3UXVGLjiocOZv5rYoAuxPcxS3UXVGLjiocOZ0MoJ4T/9VA1ICRrr3cm5u7W90MoJ4T/9VA1ICRrr3cm5u7W90MoJ4T/9VA1ICRrr3cm5u7W9AiU3OkxFQ0UaM9wPs/Wt9ckJAiU3OkxFQ0UaM9wPs/Wt9ckJAiU3OkxFQ0UaM9wPs/Wt9ckJLmJCZzlnFV3fQ7YoryTLOf9TLmJCZzlnFV3fQ7YoryTLOf9TLmJCZzlnFV3fQ7YoryTLOf9TQG42bBFi3Ey2M7Evz0MDXi5rQG42bBFi3Ey2M7Evz0MDXi5rQG42bBFi3Ey2M7Evz0MDXi5rPFUSR9gtsxSuDs0jBkQ1V0daPFUSR9gtsxSuDs0jBkQ1V0daPFUSR9gtsxSuDs0jBkQ1V0daGgvc77XbsNTL4AYDPCNRLEYiGgvc77XbsNTL4AYDPCNRLEYiGgvc77XbsNTL4AYDPCNRLEYi5LbAqrql0qsFwTziVPJJ6B3N5LbAqrql0qsFwTziVPJJ6B3N5LbAqrql0qsFwTziVPJJ6B3NxpTBktiWB6Y5wVHSRckar+ebxpTBktiWB6Y5wVHSRckar+ebxpTBktiWB6Y5wVHSRckar+ebv5rYoAuxPcxS3UXVGLjiocOZv5rYoAuxPcxS3UXVGLjiocOZv5rYoAuxPcxS3UXVGLjiocOZ0MoJ4T/9VA1ICRrr3cm5u7W90MoJ4T/9VA1ICRrr3cm5u7W90MoJ4T/9VA1ICRrr3cm5u7W9AiU3OkxFQ0UaM9wPs/Wt9ckJAiU3OkxFQ0UaM9wPs/Wt9ckJAiU3OkxFQ0UaM9wPs/Wt9ckJLmJCZzlnFV3fQ7YoryTLOf9TLmJCZzlnFV3fQ7YoryTLOf9TLmJCZzlnFV3fQ7YoryTLOf9TQG42bBFi3Ey2M7Evz0MDXi5rQG42bBFi3Ey2M7Evz0MDXi5rQG42bBFi3Ey2M7Evz0MDXi5rPFUSR9gtsxSuDs0jBkQ1V0daPFUSR9gtsxSuDs0jBkQ1V0daPFUSR9gtsxSuDs0jBkQ1V0daGgvc77XbsNTL4AYDPCNRLEYiGgvc77XbsNTL4AYDPCNRLEYiGgvc77XbsNTL4AYDPCNRLEYi5LbAqrql0qsFwTziVPJJ6B3N5LbAqrql0qsFwTziVPJJ6B3N5LbAqrql0qsFwTziVPJJ6B3NxpTBktiWB6Y5wVHSRckar+ebxpTBktiWB6Y5wVHSRckar+ebxpTBktiWB6Y5wVHSRckar+ebv5rYoAuxPcxS3UXVGLjiocOZv5rYoAuxPcxS3UXVGLjiocOZv5rYoAuxPcxS3UXVGLjiocOZ0MoJ4T/9VA1ICRrr3cm5u7W90MoJ4T/9VA1ICRrr3cm5u7W90MoJ4T/9VA1ICRrr3cm5u7W9AiU3OkxFQ0UaM9wPs/Wt9ckJAiU3OkxFQ0UaM9wPs/Wt9ckJAiU3OkxFQ0UaM9wPs/Wt9ckJLmJCZzlnFV3fQ7YoryTLOf9TLmJCZzlnFV3fQ7YoryTLOf9TLmJCZzlnFV3fQ7YoryTLOf9TQG42bBFi3Ey2M7Evz0MDXi5rQG42bBFi3Ey2M7Evz0MDXi5rQG42bBFi3Ey2M7Evz0MDXi5rPFUSR9gtsxSuDs0jBkQ1V0daPFUSR9gtsxSuDs0jBkQ1V0daPFUSR9gtsxSuDs0jBkQ1V0daGgvc77XbsNTL4AYDPCNRLEYiGgvc77XbsNTL4AYDPCNRLEYiGgvc77XbsNTL4AYDPCNRLEYi5LbAqrql0qsFwTziVPJJ6B3N5LbAqrql0qsFwTziVPJJ6B3N5LbAqrql0qsFwTziVPJJ6B3N"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7912901351646359,
+                2.306820235695514
+              ],
+              "amplitudes": [
+                0.07194871676602999,
+                0.05153936507677722,
+                0.034520070046778005
+              ],
+              "pair_share": 0.8543771100518021,
+              "third_ratio": 0.47978715393957355,
+              "balance": 0.7163347366483,
+              "reference_delta": 3.1423072248108396e-05,
+              "field_rhs": 0.000177920927284979,
+              "target_rhs": 0.000311505552431905,
+              "relative_l2": 0.4143561119751287,
+              "gain": 0.906587553288884,
+              "gain_adjusted_l2": 0.40348817319897845,
+              "off_cell_l2": 0.06861785196927395,
+              "max_abs": 0.1677801602428975
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7845645555730683,
+                2.3227306188396386
+              ],
+              "amplitudes": [
+                0.06773549227625221,
+                0.06248402212193321,
+                0.025711950973425143
+              ],
+              "pair_share": 0.9170450337772156,
+              "third_ratio": 0.37959347617289924,
+              "balance": 0.922470923620051,
+              "reference_delta": 3.1417567094742457e-05,
+              "field_rhs": 0.0001249355994541149,
+              "target_rhs": 0.000311541527082338,
+              "relative_l2": 0.27872724316126857,
+              "gain": 0.9573000650430578,
+              "gain_adjusted_l2": 0.27540918561936617,
+              "off_cell_l2": 0.005973375131530904,
+              "max_abs": 0.09893979686288937
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7862666376245431,
+                2.3271629014880437
+              ],
+              "amplitudes": [
+                0.06776353479251201,
+                0.06776008847368997,
+                0.006507861912773025
+              ],
+              "pair_share": 0.9839935293967125,
+              "third_ratio": 0.0960378163963807,
+              "balance": 0.999949141985692,
+              "reference_delta": 3.1416622131505375e-05,
+              "field_rhs": 3.347829601012425e-05,
+              "target_rhs": 0.0003115600944820185,
+              "relative_l2": 0.06900290925235764,
+              "gain": 0.9973011409397853,
+              "gain_adjusted_l2": 0.06895007603389736,
+              "off_cell_l2": 3.687367475721549e-06,
+              "max_abs": 0.024709916465032292
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7857208235687505,
+                2.3292573879977043
+              ],
+              "amplitudes": [
+                0.06792647430509259,
+                0.06792524530899496,
+                0.0014984148132460803
+              ],
+              "pair_share": 0.9883168439644714,
+              "third_ratio": 0.022059363872117547,
+              "balance": 0.9999819069646968,
+              "reference_delta": 3.141739540133803e-05,
+              "field_rhs": 7.869301689678543e-06,
+              "target_rhs": 0.00031156441550185093,
+              "relative_l2": 0.01593243715049814,
+              "gain": 0.9997789930401303,
+              "gain_adjusted_l2": 0.015930903938042612,
+              "off_cell_l2": 2.170513803712712e-08,
+              "max_abs": 0.005757318047928511
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.784570066905411,
+                2.3307972083265933
+              ],
+              "amplitudes": [
+                0.06793546273842217,
+                0.06793382177908497,
+                0.00032750268470707004
+              ],
+              "pair_share": 0.9885471216406783,
+              "third_ratio": 0.0048207912554902605,
+              "balance": 0.9999758453203812,
+              "reference_delta": 3.141832796480195e-05,
+              "field_rhs": 1.8852772794858713e-06,
+              "target_rhs": 0.00031156566295011926,
+              "relative_l2": 0.003728411916366667,
+              "gain": 0.9999116459353397,
+              "gain_adjusted_l2": 0.003727364713332269,
+              "off_cell_l2": 1.307647110326736e-10,
+              "max_abs": 0.0013259389812996375
+            }
+          ],
+          "field": {
+            "scale": 0.1405288323014882,
+            "xy_i8": "af9S0xK3x8Kc6p0YyT8VSFQsaf9S0xK3x8Kc6p0YyT8VSFQsaf9S0xK3x8Kc6p0YyT8VSFQsQuAis/Oqyce5Aco69VYkTEMdQuAis/Oqyce5Aco69VYkTEMdQuAis/Oqyce5Aco69VYkTEMdCr8CpPmu893zJPlTAlsLPw7+Cr8CpPmu893zJPlTAlsLPw7+Cr8CpPmu893zJPlTAlsLPw7+6a8JpiXDMgElPghZ6E/SINLd6a8JpiXDMgElPghZ6E/SINLd6a8JpiXDMgElPghZ6E/SINLd8LAxu1jmVxsvRu5PtzKj/7jM8LAxu1jmVxsvRu5PtzKj/7jM8LAxu1jmVxsvRu5PtzKj/7jMGcVf3XQBXSQWPL4ykRGS7cHNGcVf3XQBXSQWPL4ykRGS7cHNGcVf3XQBXSQWPL4ykRGS7cHNS+p5+XgISBjjHJcQgwCZ8OfkS+p5+XgISBjjHJcQgwCZ8OfkS+p5+XgISBjjHJcQgwCZ8Ofkagd/AGn6GvW094b9hgS3Ch4Magd/AGn6GvW094b9hgS3Ch4Magd/AGn6GvW094b9hgS3Ch4MdA5z8kTY5dGc5YcBnhzpMEcndA5z8kTY5dGc5YcBnhzpMEcndA5z8kTY5dGc5YcBnhzpMEcnaf9S0xK3x8Kc6p0YyT8VSFQsaf9S0xK3x8Kc6p0YyT8VSFQsaf9S0xK3x8Kc6p0YyT8VSFQsQuAis/Oqyce5Aco69VYkTEMdQuAis/Oqyce5Aco69VYkTEMdQuAis/Oqyce5Aco69VYkTEMdCr8CpPmu893zJPlTAlsLPw7+Cr8CpPmu893zJPlTAlsLPw7+Cr8CpPmu893zJPlTAlsLPw7+6a8JpiXDMgElPghZ6E/SINLd6a8JpiXDMgElPghZ6E/SINLd6a8JpiXDMgElPghZ6E/SINLd8LAxu1jmVxsvRu5PtzKj/7jM8LAxu1jmVxsvRu5PtzKj/7jM8LAxu1jmVxsvRu5PtzKj/7jMGcVf3XQBXSQWPL4ykRGS7cHNGcVf3XQBXSQWPL4ykRGS7cHNGcVf3XQBXSQWPL4ykRGS7cHNS+p5+XgISBjjHJcQgwCZ8OfkS+p5+XgISBjjHJcQgwCZ8OfkS+p5+XgISBjjHJcQgwCZ8Ofkagd/AGn6GvW094b9hgS3Ch4Magd/AGn6GvW094b9hgS3Ch4Magd/AGn6GvW094b9hgS3Ch4MdA5z8kTY5dGc5YcBnhzpMEcndA5z8kTY5dGc5YcBnhzpMEcndA5z8kTY5dGc5YcBnhzpMEcnaf9S0xK3x8Kc6p0YyT8VSFQsaf9S0xK3x8Kc6p0YyT8VSFQsaf9S0xK3x8Kc6p0YyT8VSFQsQuAis/Oqyce5Aco69VYkTEMdQuAis/Oqyce5Aco69VYkTEMdQuAis/Oqyce5Aco69VYkTEMdCr8CpPmu893zJPlTAlsLPw7+Cr8CpPmu893zJPlTAlsLPw7+Cr8CpPmu893zJPlTAlsLPw7+6a8JpiXDMgElPghZ6E/SINLd6a8JpiXDMgElPghZ6E/SINLd6a8JpiXDMgElPghZ6E/SINLd8LAxu1jmVxsvRu5PtzKj/7jM8LAxu1jmVxsvRu5PtzKj/7jM8LAxu1jmVxsvRu5PtzKj/7jMGcVf3XQBXSQWPL4ykRGS7cHNGcVf3XQBXSQWPL4ykRGS7cHNGcVf3XQBXSQWPL4ykRGS7cHNS+p5+XgISBjjHJcQgwCZ8OfkS+p5+XgISBjjHJcQgwCZ8OfkS+p5+XgISBjjHJcQgwCZ8Ofkagd/AGn6GvW094b9hgS3Ch4Magd/AGn6GvW094b9hgS3Ch4Magd/AGn6GvW094b9hgS3Ch4MdA5z8kTY5dGc5YcBnhzpMEcndA5z8kTY5dGc5YcBnhzpMEcndA5z8kTY5dGc5YcBnhzpMEcn"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 27,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0,
+        "kernel": "wrapped",
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "n": 9,
+      "kind": "even",
+      "period_factor": 1.0,
+      "mu": 0.9158519474233181,
+      "linear_rate": 0.011999999999999789,
+      "stationary_residuals": [
+        3.0531133177191805e-16,
+        3.608224830031759e-16
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.282281347649268,
+                -2.511323901601451
+              ],
+              "amplitudes": [
+                0.07230973739259916,
+                0.04576585899417481,
+                0.04193756709008847
+              ],
+              "pair_share": 0.7840575790346878,
+              "third_ratio": 0.5799712265914099,
+              "balance": 0.6329141917041301,
+              "reference_delta": 6.900595009989364e-05,
+              "field_rhs": 0.0004249785071323409,
+              "target_rhs": 0.0001052452605456512,
+              "relative_l2": 0.5322498158329396,
+              "gain": 0.8357028754546902,
+              "gain_adjusted_l2": 0.5044550330970845,
+              "off_cell_l2": 0.08189839943827819,
+              "max_abs": 0.24916850851607153
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.22407483045254778,
+                -2.343766718545376
+              ],
+              "amplitudes": [
+                0.07517049998839426,
+                0.058847028925065534,
+                0.018639291086832887
+              ],
+              "pair_share": 0.9316623584783357,
+              "third_ratio": 0.24796018504214618,
+              "balance": 0.7828473794128157,
+              "reference_delta": 6.0957776261188615e-05,
+              "field_rhs": 0.00037844044437019625,
+              "target_rhs": 0.000105030953809739,
+              "relative_l2": 0.23696653577075516,
+              "gain": 0.9630005856226006,
+              "gain_adjusted_l2": 0.23400384650896636,
+              "off_cell_l2": 0.013193277116216517,
+              "max_abs": 0.08707894182875153
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.22173675834507642,
+                -2.341628765344653
+              ],
+              "amplitudes": [
+                0.06932874007285122,
+                0.06932713726533789,
+                5.074828803037014e-05
+              ],
+              "pair_share": 0.9641276637651329,
+              "third_ratio": 0.0007319949558731835,
+              "balance": 0.9999768810523363,
+              "reference_delta": 6.06465346033713e-05,
+              "field_rhs": 1.2196878441423857e-06,
+              "target_rhs": 0.00010502869932779383,
+              "relative_l2": 0.0008578546692760316,
+              "gain": 0.999980295510066,
+              "gain_adjusted_l2": 0.000857628329557192,
+              "off_cell_l2": 2.8746560810632283e-05,
+              "max_abs": 0.00045786580169152047
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.22030758434232223,
+                -2.34028266157787
+              ],
+              "amplitudes": [
+                0.06933003903225275,
+                0.06932590525320188,
+                1.4074625069854667e-05
+              ],
+              "pair_share": 0.9641277569587766,
+              "third_ratio": 0.00020300904580923526,
+              "balance": 0.9999403753537633,
+              "reference_delta": 6.0455830678122035e-05,
+              "field_rhs": 4.698010555866092e-07,
+              "target_rhs": 0.00010502730101863865,
+              "relative_l2": 0.000692109310413039,
+              "gain": 0.9999807742912696,
+              "gain_adjusted_l2": 0.0006918422187522395,
+              "off_cell_l2": 1.6263693173139624e-07,
+              "max_abs": 0.000363597663592341
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.2188979080940746,
+                -2.3389561400129133
+              ],
+              "amplitudes": [
+                0.06933006093116457,
+                0.06932592742679776,
+                1.417770980423978e-05
+              ],
+              "pair_share": 0.9641277517063412,
+              "third_ratio": 0.0002044958509169109,
+              "balance": 0.9999403793345729,
+              "reference_delta": 6.0269862212837384e-05,
+              "field_rhs": 4.630764396165023e-07,
+              "target_rhs": 0.00010502594146774723,
+              "relative_l2": 0.000692016420615485,
+              "gain": 0.9999810132122825,
+              "gain_adjusted_l2": 0.0006917558924767882,
+              "off_cell_l2": 9.221114738553087e-10,
+              "max_abs": 0.0003628408101513658
+            }
+          ],
+          "field": {
+            "scale": 0.132936510675058,
+            "xy_i8": "pUiqK7nt0rTjnd2pwNuoHKNDpUiqK7nt0rTjnd2pwNuoHKNDpUiqK7nt0rTjnd2pwNuoHKND5D36+RC6HqIdrQfe5CnUVNda5D36+RC6HqIdrQfe5CnUVNda5D36+RC6HqIdrQfe5CnUVNdaQAhOzFSzVr1N6TEtFlsUYidGQAhOzFSzVr1N6TEtFlsUYidGQAhOzFSzVr1N6TEtFlsUYidGa9dtwG7JafNULzxZN2BKRGEMa9dtwG7JafNULzxZN2BKRGEMa9dtwG7JafNULzxZN2BKRGEMab1nyGH1TTI1WzBgREJeB2nTab1nyGH1TTI1WzBgREJeB2nTab1nyGH1TTI1WzBgREJeB2nTQrk26h8xCFsAYRBDMv9GxEitQrk26h8xCFsAYRBDMv9GxEitQrk26h8xCFsAYRBDMv9GxEit7NnVIshPwlXHOeH4ArgMnwOp7NnVIshPwlXHOeH4ArgMnwOp7NnVIshPwlXHOeH4ArgMnwOpoxOdPZtFnCuq88a4157OqLbVoxOdPZtFnCuq88a4157OqLbVoxOdPZtFnCuq88a4157OqLbVkTmRP5Mkn+23t8ifwKun2JUTkTmRP5Mkn+23t8ifwKun2JUTkTmRP5Mkn+23t8ifwKun2JUTpUiqK7nt0rTjnd2pwNuoHKNDpUiqK7nt0rTjnd2pwNuoHKNDpUiqK7nt0rTjnd2pwNuoHKND5D36+RC6HqIdrQfe5CnUVNda5D36+RC6HqIdrQfe5CnUVNda5D36+RC6HqIdrQfe5CnUVNdaQAhOzFSzVr1N6TEtFlsUYidGQAhOzFSzVr1N6TEtFlsUYidGQAhOzFSzVr1N6TEtFlsUYidGa9dtwG7JafNULzxZN2BKRGEMa9dtwG7JafNULzxZN2BKRGEMa9dtwG7JafNULzxZN2BKRGEMab1nyGH1TTI1WzBgREJeB2nTab1nyGH1TTI1WzBgREJeB2nTab1nyGH1TTI1WzBgREJeB2nTQrk26h8xCFsAYRBDMv9GxEitQrk26h8xCFsAYRBDMv9GxEitQrk26h8xCFsAYRBDMv9GxEit7NnVIshPwlXHOeH4ArgMnwOp7NnVIshPwlXHOeH4ArgMnwOp7NnVIshPwlXHOeH4ArgMnwOpoxOdPZtFnCuq88a4157OqLbVoxOdPZtFnCuq88a4157OqLbVoxOdPZtFnCuq88a4157OqLbVkTmRP5Mkn+23t8ifwKun2JUTkTmRP5Mkn+23t8ifwKun2JUTkTmRP5Mkn+23t8ifwKun2JUTpUiqK7nt0rTjnd2pwNuoHKNDpUiqK7nt0rTjnd2pwNuoHKNDpUiqK7nt0rTjnd2pwNuoHKND5D36+RC6HqIdrQfe5CnUVNda5D36+RC6HqIdrQfe5CnUVNda5D36+RC6HqIdrQfe5CnUVNdaQAhOzFSzVr1N6TEtFlsUYidGQAhOzFSzVr1N6TEtFlsUYidGQAhOzFSzVr1N6TEtFlsUYidGa9dtwG7JafNULzxZN2BKRGEMa9dtwG7JafNULzxZN2BKRGEMa9dtwG7JafNULzxZN2BKRGEMab1nyGH1TTI1WzBgREJeB2nTab1nyGH1TTI1WzBgREJeB2nTab1nyGH1TTI1WzBgREJeB2nTQrk26h8xCFsAYRBDMv9GxEitQrk26h8xCFsAYRBDMv9GxEitQrk26h8xCFsAYRBDMv9GxEit7NnVIshPwlXHOeH4ArgMnwOp7NnVIshPwlXHOeH4ArgMnwOp7NnVIshPwlXHOeH4ArgMnwOpoxOdPZtFnCuq88a4157OqLbVoxOdPZtFnCuq88a4157OqLbVoxOdPZtFnCuq88a4157OqLbVkTmRP5Mkn+23t8ifwKun2JUTkTmRP5Mkn+23t8ifwKun2JUTkTmRP5Mkn+23t8ifwKun2JUT"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9005905000003023,
+                -0.7955490013594456
+              ],
+              "amplitudes": [
+                0.07012957571624266,
+                0.06835939920170045,
+                0.0007824492293364519
+              ],
+              "pair_share": 0.9625806082084161,
+              "third_ratio": 0.011157193257554949,
+              "balance": 0.9747584881775889,
+              "reference_delta": 5.893267492932032e-05,
+              "field_rhs": 0.0001022000146273925,
+              "target_rhs": 0.00010511532348807262,
+              "relative_l2": 0.04366531689798611,
+              "gain": 0.9987067687663913,
+              "gain_adjusted_l2": 0.04364614888963205,
+              "off_cell_l2": 0.040707621959271016,
+              "max_abs": 0.02298641461335501
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9008863752390677,
+                -0.7959065111911988
+              ],
+              "amplitudes": [
+                0.06936237673076309,
+                0.06929288288868662,
+                4.132120642497482e-05
+              ],
+              "pair_share": 0.9641090272750267,
+              "third_ratio": 0.0005957293906661699,
+              "balance": 0.9989981046591553,
+              "reference_delta": 5.8913324065121075e-05,
+              "field_rhs": 7.987253252963105e-06,
+              "target_rhs": 0.0001051150692033708,
+              "relative_l2": 0.004570440131140705,
+              "gain": 0.9999740128942792,
+              "gain_adjusted_l2": 0.004570366248090389,
+              "off_cell_l2": 0.0044670697279140205,
+              "max_abs": 0.0023124894696306825
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9017004118578401,
+                -0.7964213607571045
+              ],
+              "amplitudes": [
+                0.0693304798913614,
+                0.06932643717646404,
+                1.4089799856522538e-05
+              ],
+              "pair_share": 0.9641277274646359,
+              "third_ratio": 0.00020322663103732722,
+              "balance": 0.9999416892122528,
+              "reference_delta": 5.889180804580689e-05,
+              "field_rhs": 2.3319417652823544e-07,
+              "target_rhs": 0.000105115493884749,
+              "relative_l2": 0.0006998114716277456,
+              "gain": 0.9999863238655469,
+              "gain_adjusted_l2": 0.0006996778216749463,
+              "off_cell_l2": 2.514316837279219e-05,
+              "max_abs": 0.0003932718513173228
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9024980827941549,
+                -0.7969183140369519
+              ],
+              "amplitudes": [
+                0.06933047697436957,
+                0.0693264506311192,
+                1.410726206221692e-05
+              ],
+              "pair_share": 0.9641277269606782,
+              "third_ratio": 0.00020347850870018047,
+              "balance": 0.9999419253490516,
+              "reference_delta": 5.887219212717749e-05,
+              "field_rhs": 2.2352762333497895e-07,
+              "target_rhs": 0.00010511593651694255,
+              "relative_l2": 0.0006994197476095851,
+              "gain": 0.999986382885664,
+              "gain_adjusted_l2": 0.0006992871746171683,
+              "off_cell_l2": 1.4251551273698135e-07,
+              "max_abs": 0.0003885688297675105
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9032793761686388,
+                -0.7973981810644429
+              ],
+              "amplitudes": [
+                0.06933048237076526,
+                0.06932645522468056,
+                1.4104881657729968e-05
+              ],
+              "pair_share": 0.9641277260611983,
+              "third_ratio": 0.00020344415869342925,
+              "balance": 0.9999419137737544,
+              "reference_delta": 5.885435665245289e-05,
+              "field_rhs": 2.1806307753461384e-07,
+              "target_rhs": 0.00010511639464271918,
+              "relative_l2": 0.0006994425963499554,
+              "gain": 0.9999864388089135,
+              "gain_adjusted_l2": 0.0006993111144454625,
+              "off_cell_l2": 8.078028510562726e-10,
+              "max_abs": 0.0003885872711489602
+            }
+          ],
+          "field": {
+            "scale": 0.13347377286384546,
+            "xy_i8": "qga+ue6TJJtO0VIjLGD2bsRQqga+ue6TJJtO0VIjLGD2bsRQqga+ue6TJJtO0VIjLGD2bsRQztTokwWFIqI1+CZUCnrsctE6ztTokwWFIqI1+CZUCnrsctE6ztTokwWFIqI1+CZUCnrsctE6/qf/ggGJA8EDMAJyAH/+YvwJ/qf/ggGJA8EDMAJyAH/+YvwJ/qf/ggGJA8EDMAJyAH/+YvwJFpL7hOGh0PjeVvd7EnMqOyzTFpL7hOGh0PjeVvd7EnMqOyzTFpL7hOGh0PjeVvd7EnMqOyzTEZHembXPsiXWYglxOVJTBz+3EZHembXPsiXWYglxOVJTBz+3EZHembXPsiXWYglxOVJTBz+386m0xZr7rTToVjBOXyFi5zq386m0xZr7rTToVjBOXyFi5zq386m0xZr7rTToVjBOXyFi5zq3xt+Y85UKvB4QJlcYbwJe6x7bxt+Y85UKvB4QJlcYbwJe6x7bxt+Y85UKvB4QJlcYbwJe6x7bqBORAaLw4eM75mn2bAdFGO8eqBORAaLw4eM75mn2bAdFGO8eqBORAaLw4eM75mn2bAdFGO8eoB+c6cW7Da1OyWf8VTAZUc5JoB+c6cW7Da1OyWf8VTAZUc5JoB+c6cW7Da1OyWf8VTAZUc5Jqga+ue6TJJtO0VIjLGD2bsRQqga+ue6TJJtO0VIjLGD2bsRQqga+ue6TJJtO0VIjLGD2bsRQztTokwWFIqI1+CZUCnrsctE6ztTokwWFIqI1+CZUCnrsctE6ztTokwWFIqI1+CZUCnrsctE6/qf/ggGJA8EDMAJyAH/+YvwJ/qf/ggGJA8EDMAJyAH/+YvwJ/qf/ggGJA8EDMAJyAH/+YvwJFpL7hOGh0PjeVvd7EnMqOyzTFpL7hOGh0PjeVvd7EnMqOyzTFpL7hOGh0PjeVvd7EnMqOyzTEZHembXPsiXWYglxOVJTBz+3EZHembXPsiXWYglxOVJTBz+3EZHembXPsiXWYglxOVJTBz+386m0xZr7rTToVjBOXyFi5zq386m0xZr7rTToVjBOXyFi5zq386m0xZr7rTToVjBOXyFi5zq3xt+Y85UKvB4QJlcYbwJe6x7bxt+Y85UKvB4QJlcYbwJe6x7bxt+Y85UKvB4QJlcYbwJe6x7bqBORAaLw4eM75mn2bAdFGO8eqBORAaLw4eM75mn2bAdFGO8eqBORAaLw4eM75mn2bAdFGO8eoB+c6cW7Da1OyWf8VTAZUc5JoB+c6cW7Da1OyWf8VTAZUc5JoB+c6cW7Da1OyWf8VTAZUc5Jqga+ue6TJJtO0VIjLGD2bsRQqga+ue6TJJtO0VIjLGD2bsRQqga+ue6TJJtO0VIjLGD2bsRQztTokwWFIqI1+CZUCnrsctE6ztTokwWFIqI1+CZUCnrsctE6ztTokwWFIqI1+CZUCnrsctE6/qf/ggGJA8EDMAJyAH/+YvwJ/qf/ggGJA8EDMAJyAH/+YvwJ/qf/ggGJA8EDMAJyAH/+YvwJFpL7hOGh0PjeVvd7EnMqOyzTFpL7hOGh0PjeVvd7EnMqOyzTFpL7hOGh0PjeVvd7EnMqOyzTEZHembXPsiXWYglxOVJTBz+3EZHembXPsiXWYglxOVJTBz+3EZHembXPsiXWYglxOVJTBz+386m0xZr7rTToVjBOXyFi5zq386m0xZr7rTToVjBOXyFi5zq386m0xZr7rTToVjBOXyFi5zq3xt+Y85UKvB4QJlcYbwJe6x7bxt+Y85UKvB4QJlcYbwJe6x7bxt+Y85UKvB4QJlcYbwJe6x7bqBORAaLw4eM75mn2bAdFGO8eqBORAaLw4eM75mn2bAdFGO8eqBORAaLw4eM75mn2bAdFGO8eoB+c6cW7Da1OyWf8VTAZUc5JoB+c6cW7Da1OyWf8VTAZUc5JoB+c6cW7Da1OyWf8VTAZUc5J"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0526315789473684,
+        "kernel": "wrapped",
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "n": 13,
+      "kind": "odd",
+      "period_factor": 0.95,
+      "mu": 0.9030800595214467,
+      "linear_rate": 0.011714645840673832,
+      "stationary_residuals": [
+        2.1649348980190553e-15,
+        2.1649348980190553e-15
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.5182125390295147,
+                3.018499485588896
+              ],
+              "amplitudes": [
+                0.07202195635759262,
+                0.03426655833621705,
+                0.0211941067416831
+              ],
+              "pair_share": 0.716112296404916,
+              "third_ratio": 0.2942728553005878,
+              "balance": 0.4757793327090682,
+              "reference_delta": 2.4223903295394783e-05,
+              "field_rhs": 0.00045045174715711795,
+              "target_rhs": 4.7341693689367646e-05,
+              "relative_l2": 0.6393519721738463,
+              "gain": 0.790003775788912,
+              "gain_adjusted_l2": 0.6031743949054221,
+              "off_cell_l2": 0.4799420300862147,
+              "max_abs": 0.3412653822178384
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.5152087011378598,
+                2.9814698458813007
+              ],
+              "amplitudes": [
+                0.07524650192548724,
+                0.01078576977758087,
+                0.003885158755312101
+              ],
+              "pair_share": 0.6027528276449868,
+              "third_ratio": 0.05163241686848613,
+              "balance": 0.1433391520081753,
+              "reference_delta": 2.312601153040094e-05,
+              "field_rhs": 0.0006325903205035597,
+              "target_rhs": 4.7333743837178046e-05,
+              "relative_l2": 0.861562401802593,
+              "gain": 0.636419572095249,
+              "gain_adjusted_l2": 0.7857665134308577,
+              "off_cell_l2": 0.6283364422407307,
+              "max_abs": 0.37593690170027017
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.5151693128246273,
+                2.967803364732894
+              ],
+              "amplitudes": [
+                0.07033665285784692,
+                0.0009407706708932004,
+                6.860298997869279e-08
+              ],
+              "pair_share": 0.4985702929580621,
+              "third_ratio": 9.753519280671783e-07,
+              "balance": 0.013375255043690153,
+              "reference_delta": 2.2748640046490935e-05,
+              "field_rhs": 9.426290895176681e-06,
+              "target_rhs": 4.7331501788221764e-05,
+              "relative_l2": 0.9758087788235658,
+              "gain": 0.5261936728987355,
+              "gain_adjusted_l2": 0.8645114832652906,
+              "off_cell_l2": 0.7074417830126238,
+              "max_abs": 0.37682042667402643
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.5151693145566554,
+                2.9677852198335306
+              ],
+              "amplitudes": [
+                0.07034958286636855,
+                0.0001792184237091963,
+                1.653192321618233e-08
+              ],
+              "pair_share": 0.49865944240992155,
+              "third_ratio": 2.3499674827618077e-07,
+              "balance": 0.0025475406734056663,
+              "reference_delta": 2.2748155144436292e-05,
+              "field_rhs": 1.79636763273216e-06,
+              "target_rhs": 4.7331499219904515e-05,
+              "relative_l2": 0.9809703780224618,
+              "gain": 0.520658984976183,
+              "gain_adjusted_l2": 0.867565853434948,
+              "off_cell_l2": 0.7073787692082923,
+              "max_abs": 0.3777993354760145
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.5151693120596376,
+                2.9677863400696674
+              ],
+              "amplitudes": [
+                0.07035005242910063,
+                3.413440622380184e-05,
+                6.469338244716079e-09
+              ],
+              "pair_share": 0.49866268293206184,
+              "third_ratio": 9.19592526421488e-08,
+              "balance": 0.00048520797135443187,
+              "reference_delta": 2.2748185033203416e-05,
+              "field_rhs": 3.4213980499363444e-07,
+              "target_rhs": 4.7331499378736135e-05,
+              "relative_l2": 0.981964331197327,
+              "gain": 0.5195897630124173,
+              "gain_adjusted_l2": 0.8681505874094573,
+              "off_cell_l2": 0.7073764785919254,
+              "max_abs": 0.3779816127728247
+            }
+          ],
+          "field": {
+            "scale": 0.13319611855526806,
+            "xy_i8": "kAiO+ZvzufnoByAYSyFjH2wUZv9R4jDCDqj1meyS9ZUNoC+1UtJp7XMBbgtZCzIB/PDJ4qffluWV9qMPvi7iTABhEWwRbgFn41e/PaEgmeCo18jY+eQv9VgCbgV1/W3rVtE1thGg95Xsk/GZB6gpwkvjYQJpGGImSikhI+sTugOb+43+jQudIbk93lb+ZxFtFGsGYelMxS6oDZnyub3avArGPNhh6XXveetv3FbGMq4NnPCV45bmoPm0GtI9+FMZWjBRPzlEEEDdMbAfkxOHEYobnC67RuFcA2gYax5mElf3PtQbtveo2qnH7KkYs0XGZ9l443ribtZSwSusA57kmtSf1KzlwwTmJw4/L0dGPlQmWP9T0USoMI8hhRyKI540wErpXA5lJmUuXCZKDS3pBsvgu8S8ssypJKtNv2rTeeB64mvYTMYhs/Sn06XBrb+9zdfq/A4kKEMyVyxiFmTxXcdMozaMJYUejCKjMMhE9lUeXDhYQk08OCYYA/Djy9Gyz6LdnPueUsFs2Hnnd+xm5kTWFMPjuMC3rsCr0rjt0xL3NxRSIWMdaglp51/AS58zjCCGFZAWqSHTNAZEMEpLRVU4USI8ARvb+brkpN+Z65UHmyyqa+R293L/Xv048ATf0dOv0Z3Zm+qoBMMl50YFXRVqE20CaeNavkOfKI4SigSWAbII4RgXKUIwXC1mIGAKTOwrygmt8ZzqlPOUDJ0wsFPLbgxoGFIaKhLzAsHzoO2R8pEBnxm7Nt9S/mQQbRJtAmTlUsE2pBeU/ZPtoeXA6fD2KAZSEWkScQhq9FXZM7sQpPeW7ZL0lgukLbtP2mb3WjNCOBgz4yS0EpYIiQmLFJwpuULfWgBoFG0YaQtd70bLJa4CoOag07DK0coB1DbmXfRy+XfzbuNXyzSxEJ70lOiU7ZwBrSPKRe1bDWIlL1AHS9Y8rCmRG4YYiiCdMr1J5V0IaB9pJWEcUQE23hHA67HPsrzCsuOxEbtBzmTfd+h65W/YVcMwrAmc65fcmt6l8LsQ3DMDSiRQPEhK+FnLSaU1jSSFHoskoDPESO9aFmEvXzhVMUEaI/b719XGusWq1aH0oh6uScFp1XngeuBs1lDDJ678odyey6XKtNnM9/EbGTQ6PE81XB1fw0yhNowkhRuNHaYqzj3+TSdUQVBMQ0ctMg0Q5e7C26rYneWYAZwoqU+/bNR54nnmad5IzRu67K7Krbe2tcfC4t4HAi4dSyldJGcOZ+xfny6MGYgNkgytFtonDjc5PVQ5XixZFkX2JNICs+uf5ZbwlAqbL61TxWzdeO519WLwP+IM0NrEt8OlzKLer/nKHO4/C1gaZxdsBGnkXb5IkAiO+ZvzufnoByAYSyFjH2wUZv9R4jDCDqj1meyS9ZUNoC+1UtJp7XMBbgtZCzIB/PDJ4qffluWV9qMPvi7iTABhEWwRbgFn41e/PaEgmeCo18jY+eQv9VgCbgV1/W3rVtE1thGg95Xsk/GZB6gpwkvjYQJpGGImSikhI+sTugOb+43+jQudIbk93lb+ZxFtFGsGYelMxS6oDZnyub3avArGPNhh6XXveetv3FbGMq4NnPCV45bmoPm0GtI9+FMZWjBRPzlEEEDdMbAfkxOHEYobnC67RuFcA2gYax5mElf3PtQbtveo2qnH7KkYs0XGZ9l443ribtZSwSusA57kmtSf1KzlwwTmJw4/L0dGPlQmWP9T0USoMI8hhRyKI540wErpXA5lJmUuXCZKDS3pBsvgu8S8ssypJKtNv2rTeeB64mvYTMYhs/Sn06XBrb+9zdfq/A4kKEMyVyxiFmTxXcdMozaMJYUejCKjMMhE9lUeXDhYQk08OCYYA/Djy9Gyz6LdnPueUsFs2Hnnd+xm5kTWFMPjuMC3rsCr0rjt0xL3NxRSIWMdaglp51/AS58zjCCGFZAWqSHTNAZEMEpLRVU4USI8ARvb+brkpN+Z65UHmyyqa+R293L/Xv048ATf0dOv0Z3Zm+qoBMMl50YFXRVqE20CaeNavkOfKI4SigSWAbII4RgXKUIwXC1mIGAKTOwrygmt8ZzqlPOUDJ0wsFPLbgxoGFIaKhLzAsHzoO2R8pEBnxm7Nt9S/mQQbRJtAmTlUsE2pBeU/ZPtoeXA6fD2KAZSEWkScQhq9FXZM7sQpPeW7ZL0lgukLbtP2mb3WjNCOBgz4yS0EpYIiQmLFJwpuULfWgBoFG0YaQtd70bLJa4CoOag07DK0coB1DbmXfRy+XfzbuNXyzSxEJ70lOiU7ZwBrSPKRe1bDWIlL1AHS9Y8rCmRG4YYiiCdMr1J5V0IaB9pJWEcUQE23hHA67HPsrzCsuOxEbtBzmTfd+h65W/YVcMwrAmc65fcmt6l8LsQ3DMDSiRQPEhK+FnLSaU1jSSFHoskoDPESO9aFmEvXzhVMUEaI/b719XGusWq1aH0oh6uScFp1XngeuBs1lDDJ678odyey6XKtNnM9/EbGTQ6PE81XB1fw0yhNowkhRuNHaYqzj3+TSdUQVBMQ0ctMg0Q5e7C26rYneWYAZwoqU+/bNR54nnmad5IzRu67K7Krbe2tcfC4t4HAi4dSyldJGcOZ+xfny6MGYgNkgytFtonDjc5PVQ5XixZFkX2JNICs+uf5ZbwlAqbL61TxWzdeO519WLwP+IM0NrEt8OlzKLer/nKHO4/C1gaZxdsBGnkXb5IkAiO+ZvzufnoByAYSyFjH2wUZv9R4jDCDqj1meyS9ZUNoC+1UtJp7XMBbgtZCzIB/PDJ4qffluWV9qMPvi7iTABhEWwRbgFn41e/PaEgmeCo18jY+eQv9VgCbgV1/W3rVtE1thGg95Xsk/GZB6gpwkvjYQJpGGImSikhI+sTugOb+43+jQudIbk93lb+ZxFtFGsGYelMxS6oDZnyub3avArGPNhh6XXveetv3FbGMq4NnPCV45bmoPm0GtI9+FMZWjBRPzlEEEDdMbAfkxOHEYobnC67RuFcA2gYax5mElf3PtQbtveo2qnH7KkYs0XGZ9l443ribtZSwSusA57kmtSf1KzlwwTmJw4/L0dGPlQmWP9T0USoMI8hhRyKI540wErpXA5lJmUuXCZKDS3pBsvgu8S8ssypJKtNv2rTeeB64mvYTMYhs/Sn06XBrb+9zdfq/A4kKEMyVyxiFmTxXcdMozaMJYUejCKjMMhE9lUeXDhYQk08OCYYA/Djy9Gyz6LdnPueUsFs2Hnnd+xm5kTWFMPjuMC3rsCr0rjt0xL3NxRSIWMdaglp51/AS58zjCCGFZAWqSHTNAZEMEpLRVU4USI8ARvb+brkpN+Z65UHmyyqa+R293L/Xv048ATf0dOv0Z3Zm+qoBMMl50YFXRVqE20CaeNavkOfKI4SigSWAbII4RgXKUIwXC1mIGAKTOwrygmt8ZzqlPOUDJ0wsFPLbgxoGFIaKhLzAsHzoO2R8pEBnxm7Nt9S/mQQbRJtAmTlUsE2pBeU/ZPtoeXA6fD2KAZSEWkScQhq9FXZM7sQpPeW7ZL0lgukLbtP2mb3WjNCOBgz4yS0EpYIiQmLFJwpuULfWgBoFG0YaQtd70bLJa4CoOag07DK0coB1DbmXfRy+XfzbuNXyzSxEJ70lOiU7ZwBrSPKRe1bDWIlL1AHS9Y8rCmRG4YYiiCdMr1J5V0IaB9pJWEcUQE23hHA67HPsrzCsuOxEbtBzmTfd+h65W/YVcMwrAmc65fcmt6l8LsQ3DMDSiRQPEhK+FnLSaU1jSSFHoskoDPESO9aFmEvXzhVMUEaI/b719XGusWq1aH0oh6uScFp1XngeuBs1lDDJ678odyey6XKtNnM9/EbGTQ6PE81XB1fw0yhNowkhRuNHaYqzj3+TSdUQVBMQ0ctMg0Q5e7C26rYneWYAZwoqU+/bNR54nnmad5IzRu67K7Krbe2tcfC4t4HAi4dSyldJGcOZ+xfny6MGYgNkgytFtonDjc5PVQ5XixZFkX2JNICs+uf5ZbwlAqbL61TxWzdeO519WLwP+IM0NrEt8OlzKLer/nKHO4/C1gaZxdsBGnkXb5I"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 0,
+              "phases_rad": [
+                0.12805788108856372,
+                -0.8015902177654951
+              ],
+              "amplitudes": [
+                0.07039872106155462,
+                0.004613964710038606,
+                0.0004896114338710713
+              ],
+              "pair_share": 0.5021104852216962,
+              "third_ratio": 0.006954834214146719,
+              "balance": 0.06554046210589945,
+              "reference_delta": 2.4629483354615038e-05,
+              "field_rhs": 0.00010266254164484685,
+              "target_rhs": 6.2014271714786135e-06,
+              "relative_l2": 0.9495088873697938,
+              "gain": 0.553877936977917,
+              "gain_adjusted_l2": 0.8483877636707478,
+              "off_cell_l2": 0.7049247311018925,
+              "max_abs": 0.38746607929274224
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 0,
+              "phases_rad": [
+                -0.3734107277136616,
+                -0.800301371029374
+              ],
+              "amplitudes": [
+                0.07027705724178242,
+                0.002218125969423966,
+                7.72644966054851e-07
+              ],
+              "pair_share": 0.4981722445239477,
+              "third_ratio": 1.0994270340555521e-05,
+              "balance": 0.03156259035993335,
+              "reference_delta": 2.4906782121657005e-05,
+              "field_rhs": 2.228886392063318e-05,
+              "target_rhs": 6.233226189179131e-06,
+              "relative_l2": 0.9673527574833862,
+              "gain": 0.5351955526622121,
+              "gain_adjusted_l2": 0.8594427893552014,
+              "off_cell_l2": 0.7077230992975121,
+              "max_abs": 0.37717014611321725
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 0,
+              "phases_rad": [
+                -0.400463769495956,
+                -0.8002837509936166
+              ],
+              "amplitudes": [
+                0.07034737585498145,
+                0.0004229828360097955,
+                3.4444788629211305e-08
+              ],
+              "pair_share": 0.4986445675151307,
+              "third_ratio": 4.896385715967285e-07,
+              "balance": 0.006012773481156699,
+              "reference_delta": 2.5217538114803e-05,
+              "field_rhs": 4.239442223123421e-06,
+              "target_rhs": 6.264810344914953e-06,
+              "relative_l2": 0.9793078627870233,
+              "gain": 0.5224449230837414,
+              "gain_adjusted_l2": 0.8665852723458228,
+              "off_cell_l2": 0.7073892941953102,
+              "max_abs": 0.378268936529235
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 0,
+              "phases_rad": [
+                -0.4004785564389029,
+                -0.8002837475530244
+              ],
+              "amplitudes": [
+                0.0703499914738377,
+                8.056443243064527e-05,
+                9.025881541727726e-09
+              ],
+              "pair_share": 0.4986626177736674,
+              "third_ratio": 1.2829968209853075e-07,
+              "balance": 0.0011451946296341228,
+              "reference_delta": 2.5217662388063456e-05,
+              "field_rhs": 8.075301805467147e-07,
+              "target_rhs": 6.264820795765088e-06,
+              "relative_l2": 0.9816457298640822,
+              "gain": 0.5199326022157167,
+              "gain_adjusted_l2": 0.8679632215065793,
+              "off_cell_l2": 0.7073765351902987,
+              "max_abs": 0.3785947028929647
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 0,
+              "phases_rad": [
+                -0.4004777085091352,
+                -0.8002837438105248
+              ],
+              "amplitudes": [
+                0.07035008636090508,
+                1.5344513058035727e-05,
+                4.7610536626065784e-09
+              ],
+              "pair_share": 0.4986632725960863,
+              "third_ratio": 6.76765858990102e-08,
+              "balance": 0.00021811647791470195,
+              "reference_delta": 2.5217655279612224e-05,
+              "field_rhs": 1.5380095893712482e-07,
+              "target_rhs": 6.2648201971935945e-06,
+              "relative_l2": 0.9820931596749792,
+              "gain": 0.5194510898909364,
+              "gain_adjusted_l2": 0.8682262383423477,
+              "off_cell_l2": 0.7073760723181307,
+              "max_abs": 0.3786559814102514
+            }
+          ],
+          "field": {
+            "scale": 0.133151410521746,
+            "xy_i8": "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"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0526315789473684,
+        "kernel": "wrapped",
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "n": 13,
+      "kind": "even",
+      "period_factor": 0.95,
+      "mu": 0.9158519474233181,
+      "linear_rate": 0.011758972038340643,
+      "stationary_residuals": [
+        3.1807889655510735e-13,
+        3.181344077063386e-13
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.40086757299725295,
+                -2.754275073296724
+              ],
+              "amplitudes": [
+                0.07243224870657555,
+                0.035693970687980775,
+                0.03374729301100613
+              ],
+              "pair_share": 0.716229477883934,
+              "third_ratio": 0.4659153017286136,
+              "balance": 0.49279114379808564,
+              "reference_delta": 5.392961147683055e-05,
+              "field_rhs": 0.0004604617734609504,
+              "target_rhs": 1.2950188975212684e-05,
+              "relative_l2": 0.6483848819060186,
+              "gain": 0.7716482059668476,
+              "gain_adjusted_l2": 0.6039655192976032,
+              "off_cell_l2": 0.38481192068772796,
+              "max_abs": 0.3766944972964045
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.392263865823342,
+                -2.821241534751101
+              ],
+              "amplitudes": [
+                0.07471268795824322,
+                0.02168636892149975,
+                0.005708296598157812
+              ],
+              "pair_share": 0.6134193863225049,
+              "third_ratio": 0.07640330918555853,
+              "balance": 0.2902635350721181,
+              "reference_delta": 5.285908732844687e-05,
+              "field_rhs": 0.0005209447997658036,
+              "target_rhs": 1.2945589266452743e-05,
+              "relative_l2": 0.8002245711737384,
+              "gain": 0.6826759898552142,
+              "gain_adjusted_l2": 0.7356894306447139,
+              "off_cell_l2": 0.6157829572397513,
+              "max_abs": 0.40356572436384675
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.36932663259173276,
+                2.9143208554951023
+              ],
+              "amplitudes": [
+                0.06936444646371537,
+                0.007424049469759964,
+                7.260813067553589e-07
+              ],
+              "pair_share": 0.4795875576837314,
+              "third_ratio": 1.0467629221768142e-05,
+              "balance": 0.10702960736006874,
+              "reference_delta": 5.1843443704626485e-05,
+              "field_rhs": 2.6723926161493975e-05,
+              "target_rhs": 1.2954253091249008e-05,
+              "relative_l2": 0.9645201170882222,
+              "gain": 0.5364117882713282,
+              "gain_adjusted_l2": 0.8512346418154246,
+              "off_cell_l2": 0.7195686779124413,
+              "max_abs": 0.414764966505289
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.3692784660364209,
+                2.909346206906589
+              ],
+              "amplitudes": [
+                0.06976863768234853,
+                0.003829654240912327,
+                4.387542696288007e-07
+              ],
+              "pair_share": 0.4810739890076798,
+              "third_ratio": 6.288703408921592e-06,
+              "balance": 0.054890769952374026,
+              "reference_delta": 5.170136400871076e-05,
+              "field_rhs": 1.379034274419163e-05,
+              "target_rhs": 1.2954988735266277e-05,
+              "relative_l2": 0.9862283163548118,
+              "gain": 0.5142916402353567,
+              "gain_adjusted_l2": 0.8642233387251094,
+              "off_cell_l2": 0.718585839288909,
+              "max_abs": 0.41375236942742166
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.36927819334570916,
+                2.9093205682030048
+              ],
+              "amplitudes": [
+                0.06987495993573879,
+                0.0019666105789022705,
+                2.3699101484506665e-07
+              ],
+              "pair_share": 0.4814546602328818,
+              "third_ratio": 3.391644375367339e-06,
+              "balance": 0.028144711363139008,
+              "reference_delta": 5.1700631013146984e-05,
+              "field_rhs": 7.082034039591965e-06,
+              "target_rhs": 1.2954992562111913e-05,
+              "relative_l2": 0.998018102202462,
+              "gain": 0.5020690119531641,
+              "gain_adjusted_l2": 0.8710794072025455,
+              "off_cell_l2": 0.7183338836040274,
+              "max_abs": 0.4129491298662178
+            }
+          ],
+          "field": {
+            "scale": 0.1261767060554092,
+            "xy_i8": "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"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9385311292992444,
+                -0.748240111700307
+              ],
+              "amplitudes": [
+                0.06139215659634874,
+                0.04849403124449514,
+                0.009254420962203
+              ],
+              "pair_share": 0.6657135102684054,
+              "third_ratio": 0.1507427247270444,
+              "balance": 0.7899059738745078,
+              "reference_delta": 5.4438350066543356e-05,
+              "field_rhs": 0.0004133281688233972,
+              "target_rhs": 1.296984794933705e-05,
+              "relative_l2": 0.621215831185206,
+              "gain": 0.7906666196495183,
+              "gain_adjusted_l2": 0.582768734174859,
+              "off_cell_l2": 0.5618719093471122,
+              "max_abs": 0.33799729139796564
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9578737161027762,
+                -0.590441573626355
+              ],
+              "amplitudes": [
+                0.07130042458062469,
+                0.0359465865594669,
+                0.0011162195342292907
+              ],
+              "pair_share": 0.6548813776161881,
+              "third_ratio": 0.015655159710403946,
+              "balance": 0.504156697115028,
+              "reference_delta": 5.0918424435763326e-05,
+              "field_rhs": 0.00049062632383811,
+              "target_rhs": 1.2956371207029583e-05,
+              "relative_l2": 0.6855257718804941,
+              "gain": 0.7656749068416159,
+              "gain_adjusted_l2": 0.644337797668608,
+              "off_cell_l2": 0.5787691675261102,
+              "max_abs": 0.37190650453942414
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -1.0286050737367134,
+                0.058004334650430485
+              ],
+              "amplitudes": [
+                0.06843362355951976,
+                0.012019079816423717,
+                6.792563171450328e-07
+              ],
+              "pair_share": 0.47590624672638315,
+              "third_ratio": 9.925768676478945e-06,
+              "balance": 0.175631205703585,
+              "reference_delta": 4.905261358501008e-05,
+              "field_rhs": 4.301135913787018e-05,
+              "target_rhs": 1.2955895557253664e-05,
+              "relative_l2": 0.9391310856543434,
+              "gain": 0.5616403389549648,
+              "gain_adjusted_l2": 0.8354567211053431,
+              "off_cell_l2": 0.7219983185464613,
+              "max_abs": 0.41705605456960315
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -1.0287967647089507,
+                0.06538794406313049
+              ],
+              "amplitudes": [
+                0.06952316442769516,
+                0.006267890295841245,
+                6.023345787210818e-07
+              ],
+              "pair_share": 0.48017237268377894,
+              "third_ratio": 8.663796932711777e-06,
+              "balance": 0.09015542297934263,
+              "reference_delta": 4.9086674043070976e-05,
+              "field_rhs": 2.256011403483449e-05,
+              "target_rhs": 1.2957196441552578e-05,
+              "relative_l2": 0.9713488913172077,
+              "gain": 0.5295075531037053,
+              "gain_adjusted_l2": 0.8553710349242939,
+              "off_cell_l2": 0.7191823984399799,
+              "max_abs": 0.4153490875672715
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -1.0287969485267014,
+                0.0654267821702363
+              ],
+              "amplitudes": [
+                0.06981060613137215,
+                0.003227883181145887,
+                3.386922599860988e-07
+              ],
+              "pair_share": 0.4812253631249165,
+              "third_ratio": 4.851587441437413e-06,
+              "balance": 0.04623771888001572,
+              "reference_delta": 4.908691243934591e-05,
+              "field_rhs": 1.162399687666559e-05,
+              "target_rhs": 1.2957203163364883e-05,
+              "relative_l2": 0.9899979220895735,
+              "gain": 0.5103995695716878,
+              "gain_adjusted_l2": 0.8664308406567071,
+              "off_cell_l2": 0.7184856338885431,
+              "max_abs": 0.4140456107909054
+            }
+          ],
+          "field": {
+            "scale": 0.12625523023893823,
+            "xy_i8": "mPGqv86c/pAunVTBZ/RiKkZVG23qbL1UnyeY8aq/zpz+kC6dVMFn9GIqRlUbbepsvVSfJ5jxqr/OnP6QLp1UwWf0YipGVRtt6my9VJ8np+HDr+uSFY47oVbJXgFNOipiAHPXa7ZNoxyn4cOv65IVjjuhVsleAU06KmIAc9drtk2jHKfhw6/rkhWOO6FWyV4BTToqYgBz12u2TaMcwNLhowWOJpBAp0/SSw8xSA1q6nTMZ7dGsBHA0uGjBY4mkECnT9JLDzFIDWrqdMxnt0awEcDS4aMFjiaQQKdP0ksPMUgNaup0zGe3RrAR4sYBnRuOLpM7rD3bLBsOUvJu23LKZMJAyQbixgGdG44ukzusPdssGw5S8m7bcspkwkDJBuLGAZ0bji6TO6w92ywbDlLybttyymTCQMkGCL4bmyeOLJUqrx7iBSXtV95u1XHUYdo77vwIvhubJ44slSqvHuIFJe1X3m7VcdRh2jvu/Ai+G5snjiyVKq8e4gUl7VfebtVx1GHaO+78KLotmSmOH5YOsvXq3y3VWdRv23HoX/41GPMoui2ZKY4flg6y9erfLdVZ1G/bcehf/jUY8yi6LZkpjh+WDrL16t8t1VnUb9tx6F/+NRjzPLUylyCNCJfruc71wzPHXNZw63EGXCUsOuo8tTKXII0Il+u5zvXDM8dc1nDrcQZcJSw66jy1MpcgjQiX67nO9cMzx1zWcOtxBlwlLDrqRbAtlA6M65vIxLIAszrGYeFzA28nVEUfUOFFsC2UDozrm8jEsgCzOsZh4XMDbydURR9Q4UWwLZQOjOubyMSyALM6xmHhcwNvJ1RFH1DhQ6kgkfaPzaWt06INr0LNZvVzH2lFR1wRWtdDqSCR9o/Npa3Tog2vQs1m9XMfaUVHXBFa10OpIJH2j82lrdOiDa9CzWb1cx9pRUdcEVrXOaQLkdqXsrSb45sZtErdaA5vPF5cNmgCW805pAuR2peytJvjmxm0St1oDm88Xlw2aAJbzTmkC5Hal7K0m+ObGbRK3WgObzxeXDZoAlvNKKPxl7+kncWQ8pwjv07zZillVE1sJm31VcYoo/GXv6SdxZDynCO/TvNmKWVUTWwmbfVVxiij8Ze/pJ3FkPKcI79O82YpZVRNbCZt9VXGEKjUpae3j9aN/aMo0kwPXUVUZzt1F2vtScQQqNSlp7eP1o39oyjSTA9dRVRnO3UXa+1JxBCo1KWnt4/Wjf2jKNJMD11FVGc7dRdr7UnE8re4uZXKiOOQArAk60EtSlxAdCt3D2PtNcvyt7i5lcqI45ACsCTrQS1KXEB0K3cPY+01y/K3uLmVyojjkAKwJOtBLUpcQHQrdw9j7TXL0s+hz4rYh+iZ/MUWDCxKM20teiFzD1X3Gd3Sz6HPitiH6Jn8xRYMLEozbS16IXMPVfcZ3dLPoc+K2IfomfzFFgwsSjNtLXohcw9V9xndtemS4YXfjOOp7OP9LRBgHHcheiBoGT4M9/m16ZLhhd+M46ns4/0tEGAcdyF6IGgZPgz3+bXpkuGF34zjqezj/S0QYBx3IXogaBk+DPf5ofyJ6YfcmNTC1AbgSPhuDnoecylWLR8o1hSh/Inph9yY1MLUBuBI+G4Oeh5zKVYtHyjWFKH8iemH3JjUwtQG4Ej4bg56HnMpVi0fKNYUlQWH6I/QrL/huyXLW+p1CnclZTk9Rf1AvCaVBYfoj9Csv+G7Jctb6nUKdyVlOT1F/UC8JpUFh+iP0Ky/4bsly1vqdQp3JWU5PUX9QLwmjwSL3Z6+xasAqT3BZuh2EG4zUU0fWeBOqy2PBIvdnr7FqwCpPcFm6HYQbjNRTR9Z4E6rLY8Ei92evsWrAKk9wWbodhBuM1FNH1ngTqstj/uWzrKs4ZsaoU3Aa+1xHV9FOF8DZcpSoSqP+5bOsqzhmxqhTcBr7XEdX0U4XwNlylKhKo/7ls6yrOGbGqFNwGvtcR1fRThfA2XKUqEqle2mvcud/JIvoVfGa/hlLElVHWzqartPnCKV7aa9y538ki+hV8Zr+GUsSVUdbOpqu0+cIpXtpr3LnfySL6FXxmv4ZSxJVR1s6mq7T5wiot69rueTFJA+pVvPYwZTPC9iAnHWaLFInhei3r2u55MUkD6lW89jBlM8L2ICcdZosUieF6Leva7nkxSQPqVbz2MGUzwvYgJx1mixSJ4Xt9HZpAKQJ5NGrFfYVBI5SRJp63LIY7BAqAu30dmkApAnk0asV9hUEjlJEmnrcshjsECoC7fR2aQCkCeTRqxX2FQSOUkSaetyyGOwQKgL1cf5nxmQM5dFsUrgOh0ZUfZr2W/DXrc6uwLVx/mfGZAzl0WxSuA6HRlR9mvZb8Netzq7AtXH+Z8ZkDOXRbFK4DodGVH2a9lvw163OrsC+sEWniqTNpo6tDDlFiT3VN9qz2zHW8k22/z6wRaeKpM2mjq0MOUWJPdU32rPbMdbyTbb/PrBFp4qkzaaOrQw5RYk91Tfas9sx1vJNtv8Hr8snzGUL5sjtQzo7ifaVNBpz2vWW+c1A/gevyyfMZQvmyO1DOjuJ9pU0GnPa9Zb5zUD+B6/LJ8xlC+bI7UM6O4n2lTQac9r1lvnNQP4OL84ny6THJkCtePrzCnGVMxp2mzvXA0zK/Q4vzifLpMcmQK14+vMKcZUzGnabO9cDTMr9Di/OJ8ukxyZArXj68wpxlTMadps71wNMyv0R7s5nCGQApnfusDyti2/V9Js7m4PWjIsR+9HuzmcIZACmd+6wPK2Lb9X0mzubg9aMixH70e7OZwhkAKZ37rA8rYtv1fSbO5uD1oyLEfvTLUwlwyO5Jy/w6r8rDTBXOFwCG4wU08iWOdMtTCXDI7knL/DqvysNMFc4XAIbjBTTyJY50y1MJcMjuScv8Oq/Kw0wVzhcAhuMFNPIljnR64gk/OQx6Wn0J0Iqj3LYvZxJGhLSGEVX9xHriCT85DHpafQnQiqPcti9nEkaEtIYRVf3EeuIJPzkMelp9CdCKo9y2L2cSRoS0hhFV/cO6gKk9iYrrOX4JgUsUXcZRBuP11gOGwGX9I7qAqT2Jius5fgmBSxRdxlEG4/XWA4bAZf0juoCpPYmK6zl+CYFLFF3GUQbj9dYDhsBl/SKafwmr2lm8SP7poevUnzYytjVk1uKG/6V8spp/CavaWbxI/umh69SfNjK2NWTW4ob/pXyymn8Jq9pZvEj+6aHr1J82MrY1ZNbihv+lfLEa3TqKa4jtSM+aEi0UcPWUZSaDt2Gm3ySsoRrdOopriO1Iz5oSLRRw9ZRlJoO3YabfJKyhGt06imuI7UjPmhItFHD1lGUmg7dhpt8krK8r23vZXLiOGP/a8e6zsuRl0+dCt3EmTzNtLyvbe9lcuI4Y/9rx7rOy5GXT50K3cSZPM20vK9t72Vy4jhj/2vHus7LkZdPnQrdxJk8zbS0tWh04rZh+WZ98UODCRKLW4reiJzE1X+GubS1aHTitmH5Zn3xQ4MJEotbit6InMTVf4a5tLVodOK2YflmffFDgwkSi1uK3oicxNV/hrmtfCS5IXfjOCp5uP0LQhgF3cfeSFoHj4U9wK18JLkhd+M4Knm4/QtCGAXdx95IWgePhT3ArXwkuSF34zgqebj9C0IYBd3H3khaB4+FPcCogOK7IfcmdHCzgbYSPFuCXodcipWMh4v1hyiA4rsh9yZ0cLOBthI8W4Jeh1yKlYyHi/WHKIDiuyH3JnRws4G2Ejxbgl6HXIqVjIeL9YclgqI6pDPrbzhtiTEWuR0BnckZTs8Sf1Gvi2WCojqkM+tvOG2JMRa5HQGdyRlOzxJ/Ua+LZYKiOqQz6284bYkxFrkdAZ3JGU7PEn9Rr4tkAiM4J++xqgApTu7ZeJ1DW0yUE8eXOFTrTKQCIzgn77GqAClO7tl4nUNbTJQTx5c4VOtMpAIjOCfvsaoAKU7u2XidQ1tMlBPHlzhU60ykf+X0LSr45kanUu7aehvGV1ENmECaMxXozCR/5fQtKvjmRqdS7tp6G8ZXUQ2YQJozFejMJH/l9C0q+OZGp1Lu2nobxldRDZhAmjMV6Mw"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 27,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0526315789473684,
+        "kernel": "wrapped",
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "n": 9,
+      "kind": "odd",
+      "period_factor": 0.95,
+      "mu": 0.9030800595214467,
+      "linear_rate": 0.011714645840673832,
+      "stationary_residuals": [
+        2.1649348980190553e-15,
+        2.1649348980190553e-15
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.5189864018983922,
+                3.0180644580704805
+              ],
+              "amplitudes": [
+                0.07200644166239394,
+                0.03427965542899202,
+                0.021185093773522266
+              ],
+              "pair_share": 0.7160551903727084,
+              "third_ratio": 0.2942110911805601,
+              "balance": 0.4760637331547922,
+              "reference_delta": 2.354574222749045e-05,
+              "field_rhs": 0.0004504286456219633,
+              "target_rhs": 0.00029746237643093543,
+              "relative_l2": 0.6393262802340606,
+              "gain": 0.789983168465402,
+              "gain_adjusted_l2": 0.6031351280380024,
+              "off_cell_l2": 0.4800492407446253,
+              "max_abs": 0.33511614336597434
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.5166950984340956,
+                2.980446901318708
+              ],
+              "amplitudes": [
+                0.07523689553223528,
+                0.010790772179743053,
+                0.003866435277890964
+              ],
+              "pair_share": 0.6025518788721669,
+              "third_ratio": 0.0513901490822995,
+              "balance": 0.14342394251394572,
+              "reference_delta": 2.336500330674857e-05,
+              "field_rhs": 0.0006322229357482912,
+              "target_rhs": 0.00029757634554684355,
+              "relative_l2": 0.8616187990428531,
+              "gain": 0.6363825915866391,
+              "gain_adjusted_l2": 0.7858206153460827,
+              "off_cell_l2": 0.6285088313417526,
+              "max_abs": 0.3744577428509195
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.516618338662316,
+                2.9665340381481204
+              ],
+              "amplitudes": [
+                0.07033510593438519,
+                0.0009478007587848665,
+                2.479664258369155e-06
+              ],
+              "pair_share": 0.49853734922840076,
+              "third_ratio": 3.525500140260548e-05,
+              "balance": 0.013475500551162301,
+              "reference_delta": 2.3343915394350107e-05,
+              "field_rhs": 9.50322832912664e-06,
+              "target_rhs": 0.0002975925391940645,
+              "relative_l2": 0.9757703396476928,
+              "gain": 0.5262355421062533,
+              "gain_adjusted_l2": 0.8644924561962588,
+              "off_cell_l2": 0.7074639399829956,
+              "max_abs": 0.37620907810330456
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.5166172960642395,
+                2.9665069141989497
+              ],
+              "amplitudes": [
+                0.07034823181950142,
+                0.00018005515289633314,
+                1.9091198166062336e-07
+              ],
+              "pair_share": 0.49862777582504525,
+              "third_ratio": 2.713813506364493e-06,
+              "balance": 0.0025594837032765273,
+              "reference_delta": 2.3343904745005822e-05,
+              "field_rhs": 1.8117598946287917e-06,
+              "target_rhs": 0.0002975925541239139,
+              "relative_l2": 0.9809732163660285,
+              "gain": 0.5206565381975606,
+              "gain_adjusted_l2": 0.8675713679168853,
+              "off_cell_l2": 0.7074000181559186,
+              "max_abs": 0.3772683575897581
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.5166163424005847,
+                2.966453693942365
+              ],
+              "amplitudes": [
+                0.07034870589149295,
+                3.3736141952955355e-05,
+                6.918296949225691e-07
+              ],
+              "pair_share": 0.49863103132368664,
+              "third_ratio": 9.834291706654265e-06,
+              "balance": 0.0004795559708659113,
+              "reference_delta": 2.334388318752312e-05,
+              "field_rhs": 3.451929788749925e-07,
+              "target_rhs": 0.00029759258384986457,
+              "relative_l2": 0.9819755869388207,
+              "gain": 0.519578222598769,
+              "gain_adjusted_l2": 0.8681610481081395,
+              "off_cell_l2": 0.7073977161337304,
+              "max_abs": 0.3774672241121729
+            }
+          ],
+          "field": {
+            "scale": 0.1326029704779835,
+            "xy_i8": "kAiR9bT4+w1DIGceagdO3h2y9ZjukgmePL5m53MEYgwt/97np9+U66ALyTn6XhNtCGvfVawtpM/LyhPbVfN1+nPqVMggpfWU6Jb/qjDUWAVjJ002FDDIGJcGiAuZJcVL+WYWbRFj6kS5Ep/n5aomumDWeuR021C/FqLlmNSi5L4T8T4mSUgyVvxRuTiPIIUemjHMUQVlKGUoUwcr1PK5xr6vNbBnz3vjceBFyAOvzaq3uMPa7hEcQyxfGmjpXa9AiyWGHKEq20YcV0JRRzkrDfjU16zZm/ybaNt49Wn5N+jq0LLKndmo/NEtAlcYawts31qrN4wWjAarDe8mNjZcMWEYRu0VvO+d65MImjy2bBVZISEY0gGd8438mxrFQ/hjEm4KaOJNsSGW+JnivuEH800Jbwtw91PSIKv3le2TBqM4yGH1QEgIQ8ArkhaGF5kuyFD+Zx1rG1z3OcUDqtawvti4Hchc4njtdeBTwhyi75XgmvOzJOJNFlc58lm0P4wlhR+dMdNOEGA0XThHGR3m4si4zKPxoC6yZNB74XPbS8ENptqfxqvUywEBLTY6VSVhrD6LH4gTpR7kOSlIUEJVKTv8CMflo+OVA5k6sWjTeupu6j/V972/uKnItOveHw1OIGYRa+NdkAiR9bT4+w1DIGceagdO3h2y9ZjukgmePL5m53MEYgwt/97np9+U66ALyTn6XhNtCGvfVawtpM/LyhPbVfN1+nPqVMggpfWU6Jb/qjDUWAVjJ002FDDIGJcGiAuZJcVL+WYWbRFj6kS5Ep/n5aomumDWeuR021C/FqLlmNSi5L4T8T4mSUgyVvxRuTiPIIUemjHMUQVlKGUoUwcr1PK5xr6vNbBnz3vjceBFyAOvzaq3uMPa7hEcQyxfGmjpXa9AiyWGHKEq20YcV0JRRzkrDfjU16zZm/ybaNt49Wn5N+jq0LLKndmo/NEtAlcYawts31qrN4wWjAarDe8mNjZcMWEYRu0VvO+d65MImjy2bBVZISEY0gGd8438mxrFQ/hjEm4KaOJNsSGW+JnivuEH800Jbwtw91PSIKv3le2TBqM4yGH1QEgIQ8ArkhaGF5kuyFD+Zx1rG1z3OcUDqtawvti4Hchc4njtdeBTwhyi75XgmvOzJOJNFlc58lm0P4wlhR+dMdNOEGA0XThHGR3m4si4zKPxoC6yZNB74XPbS8ENptqfxqvUywEBLTY6VSVhrD6LH4gTpR7kOSlIUEJVKTv8CMflo+OVA5k6sWjTeupu6j/V972/uKnItOveHw1OIGYRa+NdkAiR9bT4+w1DIGceagdO3h2y9ZjukgmePL5m53MEYgwt/97np9+U66ALyTn6XhNtCGvfVawtpM/LyhPbVfN1+nPqVMggpfWU6Jb/qjDUWAVjJ002FDDIGJcGiAuZJcVL+WYWbRFj6kS5Ep/n5aomumDWeuR021C/FqLlmNSi5L4T8T4mSUgyVvxRuTiPIIUemjHMUQVlKGUoUwcr1PK5xr6vNbBnz3vjceBFyAOvzaq3uMPa7hEcQyxfGmjpXa9AiyWGHKEq20YcV0JRRzkrDfjU16zZm/ybaNt49Wn5N+jq0LLKndmo/NEtAlcYawts31qrN4wWjAarDe8mNjZcMWEYRu0VvO+d65MImjy2bBVZISEY0gGd8438mxrFQ/hjEm4KaOJNsSGW+JnivuEH800Jbwtw91PSIKv3le2TBqM4yGH1QEgIQ8ArkhaGF5kuyFD+Zx1rG1z3OcUDqtawvti4Hchc4njtdeBTwhyi75XgmvOzJOJNFlc58lm0P4wlhR+dMdNOEGA0XThHGR3m4si4zKPxoC6yZNB74XPbS8ENptqfxqvUywEBLTY6VSVhrD6LH4gTpR7kOSlIUEJVKTv8CMflo+OVA5k6sWjTeupu6j/V972/uKnItOveHw1OIGYRa+Nd"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 0,
+              "phases_rad": [
+                0.12704344758790642,
+                -0.8024367573482484
+              ],
+              "amplitudes": [
+                0.07039904506891491,
+                0.0046145511243006025,
+                0.0004904279637749791
+              ],
+              "pair_share": 0.5021126587050043,
+              "third_ratio": 0.006966400798404157,
+              "balance": 0.06554849032090328,
+              "reference_delta": 2.4034816323616716e-05,
+              "field_rhs": 0.00010262043723075597,
+              "target_rhs": 6.710792202791437e-05,
+              "relative_l2": 0.9495017850807072,
+              "gain": 0.5538858601450736,
+              "gain_adjusted_l2": 0.8483846960017515,
+              "off_cell_l2": 0.7049228998792836,
+              "max_abs": 0.3861897466371116
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 0,
+              "phases_rad": [
+                -0.37363278989200704,
+                -0.8011545431374597
+              ],
+              "amplitudes": [
+                0.07027759993596196,
+                0.0022210585506070744,
+                6.828928770243886e-06
+              ],
+              "pair_share": 0.49817896016122404,
+              "third_ratio": 9.717077385207395e-05,
+              "balance": 0.03160407516236948,
+              "reference_delta": 2.374377106020939e-05,
+              "field_rhs": 2.2314599351017354e-05,
+              "target_rhs": 7.624477482684956e-05,
+              "relative_l2": 0.9673292085583362,
+              "gain": 0.5352206155170425,
+              "gain_adjusted_l2": 0.8594289684911087,
+              "off_cell_l2": 0.7077181011763689,
+              "max_abs": 0.373012588671105
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 0,
+              "phases_rad": [
+                -0.4005039298255691,
+                -0.8011291949792175
+              ],
+              "amplitudes": [
+                0.07034809259766266,
+                0.0004235252811592714,
+                8.954476505617081e-07
+              ],
+              "pair_share": 0.49865235226415777,
+              "third_ratio": 1.2728812075730106e-05,
+              "balance": 0.006020423092087406,
+              "reference_delta": 2.377184626862162e-05,
+              "field_rhs": 4.246830567895438e-06,
+              "target_rhs": 7.50612443246017e-05,
+              "relative_l2": 0.9792995357251305,
+              "gain": 0.5224539509807601,
+              "gain_adjusted_l2": 0.8665808820321419,
+              "off_cell_l2": 0.7073835341863149,
+              "max_abs": 0.375409996944991
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 0,
+              "phases_rad": [
+                -0.4000400629482638,
+                -0.801121584483484
+              ],
+              "amplitudes": [
+                0.07035071375675293,
+                8.046662226769286e-05,
+                3.6123985830937543e-07
+              ],
+              "pair_share": 0.498670416823762,
+              "third_ratio": 5.134842832702606e-06,
+              "balance": 0.0011437925497944064,
+              "reference_delta": 2.3772172606508515e-05,
+              "field_rhs": 8.093465806309415e-07,
+              "target_rhs": 7.508367950902106e-05,
+              "relative_l2": 0.9816417794260102,
+              "gain": 0.5199369327855442,
+              "gain_adjusted_l2": 0.8679614260244822,
+              "off_cell_l2": 0.7073707641510403,
+              "max_abs": 0.3758882036725925
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 0,
+              "phases_rad": [
+                -0.397503860187632,
+                -0.8011140348126881
+              ],
+              "amplitudes": [
+                0.07035080826975092,
+                1.5092320528968609e-05,
+                5.487281630220401e-07
+              ],
+              "pair_share": 0.4986710646741128,
+              "third_ratio": 7.799884273084883e-06,
+              "balance": 0.00021452945460269756,
+              "reference_delta": 2.3773412533706984e-05,
+              "field_rhs": 1.5423281492347247e-07,
+              "target_rhs": 7.520348608483172e-05,
+              "relative_l2": 0.9820903010136418,
+              "gain": 0.5194542435094921,
+              "gain_adjusted_l2": 0.8682250743330101,
+              "off_cell_l2": 0.7073703060471632,
+              "max_abs": 0.3758530499544193
+            }
+          ],
+          "field": {
+            "scale": 0.13281715838121855,
+            "xy_i8": "Xv1m3U7REtrF8pYAivic28q1/JoVkgyd4r2y7ZoWoivMLRYbVwR0AXEUUDgcXPNs62oGVjgsaRp1AGH7KgzbI6colxml9tHHAKIUkwaW2qyo0431kQW2//7nQ9hl3Wb2SCEWTvFo7m4NYkFBayx7GGwcOzP1SsFNrju8F+jgFbIkmxCW36WpxIrgiemo2+i/KbJNuk/UMQP/Od9c4mkFZT1NZix7HnEoSEMLXdtjy1bdNgwANsw/riai76uxxovehuCgzNauEZ0xoTG3DuPcHcJGyVryXDJJXhd4D3IfT0AZX+9s5Gb8TS0eU+xay0G+BcW93pHwh+yc0syvAJgblRWk7ci8/KUnrj7ZQiAwTu5u8G0GTS4bVvVr720MXT44ZQxv71nmHvLPCp0Ujwef58u9/J0TkgeZ3LSr35IFmBjAFgoBN8Nay1zlPxMMRepj6m0LZUBJayV5DmgNMyLoObM8oSqvBtrTCakalgmV26enyovpjPWu6vLRHKU/rEDFIfPuLNFS12P9YzhNaS97Hm8kQj4BVs5avErLJ/nwJb4xoxqb5qasw4rch+Kj0N60B5klmiGs/NXLDbM3vE7mUSo/YyR6GXImTEQTYOZp2F/tQx4PRttNuzOu+rW2z43khuOdzdCt/JoVkgyd4r2y7ZoWoivMLRYbVwR0AXEUUDgcXPNs62oGVjgsXv1m3U7REtrF8pYAivic28q1AKIUkwaW2qyo0431kQW2//7nQ9hl3Wb2SCEWTvFo7m4NYkFBaRp1AGH7KgzbI6colxml9tHHFbIkmxCW36WpxIrgiemo2+i/KbJNuk/UMQP/Od9c4mkFZT1Nayx7GGwcOzP1SsFNrju8F+jgNsw/riai76uxxovehuCgzNauEZ0xoTG3DuPcHcJGyVryXDJJZix7HnEoSEMLXdtjy1bdNgwAU+xay0G+BcW93pHwh+yc0syvAJgblRWk7ci8/KUnrj7ZQiAwXhd4D3IfT0AZX+9s5Gb8TS0eZQxv71nmHvLPCp0Ujwef58u9/J0TkgeZ3LSr35IFmBjAFgoBTu5u8G0GTS4bVvVr720MXT44ayV5DmgNMyLoObM8oSqvBtrTCakalgmV26enyovpjPWu6vLRN8Nay1zlPxMMRepj6m0LZUBJaS97Hm8kQj4BVs5avErLJ/nwJb4xoxqb5qasw4rch+Kj0N60HKU/rEDFIfPuLNFS12P9YzhNYyR6GXImTEQTYOZp2F/tQx4PRttNuzOu+rW2z43khuOdzdCtB5klmiGs/NXLDbM3vE7mUSo/VwR0AXEUUDgcXPNs62oGVjgsXv1m3U7REtrF8pYAivic28q1/JoVkgyd4r2y7ZoWoivMLRYbQ9hl3Wb2SCEWTvFo7m4NYkFBaRp1AGH7KgzbI6colxml9tHHAKIUkwaW2qyo0431kQW2//7nKbJNuk/UMQP/Od9c4mkFZT1Nayx7GGwcOzP1SsFNrju8F+jgFbIkmxCW36WpxIrgiemo2+i/EZ0xoTG3DuPcHcJGyVryXDJJZix7HnEoSEMLXdtjy1bdNgwANsw/riai76uxxovehuCgzNauAJgblRWk7ci8/KUnrj7ZQiAwXhd4D3IfT0AZX+9s5Gb8TS0eU+xay0G+BcW93pHwh+yc0syv/J0TkgeZ3LSr35IFmBjAFgoBTu5u8G0GTS4bVvVr720MXT44ZQxv71nmHvLPCp0Ujwef58u9CakalgmV26enyovpjPWu6vLRN8Nay1zlPxMMRepj6m0LZUBJayV5DmgNMyLoObM8oSqvBtrTJb4xoxqb5qasw4rch+Kj0N60HKU/rEDFIfPuLNFS12P9YzhNaS97Hm8kQj4BVs5avErLJ/nwRttNuzOu+rW2z43khuOdzdCtB5klmiGs/NXLDbM3vE7mUSo/YyR6GXImTEQTYOZp2F/tQx4P"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 27,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0526315789473684,
+        "kernel": "wrapped",
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "n": 9,
+      "kind": "even",
+      "period_factor": 0.95,
+      "mu": 0.9158519474233181,
+      "linear_rate": 0.011758972038340643,
+      "stationary_residuals": [
+        3.1807889655510735e-13,
+        3.181344077063386e-13
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.40121381050346944,
+                -2.7536476194063026
+              ],
+              "amplitudes": [
+                0.07245201541773204,
+                0.03567512947326575,
+                0.033768226638184934
+              ],
+              "pair_share": 0.7163316707563181,
+              "third_ratio": 0.46607711936637775,
+              "balance": 0.49239664718194376,
+              "reference_delta": 5.321038029523542e-05,
+              "field_rhs": 0.0004606491695365418,
+              "target_rhs": 9.579582288341866e-05,
+              "relative_l2": 0.6484396823552367,
+              "gain": 0.7716380839153726,
+              "gain_adjusted_l2": 0.6040241981307869,
+              "off_cell_l2": 0.38448830177986487,
+              "max_abs": 0.3643600013073992
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.3916209307252899,
+                -2.819821185437118
+              ],
+              "amplitudes": [
+                0.07476605237476618,
+                0.02165474887218482,
+                0.0057821958593944145
+              ],
+              "pair_share": 0.6142883518513157,
+              "third_ratio": 0.0773371827953555,
+              "balance": 0.2896334390324636,
+              "reference_delta": 5.426232823868254e-05,
+              "field_rhs": 0.0005229676439636144,
+              "target_rhs": 9.586894844927367e-05,
+              "relative_l2": 0.7998654969930452,
+              "gain": 0.6829077331022883,
+              "gain_adjusted_l2": 0.7353751370614757,
+              "off_cell_l2": 0.614997413214734,
+              "max_abs": 0.39168960823291066
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.36848877349989023,
+                2.9102057536587584
+              ],
+              "amplitudes": [
+                0.06937428095716958,
+                0.007359988644661964,
+                2.0136740293712147e-05
+              ],
+              "pair_share": 0.47963086034811464,
+              "third_ratio": 0.00029026232799651223,
+              "balance": 0.10609102599861017,
+              "reference_delta": 5.142327847778814e-05,
+              "field_rhs": 2.6483837072626082e-05,
+              "target_rhs": 9.570176790965886e-05,
+              "relative_l2": 0.9648926261901453,
+              "gain": 0.5360360479546986,
+              "gain_adjusted_l2": 0.8514599054126388,
+              "off_cell_l2": 0.7195395569338039,
+              "max_abs": 0.4149531118776124
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.36849724484962276,
+                2.905068051028051
+              ],
+              "amplitudes": [
+                0.06977128271370533,
+                0.0037978801354814685,
+                1.1201140978125598e-05
+              ],
+              "pair_share": 0.4810901839029489,
+              "third_ratio": 0.00016054084922141374,
+              "balance": 0.054433285268172975,
+              "reference_delta": 5.157031062203727e-05,
+              "field_rhs": 1.3665898963169842e-05,
+              "target_rhs": 9.571268153232288e-05,
+              "relative_l2": 0.9864254262370249,
+              "gain": 0.5140883302111922,
+              "gain_adjusted_l2": 0.8643374699888454,
+              "off_cell_l2": 0.718574601325329,
+              "max_abs": 0.4130938614368273
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                -0.368526346543336,
+                2.9049906692255805
+              ],
+              "amplitudes": [
+                0.06987577741898794,
+                0.0019515574717442617,
+                6.06968477550749e-06
+              ],
+              "pair_share": 0.48146426795195446,
+              "third_ratio": 8.686393196189502e-05,
+              "balance": 0.027928955409574425,
+              "reference_delta": 5.157170603468523e-05,
+              "field_rhs": 7.0195277955058434e-06,
+              "target_rhs": 9.571278789610037e-05,
+              "relative_l2": 0.998113966650069,
+              "gain": 0.5019690045827082,
+              "gain_adjusted_l2": 0.8711328958362838,
+              "off_cell_l2": 0.7183270146376803,
+              "max_abs": 0.4130931061324612
+            }
+          ],
+          "field": {
+            "scale": 0.12628465657428714,
+            "xy_i8": "8Gv7PRnsKKwdkfyVzLig7owRig6a6L+y6Y8Eigaj7uLUMtNh6m8UX0gyawJ28m8HUjglZQB3xSbf1/ic+IffkLa2luyKEpAUqPDYuQqYK5g3tir4C0b+cAt4L2NYNHEDde5m/j8vB1zcasVZu8fZleKF0JOtwJT7kSWfLsAQ+tUvsE+wXNFSDzNSHHUheD5eYClw82vYVOAjD+RBulCkPqMM05DihdaZt86hEqRAuk/kOiICUNRozm7rYCM/WyR4InY6VVkWY9lXuTi6AN/DF6AvkiKW9bK6+oj2oNrfwy3GW95pCldBJWb0dOZy/lwxNmIVeQpyHEo7AEW+N54Vnd+9q/ORE4sNmOW7sOONJ7AV9PhD8G0CdSlhVjBx/3ftbQBOMh1h9XPiZ+c5A+gXpxGN85DGsZ3liwmNCaPk0LAAkh6SRgsnURR1HXg9XmEqc/dx31/tNR/8UdBiuVG2IM3V6pvvhtqPtLWV7IwTlhq0+e3DI6REp1HJPFojeCV2QFZfGWrgYMRFyRL21S+vRJw1nAezxdOV4IXRk7DBmP+XLKg60CMQ60TFYMRp5VwgG3kVcytMSQRSxUOmIajrzLUGmCSNHJTysbnUkOeG35nB0KsYrknGWvNKMBld6nDhcfxdMThi8Gv7PRnsKKwdkfyVzLig7owRig6a6L+y6Y8Eigaj7uLUMtNh6m8UX0gyawJ28m8HUjglZQB3xSbf1/ic+IffkLa2luyKEpAUqPDYuQqYK5g3tir4C0b+cAt4L2NYNHEDde5m/j8vB1zcasVZu8fZleKF0JOtwJT7kSWfLsAQ+tUvsE+wXNFSDzNSHHUheD5eYClw82vYVOAjD+RBulCkPqMM05DihdaZt86hEqRAuk/kOiICUNRozm7rYCM/WyR4InY6VVkWY9lXuTi6AN/DF6AvkiKW9bK6+oj2oNrfwy3GW95pCldBJWb0dOZy/lwxNmIVeQpyHEo7AEW+N54Vnd+9q/ORE4sNmOW7sOONJ7AV9PhD8G0CdSlhVjBx/3ftbQBOMh1h9XPiZ+c5A+gXpxGN85DGsZ3liwmNCaPk0LAAkh6SRgsnURR1HXg9XmEqc/dx31/tNR/8UdBiuVG2IM3V6pvvhtqPtLWV7IwTlhq0+e3DI6REp1HJPFojeCV2QFZfGWrgYMRFyRL21S+vRJw1nAezxdOV4IXRk7DBmP+XLKg60CMQ60TFYMRp5VwgG3kVcytMSQRSxUOmIajrzLUGmCSNHJTysbnUkOeG35nB0KsYrknGWvNKMBld6nDhcfxdMThi8Gv7PRnsKKwdkfyVzLig7owRig6a6L+y6Y8Eigaj7uLUMtNh6m8UX0gyawJ28m8HUjglZQB3xSbf1/ic+IffkLa2luyKEpAUqPDYuQqYK5g3tir4C0b+cAt4L2NYNHEDde5m/j8vB1zcasVZu8fZleKF0JOtwJT7kSWfLsAQ+tUvsE+wXNFSDzNSHHUheD5eYClw82vYVOAjD+RBulCkPqMM05DihdaZt86hEqRAuk/kOiICUNRozm7rYCM/WyR4InY6VVkWY9lXuTi6AN/DF6AvkiKW9bK6+oj2oNrfwy3GW95pCldBJWb0dOZy/lwxNmIVeQpyHEo7AEW+N54Vnd+9q/ORE4sNmOW7sOONJ7AV9PhD8G0CdSlhVjBx/3ftbQBOMh1h9XPiZ+c5A+gXpxGN85DGsZ3liwmNCaPk0LAAkh6SRgsnURR1HXg9XmEqc/dx31/tNR/8UdBiuVG2IM3V6pvvhtqPtLWV7IwTlhq0+e3DI6REp1HJPFojeCV2QFZfGWrgYMRFyRL21S+vRJw1nAezxdOV4IXRk7DBmP+XLKg60CMQ60TFYMRp5VwgG3kVcytMSQRSxUOmIajrzLUGmCSNHJTysbnUkOeG35nB0KsYrknGWvNKMBld6nDhcfxdMThi"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9382989841470595,
+                -0.7485925050533041
+              ],
+              "amplitudes": [
+                0.06141616881079965,
+                0.04846471817006966,
+                0.009254470965434424
+              ],
+              "pair_share": 0.6657318228302329,
+              "third_ratio": 0.1506846021923641,
+              "balance": 0.7891198540790033,
+              "reference_delta": 5.043701022200462e-05,
+              "field_rhs": 0.0004136854397613334,
+              "target_rhs": 9.565346750030748e-05,
+              "relative_l2": 0.6212639106224694,
+              "gain": 0.790634118924566,
+              "gain_adjusted_l2": 0.5828070755151239,
+              "off_cell_l2": 0.5618536234905038,
+              "max_abs": 0.3324774209589726
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9570681204000152,
+                -0.5901934369501352
+              ],
+              "amplitudes": [
+                0.07134502046281062,
+                0.03588257890077908,
+                0.0011424655908703646
+              ],
+              "pair_share": 0.654984040217608,
+              "third_ratio": 0.01601324918626784,
+              "balance": 0.5029444054821356,
+              "reference_delta": 5.101281159894288e-05,
+              "field_rhs": 0.0004897683582862582,
+              "target_rhs": 9.583344671578248e-05,
+              "relative_l2": 0.6857669829299164,
+              "gain": 0.765541305187155,
+              "gain_adjusted_l2": 0.6445511135711729,
+              "off_cell_l2": 0.5786766627156706,
+              "max_abs": 0.3645191879761712
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -1.0274682603879595,
+                0.05868195013672262
+              ],
+              "amplitudes": [
+                0.06844545080598019,
+                0.011980344635161086,
+                2.9686950734666104e-05
+              ],
+              "pair_share": 0.4759713919524172,
+              "third_ratio": 0.0004337315392781708,
+              "balance": 0.1750349291893968,
+              "reference_delta": 5.389787279333062e-05,
+              "field_rhs": 4.2902332479637595e-05,
+              "target_rhs": 9.585370190466744e-05,
+              "relative_l2": 0.9393190790113202,
+              "gain": 0.5614560551815017,
+              "gain_adjusted_l2": 0.8355757012814051,
+              "off_cell_l2": 0.7219546880866841,
+              "max_abs": 0.4168281057256418
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -1.0277292482641687,
+                0.06593964939913652
+              ],
+              "amplitudes": [
+                0.06952838019626292,
+                0.006246080371147169,
+                1.9483814380160025e-05
+              ],
+              "pair_share": 0.4802151746875337,
+              "third_ratio": 0.00028022822227645195,
+              "balance": 0.08983497607043187,
+              "reference_delta": 5.367968793653932e-05,
+              "field_rhs": 2.248812937840395e-05,
+              "target_rhs": 9.584619490761316e-05,
+              "relative_l2": 0.9714620128743249,
+              "gain": 0.5293927426508974,
+              "gain_adjusted_l2": 0.8554390775755821,
+              "off_cell_l2": 0.7191530486493807,
+              "max_abs": 0.4125135291387001
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -1.0277945801745447,
+                0.06589294675273245
+              ],
+              "amplitudes": [
+                0.06981391335454237,
+                0.0032161807719263947,
+                9.817356470359447e-06
+              ],
+              "pair_share": 0.48126202158509007,
+              "third_ratio": 0.00014062177578419175,
+              "balance": 0.04606790562782765,
+              "reference_delta": 5.368131942042988e-05,
+              "field_rhs": 1.1586012499452862e-05,
+              "target_rhs": 9.584619851139165e-05,
+              "relative_l2": 0.9900543304343822,
+              "gain": 0.5103412068598686,
+              "gain_adjusted_l2": 0.8664636589050029,
+              "off_cell_l2": 0.7184602850102788,
+              "max_abs": 0.4113245561123644
+            }
+          ],
+          "field": {
+            "scale": 0.12595833093937372,
+            "xy_i8": "mPG4rfiQPKZl5141Kmjka6o9mPG4rfiQPKZl5141Kmjka6o9mPG4rfiQPKZl5141Kmjka6o9sdrhmhmNR69Y+jpLAnLNZ6swsdrhmhmNR69Y+jpLAnLNZ6swsdrhmhmNR69Y+jpLAnLNZ6sw3scKkyyRP7g1DAta43PIYcEj3scKkyyRP7g1DAta43PIYcEj3scKkyyRP7g1DAta43PIYcEjFLwmkiqTHr/9GuFf1nLaXfAYFLwmkiqTHr/9GuFf1nLaXfAYFLwmkiqTHr/9GuFf1nLaXfAYObYskRGU6cjJJcti4HMCWSsKObYskRGU6cjJJcti4HMCWSsKObYskRGU6cjJJcti4HMCWSsKRq4djeiauNqvMc1o/XMyTFP5Rq4djeiauNqvMc1o/XMyTFP5Rq4djeiauNqvMc1o/XMyTFP5PqX+jr6qnPCrPuFsJGpZN2PnPqX+jr6qnPCrPuFsJGpZN2PnPqX+jr6qnPCrPuFsJGpZN2PnJqPWm57CkQS3RgNoS1ZvH2PZJqPWm57CkQS3RgNoS1ZvH2PZJqPWm57CkQS3RgNoS1ZvH2PZAK+wtYvalA7RQi1TaDt2DVTXAK+wtYvalA7RQi1TaDt2DVTXAK+wtYvalA7RQi1TaDt2DVTX0s+U0oblpAX7KVQyeCZxDDfo0s+U0oblpAX7KVQyeCZxDDfo0s+U0oblpAX7KVQyeCZxDDfoq/OH4o7dxeYtAG0XeiJeIQkPq/OH4o7dxeYtAG0XeiJeIQkPq/OH4o7dxeYtAG0XeiJeIQkPlgWI3aXD88BQ5HcQbzI6Q9oylgWI3aXD88BQ5HcQbzI6Q9oylgWI3aXD88BQ5HcQbzI6Q9oyjgGVycmmHqxj33QdV0wPXro+jgGVycmmHqxj33QdV0wPXro+jgGVycmmHqxj33QdV0wPXro+k/CvsPGTO6pp6mUzM2TpaKg6k/CvsPGTO6pp6mUzM2TpaKg6k/CvsPGTO6pp6mUzM2TpaKg6ptvVnRSPS7Ji/EdJDHDOZaQsptvVnRSPS7Ji/EdJDHDOZaQsptvVnRSPS7Ji/EdJDHDOZaQsysn/lS2US71JDBxX6HHBXbEfysn/lS2US71JDBxX6HHBXbEfysn/lS2US71JDBxX6HHBXbEf/sEiljWYNsIZF+5b0m3IWNQY/sEiljWYNsIZF+5b0m3IWNQY/sEiljWYNsIZF+5b0m3IWNQYLr80mCeYCcTfG8xa0G3lWQ0TLr80mCeYCcTfG8xa0G3lWQ0TLr80mCeYCcTfG8xa0G3lWQ0TSLsvlAaW08q2IcJe5HATVkEKSLsvlAaW08q2IcJe5HATVkEKSLsvlAaW08q2IcJe5HATVkEKS7IZj9ucq9qmLcxlBnFASl77S7IZj9ucq9qmLcxlBnFASl77S7IZj9ucq9qmLcxlBnFASl77Paj2kbWtle+oOuVqLWdhNWfqPaj2kbWtle+oOuVqLWdhNWfqPaj2kbWtle+oOuVqLWdhNWfqIqjOoZjGjwK4QgliUlFyHmPdIqjOoZjGjwK4QgliUlFyHmPdIqjOoZjGjwK4QgliUlFyHmPd+biqvYnblQjWOTRKbDZ3D1Le+biqvYnblQjWOTRKbDZ3D1Le+biqvYnblQjWOTRKbDZ3D1Ley9uR2IbjqPsDG1opeiRvEjL1y9uR2IbjqPsDG1opeiRvEjL1y9uR2IbjqPsDG1opeiRvEjL1p/2G5JHXzNkz8nAReSRZKgIep/2G5JHXzNkz8nAReSRZKgIep/2G5JHXzNkz8nAReSRZKgIelQuJ3Ku8+7ZT3HcObDYzTNU8lQuJ3Ku8+7ZT3HcObDYzTNU8lQuJ3Ku8+7ZT3HcObDYzTNU8kASaxtCgIqZj23EdUFEIZLhEkASaxtCgIqZj23EdUFEIZLhEkASaxtCgIqZj23EdUFEIZLhE"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 0.9523809523809523,
+        "kernel": "wrapped",
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "n": 13,
+      "kind": "odd",
+      "period_factor": 1.05,
+      "mu": 0.9030800595214467,
+      "linear_rate": 0.011740543514909607,
+      "stationary_residuals": [
+        1.7430501486614958e-14,
+        1.712519015484304e-14
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.4759288221440536,
+                2.9955429640096383
+              ],
+              "amplitudes": [
+                0.07432106099934287,
+                0.043499793897990816,
+                0.02920511165448281
+              ],
+              "pair_share": 0.8251371026868899,
+              "third_ratio": 0.3929587557252585,
+              "balance": 0.5852956525792256,
+              "reference_delta": 3.4796587083635114e-05,
+              "field_rhs": 0.00028708248018825816,
+              "target_rhs": 4.8729062847409704e-05,
+              "relative_l2": 0.49022658773168043,
+              "gain": 0.8723181106015924,
+              "gain_adjusted_l2": 0.472958907490301,
+              "off_cell_l2": 0.2662177839163703,
+              "max_abs": 0.28556237011185215
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.43461402072953004,
+                2.8851648223005917
+              ],
+              "amplitudes": [
+                0.07244200487862734,
+                0.045619038584475316,
+                0.03277421024849268
+              ],
+              "pair_share": 0.8052179067804,
+              "third_ratio": 0.4524199779313687,
+              "balance": 0.6297318615202263,
+              "reference_delta": 3.3191743558139676e-05,
+              "field_rhs": 5.1514538286503684e-05,
+              "target_rhs": 4.8704224755435807e-05,
+              "relative_l2": 0.4955646516040268,
+              "gain": 0.8744456508923352,
+              "gain_adjusted_l2": 0.47927460107188197,
+              "off_cell_l2": 0.25783801164459985,
+              "max_abs": 0.2610671745287585
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.42804941327552554,
+                2.8686186628836867
+              ],
+              "amplitudes": [
+                0.0714010483293656,
+                0.044557499732134166,
+                0.03687157834839069
+              ],
+              "pair_share": 0.7783225218881281,
+              "third_ratio": 0.5164010782909789,
+              "balance": 0.6240454555596308,
+              "reference_delta": 3.395510012447886e-05,
+              "field_rhs": 9.69286653289035e-06,
+              "target_rhs": 4.870275373736631e-05,
+              "relative_l2": 0.5267200061922618,
+              "gain": 0.858603857258042,
+              "gain_adjusted_l2": 0.5072393195470457,
+              "off_cell_l2": 0.24832873558048665,
+              "max_abs": 0.26263540278717706
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.4279115115341979,
+                2.868682905663508
+              ],
+              "amplitudes": [
+                0.07105718465533886,
+                0.04388507713236966,
+                0.0385140205237949
+              ],
+              "pair_share": 0.7665673539238613,
+              "third_ratio": 0.5420144452753963,
+              "balance": 0.6176022501487098,
+              "reference_delta": 3.3958798176277875e-05,
+              "field_rhs": 4.5606018034577526e-06,
+              "target_rhs": 4.870278409997884e-05,
+              "relative_l2": 0.5410420677389096,
+              "gain": 0.8509401145530875,
+              "gain_adjusted_l2": 0.5199393616982657,
+              "off_cell_l2": 0.24426247627166617,
+              "max_abs": 0.26666925724326535
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.4278297017309732,
+                2.8687653026471676
+              ],
+              "amplitudes": [
+                0.07088450945432608,
+                0.04354743058922277,
+                0.03932594643133787
+              ],
+              "pair_share": 0.7607310289201036,
+              "third_ratio": 0.5547890044534661,
+              "balance": 0.6143434006167772,
+              "reference_delta": 3.3959498761045666e-05,
+              "field_rhs": 2.430905751246491e-06,
+              "target_rhs": 4.870280818447511e-05,
+              "relative_l2": 0.5480759687551159,
+              "gain": 0.8470924876773095,
+              "gain_adjusted_l2": 0.5261404270577361,
+              "off_cell_l2": 0.24180091303724227,
+              "max_abs": 0.26853447126120633
+            }
+          ],
+          "field": {
+            "scale": 0.13790591668156532,
+            "xy_i8": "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"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7870181610364797,
+                2.294379117347508
+              ],
+              "amplitudes": [
+                0.0695781415455473,
+                0.05171262575969712,
+                0.036172461907855905
+              ],
+              "pair_share": 0.830550521348889,
+              "third_ratio": 0.5198825536921917,
+              "balance": 0.7432309143503777,
+              "reference_delta": 3.477160959697197e-05,
+              "field_rhs": 0.00012556160145977164,
+              "target_rhs": 4.876299169483218e-05,
+              "relative_l2": 0.4373411115711395,
+              "gain": 0.8990584078227964,
+              "gain_adjusted_l2": 0.42537338170677935,
+              "off_cell_l2": 0.1101986132082567,
+              "max_abs": 0.19710779162164574
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7785896642881527,
+                2.3083362401049756
+              ],
+              "amplitudes": [
+                0.0670644875783365,
+                0.058717354799861496,
+                0.03126783979170222
+              ],
+              "pair_share": 0.8746048327639818,
+              "third_ratio": 0.466235423854972,
+              "balance": 0.8755357256890257,
+              "reference_delta": 3.5532788240500816e-05,
+              "field_rhs": 0.00010079107937621166,
+              "target_rhs": 4.8765011470670535e-05,
+              "relative_l2": 0.3544079230480701,
+              "gain": 0.9331721452667145,
+              "gain_adjusted_l2": 0.3479906789209856,
+              "off_cell_l2": 0.06837711550871778,
+              "max_abs": 0.14746756297157174
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7782409118947227,
+                2.3087347200898227
+              ],
+              "amplitudes": [
+                0.06662832350486907,
+                0.06655414020782494,
+                0.013102642038005137
+              ],
+              "pair_share": 0.9684446042017117,
+              "third_ratio": 0.19665273488455134,
+              "balance": 0.9988866101810484,
+              "reference_delta": 3.555931479383901e-05,
+              "field_rhs": 4.493211127938118e-05,
+              "target_rhs": 4.876503578905445e-05,
+              "relative_l2": 0.14114980113872774,
+              "gain": 0.9894390954051289,
+              "gain_adjusted_l2": 0.1407536752433033,
+              "off_cell_l2": 0.0006002337264520955,
+              "max_abs": 0.0510830863943718
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7781970778877252,
+                2.3087189142286313
+              ],
+              "amplitudes": [
+                0.0671793340074699,
+                0.06717901309232001,
+                0.0051108041727423266
+              ],
+              "pair_share": 0.9845916486167058,
+              "third_ratio": 0.0760770294652525,
+              "balance": 0.9999952230078694,
+              "reference_delta": 3.555976817002559e-05,
+              "field_rhs": 1.716640201608016e-05,
+              "target_rhs": 4.876501769545467e-05,
+              "relative_l2": 0.05495906991872325,
+              "gain": 0.9983997687652856,
+              "gain_adjusted_l2": 0.054935763979471565,
+              "off_cell_l2": 2.5848186686364656e-07,
+              "max_abs": 0.01998426640607649
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7781652588006647,
+                2.308723468958285
+              ],
+              "amplitudes": [
+                0.0672677658815346,
+                0.06726765565699541,
+                0.0020083833741809344
+              ],
+              "pair_share": 0.9870438175414745,
+              "third_ratio": 0.029856549386788056,
+              "balance": 0.9999983614062732,
+              "reference_delta": 3.556080018569016e-05,
+              "field_rhs": 6.7136979459076494e-06,
+              "target_rhs": 4.876500970164181e-05,
+              "relative_l2": 0.021592722375609982,
+              "gain": 0.999749819672327,
+              "gain_adjusted_l2": 0.021591272942035635,
+              "off_cell_l2": 3.394017616539048e-10,
+              "max_abs": 0.007851837350120945
+            }
+          ],
+          "field": {
+            "scale": 0.13840271393610185,
+            "xy_i8": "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"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 0.9523809523809523,
+        "kernel": "wrapped",
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "n": 13,
+      "kind": "even",
+      "period_factor": 1.05,
+      "mu": 0.9158519474233181,
+      "linear_rate": 0.011779905283805459,
+      "stationary_residuals": [
+        4.996003610813204e-16,
+        6.661338147750939e-16
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9565608941127548,
+                -0.37048123684805323
+              ],
+              "amplitudes": [
+                0.06597582954534684,
+                0.05179754923294204,
+                0.03549034392065504
+              ],
+              "pair_share": 0.7633142217628888,
+              "third_ratio": 0.5379294836491846,
+              "balance": 0.7850988701451687,
+              "reference_delta": 7.245972650725903e-05,
+              "field_rhs": 0.00045692191937703105,
+              "target_rhs": 1.5200769215187696e-05,
+              "relative_l2": 0.5213027814961994,
+              "gain": 0.8415399451937554,
+              "gain_adjusted_l2": 0.494961431154504,
+              "off_cell_l2": 0.29092953428406176,
+              "max_abs": 0.29872156799118915
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8362819849961064,
+                -0.30410842342199323
+              ],
+              "amplitudes": [
+                0.07129243730737612,
+                0.0646194589634032,
+                0.011078131597102244
+              ],
+              "pair_share": 0.948387327046363,
+              "third_ratio": 0.15538999668841547,
+              "balance": 0.9063999128658977,
+              "reference_delta": 7.481784150347217e-05,
+              "field_rhs": 0.0002579777018866752,
+              "target_rhs": 1.5186854284460534e-05,
+              "relative_l2": 0.14248466650256625,
+              "gain": 0.9866220544153314,
+              "gain_adjusted_l2": 0.14185106250945295,
+              "off_cell_l2": 0.05955316369001315,
+              "max_abs": 0.07450224380003351
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8355398341858514,
+                -0.30350341191332214
+              ],
+              "amplitudes": [
+                0.06878986435389708,
+                0.0687875580799835,
+                6.556210624206111e-05
+              ],
+              "pair_share": 0.9630465478008677,
+              "third_ratio": 0.0009530779985953974,
+              "balance": 0.9999664736377192,
+              "reference_delta": 7.475742982502688e-05,
+              "field_rhs": 1.2372270135247204e-06,
+              "target_rhs": 1.5186801148200089e-05,
+              "relative_l2": 0.000721680833061555,
+              "gain": 0.9999985248995545,
+              "gain_adjusted_l2": 0.0007216793255191748,
+              "off_cell_l2": 0.0001657235413041461,
+              "max_abs": 0.00035494261338417377
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8355684221436049,
+                -0.30353084700329636
+              ],
+              "amplitudes": [
+                0.06878880355741498,
+                0.06878865991994111,
+                5.009677130039466e-07
+              ],
+              "pair_share": 0.9630469762271207,
+              "third_ratio": 7.282692634504261e-06,
+              "balance": 0.999997911906205,
+              "reference_delta": 7.475993878665858e-05,
+              "field_rhs": 1.1881865404882662e-08,
+              "target_rhs": 1.5186802440895064e-05,
+              "relative_l2": 8.887892232570641e-05,
+              "gain": 0.9999988569843313,
+              "gain_adjusted_l2": 8.887157220384854e-05,
+              "off_cell_l2": 1.0101010882185387e-06,
+              "max_abs": 7.200201572978016e-05
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8355970024313208,
+                -0.3035582827716296
+              ],
+              "amplitudes": [
+                0.06878880394901045,
+                0.0687886595543057,
+                3.747272372344975e-07
+              ],
+              "pair_share": 0.9630469761971905,
+              "third_ratio": 5.4475033104553356e-06,
+              "balance": 0.9999979008981628,
+              "reference_delta": 7.476244586599098e-05,
+              "field_rhs": 9.584340518393217e-09,
+              "target_rhs": 1.5186803731168113e-05,
+              "relative_l2": 8.880959705411289e-05,
+              "gain": 0.9999988571887813,
+              "gain_adjusted_l2": 8.880224382557961e-05,
+              "off_cell_l2": 6.379845216274734e-09,
+              "max_abs": 7.144003366545137e-05
+            }
+          ],
+          "field": {
+            "scale": 0.131612648323022,
+            "xy_i8": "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"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8897358809267223,
+                -0.7671153392320273
+              ],
+              "amplitudes": [
+                0.06818881789381159,
+                0.0671081903486831,
+                0.0019343241235273783
+              ],
+              "pair_share": 0.9396893467652773,
+              "third_ratio": 0.028367174901604005,
+              "balance": 0.9841524229557502,
+              "reference_delta": 7.645785104414259e-05,
+              "field_rhs": 0.00033355977708261005,
+              "target_rhs": 1.5209184270768745e-05,
+              "relative_l2": 0.16697800098238133,
+              "gain": 0.9817933726687982,
+              "gain_adjusted_l2": 0.16597360210707876,
+              "off_cell_l2": 0.1641806019402692,
+              "max_abs": 0.09248018454987728
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8896853472008719,
+                -0.7672230670733975
+              ],
+              "amplitudes": [
+                0.06880424612080877,
+                0.06875218302759693,
+                9.367289261178876e-05
+              ],
+              "pair_share": 0.9628202912191712,
+              "third_ratio": 0.0013614405780613423,
+              "balance": 0.9992433156942027,
+              "reference_delta": 7.645803432031302e-05,
+              "field_rhs": 3.09747438591537e-05,
+              "target_rhs": 1.520913070559063e-05,
+              "relative_l2": 0.016185629314368906,
+              "gain": 0.9998327557937333,
+              "gain_adjusted_l2": 0.016184765171255742,
+              "off_cell_l2": 0.016148585545005117,
+              "max_abs": 0.008429171849455838
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8897020564467955,
+                -0.7672381464660286
+              ],
+              "amplitudes": [
+                0.0687888186296821,
+                0.06878865794892762,
+                5.762437190778262e-07
+              ],
+              "pair_share": 0.9630469598306992,
+              "third_ratio": 8.376996880553773e-06,
+              "balance": 0.9999976641442944,
+              "reference_delta": 7.645881985964944e-05,
+              "field_rhs": 1.236189585699297e-07,
+              "target_rhs": 1.5209131612538772e-05,
+              "relative_l2": 0.00011379553674357709,
+              "gain": 0.999998954748635,
+              "gain_adjusted_l2": 0.00011379073613468249,
+              "off_cell_l2": 7.043758362548343e-05,
+              "max_abs": 9.389600004590382e-05
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8897186211621031,
+                -0.7672527646565389
+              ],
+              "amplitudes": [
+                0.06878881054071158,
+                0.06878866644419784,
+                2.994402428118657e-07
+              ],
+              "pair_share": 0.9630469643797372,
+              "third_ratio": 4.3530370776602785e-06,
+              "balance": 0.9999979052332406,
+              "reference_delta": 7.645959243899875e-05,
+              "field_rhs": 5.389428636396313e-09,
+              "target_rhs": 1.5209132620986475e-05,
+              "relative_l2": 8.922572691554433e-05,
+              "gain": 0.9999989578321667,
+              "gain_adjusted_l2": 8.921964036892006e-05,
+              "off_cell_l2": 4.1194266739062847e-07,
+              "max_abs": 7.071385884324655e-05
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8897351728637645,
+                -0.7672673699166583
+              ],
+              "amplitudes": [
+                0.06878881054179473,
+                0.06878866645095004,
+                2.997690547062838e-07
+              ],
+              "pair_share": 0.9630469643717443,
+              "third_ratio": 4.35781709765355e-06,
+              "balance": 0.999997905315653,
+              "reference_delta": 7.646036374554457e-05,
+              "field_rhs": 5.3391492396483296e-09,
+              "target_rhs": 1.5209133628836278e-05,
+              "relative_l2": 8.922494115471308e-05,
+              "gain": 0.9999989578914995,
+              "gain_adjusted_l2": 8.921885524753214e-05,
+              "off_cell_l2": 2.5796732708165285e-09,
+              "max_abs": 7.058417684580043e-05
+            }
+          ],
+          "field": {
+            "scale": 0.13186801154875152,
+            "xy_i8": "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"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 27,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 0.9523809523809523,
+        "kernel": "wrapped",
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "n": 9,
+      "kind": "odd",
+      "period_factor": 1.05,
+      "mu": 0.9030800595214467,
+      "linear_rate": 0.011740543514909607,
+      "stationary_residuals": [
+        1.7430501486614958e-14,
+        1.712519015484304e-14
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.47637527132445784,
+                2.995037807296267
+              ],
+              "amplitudes": [
+                0.07430945320773176,
+                0.0434756078264334,
+                0.02919293006209248
+              ],
+              "pair_share": 0.8249464802733645,
+              "third_ratio": 0.39285620875830923,
+              "balance": 0.5850616031973418,
+              "reference_delta": 3.6671211758020036e-05,
+              "field_rhs": 0.0002881485204299258,
+              "target_rhs": 0.0003076864924285705,
+              "relative_l2": 0.4905754453743808,
+              "gain": 0.8720475824750944,
+              "gain_adjusted_l2": 0.4732410787187455,
+              "off_cell_l2": 0.2667147288577944,
+              "max_abs": 0.28623264872514886
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.4364376438783121,
+                2.884100235030494
+              ],
+              "amplitudes": [
+                0.07242826201527687,
+                0.045609943470251706,
+                0.03277762393464148
+              ],
+              "pair_share": 0.8050280838991297,
+              "third_ratio": 0.45255295409032303,
+              "balance": 0.629725775563018,
+              "reference_delta": 3.626338914019e-05,
+              "field_rhs": 5.173019271521834e-05,
+              "target_rhs": 0.0003079430962045167,
+              "relative_l2": 0.49580978576096424,
+              "gain": 0.874269586057664,
+              "gain_adjusted_l2": 0.47947912893367545,
+              "off_cell_l2": 0.2581446160144588,
+              "max_abs": 0.2611821900162165
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.43458527487887694,
+                2.8665324197431366
+              ],
+              "amplitudes": [
+                0.07137994210306547,
+                0.04454966063968471,
+                0.03688993433957871
+              ],
+              "pair_share": 0.7780221554760958,
+              "third_ratio": 0.5168109310920055,
+              "balance": 0.6241201565470518,
+              "reference_delta": 3.6210810068306603e-05,
+              "field_rhs": 9.813821710960492e-06,
+              "target_rhs": 0.0003079401410566019,
+              "relative_l2": 0.5270498124069035,
+              "gain": 0.8583816808679463,
+              "gain_adjusted_l2": 0.5075166168800543,
+              "off_cell_l2": 0.24861031586811272,
+              "max_abs": 0.2618123468483824
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.43964930224050824,
+                2.8655235909245196
+              ],
+              "amplitudes": [
+                0.07102519479069551,
+                0.04389913821352259,
+                0.038539674943963896
+              ],
+              "pair_share": 0.7663165040998562,
+              "third_ratio": 0.5426197711605952,
+              "balance": 0.6180783923632899,
+              "reference_delta": 3.623010112423707e-05,
+              "field_rhs": 4.809534100047176e-06,
+              "target_rhs": 0.00030793174847949334,
+              "relative_l2": 0.5412026803077887,
+              "gain": 0.8508020668163454,
+              "gain_adjusted_l2": 0.5200634188107507,
+              "off_cell_l2": 0.24428940553662573,
+              "max_abs": 0.2649413484713612
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 240,
+              "phases_rad": [
+                0.4450842963686799,
+                2.864504553994653
+              ],
+              "amplitudes": [
+                0.07084247601120212,
+                0.04358277447389654,
+                0.039359312366962024
+              ],
+              "pair_share": 0.760534633784099,
+              "third_ratio": 0.5555891688587825,
+              "balance": 0.615206821215635,
+              "reference_delta": 3.62513014140918e-05,
+              "field_rhs": 2.920182438046555e-06,
+              "target_rhs": 0.0003079192247394289,
+              "relative_l2": 0.5480716891335771,
+              "gain": 0.8470401479372922,
+              "gain_adjusted_l2": 0.5261171061077423,
+              "off_cell_l2": 0.24155051117691217,
+              "max_abs": 0.2664496715925007
+            }
+          ],
+          "field": {
+            "scale": 0.13533210532402595,
+            "xy_i8": "qqerotKhG7Jc0HTdZM8nts+ymMOPz7TMDshb1XLjWeoH7K3pi9uXwM6pIq9g0XHpW+Qbx8+wpai7tPzIR+ds82nhOrvop6S4iteb7uL3QvNv6WnZMMbSw5jLkci4ugu1Vspz3GnWNbrporSgq9rc/CYeVShgFUTm/rm4uZPdlwnIKiAuYRNv7U3G/rGzvpbUqd7v4UTrbvRt7kbR/LO+sKPA0jEJUTNcQ084Jgrm0Mer3qcTykYHW0RJYxxX5B661Lyo4KoH2iEmLFgqYSBGCAXlxtao5q0HCGkedCNwGFX9Gt7fzdnPCeZICGspbEFPQxYh2evFw+e+IN5NDl81XkBTLEH7IckGtQvBKuNPJXEUc/hi3TPU8uPQ/+kZLCNgI3QeaxNF/QPl1tfj3SD2WBByH3UdbQZb4DzCHcAX3C8FUCFmH1jpTr8quPTaxxTHQ/pMOTZiEW3oVskfw+XU1fUAGEIoZyVxD2rpVMMwsgzA++8LKS1GRUNS8hqxB6DovcMDs0rPZwRWNh1T10yoIqHrvsf20DIJSjxCUR1M4jGyCKTluM7x0TnwYg5kGz8fudeV1aDH3bQ1vGndbAE9HuImnw6O56a/5K8yzV/+Yhg/Ffj4uNejv7Gu5aoxv2bfc+xY5Q7YmMOPz7TMDshb1XLjWeoH7K3pi9uXwM6pIq9g0XHpW+Qbx8+wqqerotKhG7Jc0HTdZM8nts+yiteb7uL3QvNv6WnZMMbSw5jLkci4ugu1Vspz3GnWNbrporSgpai7tPzIR+ds82nhOrvop6S4lwnIKiAuYRNv7U3G/rGzvpbUqd7v4UTrbvRt7kbR/LO+sKPAq9rc/CYeVShgFUTm/rm4uZPdykYHW0RJYxxX5B661Lyo4KoH2iEmLFgqYSBGCAXlxtao5q0H0jEJUTNcQ084Jgrm0Mer3qcTCGspbEFPQxYh2evFw+e+IN5NDl81XkBTLEH7IckGtQvBKuNPCGkedCNwGFX9Gt7fzdnPCeZII3QeaxNF/QPl1tfj3SD2WBByH3UdbQZb4DzCHcAX3C8FUCFmJXEUc/hi3TPU8uPQ/+kZLCNgEW3oVskfw+XU1fUAGEIoZyVxD2rpVMMwsgzA++8LKS1GRUNSH1jpTr8quPTaxxTHQ/pMOTZi10yoIqHrvsf20DIJSjxCUR1M4jGyCKTluM7x0TnwYg5kGz8f8hqxB6DovcMDs0rPZwRWNh1Tnw6O56a/5K8yzV/+Yhg/Ffj4uNejv7Gu5aoxv2bfc+xY5Q7YudeV1aDH3bQ1vGndbAE9HuImi9uXwM6pIq9g0XHpW+Qbx8+wqqerotKhG7Jc0HTdZM8nts+ymMOPz7TMDshb1XLjWeoH7K3pkci4ugu1Vspz3GnWNbrporSgpai7tPzIR+ds82nhOrvop6S4iteb7uL3QvNv6WnZMMbSw5jLqd7v4UTrbvRt7kbR/LO+sKPAq9rc/CYeVShgFUTm/rm4uZPdlwnIKiAuYRNv7U3G/rGzvpbU2iEmLFgqYSBGCAXlxtao5q0H0jEJUTNcQ084Jgrm0Mer3qcTykYHW0RJYxxX5B661Lyo4KoHDl81XkBTLEH7IckGtQvBKuNPCGkedCNwGFX9Gt7fzdnPCeZICGspbEFPQxYh2evFw+e+IN5NH3UdbQZb4DzCHcAX3C8FUCFmJXEUc/hi3TPU8uPQ/+kZLCNgI3QeaxNF/QPl1tfj3SD2WBByD2rpVMMwsgzA++8LKS1GRUNSH1jpTr8quPTaxxTHQ/pMOTZiEW3oVskfw+XU1fUAGEIoZyVx4jGyCKTluM7x0TnwYg5kGz8f8hqxB6DovcMDs0rPZwRWNh1T10yoIqHrvsf20DIJSjxCUR1MuNejv7Gu5aoxv2bfc+xY5Q7YudeV1aDH3bQ1vGndbAE9HuImnw6O56a/5K8yzV/+Yhg/Ffj4"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7881635771531547,
+                2.2950177088719053
+              ],
+              "amplitudes": [
+                0.0695461611391529,
+                0.051716184551816535,
+                0.03620320498530602
+              ],
+              "pair_share": 0.8302268020370708,
+              "third_ratio": 0.5205636715571988,
+              "balance": 0.743623856510773,
+              "reference_delta": 3.6446014193686946e-05,
+              "field_rhs": 0.0001256412282144731,
+              "target_rhs": 0.0003077880364406023,
+              "relative_l2": 0.4377098353693548,
+              "gain": 0.8988401452675983,
+              "gain_adjusted_l2": 0.4256981709085091,
+              "off_cell_l2": 0.11048714796304651,
+              "max_abs": 0.19730554594222705
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7814771632638805,
+                2.3099013462138998
+              ],
+              "amplitudes": [
+                0.06701358011521533,
+                0.05870380192567014,
+                0.031367507083687
+              ],
+              "pair_share": 0.8738431111172958,
+              "third_ratio": 0.4680768738180734,
+              "balance": 0.8759985934901803,
+              "reference_delta": 3.637292313666348e-05,
+              "field_rhs": 0.00010030265269047959,
+              "target_rhs": 0.0003078285551101169,
+              "relative_l2": 0.35558081615796017,
+              "gain": 0.9326796521042972,
+              "gain_adjusted_l2": 0.3490884232203604,
+              "off_cell_l2": 0.06883641306764966,
+              "max_abs": 0.14846707677381496
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7844164951910881,
+                2.3149198588243434
+              ],
+              "amplitudes": [
+                0.0665957559923236,
+                0.06655232587919074,
+                0.013214017509075181
+              ],
+              "pair_share": 0.9681278117850654,
+              "third_ratio": 0.19842131547539368,
+              "balance": 0.9993478546420005,
+              "reference_delta": 3.636253431289561e-05,
+              "field_rhs": 4.522696124804462e-05,
+              "target_rhs": 0.0003078609016837503,
+              "relative_l2": 0.14237959695271044,
+              "gain": 0.9891741116020722,
+              "gain_adjusted_l2": 0.14196684286953284,
+              "off_cell_l2": 0.0006137248470291521,
+              "max_abs": 0.050683885807664454
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7848265546145308,
+                2.31850686467899
+              ],
+              "amplitudes": [
+                0.06717617291928608,
+                0.06716871325886314,
+                0.00515002386404527
+              ],
+              "pair_share": 0.9845575437194408,
+              "third_ratio": 0.07666444276653209,
+              "balance": 0.9998889537748465,
+              "reference_delta": 3.635181286198766e-05,
+              "field_rhs": 1.7399177872254622e-05,
+              "target_rhs": 0.0003078753774515006,
+              "relative_l2": 0.05540426843859565,
+              "gain": 0.9982943301496654,
+              "gain_adjusted_l2": 0.0553779979237602,
+              "off_cell_l2": 2.665242354526565e-07,
+              "max_abs": 0.020008655139411805
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.7839090427235791,
+                2.3209929564291274
+              ],
+              "amplitudes": [
+                0.06726324972977704,
+                0.06726247962563107,
+                0.0020009647999632988
+              ],
+              "pair_share": 0.9870576913615196,
+              "third_ratio": 0.029748262357259903,
+              "balance": 0.9999885508929607,
+              "reference_delta": 3.634127410458192e-05,
+              "field_rhs": 6.864042203838027e-06,
+              "target_rhs": 0.0003078809087117675,
+              "relative_l2": 0.02155680975869805,
+              "gain": 0.9996731645914062,
+              "gain_adjusted_l2": 0.021554331476263372,
+              "off_cell_l2": 3.5413085693649504e-10,
+              "max_abs": 0.007833295786908267
+            }
+          ],
+          "field": {
+            "scale": 0.13805445087662463,
+            "xy_i8": "av5T0RK2xsKb6ZwYyUAWSlUsav5T0RK2xsKb6ZwYyUAWSlUsav5T0RK2xsKb6ZwYyUAWSlUsQ90isfKoyMa4/8o59VYlS0QbQ90isfKoyMa4/8o59VYlS0QbQ90isfKoyMa4/8o59VYlS0QbCrwCovms89vzIvpRAloKPA76CrwCovms89vzIvpRAloKPA76CrwCovms89vzIvpRAloKPA766K0JpSfCNP8mPAhZ5k7PHdDa6K0JpSfCNP8mPAhZ5k7PHdDa6K0JpSfCNP8mPAhZ5k7PHdDa8a8zulrlWRswRu1QtTGh/bfL8a8zulrlWRswRu1QtTGh/bfL8a8zulrlWRswRu1QtTGh/bfLGsVg3nUBXSYVPr0zkBKR7sHNGsVg3nUBXSYVPr0zkBKR7sHNGsVg3nUBXSYVPr0zkBKR7sHNTOx5+ngKRxriH5cSggGZ8ufnTOx5+ngKRxriH5cSggGZ8ufnTOx5+ngKRxriH5cSggGZ8ufnawl/Amj8Gfez+YX/hwa3DR8Qawl/Amj8Gfez+YX/hwa3DR8Qawl/Amj8Gfez+YX/hwa3DR8QdQ908kTY5NGb5ocCnh7pM0cqdQ908kTY5NGb5ocCnh7pM0cqdQ908kTY5NGb5ocCnh7pM0cqav5T0RK2xsKb6ZwYyUAWSlUsav5T0RK2xsKb6ZwYyUAWSlUsav5T0RK2xsKb6ZwYyUAWSlUsQ90isfKoyMa4/8o59VYlS0QbQ90isfKoyMa4/8o59VYlS0QbQ90isfKoyMa4/8o59VYlS0QbCrwCovms89vzIvpRAloKPA76CrwCovms89vzIvpRAloKPA76CrwCovms89vzIvpRAloKPA766K0JpSfCNP8mPAhZ5k7PHdDa6K0JpSfCNP8mPAhZ5k7PHdDa6K0JpSfCNP8mPAhZ5k7PHdDa8a8zulrlWRswRu1QtTGh/bfL8a8zulrlWRswRu1QtTGh/bfL8a8zulrlWRswRu1QtTGh/bfLGsVg3nUBXSYVPr0zkBKR7sHNGsVg3nUBXSYVPr0zkBKR7sHNGsVg3nUBXSYVPr0zkBKR7sHNTOx5+ngKRxriH5cSggGZ8ufnTOx5+ngKRxriH5cSggGZ8ufnTOx5+ngKRxriH5cSggGZ8ufnawl/Amj8Gfez+YX/hwa3DR8Qawl/Amj8Gfez+YX/hwa3DR8Qawl/Amj8Gfez+YX/hwa3DR8QdQ908kTY5NGb5ocCnh7pM0cqdQ908kTY5NGb5ocCnh7pM0cqdQ908kTY5NGb5ocCnh7pM0cqav5T0RK2xsKb6ZwYyUAWSlUsav5T0RK2xsKb6ZwYyUAWSlUsav5T0RK2xsKb6ZwYyUAWSlUsQ90isfKoyMa4/8o59VYlS0QbQ90isfKoyMa4/8o59VYlS0QbQ90isfKoyMa4/8o59VYlS0QbCrwCovms89vzIvpRAloKPA76CrwCovms89vzIvpRAloKPA76CrwCovms89vzIvpRAloKPA766K0JpSfCNP8mPAhZ5k7PHdDa6K0JpSfCNP8mPAhZ5k7PHdDa6K0JpSfCNP8mPAhZ5k7PHdDa8a8zulrlWRswRu1QtTGh/bfL8a8zulrlWRswRu1QtTGh/bfL8a8zulrlWRswRu1QtTGh/bfLGsVg3nUBXSYVPr0zkBKR7sHNGsVg3nUBXSYVPr0zkBKR7sHNGsVg3nUBXSYVPr0zkBKR7sHNTOx5+ngKRxriH5cSggGZ8ufnTOx5+ngKRxriH5cSggGZ8ufnTOx5+ngKRxriH5cSggGZ8ufnawl/Amj8Gfez+YX/hwa3DR8Qawl/Amj8Gfez+YX/hwa3DR8Qawl/Amj8Gfez+YX/hwa3DR8QdQ908kTY5NGb5ocCnh7pM0cqdQ908kTY5NGb5ocCnh7pM0cqdQ908kTY5NGb5ocCnh7pM0cq"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 27,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 0.9523809523809523,
+        "kernel": "wrapped",
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "n": 9,
+      "kind": "even",
+      "period_factor": 1.05,
+      "mu": 0.9158519474233181,
+      "linear_rate": 0.011779905283805459,
+      "stationary_residuals": [
+        4.996003610813204e-16,
+        6.661338147750939e-16
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.9564487943586184,
+                -0.3701818792781168
+              ],
+              "amplitudes": [
+                0.06592505518548107,
+                0.05185133444955353,
+                0.03550284669370159
+              ],
+              "pair_share": 0.7632663036348063,
+              "third_ratio": 0.5385334391274126,
+              "balance": 0.7865193939340525,
+              "reference_delta": 7.681192896518256e-05,
+              "field_rhs": 0.00045725625720063895,
+              "target_rhs": 0.00011026590552010051,
+              "relative_l2": 0.5212081060628532,
+              "gain": 0.8415557587907506,
+              "gain_adjusted_l2": 0.49486470150216844,
+              "off_cell_l2": 0.29084572367667283,
+              "max_abs": 0.30283021823348044
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8363633768888948,
+                -0.30453799707562074
+              ],
+              "amplitudes": [
+                0.07126235984513907,
+                0.06465470305445592,
+                0.011083080749218417
+              ],
+              "pair_share": 0.9484238322149328,
+              "third_ratio": 0.155525031353202,
+              "balance": 0.9072770421153283,
+              "reference_delta": 7.038653227514021e-05,
+              "field_rhs": 0.00025732205588810603,
+              "target_rhs": 0.00011032534346188424,
+              "relative_l2": 0.1421859613086217,
+              "gain": 0.9866564132222653,
+              "gain_adjusted_l2": 0.14155427456353653,
+              "off_cell_l2": 0.05920738835580733,
+              "max_abs": 0.06953007279075403
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8339118245227595,
+                -0.30250600334605665
+              ],
+              "amplitudes": [
+                0.06878908765648238,
+                0.06878660852882144,
+                6.107905754567732e-05
+              ],
+              "pair_share": 0.9630385379317487,
+              "third_ratio": 0.0008879178315417227,
+              "balance": 0.9999639604514989,
+              "reference_delta": 7.02967413086903e-05,
+              "field_rhs": 1.3504466632320692e-06,
+              "target_rhs": 0.00011032559832883015,
+              "relative_l2": 0.001024382968424521,
+              "gain": 0.9999863348040865,
+              "gain_adjusted_l2": 0.0010242918156029028,
+              "off_cell_l2": 0.00016425250494061955,
+              "max_abs": 0.0005858650287706435
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8322222972448085,
+                -0.30118682148210096
+              ],
+              "amplitudes": [
+                0.06879016919392765,
+                0.06878561590829477,
+                1.237190704354608e-05
+              ],
+              "pair_share": 0.9630387979369244,
+              "third_ratio": 0.0001798499289726735,
+              "balance": 0.99993380906478,
+              "reference_delta": 7.024177855314362e-05,
+              "field_rhs": 5.116851997093432e-07,
+              "target_rhs": 0.00011032603270788158,
+              "relative_l2": 0.0007887973503394262,
+              "gain": 0.9999869645399913,
+              "gain_adjusted_l2": 0.0007886896299308223,
+              "off_cell_l2": 1.001435609463983e-06,
+              "max_abs": 0.0004383546654241621
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8305734122848949,
+                -0.2999081869208349
+              ],
+              "amplitudes": [
+                0.06879019451732914,
+                0.06878564083709202,
+                1.2517115448821087e-05
+              ],
+              "pair_share": 0.9630387762081373,
+              "third_ratio": 0.00018196075089841276,
+              "balance": 0.9999338033528024,
+              "reference_delta": 7.019077934690349e-05,
+              "field_rhs": 4.979582305008594e-07,
+              "target_rhs": 0.00011032650272827933,
+              "relative_l2": 0.0007890046461832998,
+              "gain": 0.9999872509085085,
+              "gain_adjusted_l2": 0.0007889016341227857,
+              "off_cell_l2": 6.33082072674668e-09,
+              "max_abs": 0.0004381596959417422
+            }
+          ],
+          "field": {
+            "scale": 0.13153664449707453,
+            "xy_i8": "nRij2tOtG6hUzGYISkAKW8RLnRij2tOtG6hUzGYISkAKW8RLnRij2tOtG6hUzGYISkAKW8RLrvXJqvmNK55P3kk1IGrtcMBIrvXJqvmNK55P3kk1IGrtcMBIrvXJqvmNK55P3kk1IGrtcMBI2MHwiwmGIq0uDRxiA33qbdQp2MHwiwmGIq0uDRxiA33qbdQp2MHwiwmGIq0uDRxiA33qbdQpBJsAgf2Q+tT6Q/54AX0FVwfyBJsAgf2Q+tT6Q/54AX0FVwfyBJsAgf2Q+tT6Q/54AX0FVwfyFI30h9avxw3dYPx7G2w2KDHCFI30h9avxw3dYPx7G2w2KDHCFI30h9avxw3dYPx7G2w2KDHCB5HQoqvgsTLdZhVsRkRY9jyuB5HQoqvgsTLdZhVsRkRY9jyuB5HQoqvgsTLdZhVsRkRY9jyu47Co0pcHszj2Uj9DZhVg3zC247Co0pcHszj2Uj9DZhVg3zC247Co0pcHszj2Uj9DZhVg3zC2uOuT+pgKyBgjGmAOb/5W7w3kuOuT+pgKyBgjGmAOb/5W7w3kuOuT+pgKyBgjGmAOb/5W7w3koRaS/avk9NVH32z2ZxA3Jt4poRaS/avk9NVH32z2ZxA3Jt4poRaS/avk9NVH32z2ZxA3Jt4pnRij2tOtG6hUzGYISkAKW8RLnRij2tOtG6hUzGYISkAKW8RLnRij2tOtG6hUzGYISkAKW8RLrvXJqvmNK55P3kk1IGrtcMBIrvXJqvmNK55P3kk1IGrtcMBIrvXJqvmNK55P3kk1IGrtcMBI2MHwiwmGIq0uDRxiA33qbdQp2MHwiwmGIq0uDRxiA33qbdQp2MHwiwmGIq0uDRxiA33qbdQpBJsAgf2Q+tT6Q/54AX0FVwfyBJsAgf2Q+tT6Q/54AX0FVwfyBJsAgf2Q+tT6Q/54AX0FVwfyFI30h9avxw3dYPx7G2w2KDHCFI30h9avxw3dYPx7G2w2KDHCFI30h9avxw3dYPx7G2w2KDHCB5HQoqvgsTLdZhVsRkRY9jyuB5HQoqvgsTLdZhVsRkRY9jyuB5HQoqvgsTLdZhVsRkRY9jyu47Co0pcHszj2Uj9DZhVg3zC247Co0pcHszj2Uj9DZhVg3zC247Co0pcHszj2Uj9DZhVg3zC2uOuT+pgKyBgjGmAOb/5W7w3kuOuT+pgKyBgjGmAOb/5W7w3kuOuT+pgKyBgjGmAOb/5W7w3koRaS/avk9NVH32z2ZxA3Jt4poRaS/avk9NVH32z2ZxA3Jt4poRaS/avk9NVH32z2ZxA3Jt4pnRij2tOtG6hUzGYISkAKW8RLnRij2tOtG6hUzGYISkAKW8RLnRij2tOtG6hUzGYISkAKW8RLrvXJqvmNK55P3kk1IGrtcMBIrvXJqvmNK55P3kk1IGrtcMBIrvXJqvmNK55P3kk1IGrtcMBI2MHwiwmGIq0uDRxiA33qbdQp2MHwiwmGIq0uDRxiA33qbdQp2MHwiwmGIq0uDRxiA33qbdQpBJsAgf2Q+tT6Q/54AX0FVwfyBJsAgf2Q+tT6Q/54AX0FVwfyBJsAgf2Q+tT6Q/54AX0FVwfyFI30h9avxw3dYPx7G2w2KDHCFI30h9avxw3dYPx7G2w2KDHCFI30h9avxw3dYPx7G2w2KDHCB5HQoqvgsTLdZhVsRkRY9jyuB5HQoqvgsTLdZhVsRkRY9jyuB5HQoqvgsTLdZhVsRkRY9jyu47Co0pcHszj2Uj9DZhVg3zC247Co0pcHszj2Uj9DZhVg3zC247Co0pcHszj2Uj9DZhVg3zC2uOuT+pgKyBgjGmAOb/5W7w3kuOuT+pgKyBgjGmAOb/5W7w3kuOuT+pgKyBgjGmAOb/5W7w3koRaS/avk9NVH32z2ZxA3Jt4poRaS/avk9NVH32z2ZxA3Jt4poRaS/avk9NVH32z2ZxA3Jt4p"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8896196261276199,
+                -0.766672300641598
+              ],
+              "amplitudes": [
+                0.06818858785419896,
+                0.06710256106983557,
+                0.0019226153955023727
+              ],
+              "pair_share": 0.939615271727429,
+              "third_ratio": 0.02819555963841508,
+              "balance": 0.9840731885123427,
+              "reference_delta": 6.902195994407424e-05,
+              "field_rhs": 0.0003334125072523832,
+              "target_rhs": 0.00011021250498435942,
+              "relative_l2": 0.16720481471654797,
+              "gain": 0.9817487535104292,
+              "gain_adjusted_l2": 0.16619683452453451,
+              "off_cell_l2": 0.16441825840216495,
+              "max_abs": 0.09698444508372879
+            },
+            {
+              "time": 3000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8901077631042438,
+                -0.7671171283511017
+              ],
+              "amplitudes": [
+                0.068805220830591,
+                0.068749225674215,
+                9.738330452214035e-05
+              ],
+              "pair_share": 0.962810167570298,
+              "third_ratio": 0.001415347605117248,
+              "balance": 0.9991861786692922,
+              "reference_delta": 6.899065662104523e-05,
+              "field_rhs": 3.107578459159014e-05,
+              "target_rhs": 0.00011021229641104098,
+              "relative_l2": 0.016266601863339267,
+              "gain": 0.9998185217488812,
+              "gain_adjusted_l2": 0.016265589401689574,
+              "off_cell_l2": 0.016208798651486687,
+              "max_abs": 0.00870965598526421
+            },
+            {
+              "time": 6000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8917567960093562,
+                -0.7684367466179155
+              ],
+              "amplitudes": [
+                0.0687901391311391,
+                0.0687855563264648,
+                1.4399866557850415e-05
+              ],
+              "pair_share": 0.9630387099119941,
+              "third_ratio": 0.00020933038862443664,
+              "balance": 0.9999333799185147,
+              "reference_delta": 6.889827150095784e-05,
+              "field_rhs": 5.192150043993478e-07,
+              "target_rhs": 0.00011021211527528679,
+              "relative_l2": 0.0007796224382746289,
+              "gain": 0.99998612210924,
+              "gain_adjusted_l2": 0.0007794989064652988,
+              "off_cell_l2": 7.07523741649714e-05,
+              "max_abs": 0.00043460392191890795
+            },
+            {
+              "time": 9000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.8933671408102112,
+                -0.7697147243401283
+              ],
+              "amplitudes": [
+                0.06879015728175703,
+                0.06878558736852547,
+                1.4156621711286639e-05
+              ],
+              "pair_share": 0.9630386965487576,
+              "third_ratio": 0.00020579429195520882,
+              "balance": 0.9999335673385243,
+              "reference_delta": 6.881166344552714e-05,
+              "field_rhs": 4.90596957942945e-07,
+              "target_rhs": 0.00011021199891607283,
+              "relative_l2": 0.0007756983451844028,
+              "gain": 0.9999864014214941,
+              "gain_adjusted_l2": 0.0007755791361725995,
+              "off_cell_l2": 4.1413272357781215e-07,
+              "max_abs": 0.00041564492185258706
+            },
+            {
+              "time": 12000,
+              "rotation_deg": 120,
+              "phases_rad": [
+                -0.894938125231786,
+                -0.770952208583805
+              ],
+              "amplitudes": [
+                0.06879018104959378,
+                0.06878560973341838,
+                1.4139573509482107e-05
+              ],
+              "pair_share": 0.9630386783457344,
+              "third_ratio": 0.00020554639185043407,
+              "balance": 0.9999335469669414,
+              "reference_delta": 6.873060784551759e-05,
+              "field_rhs": 4.770792443573227e-07,
+              "target_rhs": 0.00011021194116856323,
+              "relative_l2": 0.0007754982477122956,
+              "gain": 0.9999866630115446,
+              "gain_adjusted_l2": 0.0007753835517380955,
+              "off_cell_l2": 2.597672046942199e-09,
+              "max_abs": 0.00041585387121048645
+            }
+          ],
+          "field": {
+            "scale": 0.1313675171926616,
+            "xy_i8": "qAi7uu2TJZtQ0FQiLl/3b8NQqAi7uu2TJZtQ0FQiLl/3b8NQqAi7uu2TJZtQ0FQiLl/3b8NQy9XmkwWFJKI59ilUC3nrc887y9XmkwWFJKI59ilUC3nrc887y9XmkwWFJKI59ilUC3nrc887/Kf/gwKJBcAGLwNy/3/8Y/oL/Kf/gwKJBcAGLwNy/3/8Y/oL/Kf/gwKJBcAGLwNy/3/8Y/oLFZH8g+Og0fbeVfd7EXQoPSvUFZH8g+Og0fbeVfd7EXQoPSvUFZH8g+Og0fbeVfd7EXQoPSvUEY/fl7bNsiTWYwhzOFRTCEC2EY/fl7bNsiTWYwhzOFRTCEC2EY/fl7bNsiTWYwhzOFRTCEC29KW1wpr6rTXnWS9SXiRi5zq09KW1wpr6rTXnWS9SXiRi5zq09KW1wpr6rTXnWS9SXiRi5zq0x9uY8ZQKuyIPK1cbbwJe6R/Wx9uY8ZQKuyIPK1cbbwJe6R/Wx9uY8ZQKuyIPK1cbbwJe6R/WqBGRAaHx4OU66Gn2bAdGFvAcqBGRAaHx4OU66Gn2bAdGFvAcqBGRAaHx4OU66Gn2bAdGFvAcnyCb6sO8Da1PyWn7Vy8aUc5JnyCb6sO8Da1PyWn7Vy8aUc5JnyCb6sO8Da1PyWn7Vy8aUc5JqAi7uu2TJZtQ0FQiLl/3b8NQqAi7uu2TJZtQ0FQiLl/3b8NQqAi7uu2TJZtQ0FQiLl/3b8NQy9XmkwWFJKI59ilUC3nrc887y9XmkwWFJKI59ilUC3nrc887y9XmkwWFJKI59ilUC3nrc887/Kf/gwKJBcAGLwNy/3/8Y/oL/Kf/gwKJBcAGLwNy/3/8Y/oL/Kf/gwKJBcAGLwNy/3/8Y/oLFZH8g+Og0fbeVfd7EXQoPSvUFZH8g+Og0fbeVfd7EXQoPSvUFZH8g+Og0fbeVfd7EXQoPSvUEY/fl7bNsiTWYwhzOFRTCEC2EY/fl7bNsiTWYwhzOFRTCEC2EY/fl7bNsiTWYwhzOFRTCEC29KW1wpr6rTXnWS9SXiRi5zq09KW1wpr6rTXnWS9SXiRi5zq09KW1wpr6rTXnWS9SXiRi5zq0x9uY8ZQKuyIPK1cbbwJe6R/Wx9uY8ZQKuyIPK1cbbwJe6R/Wx9uY8ZQKuyIPK1cbbwJe6R/WqBGRAaHx4OU66Gn2bAdGFvAcqBGRAaHx4OU66Gn2bAdGFvAcqBGRAaHx4OU66Gn2bAdGFvAcnyCb6sO8Da1PyWn7Vy8aUc5JnyCb6sO8Da1PyWn7Vy8aUc5JnyCb6sO8Da1PyWn7Vy8aUc5JqAi7uu2TJZtQ0FQiLl/3b8NQqAi7uu2TJZtQ0FQiLl/3b8NQqAi7uu2TJZtQ0FQiLl/3b8NQy9XmkwWFJKI59ilUC3nrc887y9XmkwWFJKI59ilUC3nrc887y9XmkwWFJKI59ilUC3nrc887/Kf/gwKJBcAGLwNy/3/8Y/oL/Kf/gwKJBcAGLwNy/3/8Y/oL/Kf/gwKJBcAGLwNy/3/8Y/oLFZH8g+Og0fbeVfd7EXQoPSvUFZH8g+Og0fbeVfd7EXQoPSvUFZH8g+Og0fbeVfd7EXQoPSvUEY/fl7bNsiTWYwhzOFRTCEC2EY/fl7bNsiTWYwhzOFRTCEC2EY/fl7bNsiTWYwhzOFRTCEC29KW1wpr6rTXnWS9SXiRi5zq09KW1wpr6rTXnWS9SXiRi5zq09KW1wpr6rTXnWS9SXiRi5zq0x9uY8ZQKuyIPK1cbbwJe6R/Wx9uY8ZQKuyIPK1cbbwJe6R/Wx9uY8ZQKuyIPK1cbbwJe6R/WqBGRAaHx4OU66Gn2bAdGFvAcqBGRAaHx4OU66Gn2bAdGFvAcqBGRAaHx4OU66Gn2bAdGFvAcnyCb6sO8Da1PyWn7Vy8aUc5JnyCb6sO8Da1PyWn7Vy8aUc5JnyCb6sO8Da1PyWn7Vy8aUc5J"
+          }
+        }
+      ]
+    }
+  ]
+}

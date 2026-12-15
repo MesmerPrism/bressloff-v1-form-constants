@@ -1,0 +1,2601 @@
+{
+  "format": "bressloff-competition-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "detuned field spectra through time 36000",
+  "public_claim_level": "conditional numerical diagnostic",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated fields and metrics only",
+  "excess": 0.012,
+  "dt": 1.0,
+  "trials": [
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0526315789473684,
+        "kernel": "wrapped",
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "kind": "odd",
+      "mu": 0.9030800595214467,
+      "period_factor": 0.95,
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "field_rhs": 0.00045045174715711795,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.5840200610137701,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.1328104775473315,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    3,
+                    1
+                  ],
+                  "share": 0.1185904790178487,
+                  "q_ratio": 0.9283337933559965,
+                  "azimuth_deg": 19.106605350869096
+                },
+                {
+                  "mode": [
+                    1,
+                    3
+                  ],
+                  "share": 0.07387177763752419,
+                  "q_ratio": 0.9283337933559966,
+                  "azimuth_deg": 100.89339464913088
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.05067989521213487,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    2
+                  ],
+                  "share": 0.0066741202067220375,
+                  "q_ratio": 0.9283337933559966,
+                  "azimuth_deg": 40.893394649130904
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 6000,
+              "field_rhs": 9.426290895176681e-06,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.4988536943429342,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    1
+                  ],
+                  "share": 0.49104185287014873,
+                  "q_ratio": 0.9283337933559965,
+                  "azimuth_deg": 19.106605350869096
+                },
+                {
+                  "mode": [
+                    3,
+                    -1
+                  ],
+                  "share": 0.00794976928578009,
+                  "q_ratio": 1.2651057106891188,
+                  "azimuth_deg": 166.10211375198602
+                },
+                {
+                  "mode": [
+                    3,
+                    5
+                  ],
+                  "share": 0.0007495896716525071,
+                  "q_ratio": 1.529438225803745,
+                  "azimuth_deg": 83.41322444637053
+                },
+                {
+                  "mode": [
+                    9,
+                    7
+                  ],
+                  "share": 0.00027507336943320996,
+                  "q_ratio": 2.8720536041657723,
+                  "azimuth_deg": 47.783651160272726
+                },
+                {
+                  "mode": [
+                    9,
+                    9
+                  ],
+                  "share": 0.0002742284218236746,
+                  "q_ratio": 3.1578947368421053,
+                  "azimuth_deg": 59.99999999999999
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            },
+            {
+              "time": 12000,
+              "field_rhs": 3.4213980499363444e-07,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.49903483787227015,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    1
+                  ],
+                  "share": 0.4911480687885077,
+                  "q_ratio": 0.9283337933559965,
+                  "azimuth_deg": 19.106605350869096
+                },
+                {
+                  "mode": [
+                    3,
+                    -1
+                  ],
+                  "share": 0.007950311146275726,
+                  "q_ratio": 1.2651057106891188,
+                  "azimuth_deg": 166.10211375198602
+                },
+                {
+                  "mode": [
+                    3,
+                    5
+                  ],
+                  "share": 0.0007505240438836193,
+                  "q_ratio": 1.529438225803745,
+                  "azimuth_deg": 83.41322444637053
+                },
+                {
+                  "mode": [
+                    9,
+                    7
+                  ],
+                  "share": 0.00027565161570870225,
+                  "q_ratio": 2.8720536041657723,
+                  "azimuth_deg": 47.783651160272726
+                },
+                {
+                  "mode": [
+                    9,
+                    9
+                  ],
+                  "share": 0.0002746987324688546,
+                  "q_ratio": 3.1578947368421053,
+                  "azimuth_deg": 59.99999999999999
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            },
+            {
+              "time": 24000,
+              "field_rhs": 4.501953339949565e-10,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.4990350768528183,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    1
+                  ],
+                  "share": 0.49114820863652064,
+                  "q_ratio": 0.9283337933559965,
+                  "azimuth_deg": 19.106605350869096
+                },
+                {
+                  "mode": [
+                    3,
+                    -1
+                  ],
+                  "share": 0.00795031185087457,
+                  "q_ratio": 1.2651057106891188,
+                  "azimuth_deg": 166.10211375198602
+                },
+                {
+                  "mode": [
+                    3,
+                    5
+                  ],
+                  "share": 0.0007505252773781727,
+                  "q_ratio": 1.529438225803745,
+                  "azimuth_deg": 83.41322444637053
+                },
+                {
+                  "mode": [
+                    9,
+                    7
+                  ],
+                  "share": 0.00027565237857022474,
+                  "q_ratio": 2.8720536041657723,
+                  "azimuth_deg": 47.783651160272726
+                },
+                {
+                  "mode": [
+                    9,
+                    9
+                  ],
+                  "share": 0.00027469935311889566,
+                  "q_ratio": 3.1578947368421053,
+                  "azimuth_deg": 59.99999999999999
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            },
+            {
+              "time": 36000,
+              "field_rhs": 9.27277677222603e-13,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.49903507685325765,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    1
+                  ],
+                  "share": 0.4911482086367589,
+                  "q_ratio": 0.9283337933559965,
+                  "azimuth_deg": 19.106605350869096
+                },
+                {
+                  "mode": [
+                    3,
+                    -1
+                  ],
+                  "share": 0.007950311850875538,
+                  "q_ratio": 1.2651057106891188,
+                  "azimuth_deg": 166.10211375198602
+                },
+                {
+                  "mode": [
+                    3,
+                    5
+                  ],
+                  "share": 0.0007505252773804873,
+                  "q_ratio": 1.529438225803745,
+                  "azimuth_deg": 83.41322444637053
+                },
+                {
+                  "mode": [
+                    9,
+                    7
+                  ],
+                  "share": 0.0002756523785714468,
+                  "q_ratio": 2.8720536041657723,
+                  "azimuth_deg": 47.783651160272726
+                },
+                {
+                  "mode": [
+                    9,
+                    9
+                  ],
+                  "share": 0.00027469935311999797,
+                  "q_ratio": 3.1578947368421053,
+                  "azimuth_deg": 59.99999999999999
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            }
+          ],
+          "field": {
+            "scale": 0.13319400808027712,
+            "xy_i8": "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"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "field_rhs": 0.00010266254164484685,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.5003291686672443,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    2,
+                    -1
+                  ],
+                  "share": 0.48341624343845957,
+                  "q_ratio": 0.9283337933559965,
+                  "azimuth_deg": 160.8933946491309
+                },
+                {
+                  "mode": [
+                    4,
+                    1
+                  ],
+                  "share": 0.0075850329526189935,
+                  "q_ratio": 1.2651057106891188,
+                  "azimuth_deg": 13.897886248013986
+                },
+                {
+                  "mode": [
+                    1,
+                    -2
+                  ],
+                  "share": 0.004080590344073262,
+                  "q_ratio": 0.9283337933559965,
+                  "azimuth_deg": 139.10660535086907
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.002152855319492692,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    2,
+                    5
+                  ],
+                  "share": 0.000765275901767944,
+                  "q_ratio": 1.529438225803745,
+                  "azimuth_deg": 96.58677555362945
+                }
+              ],
+              "separation_deg": 40.89339464913091
+            },
+            {
+              "time": 6000,
+              "field_rhs": 4.239442223123421e-06,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4989988810822055,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    2,
+                    -1
+                  ],
+                  "share": 0.49112632159154224,
+                  "q_ratio": 0.9283337933559965,
+                  "azimuth_deg": 160.8933946491309
+                },
+                {
+                  "mode": [
+                    4,
+                    1
+                  ],
+                  "share": 0.007950153548074271,
+                  "q_ratio": 1.2651057106891188,
+                  "azimuth_deg": 13.897886248013986
+                },
+                {
+                  "mode": [
+                    2,
+                    5
+                  ],
+                  "share": 0.0007503427863561378,
+                  "q_ratio": 1.529438225803745,
+                  "azimuth_deg": 96.58677555362945
+                },
+                {
+                  "mode": [
+                    2,
+                    -7
+                  ],
+                  "share": 0.00027552632345559673,
+                  "q_ratio": 2.8720536041657714,
+                  "azimuth_deg": 132.21634883972726
+                },
+                {
+                  "mode": [
+                    0,
+                    9
+                  ],
+                  "share": 0.00027460507988730557,
+                  "q_ratio": 3.157894736842105,
+                  "azimuth_deg": 119.99999999999999
+                }
+              ],
+              "separation_deg": 40.89339464913091
+            },
+            {
+              "time": 12000,
+              "field_rhs": 1.5380095893712482e-07,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.49903552758919667,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    2,
+                    -1
+                  ],
+                  "share": 0.49114776842533947,
+                  "q_ratio": 0.9283337933559965,
+                  "azimuth_deg": 160.8933946491309
+                },
+                {
+                  "mode": [
+                    4,
+                    1
+                  ],
+                  "share": 0.00795026153872189,
+                  "q_ratio": 1.2651057106891188,
+                  "azimuth_deg": 13.897886248013986
+                },
+                {
+                  "mode": [
+                    2,
+                    5
+                  ],
+                  "share": 0.000750531917467373,
+                  "q_ratio": 1.529438225803745,
+                  "azimuth_deg": 96.58677555362945
+                },
+                {
+                  "mode": [
+                    2,
+                    -7
+                  ],
+                  "share": 0.00027564330122181177,
+                  "q_ratio": 2.8720536041657714,
+                  "azimuth_deg": 132.21634883972726
+                },
+                {
+                  "mode": [
+                    0,
+                    9
+                  ],
+                  "share": 0.0002747002436729548,
+                  "q_ratio": 3.157894736842105,
+                  "azimuth_deg": 119.99999999999999
+                }
+              ],
+              "separation_deg": 40.89339464913091
+            },
+            {
+              "time": 24000,
+              "field_rhs": 2.0237522677808124e-10,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.49903557588087144,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    2,
+                    -1
+                  ],
+                  "share": 0.4911477966861122,
+                  "q_ratio": 0.9283337933559965,
+                  "azimuth_deg": 160.8933946491309
+                },
+                {
+                  "mode": [
+                    4,
+                    1
+                  ],
+                  "share": 0.007950261680843175,
+                  "q_ratio": 1.2651057106891188,
+                  "azimuth_deg": 13.897886248013986
+                },
+                {
+                  "mode": [
+                    2,
+                    5
+                  ],
+                  "share": 0.0007505321666981061,
+                  "q_ratio": 1.529438225803745,
+                  "azimuth_deg": 96.58677555362945
+                },
+                {
+                  "mode": [
+                    2,
+                    -7
+                  ],
+                  "share": 0.0002756434553786261,
+                  "q_ratio": 2.8720536041657714,
+                  "azimuth_deg": 132.21634883972726
+                },
+                {
+                  "mode": [
+                    0,
+                    9
+                  ],
+                  "share": 0.0002747003690828343,
+                  "q_ratio": 3.157894736842105,
+                  "azimuth_deg": 119.99999999999999
+                }
+              ],
+              "separation_deg": 40.89339464913091
+            },
+            {
+              "time": 36000,
+              "field_rhs": 9.68582251603227e-13,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4990355758809606,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    2,
+                    -1
+                  ],
+                  "share": 0.4911477966861613,
+                  "q_ratio": 0.9283337933559965,
+                  "azimuth_deg": 160.8933946491309
+                },
+                {
+                  "mode": [
+                    4,
+                    1
+                  ],
+                  "share": 0.00795026168084301,
+                  "q_ratio": 1.2651057106891188,
+                  "azimuth_deg": 13.897886248013986
+                },
+                {
+                  "mode": [
+                    2,
+                    5
+                  ],
+                  "share": 0.0007505321666985369,
+                  "q_ratio": 1.529438225803745,
+                  "azimuth_deg": 96.58677555362945
+                },
+                {
+                  "mode": [
+                    2,
+                    -7
+                  ],
+                  "share": 0.00027564345537888586,
+                  "q_ratio": 2.8720536041657714,
+                  "azimuth_deg": 132.21634883972726
+                },
+                {
+                  "mode": [
+                    0,
+                    9
+                  ],
+                  "share": 0.00027470036908305184,
+                  "q_ratio": 3.157894736842105,
+                  "azimuth_deg": 119.99999999999999
+                }
+              ],
+              "separation_deg": 40.89339464913091
+            }
+          ],
+          "field": {
+            "scale": 0.1331505539408136,
+            "xy_i8": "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"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 1.0526315789473684,
+        "kernel": "wrapped",
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "kind": "even",
+      "mu": 0.9158519474233181,
+      "period_factor": 0.95,
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "field_rhs": 0.0004604617734609504,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.5763468290066588,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.14405315816423292,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.1281601556271941,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    1
+                  ],
+                  "share": 0.0795298938218467,
+                  "q_ratio": 0.9283337933559969,
+                  "azimuth_deg": 19.106605350869096
+                },
+                {
+                  "mode": [
+                    1,
+                    3
+                  ],
+                  "share": 0.02225218505106664,
+                  "q_ratio": 0.9283337933559968,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    3,
+                    2
+                  ],
+                  "share": 0.01347668956336247,
+                  "q_ratio": 0.928333793355997,
+                  "azimuth_deg": 40.893394649130904
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 6000,
+              "field_rhs": 2.6723926161493975e-05,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    1
+                  ],
+                  "share": 0.49421991378252056,
+                  "q_ratio": 0.9283337933559969,
+                  "azimuth_deg": 19.106605350869096
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.47572226181665006,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -1
+                  ],
+                  "share": 0.01205568826734932,
+                  "q_ratio": 1.2651057106891193,
+                  "azimuth_deg": 166.10211375198602
+                },
+                {
+                  "mode": [
+                    3,
+                    2
+                  ],
+                  "share": 0.00827964047401087,
+                  "q_ratio": 0.928333793355997,
+                  "azimuth_deg": 40.893394649130904
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.00547236529025227,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    3,
+                    5
+                  ],
+                  "share": 0.0016979132380501214,
+                  "q_ratio": 1.5294382258037453,
+                  "azimuth_deg": 83.41322444637053
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            },
+            {
+              "time": 12000,
+              "field_rhs": 7.082034039591965e-06,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    1
+                  ],
+                  "share": 0.5004192697861555,
+                  "q_ratio": 0.9283337933559969,
+                  "azimuth_deg": 19.106605350869096
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.48255135352535417,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -1
+                  ],
+                  "share": 0.012297574124238896,
+                  "q_ratio": 1.2651057106891193,
+                  "azimuth_deg": 166.10211375198602
+                },
+                {
+                  "mode": [
+                    3,
+                    5
+                  ],
+                  "share": 0.0017785457049349991,
+                  "q_ratio": 1.5294382258037453,
+                  "azimuth_deg": 83.41322444637053
+                },
+                {
+                  "mode": [
+                    3,
+                    2
+                  ],
+                  "share": 0.0005764623729558852,
+                  "q_ratio": 0.928333793355997,
+                  "azimuth_deg": 40.893394649130904
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.0003837935692238865,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 0.0
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            },
+            {
+              "time": 24000,
+              "field_rhs": 4.894901708879067e-07,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    1
+                  ],
+                  "share": 0.5008855708025688,
+                  "q_ratio": 0.9283337933559969,
+                  "azimuth_deg": 19.106605350869096
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.48305747190615417,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -1
+                  ],
+                  "share": 0.01231663612694691,
+                  "q_ratio": 1.2651057106891193,
+                  "azimuth_deg": 166.10211375198602
+                },
+                {
+                  "mode": [
+                    3,
+                    5
+                  ],
+                  "share": 0.001784627737313474,
+                  "q_ratio": 1.5294382258037453,
+                  "azimuth_deg": 83.41322444637053
+                },
+                {
+                  "mode": [
+                    9,
+                    9
+                  ],
+                  "share": 0.00037885618755091724,
+                  "q_ratio": 3.1578947368421058,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    9,
+                    7
+                  ],
+                  "share": 0.0003647991702916981,
+                  "q_ratio": 2.872053604165773,
+                  "azimuth_deg": 47.78365116027273
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            },
+            {
+              "time": 36000,
+              "field_rhs": 3.38123080657256e-08,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    1
+                  ],
+                  "share": 0.5008877990049125,
+                  "q_ratio": 0.9283337933559969,
+                  "azimuth_deg": 19.106605350869096
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.48305988699783015,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -1
+                  ],
+                  "share": 0.012316727541109428,
+                  "q_ratio": 1.2651057106891193,
+                  "azimuth_deg": 166.10211375198602
+                },
+                {
+                  "mode": [
+                    3,
+                    5
+                  ],
+                  "share": 0.0017846567941793724,
+                  "q_ratio": 1.5294382258037453,
+                  "azimuth_deg": 83.41322444637053
+                },
+                {
+                  "mode": [
+                    9,
+                    9
+                  ],
+                  "share": 0.00037886314948221297,
+                  "q_ratio": 3.1578947368421058,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    9,
+                    7
+                  ],
+                  "share": 0.0003648083074817499,
+                  "q_ratio": 2.872053604165773,
+                  "azimuth_deg": 47.78365116027273
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            }
+          ],
+          "field": {
+            "scale": 0.1261919802169448,
+            "xy_i8": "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"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "field_rhs": 0.0004133281688233972,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4140204303479889,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.25940630450177354,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    2,
+                    3
+                  ],
+                  "share": 0.11770602797922289,
+                  "q_ratio": 0.9283337933559969,
+                  "azimuth_deg": 79.10660535086909
+                },
+                {
+                  "mode": [
+                    1,
+                    3
+                  ],
+                  "share": 0.07192859414212908,
+                  "q_ratio": 0.9283337933559968,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    2,
+                    -1
+                  ],
+                  "share": 0.039247397254302215,
+                  "q_ratio": 0.9283337933559969,
+                  "azimuth_deg": 160.8933946491309
+                },
+                {
+                  "mode": [
+                    1,
+                    -2
+                  ],
+                  "share": 0.027114934998477794,
+                  "q_ratio": 0.9283337933559968,
+                  "azimuth_deg": 139.10660535086907
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 6000,
+              "field_rhs": 4.301135913787018e-05,
+              "peaks": [
+                {
+                  "mode": [
+                    2,
+                    3
+                  ],
+                  "share": 0.48349756194761734,
+                  "q_ratio": 0.9283337933559969,
+                  "azimuth_deg": 79.10660535086909
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4633906685313201,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    1,
+                    3
+                  ],
+                  "share": 0.021976253966705963,
+                  "q_ratio": 0.9283337933559968,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.014356595645677933,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    4,
+                    3
+                  ],
+                  "share": 0.011690346835276946,
+                  "q_ratio": 1.2651057106891193,
+                  "azimuth_deg": 46.102113751986
+                },
+                {
+                  "mode": [
+                    2,
+                    -3
+                  ],
+                  "share": 0.00155868316658656,
+                  "q_ratio": 1.5294382258037449,
+                  "azimuth_deg": 143.41322444637052
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            },
+            {
+              "time": 12000,
+              "field_rhs": 1.162399687666559e-05,
+              "peaks": [
+                {
+                  "mode": [
+                    2,
+                    3
+                  ],
+                  "share": 0.49962556045978057,
+                  "q_ratio": 0.9283337933559969,
+                  "azimuth_deg": 79.10660535086909
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.48168770233812175,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    4,
+                    3
+                  ],
+                  "share": 0.012265378626836314,
+                  "q_ratio": 1.2651057106891193,
+                  "azimuth_deg": 46.102113751986
+                },
+                {
+                  "mode": [
+                    2,
+                    -3
+                  ],
+                  "share": 0.001768185975375024,
+                  "q_ratio": 1.5294382258037449,
+                  "azimuth_deg": 143.41322444637052
+                },
+                {
+                  "mode": [
+                    1,
+                    3
+                  ],
+                  "share": 0.0015547383380235692,
+                  "q_ratio": 0.9283337933559968,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.0010340125002458805,
+                  "q_ratio": 1.0526315789473686,
+                  "azimuth_deg": 59.99999999999999
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            },
+            {
+              "time": 24000,
+              "field_rhs": 8.042212220173304e-07,
+              "peaks": [
+                {
+                  "mode": [
+                    2,
+                    3
+                  ],
+                  "share": 0.5008812544906456,
+                  "q_ratio": 0.9283337933559969,
+                  "azimuth_deg": 79.10660535086909
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4830538993825475,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    4,
+                    3
+                  ],
+                  "share": 0.01231639638181709,
+                  "q_ratio": 1.2651057106891193,
+                  "azimuth_deg": 46.102113751986
+                },
+                {
+                  "mode": [
+                    2,
+                    -3
+                  ],
+                  "share": 0.0017845700345332917,
+                  "q_ratio": 1.5294382258037449,
+                  "azimuth_deg": 143.41322444637052
+                },
+                {
+                  "mode": [
+                    0,
+                    9
+                  ],
+                  "share": 0.00037885540477383597,
+                  "q_ratio": 3.1578947368421053,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    2,
+                    9
+                  ],
+                  "share": 0.00036479460108640834,
+                  "q_ratio": 2.8720536041657723,
+                  "azimuth_deg": 107.78365116027273
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            },
+            {
+              "time": 36000,
+              "field_rhs": 5.5551076611414735e-08,
+              "peaks": [
+                {
+                  "mode": [
+                    2,
+                    3
+                  ],
+                  "share": 0.5008872680769326,
+                  "q_ratio": 0.9283337933559969,
+                  "azimuth_deg": 79.10660535086909
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4830604172444888,
+                  "q_ratio": 1.0526315789473684,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    4,
+                    3
+                  ],
+                  "share": 0.012316643199653065,
+                  "q_ratio": 1.2651057106891193,
+                  "azimuth_deg": 46.102113751986
+                },
+                {
+                  "mode": [
+                    2,
+                    -3
+                  ],
+                  "share": 0.0017846484651678595,
+                  "q_ratio": 1.5294382258037449,
+                  "azimuth_deg": 143.41322444637052
+                },
+                {
+                  "mode": [
+                    0,
+                    9
+                  ],
+                  "share": 0.0003788741976245097,
+                  "q_ratio": 3.1578947368421053,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    2,
+                    9
+                  ],
+                  "share": 0.0003648192618878105,
+                  "q_ratio": 2.8720536041657723,
+                  "azimuth_deg": 107.78365116027273
+                }
+              ],
+              "separation_deg": 40.8933946491309
+            }
+          ],
+          "field": {
+            "scale": 0.12634394319891415,
+            "xy_i8": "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"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 0.9523809523809523,
+        "kernel": "wrapped",
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "kind": "odd",
+      "mu": 0.9030800595214467,
+      "period_factor": 1.05,
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "field_rhs": 0.00028708248018825816,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.6147826569941437,
+                  "q_ratio": 0.9523809523809527,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.21191361203725928,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.09535081624537431,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    4,
+                    1
+                  ],
+                  "share": 0.02865740348388295,
+                  "q_ratio": 1.1446194525282505,
+                  "azimuth_deg": 13.897886248013988
+                },
+                {
+                  "mode": [
+                    1,
+                    4
+                  ],
+                  "share": 0.020105521976953616,
+                  "q_ratio": 1.1446194525282507,
+                  "azimuth_deg": 106.102113751986
+                },
+                {
+                  "mode": [
+                    2,
+                    4
+                  ],
+                  "share": 0.009633106299471287,
+                  "q_ratio": 1.0997147984564302,
+                  "azimuth_deg": 89.99999999999999
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 6000,
+              "field_rhs": 9.69286653289035e-06,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.5602312691754506,
+                  "q_ratio": 0.9523809523809527,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.21912843480967684,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.14989843119800167,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    4,
+                    1
+                  ],
+                  "share": 0.03199983925016492,
+                  "q_ratio": 1.1446194525282505,
+                  "azimuth_deg": 13.897886248013988
+                },
+                {
+                  "mode": [
+                    1,
+                    4
+                  ],
+                  "share": 0.027408636925009926,
+                  "q_ratio": 1.1446194525282507,
+                  "azimuth_deg": 106.102113751986
+                },
+                {
+                  "mode": [
+                    3,
+                    6
+                  ],
+                  "share": 0.00343701090379422,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 89.99999999999999
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 12000,
+              "field_rhs": 2.430905751246491e-06,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.5523048439026633,
+                  "q_ratio": 0.9523809523809527,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.20927719677397572,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.17056433744157923,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    4,
+                    1
+                  ],
+                  "share": 0.02976597448166727,
+                  "q_ratio": 1.1446194525282505,
+                  "azimuth_deg": 13.897886248013988
+                },
+                {
+                  "mode": [
+                    1,
+                    4
+                  ],
+                  "share": 0.026672233830346306,
+                  "q_ratio": 1.1446194525282507,
+                  "azimuth_deg": 106.102113751986
+                },
+                {
+                  "mode": [
+                    3,
+                    6
+                  ],
+                  "share": 0.003504275080643555,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 89.99999999999999
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 24000,
+              "field_rhs": 4.097283896151033e-07,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.5483137370785444,
+                  "q_ratio": 0.9523809523809527,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.20680366854918286,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.17929961704013112,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    4,
+                    1
+                  ],
+                  "share": 0.028306779767806853,
+                  "q_ratio": 1.1446194525282505,
+                  "azimuth_deg": 13.897886248013988
+                },
+                {
+                  "mode": [
+                    1,
+                    4
+                  ],
+                  "share": 0.025819113336266273,
+                  "q_ratio": 1.1446194525282507,
+                  "azimuth_deg": 106.102113751986
+                },
+                {
+                  "mode": [
+                    3,
+                    6
+                  ],
+                  "share": 0.0035432282565532615,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 89.99999999999999
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 36000,
+              "field_rhs": 1.0434902723735169e-07,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.547305287238439,
+                  "q_ratio": 0.9523809523809527,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.20687411994547356,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.18092996595882874,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    4,
+                    1
+                  ],
+                  "share": 0.027894065761287203,
+                  "q_ratio": 1.1446194525282505,
+                  "azimuth_deg": 13.897886248013988
+                },
+                {
+                  "mode": [
+                    1,
+                    4
+                  ],
+                  "share": 0.025529356817282235,
+                  "q_ratio": 1.1446194525282507,
+                  "azimuth_deg": 106.102113751986
+                },
+                {
+                  "mode": [
+                    3,
+                    6
+                  ],
+                  "share": 0.0035543254415980573,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 89.99999999999999
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            }
+          ],
+          "field": {
+            "scale": 0.13769332574079218,
+            "xy_i8": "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"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "field_rhs": 0.00012556160145977164,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.5353176669006457,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.2967638028444884,
+                  "q_ratio": 0.9523809523809527,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.1448657187364621,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    3,
+                    4
+                  ],
+                  "share": 0.004707731089290202,
+                  "q_ratio": 1.144619452528251,
+                  "azimuth_deg": 73.89788624801398
+                },
+                {
+                  "mode": [
+                    3,
+                    -1
+                  ],
+                  "share": 0.00428640145454178,
+                  "q_ratio": 1.1446194525282505,
+                  "azimuth_deg": 166.10211375198602
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.0038871234741568645,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 6000,
+              "field_rhs": 4.493211127938118e-05,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.48732316852588203,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.486251387291071,
+                  "q_ratio": 0.9523809523809527,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.018746874841214838,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.002574573657970252,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.002563470530881265,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    3,
+                    6
+                  ],
+                  "share": 0.000893120211445821,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 89.99999999999999
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 12000,
+              "field_rhs": 6.7136979459076494e-06,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.49640838339306237,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.49640675920962857,
+                  "q_ratio": 0.9523809523809527,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.0025333263211205735,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.0025333148746577135,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    3,
+                    9
+                  ],
+                  "share": 0.0005297317590405154,
+                  "q_ratio": 2.519763153394849,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    6,
+                    9
+                  ],
+                  "share": 0.0005297278294981793,
+                  "q_ratio": 2.519763153394849,
+                  "azimuth_deg": 79.10660535086909
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 24000,
+              "field_rhs": 1.6092584809479625e-07,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4966396320353907,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.4966389702739113,
+                  "q_ratio": 0.9523809523809527,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.0025325448000207812,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.0025325160331007646,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    6,
+                    9
+                  ],
+                  "share": 0.0005303635896986813,
+                  "q_ratio": 2.519763153394849,
+                  "azimuth_deg": 79.10660535086909
+                },
+                {
+                  "mode": [
+                    3,
+                    9
+                  ],
+                  "share": 0.0005303586925125137,
+                  "q_ratio": 2.519763153394849,
+                  "azimuth_deg": 100.8933946491309
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 36000,
+              "field_rhs": 8.002774029778578e-09,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4966397604146527,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.4966391219030008,
+                  "q_ratio": 0.9523809523809527,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.0025325445883454555,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.0025325154072046935,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    6,
+                    9
+                  ],
+                  "share": 0.0005303640399392195,
+                  "q_ratio": 2.519763153394849,
+                  "azimuth_deg": 79.10660535086909
+                },
+                {
+                  "mode": [
+                    3,
+                    9
+                  ],
+                  "share": 0.0005303589295872034,
+                  "q_ratio": 2.519763153394849,
+                  "azimuth_deg": 100.8933946491309
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            }
+          ],
+          "field": {
+            "scale": 0.13841114353586678,
+            "xy_i8": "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"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 39,
+        "m": 24,
+        "cells": 3,
+        "bias": 0.0,
+        "scale": 0.9523809523809523,
+        "kernel": "wrapped",
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "kind": "even",
+      "mu": 0.9158519474233181,
+      "period_factor": 1.05,
+      "runs": [
+        {
+          "seed": 11,
+          "trace": [
+            {
+              "time": 1800,
+              "field_rhs": 0.00045692191937703105,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.47353210240115723,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.29535053552592233,
+                  "q_ratio": 0.9523809523809522,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    0
+                  ],
+                  "share": 0.13770202708053128,
+                  "q_ratio": 0.9523809523809523,
+                  "azimuth_deg": 0.0
+                },
+                {
+                  "mode": [
+                    2,
+                    4
+                  ],
+                  "share": 0.015637906175964153,
+                  "q_ratio": 1.0997147984564302,
+                  "azimuth_deg": 89.99999999999999
+                },
+                {
+                  "mode": [
+                    1,
+                    4
+                  ],
+                  "share": 0.013950351999605176,
+                  "q_ratio": 1.1446194525282505,
+                  "azimuth_deg": 106.102113751986
+                },
+                {
+                  "mode": [
+                    4,
+                    1
+                  ],
+                  "share": 0.013808034815497486,
+                  "q_ratio": 1.1446194525282505,
+                  "azimuth_deg": 13.897886248013986
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 6000,
+              "field_rhs": 1.2372270135247204e-06,
+              "peaks": [
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.4963284210161125,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4962984479470505,
+                  "q_ratio": 0.9523809523809522,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.00263777587271668,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.0026373959043434953,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    9
+                  ],
+                  "share": 0.0005111072851857743,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 79.10660535086909
+                },
+                {
+                  "mode": [
+                    3,
+                    9
+                  ],
+                  "share": 0.0005110616752320702,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 100.8933946491309
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 12000,
+              "field_rhs": 9.584340518393217e-09,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.49631468877922086,
+                  "q_ratio": 0.9523809523809522,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.4963126856016309,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.002637586797614407,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.0026375835588518786,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    3,
+                    9
+                  ],
+                  "share": 0.0005110858897836469,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    6,
+                    9
+                  ],
+                  "share": 0.0005110849508352906,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 79.10660535086909
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 24000,
+              "field_rhs": 9.56205634080502e-09,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4963146885667713,
+                  "q_ratio": 0.9523809523809522,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.49631268541357104,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.002637586922918958,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.002637583685303495,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    3,
+                    9
+                  ],
+                  "share": 0.0005110858836324776,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    6,
+                    9
+                  ],
+                  "share": 0.000511084944540567,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 79.10660535086909
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 36000,
+              "field_rhs": 9.539826564814949e-09,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4963146883543689,
+                  "q_ratio": 0.9523809523809522,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.4963126852273446,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.0026375870476521893,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.002637583811149329,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    3,
+                    9
+                  ],
+                  "share": 0.0005110858775050933,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    6,
+                    9
+                  ],
+                  "share": 0.0005110849382917642,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 79.10660535086909
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            }
+          ],
+          "field": {
+            "scale": 0.13161305368538082,
+            "xy_i8": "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"
+          }
+        },
+        {
+          "seed": 23,
+          "trace": [
+            {
+              "time": 1800,
+              "field_rhs": 0.00033355977708261005,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.48960747285969347,
+                  "q_ratio": 0.9523809523809522,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.47641211728943567,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    2,
+                    4
+                  ],
+                  "share": 0.013331124398835324,
+                  "q_ratio": 1.0997147984564302,
+                  "azimuth_deg": 89.99999999999999
+                },
+                {
+                  "mode": [
+                    1,
+                    -3
+                  ],
+                  "share": 0.0025742364124136633,
+                  "q_ratio": 1.1446194525282503,
+                  "azimuth_deg": 133.89788624801398
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.0025475471704402455,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.002309099688858546,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 6000,
+              "field_rhs": 1.236189585699297e-07,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.49631476732016744,
+                  "q_ratio": 0.9523809523809522,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.49631255150392445,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.0026376029794143697,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.002637597226863163,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    3,
+                    9
+                  ],
+                  "share": 0.0005110857347277768,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    6,
+                    9
+                  ],
+                  "share": 0.0005110844846321766,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 79.10660535086909
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 12000,
+              "field_rhs": 5.3391492396483296e-09,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.4963146614999783,
+                  "q_ratio": 0.9523809523809522,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.49631266213358427,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.0026376017037537075,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.0026375985897269896,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    3,
+                    9
+                  ],
+                  "share": 0.0005110855999129606,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    6,
+                    9
+                  ],
+                  "share": 0.0005110846489861046,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 79.10660535086909
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 24000,
+              "field_rhs": 5.321344296528437e-09,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.49631466143537334,
+                  "q_ratio": 0.9523809523809522,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.49631266207425806,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.002637601742404348,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.002637598628732662,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    3,
+                    9
+                  ],
+                  "share": 0.0005110855980629878,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    6,
+                    9
+                  ],
+                  "share": 0.0005110846471006535,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 79.10660535086909
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            },
+            {
+              "time": 36000,
+              "field_rhs": 5.303587187841243e-09,
+              "peaks": [
+                {
+                  "mode": [
+                    0,
+                    3
+                  ],
+                  "share": 0.49631466137123015,
+                  "q_ratio": 0.9523809523809522,
+                  "azimuth_deg": 119.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    3
+                  ],
+                  "share": 0.4963126620152974,
+                  "q_ratio": 0.9523809523809524,
+                  "azimuth_deg": 59.99999999999999
+                },
+                {
+                  "mode": [
+                    3,
+                    -3
+                  ],
+                  "share": 0.002637601780797007,
+                  "q_ratio": 1.649572197684645,
+                  "azimuth_deg": 150.0
+                },
+                {
+                  "mode": [
+                    6,
+                    3
+                  ],
+                  "share": 0.002637598667476406,
+                  "q_ratio": 1.6495721976846454,
+                  "azimuth_deg": 29.999999999999996
+                },
+                {
+                  "mode": [
+                    3,
+                    9
+                  ],
+                  "share": 0.0005110855962256191,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 100.8933946491309
+                },
+                {
+                  "mode": [
+                    6,
+                    9
+                  ],
+                  "share": 0.0005110846452283719,
+                  "q_ratio": 2.5197631533948486,
+                  "azimuth_deg": 79.10660535086909
+                }
+              ],
+              "separation_deg": 59.99999999999999
+            }
+          ],
+          "field": {
+            "scale": 0.13186815274911542,
+            "xy_i8": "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"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "format": "bressloff-neutrality-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "spatial phase averaging and conditional Galerkin spectral window",
+  "public_claim_level": "conditional numerical diagnostic",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated summary metrics only",
+  "n": 99,
+  "m": 48,
+  "kind": "even",
+  "bias": 0.01,
+  "kernel": "finite",
+  "cell_degrees": 120,
+  "excess": 0.1,
+  "fixed_source_p": 396,
+  "reference": "bressloff-oversample-stability-v1",
+  "name": "restart",
+  "base_samples": 198,
+  "field": {
+    "residual": 2.78388423424758e-14,
+    "x": 0.0036341462470814963,
+    "native_y": -0.21089128542347046,
+    "y": 0.21089128542347046,
+    "ratio": 0.017232320623320765,
+    "mode_rms": 0.0037023929283094823
+  },
+  "averages": [
+    {
+      "phases_per_axis": 1,
+      "q": 198,
+      "force_error": 2.18592551476628e-16,
+      "jacobian_error": 2.553841679457261e-16,
+      "mean_force_rms": 1.7332328592853736e-09,
+      "generator_relative": 4.39823896049748e-07,
+      "direct_force_rms": 1.7332328595330213e-09
+    },
+    {
+      "phases_per_axis": 2,
+      "q": 396,
+      "force_error": 1.708938524581773e-16,
+      "jacobian_error": 1.9363663478816387e-16,
+      "mean_force_rms": 1.0630214638035222e-15,
+      "generator_relative": 5.3315321635677613e-14,
+      "direct_force_rms": 1.059585714413133e-15
+    },
+    {
+      "phases_per_axis": 3,
+      "q": 594,
+      "force_error": 1.7634951131206135e-16,
+      "jacobian_error": 2.0687850422637544e-16,
+      "mean_force_rms": 1.0602704193814547e-15,
+      "generator_relative": 5.3369304528647364e-14,
+      "direct_force_rms": 1.058767939331677e-15
+    },
+    {
+      "phases_per_axis": 6,
+      "q": 1188,
+      "force_error": 1.487287629127712e-16,
+      "jacobian_error": 1.7973027410057512e-16,
+      "mean_force_rms": 1.059384022252158e-15,
+      "generator_relative": 5.3368968441788234e-14,
+      "direct_force_rms": 1.0583250192034298e-15
+    }
+  ],
+  "galerkin": {
+    "q": 1188,
+    "strip": {
+      "width": 0.045,
+      "l1": 1.9978914735373525,
+      "imaginary": 1.3538974886922834,
+      "response": 4.548371693057167
+    },
+    "gain_kernel_norm_bound": 1.1214124629470839,
+    "derivative_singular_values": [
+      0.594842164135462,
+      0.2592275571536738
+    ],
+    "force_rms": 1.0583250192034298e-15,
+    "force_derivative_norm": 2.4199607853972265e-14,
+    "slope_scale_ratio": 3.7909356266876895,
+    "quadrature_rms": 1.1105876568105232e-19,
+    "estimate_radius": 3.540068484122381e-13,
+    "assumptions": {
+      "l1_max": 2.1,
+      "imaginary_max": 1.4,
+      "gain_kernel_max": 1.2,
+      "sigma_min": 0.25,
+      "force_rms_max": 1e-12
+    },
+    "conditional_quadrature_rms": 1.5176586657528703e-19,
+    "conditional_radius": 1.1599511960631971e-09,
+    "minimum_eigenvalue_count": 2
+  },
+  "roundoff_certified": false,
+  "exact_stationary_solution_certified": false,
+  "existence": {
+    "subspace": "joint spatial inversion even",
+    "assumed_gap": 0.001,
+    "gap_certified": false,
+    "sampled_even_rate": -0.0015637181110387255,
+    "residual_cap": 1.0000001517658665e-12,
+    "inverse_cap": 4184.740980112084,
+    "jacobian_lipschitz": 633.6633663366335,
+    "rms_radius": 1e-08,
+    "image_radius": 4.3173274680481595e-09,
+    "contraction": 0.026517170567046864,
+    "solution_sigma_min": 0.24999930703535445,
+    "sufficient_if_assumptions_hold": true
+  }
+}

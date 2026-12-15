@@ -1,0 +1,330 @@
+{
+  "format": "bressloff-oversample-stability-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "padded response Jacobian on the retained Fourier band",
+  "public_claim_level": "conditional numerical diagnostic",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated summary metrics only",
+  "reference": "bressloff-oversample-v1",
+  "n": 99,
+  "m": 48,
+  "kind": "even",
+  "bias": 0.01,
+  "kernel": "finite",
+  "cell_degrees": 120,
+  "excess": 0.1,
+  "seed": 42,
+  "max_perturbation": 1e-05,
+  "eigen_tolerance": 2e-11,
+  "sign_rule": "unresolved within ten times the larger spectral or finite difference residual",
+  "lower_vs_restart_198": 9.040172165480974e-13,
+  "rows": [
+    {
+      "name": "restart",
+      "n": 99,
+      "p": 198,
+      "field": {
+        "x": 0.00363413025051196,
+        "native_y": -0.21089128554971098,
+        "y": 0.21089128554971098,
+        "ratio": 0.01723224476079799,
+        "mode_rms": 0.0037023772309904336,
+        "residual": 4.472106279046484e-14
+      },
+      "translations": {
+        "residuals": [
+          4.72210952723062e-07,
+          8.310807758847591e-07
+        ],
+        "rates": [
+          1.6181662469471433e-08,
+          6.739654306089508e-08
+        ]
+      },
+      "full": [
+        {
+          "rate": 6.74113576071278e-08,
+          "eigen_residual": 9.090326727952957e-12,
+          "translation_share": 0.999999999482006,
+          "inversion_even_share": 9.598160790026462e-20,
+          "lift_error": 7.3453949978762345e-16,
+          "finite_difference_residual": 1.6522578745618668e-10,
+          "sign": "positive"
+        },
+        {
+          "rate": 1.618384914969795e-08,
+          "eigen_residual": 1.6454247891535986e-11,
+          "translation_share": 0.9999999999462544,
+          "inversion_even_share": 3.144457809254214e-19,
+          "lift_error": 7.159194992044318e-16,
+          "finite_difference_residual": 1.2657011276355015e-10,
+          "sign": "positive"
+        },
+        {
+          "rate": -0.0015636635307469948,
+          "eigen_residual": 3.670271575233835e-13,
+          "translation_share": 4.750752831323209e-26,
+          "inversion_even_share": 1.0000000000000062,
+          "lift_error": 6.99815766731062e-16,
+          "finite_difference_residual": 2.0791478946879042e-10,
+          "sign": "negative"
+        }
+      ],
+      "even": {
+        "rate": -0.0015636635307512137,
+        "eigen_residual": 3.2221709646691668e-12,
+        "translation_share": 3.637503718323346e-33,
+        "inversion_even_share": 1.0000000000000013,
+        "lift_error": 6.380847312110061e-16,
+        "finite_difference_residual": 2.0204161857881457e-10,
+        "sign": "negative"
+      }
+    },
+    {
+      "name": "lower",
+      "n": 99,
+      "p": 198,
+      "field": {
+        "x": 0.0036341302506793798,
+        "native_y": -0.2108912855497087,
+        "y": 0.2108912855497087,
+        "ratio": 0.017232244761592044,
+        "mode_rms": 0.0037023772311546898,
+        "residual": 3.209758847599886e-14
+      },
+      "translations": {
+        "residuals": [
+          4.7221095122894827e-07,
+          8.310807727400583e-07
+        ],
+        "rates": [
+          1.6181661663510077e-08,
+          6.739653954216072e-08
+        ]
+      },
+      "full": [
+        {
+          "rate": 6.741135183396807e-08,
+          "eigen_residual": 9.090234539322849e-12,
+          "translation_share": 0.9999999994819244,
+          "inversion_even_share": 9.601459206216056e-20,
+          "lift_error": 7.289975034982745e-16,
+          "finite_difference_residual": 1.6583051334140403e-10,
+          "sign": "positive"
+        },
+        {
+          "rate": 1.618384826151953e-08,
+          "eigen_residual": 1.6453763244501525e-11,
+          "translation_share": 0.99999999994639,
+          "inversion_even_share": 3.144475144238532e-19,
+          "lift_error": 7.026578532574258e-16,
+          "finite_difference_residual": 1.1560484195443637e-10,
+          "sign": "positive"
+        },
+        {
+          "rate": -0.0015636635307555435,
+          "eigen_residual": 3.669622015900849e-13,
+          "translation_share": 2.6129209879118737e-26,
+          "inversion_even_share": 0.9999999999999984,
+          "lift_error": 7.031963865773112e-16,
+          "finite_difference_residual": 2.1415098588525252e-10,
+          "sign": "negative"
+        }
+      ],
+      "even": {
+        "rate": -0.0015636635307538782,
+        "eigen_residual": 3.222495299983091e-12,
+        "translation_share": 7.517518398656671e-33,
+        "inversion_even_share": 1.0000000000000018,
+        "lift_error": 6.418999508999672e-16,
+        "finite_difference_residual": 2.1583998928525317e-10,
+        "sign": "negative"
+      }
+    },
+    {
+      "name": "restart",
+      "n": 99,
+      "p": 297,
+      "field": {
+        "x": 0.0036341462471354427,
+        "native_y": -0.21089128542347102,
+        "y": 0.21089128542347102,
+        "ratio": 0.017232320623576523,
+        "mode_rms": 0.00370239292836255,
+        "residual": 5.3484994211316916e-14
+      },
+      "translations": {
+        "residuals": [
+          1.9544637837751528e-11,
+          4.018586794281844e-11
+        ],
+        "rates": [
+          9.282978843959034e-14,
+          1.287500431435591e-12
+        ]
+      },
+      "full": [
+        {
+          "rate": 1.290967333034132e-12,
+          "eigen_residual": 1.7878497199440998e-12,
+          "translation_share": 1.0000000000000169,
+          "inversion_even_share": 1.439864758946496e-20,
+          "lift_error": 7.225257070198796e-16,
+          "finite_difference_residual": 1.6844494912450378e-10,
+          "sign": "unresolved"
+        },
+        {
+          "rate": 9.392486788328824e-14,
+          "eigen_residual": 3.481242972597582e-13,
+          "translation_share": 1.000000000000254,
+          "inversion_even_share": 5.442507966949691e-22,
+          "lift_error": 8.285296728275463e-16,
+          "finite_difference_residual": 1.0348481866932201e-10,
+          "sign": "unresolved"
+        },
+        {
+          "rate": -0.0015637181107598375,
+          "eigen_residual": 4.916288410099459e-15,
+          "translation_share": 7.470066122317905e-27,
+          "inversion_even_share": 1.0000000000000067,
+          "lift_error": 7.53953381252173e-16,
+          "finite_difference_residual": 2.013924721949476e-10,
+          "sign": "negative"
+        }
+      ],
+      "even": {
+        "rate": -0.0015637181107593934,
+        "eigen_residual": 1.1335068153900837e-12,
+        "translation_share": 3.7509021234909076e-33,
+        "inversion_even_share": 1.0000000000000022,
+        "lift_error": 6.597618203713961e-16,
+        "finite_difference_residual": 1.9811189462931042e-10,
+        "sign": "negative"
+      }
+    },
+    {
+      "name": "restart",
+      "n": 99,
+      "p": 396,
+      "field": {
+        "x": 0.0036341462470814963,
+        "native_y": -0.21089128542347046,
+        "y": 0.21089128542347046,
+        "ratio": 0.017232320623320765,
+        "mode_rms": 0.0037023929283094823,
+        "residual": 2.7783331191244542e-14
+      },
+      "translations": {
+        "residuals": [
+          6.379580100920039e-14,
+          9.05900596134063e-14
+        ],
+        "rates": [
+          -2.105029115443874e-16,
+          7.260548879306962e-16
+        ]
+      },
+      "full": [
+        {
+          "rate": 6.661338147750939e-16,
+          "eigen_residual": 2.3743370877874914e-12,
+          "translation_share": 1.0000000000000204,
+          "inversion_even_share": 3.5177281553737725e-22,
+          "lift_error": 7.001459025317785e-16,
+          "finite_difference_residual": 1.062993122008409e-10,
+          "sign": "unresolved"
+        },
+        {
+          "rate": -2.3314683517128287e-15,
+          "eigen_residual": 2.821169289610745e-13,
+          "translation_share": 0.9999999999999077,
+          "inversion_even_share": 4.946555246308054e-24,
+          "lift_error": 7.945360788310346e-16,
+          "finite_difference_residual": 1.6073881781337886e-10,
+          "sign": "unresolved"
+        },
+        {
+          "rate": -0.00156371811104139,
+          "eigen_residual": 8.506085459233017e-15,
+          "translation_share": 3.149980528428484e-29,
+          "inversion_even_share": 0.9999999999999956,
+          "lift_error": 7.590444300127074e-16,
+          "finite_difference_residual": 2.070219708399001e-10,
+          "sign": "negative"
+        }
+      ],
+      "even": {
+        "rate": -0.0015637181110387255,
+        "eigen_residual": 1.0576259718213758e-11,
+        "translation_share": 1.548514561602332e-33,
+        "inversion_even_share": 0.9999999999999956,
+        "lift_error": 6.631236552969088e-16,
+        "finite_difference_residual": 2.0670407322265873e-10,
+        "sign": "negative"
+      }
+    },
+    {
+      "name": "cutoff",
+      "n": 117,
+      "p": 351,
+      "field": {
+        "x": 0.0036628074956532035,
+        "native_y": -0.21089124059212655,
+        "y": 0.21089124059212655,
+        "ratio": 0.017368229639927263,
+        "mode_rms": 0.0037305289155063264,
+        "residual": 4.558853294867049e-14
+      },
+      "translations": {
+        "residuals": [
+          1.0148323663942419e-11,
+          2.1321830415754644e-11
+        ],
+        "rates": [
+          1.9297860939561725e-13,
+          1.1147490803885576e-12
+        ]
+      },
+      "full": [
+        {
+          "rate": 1.1151080059335072e-12,
+          "eigen_residual": 3.098299557010104e-12,
+          "translation_share": 0.9999999999999154,
+          "inversion_even_share": 6.1919860382674884e-21,
+          "lift_error": 7.101489715572275e-16,
+          "finite_difference_residual": 1.754541188085485e-10,
+          "sign": "unresolved"
+        },
+        {
+          "rate": 1.9095836023552692e-13,
+          "eigen_residual": 1.1320881771651499e-13,
+          "translation_share": 0.9999999999998886,
+          "inversion_even_share": 8.773510603113347e-24,
+          "lift_error": 8.108380563649359e-16,
+          "finite_difference_residual": 1.160154293067102e-10,
+          "sign": "unresolved"
+        },
+        {
+          "rate": -0.0015553565032390138,
+          "eigen_residual": 7.316415175472767e-15,
+          "translation_share": 5.089649701660456e-25,
+          "inversion_even_share": 1.0000000000000084,
+          "lift_error": 8.277290655182785e-16,
+          "finite_difference_residual": 2.6124986604171484e-10,
+          "sign": "negative"
+        }
+      ],
+      "even": {
+        "rate": -0.0015553565032412342,
+        "eigen_residual": 1.0865699725671034e-11,
+        "translation_share": 1.5808593694819e-33,
+        "inversion_even_share": 1.0000000000000058,
+        "lift_error": 7.288944526266594e-16,
+        "finite_difference_residual": 2.5842115174484587e-10,
+        "sign": "negative"
+      }
+    }
+  ]
+}

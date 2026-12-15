@@ -12,6 +12,9 @@ use super::reports::{
 };
 use crate::{numeric::metrics, MODEL_FAMILY_DRIVEN_ORTHOGONAL, PI};
 
+pub(super) mod field;
+pub(super) mod tongues;
+
 const SOURCE_FIGURE8_GAMMAS: [f64; 4] = [0.1, 0.4, 0.65, 1.1];
 const SOURCE_FIGURE8_DETUNINGS: [f64; 5] = [0.0, 0.05, 0.25, 0.75, 1.0];
 const SOURCE_FIGURE8_SIGMA: f64 = 0.5;
@@ -20,6 +23,36 @@ const SOURCE_FIGURE8_EPSILON2_DELTA: f64 = 0.3;
 const SOURCE_GRID_TOLERANCE: f64 = 1.0e-9;
 const SOURCE_CURVE_RESIDUAL_TOLERANCE_GAMMA: f64 = 1.0e-8;
 const FIGURE8_SOURCE_CURVE_STEPS: usize = 20;
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn full_field_covers_source_grid_and_localized_adaptation() {
+        let report = nicks_orthogonal_response_report(NicksReportConfig::default()).unwrap();
+        let full = &report.full_field;
+        assert_eq!(report.figure3_resonance_tongues.orders.len(), 4);
+        assert!(full.global.iter().chain(&full.half_space).all(|row| row
+            .refinement
+            .field_rms_difference
+            .is_finite()
+            && row.refinement.field_rms_difference > 0.0));
+        assert_eq!(full.global.len(), 20);
+        assert_eq!(full.half_space.len(), 4);
+        assert!(!full.calibration_claim_allowed);
+        assert!(full
+            .global
+            .iter()
+            .all(|r| r.final_rms.is_finite() && r.final_rms > 0.0 && r.rhs_linf.is_finite()));
+        assert_eq!(
+            full.half_space
+                .iter()
+                .filter(|r| r.experiment.adaptation_gain > 0.0)
+                .count(),
+            2
+        );
+    }
+}
 
 #[derive(Clone, Copy, Debug)]
 struct NicksKernelCoefficientValues {
@@ -123,6 +156,8 @@ pub(crate) fn nicks_orthogonal_response_report(
         figure8_source_curves,
         figure8_residual_field,
         figure8_acceptance_policy,
+        full_field: field::diagnostics(),
+        figure3_resonance_tongues: tongues::diagnostics(),
         examples,
         parameter_sweep,
     })

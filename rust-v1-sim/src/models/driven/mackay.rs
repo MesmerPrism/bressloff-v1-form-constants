@@ -24,6 +24,59 @@ enum MackayKernelKind {
     GaussianOnly,
 }
 
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn gaussian_control_satisfies_original_equation_within_budget() {
+        let config = MackayReportConfig {
+            n: 112,
+            iterations: 48,
+            ..Default::default()
+        };
+        let p = mackay_report_parameters(config);
+        let input = mackay_input_field(config, MackayInputKind::Rays);
+        let (output, diagnostic) =
+            mackay_fixed_point(&input, config, p, MackayKernelKind::GaussianOnly);
+        let weights = convolution::gaussian_weights(config.n, p.dx, p.sigma1);
+        let mut scratch = vec![0.0; input.len()];
+        let mut conv = scratch.clone();
+        convolution::gaussian_convolve_2d_into(
+            &output,
+            config.n,
+            &weights,
+            p.dx,
+            &mut scratch,
+            &mut conv,
+        );
+        let error = (0..input.len())
+            .map(|i| (input[i] + config.mu * conv[i] - output[i]).abs())
+            .fold(0., f64::max);
+        assert!(
+            diagnostic.converged && error <= config.tolerance,
+            "error {error}"
+        );
+        assert!((error - diagnostic.residual_linf).abs() < 1e-12);
+    }
+
+    #[test]
+    fn noncontractive_control_is_finite_and_flagged() {
+        let config = MackayReportConfig {
+            n: 16,
+            mu: 4.0,
+            iterations: 500,
+            ..Default::default()
+        };
+        let p = mackay_report_parameters(config);
+        let input = mackay_input_field(config, MackayInputKind::Target);
+        let (output, diagnostic) =
+            mackay_fixed_point(&input, config, p, MackayKernelKind::GaussianOnly);
+        assert!(!diagnostic.converged && diagnostic.residual_linf.is_finite());
+        assert!(output.iter().all(|v| v.is_finite()));
+    }
+}
+
 #[derive(Clone, Copy, Debug)]
 struct MackayExampleSpec {
     id: &'static str,
@@ -57,7 +110,7 @@ pub(crate) fn mackay_localized_input_report(
         note: "Generated numeric diagnostics for localized-input MacKay-style neural fields. This is not a reproduction claim; source figures and extraction artifacts remain private.",
         rights_status: "generated outputs only; no copied paper figures or full text",
         solver: MackayReportSolver {
-            method: "fixed-point iteration of stationary neural-field equation",
+            method: "stationary linear equation with fixed-point iteration for the balanced kernel and separable Smith doubling for the Gaussian control; residuals evaluated on returned fields",
             boundary_model: "finite square grid with zero-padded convolution outside the sampled domain",
             transfer_function: "linear f(a)=a",
             claim_level: "first-pass diagnostic",
@@ -146,11 +199,15 @@ fn mackay_generated_example(
             transfer_function: "linear f(a)=a",
             boundary_model: "zero-padded finite-domain convolution",
         },
+        status: if fixed_point.converged {
+            "generated"
+        } else {
+            "generated-unconverged"
+        },
         fixed_point,
         metrics: field_metrics,
         input_thumbnail: mackay_field_thumbnail(&input, config.n),
         output_thumbnail: mackay_field_thumbnail(&output, config.n),
-        status: "generated",
         expected_behavior: spec.expected_behavior,
         public_claim_level: spec.public_claim_level,
         note: spec.note,
@@ -226,11 +283,17 @@ fn mackay_fixed_point(
     let mut scratch = vec![0.0; input.len()];
     let mut conv1 = vec![0.0; input.len()];
     let mut conv2 = vec![0.0; input.len()];
-    let mut next = vec![0.0; input.len()];
-    let mut residual = f64::INFINITY;
-    let mut completed_iterations = 0usize;
-
-    for iteration in 1..=config.iterations {
+    // For the single Gaussian the sampled operator is X -> A X A^T.
+    // Sum blocks of 1, 2, 4, ... iterates by squaring A. A difference of
+    // Gaussians does not factor this way, so keep its ordinary iteration.
+    let mut power = matches!(kernel_kind, MackayKernelKind::GaussianOnly).then(|| {
+        (0..n * n)
+            .map(|i| config.mu.sqrt() * parameters.dx * weights1[n - 1 + i / n - i % n])
+            .collect::<Vec<_>>()
+    });
+    let mut product = vec![0.0; input.len()];
+    let mut completed_iterations = 0;
+    let residual = loop {
         convolution::gaussian_convolve_2d_into(
             &state,
             n,
@@ -239,7 +302,7 @@ fn mackay_fixed_point(
             &mut scratch,
             &mut conv1,
         );
-        if matches!(kernel_kind, MackayKernelKind::DifferenceOfGaussians) {
+        if power.is_none() {
             convolution::gaussian_convolve_2d_into(
                 &state,
                 n,
@@ -249,33 +312,54 @@ fn mackay_fixed_point(
                 &mut conv2,
             );
         }
-
-        residual = 0.0;
-        for index in 0..state.len() {
-            let coupling = match kernel_kind {
-                MackayKernelKind::DifferenceOfGaussians => {
-                    conv1[index] - parameters.kappa * conv2[index]
-                }
-                MackayKernelKind::GaussianOnly => conv1[index],
-            };
-            next[index] = input[index] + config.mu * coupling;
-            residual = residual.max((next[index] - state[index]).abs());
+        let mut defect = 0.0_f64;
+        for i in 0..state.len() {
+            conv1[i] = input[i] + config.mu * (conv1[i] - parameters.kappa * conv2[i]);
+            defect = defect.max((conv1[i] - state[i]).abs());
         }
-        std::mem::swap(&mut state, &mut next);
-        completed_iterations = iteration;
-        if residual <= config.tolerance {
-            break;
+        if defect <= config.tolerance || completed_iterations == config.iterations || defect > 1e12
+        {
+            break defect;
         }
-    }
+        if let Some(a) = &mut power {
+            // A is symmetric, as are its powers. Stop before squaring
+            // expanding operators into an overflow on coarse grids.
+            if a.iter().any(|v| !v.is_finite() || v.abs() > 1e6) {
+                break defect;
+            }
+            matrix_product(&state, a, &mut scratch, n);
+            matrix_product(a, &scratch, &mut product, n);
+            for (value, delta) in state.iter_mut().zip(&product) {
+                *value += delta;
+            }
+            matrix_product(a, a, &mut product, n);
+            std::mem::swap(a, &mut product);
+        } else {
+            std::mem::swap(&mut state, &mut conv1);
+        }
+        completed_iterations += 1;
+    };
 
     (
         state,
         MackayFixedPointDiagnostics {
             iterations: completed_iterations,
             residual_linf: residual,
-            converged: residual <= config.tolerance,
+            converged: residual.is_finite() && residual <= config.tolerance,
         },
     )
+}
+
+fn matrix_product(a: &[f64], b: &[f64], out: &mut [f64], n: usize) {
+    use rayon::prelude::*;
+    out.par_chunks_mut(n).enumerate().for_each(|(i, row)| {
+        row.fill(0.0);
+        for (weight, source) in a[i * n..(i + 1) * n].iter().zip(b.chunks_exact(n)) {
+            for (value, v) in row.iter_mut().zip(source) {
+                *value += weight * v;
+            }
+        }
+    });
 }
 
 fn mackay_field_metrics(input: &[f64], output: &[f64], n: usize) -> MackayFieldMetrics {

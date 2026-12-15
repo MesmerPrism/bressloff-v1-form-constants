@@ -1,0 +1,1835 @@
+{
+  "format": "bressloff-first-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "all sectors through first growing repetition",
+  "public_claim_level": "conditional numerical diagnostic",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated summary metrics only",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "kernel": "finite",
+  "bias": 0.01,
+  "n": 13,
+  "m": 24,
+  "fine_n": 19,
+  "fine_m": 48,
+  "tolerance": 1e-11,
+  "scope": "integer D by D repetitions at fixed single-cell sampling",
+  "stages": [
+    "angular projection",
+    "Schur 7",
+    "Schur 9",
+    "full positive",
+    "growing"
+  ],
+  "exterior_checks": [
+    {
+      "sample_max": 1.0772395557057222,
+      "radial_step": 0.03,
+      "angle_step": 0.0032724923474893677,
+      "interpolation_allowance": 0.0006185633265408353,
+      "minimum_gap": 0.023662510605603315
+    },
+    {
+      "sample_max": 1.0499068660321562,
+      "radial_step": 0.02779411764705882,
+      "angle_step": 0.0032724923474893677,
+      "interpolation_allowance": 0.000586691570485472,
+      "minimum_gap": 0.048447136964791526
+    }
+  ],
+  "fields": [
+    {
+      "ratio": 0.25,
+      "limit": 91,
+      "first": 91,
+      "excess": 0.0009029855802541738,
+      "sizes": [
+        {
+          "cells": 2,
+          "multiplicities": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 3,
+          "multiplicities": [
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 4,
+          "multiplicities": [
+            15,
+            0,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 5,
+          "multiplicities": [
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 6,
+          "multiplicities": [
+            31,
+            4,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 7,
+          "multiplicities": [
+            42,
+            6,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 8,
+          "multiplicities": [
+            55,
+            8,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 9,
+          "multiplicities": [
+            76,
+            4,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 10,
+          "multiplicities": [
+            95,
+            4,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 11,
+          "multiplicities": [
+            116,
+            4,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 12,
+          "multiplicities": [
+            133,
+            10,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 13,
+          "multiplicities": [
+            154,
+            14,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 14,
+          "multiplicities": [
+            175,
+            20,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 15,
+          "multiplicities": [
+            194,
+            30,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 16,
+          "multiplicities": [
+            227,
+            28,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 17,
+          "multiplicities": [
+            264,
+            24,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 18,
+          "multiplicities": [
+            291,
+            28,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 19,
+          "multiplicities": [
+            322,
+            34,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 20,
+          "multiplicities": [
+            355,
+            40,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 21,
+          "multiplicities": [
+            394,
+            42,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 22,
+          "multiplicities": [
+            427,
+            52,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 23,
+          "multiplicities": [
+            476,
+            48,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 24,
+          "multiplicities": [
+            513,
+            58,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 25,
+          "multiplicities": [
+            562,
+            58,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 26,
+          "multiplicities": [
+            607,
+            64,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 27,
+          "multiplicities": [
+            654,
+            70,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 28,
+          "multiplicities": [
+            707,
+            72,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 29,
+          "multiplicities": [
+            744,
+            92,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 30,
+          "multiplicities": [
+            789,
+            106,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 31,
+          "multiplicities": [
+            850,
+            106,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 32,
+          "multiplicities": [
+            911,
+            108,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 33,
+          "multiplicities": [
+            974,
+            110,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 34,
+          "multiplicities": [
+            1039,
+            112,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 35,
+          "multiplicities": [
+            1094,
+            126,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 36,
+          "multiplicities": [
+            1153,
+            134,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 37,
+          "multiplicities": [
+            1200,
+            160,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 38,
+          "multiplicities": [
+            1287,
+            148,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 39,
+          "multiplicities": [
+            1366,
+            146,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 40,
+          "multiplicities": [
+            1435,
+            156,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 41,
+          "multiplicities": [
+            1504,
+            168,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 42,
+          "multiplicities": [
+            1579,
+            176,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 43,
+          "multiplicities": [
+            1648,
+            192,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 44,
+          "multiplicities": [
+            1711,
+            216,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 45,
+          "multiplicities": [
+            1804,
+            212,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 46,
+          "multiplicities": [
+            1881,
+            226,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 47,
+          "multiplicities": [
+            1966,
+            234,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 48,
+          "multiplicities": [
+            2053,
+            242,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 49,
+          "multiplicities": [
+            2140,
+            252,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 50,
+          "multiplicities": [
+            2231,
+            260,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 51,
+          "multiplicities": [
+            2304,
+            288,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 52,
+          "multiplicities": [
+            2383,
+            312,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 53,
+          "multiplicities": [
+            2496,
+            300,
+            12,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 54,
+          "multiplicities": [
+            2599,
+            298,
+            18,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 55,
+          "multiplicities": [
+            2696,
+            310,
+            18,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 56,
+          "multiplicities": [
+            2807,
+            310,
+            18,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 57,
+          "multiplicities": [
+            2908,
+            322,
+            18,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 58,
+          "multiplicities": [
+            2989,
+            356,
+            18,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 59,
+          "multiplicities": [
+            3088,
+            366,
+            26,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 60,
+          "multiplicities": [
+            3195,
+            378,
+            26,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 61,
+          "multiplicities": [
+            3314,
+            380,
+            26,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 62,
+          "multiplicities": [
+            3431,
+            386,
+            26,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 63,
+          "multiplicities": [
+            3538,
+            404,
+            26,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 64,
+          "multiplicities": [
+            3651,
+            418,
+            26,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 65,
+          "multiplicities": [
+            3750,
+            448,
+            26,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 66,
+          "multiplicities": [
+            3859,
+            466,
+            30,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 67,
+          "multiplicities": [
+            3978,
+            480,
+            30,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 68,
+          "multiplicities": [
+            4123,
+            470,
+            30,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 69,
+          "multiplicities": [
+            4244,
+            486,
+            30,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 70,
+          "multiplicities": [
+            4369,
+            496,
+            34,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 71,
+          "multiplicities": [
+            4492,
+            510,
+            38,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 72,
+          "multiplicities": [
+            4625,
+            520,
+            38,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 73,
+          "multiplicities": [
+            4740,
+            550,
+            38,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 74,
+          "multiplicities": [
+            4867,
+            570,
+            38,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 75,
+          "multiplicities": [
+            5008,
+            578,
+            38,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 76,
+          "multiplicities": [
+            5149,
+            588,
+            38,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 77,
+          "multiplicities": [
+            5282,
+            604,
+            42,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 78,
+          "multiplicities": [
+            5427,
+            614,
+            42,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 79,
+          "multiplicities": [
+            5574,
+            624,
+            42,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 80,
+          "multiplicities": [
+            5681,
+            676,
+            42,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 81,
+          "multiplicities": [
+            5814,
+            704,
+            42,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 82,
+          "multiplicities": [
+            5969,
+            712,
+            42,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 83,
+          "multiplicities": [
+            6140,
+            702,
+            46,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 84,
+          "multiplicities": [
+            6297,
+            712,
+            46,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 85,
+          "multiplicities": [
+            6460,
+            718,
+            46,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 86,
+          "multiplicities": [
+            6599,
+            750,
+            46,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 87,
+          "multiplicities": [
+            6732,
+            790,
+            42,
+            4,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 88,
+          "multiplicities": [
+            6879,
+            818,
+            42,
+            4,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 89,
+          "multiplicities": [
+            7040,
+            830,
+            46,
+            4,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 90,
+          "multiplicities": [
+            7221,
+            824,
+            50,
+            4,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 91,
+          "multiplicities": [
+            7384,
+            842,
+            50,
+            0,
+            4
+          ],
+          "growing": [
+            [
+              1,
+              90
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "cells": 90,
+          "residue": [
+            1,
+            89
+          ],
+          "rate": -2.567330235119973e-10,
+          "fine": -2.6230016454932985e-10,
+          "residual": 6.537699883574039e-16
+        },
+        {
+          "cells": 90,
+          "residue": [
+            2,
+            1
+          ],
+          "rate": -2.5674450282143777e-10,
+          "fine": -2.6230018829417944e-10,
+          "residual": 5.747195814946489e-16
+        },
+        {
+          "cells": 91,
+          "residue": [
+            1,
+            90
+          ],
+          "rate": 4.001873036700122e-09,
+          "fine": 3.996367959372198e-09,
+          "residual": 6.7387823397345e-16
+        },
+        {
+          "cells": 91,
+          "residue": [
+            2,
+            1
+          ],
+          "rate": 4.00186158875665e-09,
+          "fine": 3.996368054061294e-09,
+          "residual": 6.222309277798015e-16
+        }
+      ],
+      "independent": 106441
+    },
+    {
+      "ratio": 0.5,
+      "limit": 63,
+      "first": 63,
+      "excess": 0.0006693818644670786,
+      "sizes": [
+        {
+          "cells": 2,
+          "multiplicities": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 3,
+          "multiplicities": [
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 4,
+          "multiplicities": [
+            15,
+            0,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 5,
+          "multiplicities": [
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 6,
+          "multiplicities": [
+            35,
+            0,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 7,
+          "multiplicities": [
+            48,
+            0,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 8,
+          "multiplicities": [
+            63,
+            0,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 9,
+          "multiplicities": [
+            76,
+            4,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 10,
+          "multiplicities": [
+            95,
+            4,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 11,
+          "multiplicities": [
+            116,
+            4,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 12,
+          "multiplicities": [
+            137,
+            6,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 13,
+          "multiplicities": [
+            162,
+            6,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 14,
+          "multiplicities": [
+            189,
+            6,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 15,
+          "multiplicities": [
+            218,
+            6,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 16,
+          "multiplicities": [
+            249,
+            6,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 17,
+          "multiplicities": [
+            282,
+            6,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 18,
+          "multiplicities": [
+            309,
+            14,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 19,
+          "multiplicities": [
+            346,
+            14,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 20,
+          "multiplicities": [
+            379,
+            20,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 21,
+          "multiplicities": [
+            420,
+            20,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 22,
+          "multiplicities": [
+            459,
+            24,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 23,
+          "multiplicities": [
+            500,
+            28,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 24,
+          "multiplicities": [
+            545,
+            30,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 25,
+          "multiplicities": [
+            594,
+            30,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 26,
+          "multiplicities": [
+            641,
+            34,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 27,
+          "multiplicities": [
+            694,
+            34,
+            0,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 28,
+          "multiplicities": [
+            749,
+            30,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 29,
+          "multiplicities": [
+            794,
+            42,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 30,
+          "multiplicities": [
+            853,
+            42,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 31,
+          "multiplicities": [
+            914,
+            42,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 32,
+          "multiplicities": [
+            977,
+            42,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 33,
+          "multiplicities": [
+            1042,
+            42,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 34,
+          "multiplicities": [
+            1109,
+            42,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 35,
+          "multiplicities": [
+            1166,
+            54,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 36,
+          "multiplicities": [
+            1231,
+            60,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 37,
+          "multiplicities": [
+            1300,
+            64,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 38,
+          "multiplicities": [
+            1375,
+            64,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 39,
+          "multiplicities": [
+            1452,
+            64,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 40,
+          "multiplicities": [
+            1521,
+            74,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 41,
+          "multiplicities": [
+            1598,
+            78,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 42,
+          "multiplicities": [
+            1677,
+            82,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 43,
+          "multiplicities": [
+            1758,
+            86,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 44,
+          "multiplicities": [
+            1833,
+            98,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 45,
+          "multiplicities": [
+            1918,
+            102,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 46,
+          "multiplicities": [
+            2005,
+            106,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 47,
+          "multiplicities": [
+            2098,
+            106,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 48,
+          "multiplicities": [
+            2191,
+            108,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 49,
+          "multiplicities": [
+            2288,
+            108,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 50,
+          "multiplicities": [
+            2383,
+            112,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 51,
+          "multiplicities": [
+            2480,
+            116,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 52,
+          "multiplicities": [
+            2575,
+            124,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 53,
+          "multiplicities": [
+            2668,
+            136,
+            4,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 54,
+          "multiplicities": [
+            2775,
+            132,
+            8,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 55,
+          "multiplicities": [
+            2880,
+            132,
+            12,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 56,
+          "multiplicities": [
+            2991,
+            132,
+            12,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 57,
+          "multiplicities": [
+            3092,
+            144,
+            12,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 58,
+          "multiplicities": [
+            3207,
+            144,
+            12,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 59,
+          "multiplicities": [
+            3320,
+            148,
+            12,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 60,
+          "multiplicities": [
+            3415,
+            172,
+            12,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 61,
+          "multiplicities": [
+            3532,
+            176,
+            12,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 62,
+          "multiplicities": [
+            3643,
+            188,
+            12,
+            0,
+            0
+          ],
+          "growing": []
+        },
+        {
+          "cells": 63,
+          "multiplicities": [
+            3768,
+            188,
+            8,
+            0,
+            4
+          ],
+          "growing": [
+            [
+              1,
+              62
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "cells": 62,
+          "residue": [
+            1,
+            61
+          ],
+          "rate": -3.9370845006008576e-08,
+          "fine": -3.938584733146455e-08,
+          "residual": 5.802678555803758e-16
+        },
+        {
+          "cells": 62,
+          "residue": [
+            2,
+            1
+          ],
+          "rate": -3.937084674432571e-08,
+          "fine": -3.93858471529762e-08,
+          "residual": 7.164265765671068e-16
+        },
+        {
+          "cells": 63,
+          "residue": [
+            1,
+            62
+          ],
+          "rate": 3.4884731024395717e-10,
+          "fine": 3.3376496091571216e-10,
+          "residual": 5.769782021829795e-16
+        },
+        {
+          "cells": 63,
+          "residue": [
+            2,
+            1
+          ],
+          "rate": 3.4884572884342536e-10,
+          "fine": 3.3376483803450114e-10,
+          "residual": 6.757095889018112e-16
+        }
+      ],
+      "independent": 35557
+    }
+  ]
+}

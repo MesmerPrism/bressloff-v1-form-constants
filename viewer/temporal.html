@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why do patterns fade at 11 Hz? · V1 field laboratory</title>
+  <style>
+    :root{color-scheme:dark;--ink:#f3f1e9;--muted:#b9bfba;--amber:#f2bf75;--green:#80d9bf;--line:#393f40}
+    *{box-sizing:border-box}
+    body{margin:0;background:#101414;color:var(--ink);font:16px/1.53 Aptos,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+    main,nav{width:min(1040px,91vw);margin:auto}
+    nav,.controls,.links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+    nav{border-bottom:1px solid var(--line);padding:16px 0;font-size:.92em}
+    nav strong{margin-right:auto}
+    a{color:var(--green);text-underline-offset:.2em}
+    h1,h2{line-height:1.13;letter-spacing:-.036em;font-weight:600;margin:12px 0}
+    h1{font-size:clamp(2rem,4.7vw,3.8rem)}
+    h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+    section,header{padding:clamp(24px,4vw,48px) 0}
+    section{border-top:1px solid var(--line)}
+    p{margin:10px 0;color:var(--muted);max-width:79ch}
+    .kicker,label,summary{color:var(--amber);font-size:.84rem;font-weight:600}
+    .kicker{text-transform:uppercase;letter-spacing:.13em}
+    label{display:grid;gap:6px;min-width:0;flex:1 1 200px}
+    select{font:500 1rem/1.5 Aptos,system-ui,sans-serif;padding:9px 10px;border:1px solid #556160;border-radius:6px;background:#1a2221;width:100%;color:var(--ink)}
+    .controls{margin:22px 0}
+    .charts,.frames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    figure{margin:0;background:#1b2121;padding:16px;border-radius:9px}
+    figcaption{font-size:.93rem;font-weight:600}
+    .metric{font-size:1.15rem;color:var(--ink);max-width:none;margin:18px 0}
+    svg,canvas{display:block;width:100%;height:auto}
+    .frames{grid-template-columns:repeat(4,minmax(0,1fr));margin:20px 0}
+    canvas{image-rendering:pixelated;margin:10px 0;aspect-ratio:1}
+    .frames span,.small{font-size:.88rem;color:var(--muted)}
+    summary{cursor:pointer;padding:10px 0}
+    table{width:100%;border-collapse:collapse;font-size:.91rem}
+    th,td{border-bottom:1px solid var(--line);text-align:right;padding:8px 3px;overflow-wrap:anywhere}
+    th:first-child,td:first-child{text-align:left}
+    .links{margin:16px 0 0;font-size:.89rem}
+    @media(max-width:680px){.charts{grid-template-columns:1fr}.frames{grid-template-columns:repeat(2,minmax(0,1fr))}figure{padding:11px}table{font-size:.8rem}nav{gap:9px}}
+    @media(max-width:420px){nav strong{width:100%}.frames{gap:8px}figcaption{font-size:.85rem}}
+  </style>
+</head>
+<body>
+  <nav><strong>V1 field laboratory</strong><a href="validation.html">All checks</a><a href="#fields">Fields</a><a href="#rhythm">Timing</a><a href="#eeg">EEG</a></nav>
+  <main>
+    <header>
+      <div class="kicker">Temporal response · 12 December 2026</div>
+      <h1>Why do patterns fade at 11 Hz?</h1>
+      <p>In the model, strong pulses at 11 Hz push the field into a state where small spatial differences decay. Even steady input can sustain a pattern. Compare human ratings with the model across the full frequency range.</p>
+    </header>
+    <p id="status" role="status">Reading numerical results…</p>
+    <div id="results" hidden>
+      <section>
+        <div class="kicker">01 / Frequency</div>
+        <h2>Does a matching peak tell the whole story?</h2>
+        <div class="controls">
+          <label>Human measure<select id="dataset"><option value="geometric">Hewitt · Geometry</option><option value="detail">Hewitt · Detail</option><option value="geometry">Amaya · Geometry</option></select></label>
+          <label>Input model<select id="mechanism"></select></label>
+          <label>Control<select id="control"><option value="native">As filtered</option><option value="matched">Restore pulse variation</option><option value="amplitude">Change strength only</option></select></label>
+        </div>
+        <div class="charts">
+          <figure><figcaption id="ratingLabel"></figcaption><div id="ratings"></div></figure>
+          <figure><figcaption>Spatial growth per second · above zero grows</figcaption><div id="rates"></div></figure>
+        </div>
+        <p id="comparison" class="metric" aria-live="polite"></p>
+        <p id="explanation"></p>
+        <p class="small">Each point represents one tested frequency. The horizontal scale is logarithmic. The dashed line marks growth under constant input of the same mean. Rank correlation ranges from −1 to +1. All comparisons are exploratory.</p>
+        <details><summary>View measurements and refinement checks</summary><div id="numbers"></div><p id="refine"></p></details>
+        <p id="individuals"></p>
+        <p><strong>Try Weak feedback under Input model.</strong> It improves the ranking of frequencies but misses both group peaks. At 11 Hz, three of four starting states reach the pattern threshold after six seconds. The stills below use the original feedback strength.</p>
+        <div class="links"><a href="https://doi.org/10.1098/rsos.260647" target="_blank" rel="noopener noreferrer">Hewitt et al. ↗</a><a href="https://doi.org/10.1371/journal.pone.0284271" target="_blank" rel="noopener noreferrer">Amaya et al. ↗</a></div>
+      </section>
+      <section id="fields">
+        <div class="kicker">02 / Nonlinear check</div>
+        <h2>Steady input can sustain a pattern</h2>
+        <p>These are stills from the 32 × 32 simulated sheet after two seconds, with a shared starting perturbation and a fixed brightness scale. Darker shades indicate less excitation.</p>
+        <div class="frames" id="frames"></div>
+        <p class="small">SD measures spatial variation averaged over four seeds and four phases. The images show the first seed at the first phase. All four examples use the original pulse mean. These are model states, without a perceptual projection.</p>
+        <p id="fieldSummary"></p>
+      </section>
+      <section id="rhythm">
+        <div class="kicker">03 / Timing</div>
+        <h2>What happens when the beat changes?</h2>
+        <p>At 10 Hz, people rated geometric forms highest under regular stimulation. The simulated pulses have the same total on-time in each condition. Compare the order across each row. The first row shows ratings, the others show growth per second.</p>
+        <div id="rhythms"></div>
+        <p>Only the low-pass model places regular timing first. It reverses the order of jittered and paired pulses. The four irregular sequences per condition are synthetic.</p>
+        <p id="waveform"></p>
+      </section>
+      <section id="eeg">
+        <div class="kicker">04 / Independent recordings</div>
+        <h2>How predictable is the EEG response?</h2>
+        <p id="eegSummary"></p>
+        <div id="fits"></div>
+        <p>Lower error means better prediction. Each frequency had a fixed screen location and phase. A scalp recording cannot tell us which retinal or cortical mechanism caused the response.</p>
+        <div class="links"><a href="https://doi.org/10.1371/journal.pone.0140703" target="_blank" rel="noopener noreferrer">Nakanishi et al. ↗</a><a href="https://github.com/mnakanishi/12JFPM_SSVEP" target="_blank" rel="noopener noreferrer">EEG dataset ↗</a></div>
+      </section>
+    </div>
+  </main>
+  <script src="temporal.js"></script>
+</body>
+</html>

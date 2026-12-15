@@ -1,6 +1,6 @@
 # Driven Neural Fields Implementation Plan
 
-Updated: 2026-05-26
+Updated 2026-12-12
 
 This plan covers the seven driven-input, architecture, color, and perceptual
 function papers added after the Bressloff and Rule extraction passes. It keeps
@@ -50,7 +50,7 @@ not all should become simulator code at the same depth.
 
 | Paper | Implementation depth | Math completeness | Main gap |
 | --- | --- | --- | --- |
-| Nicks et al. 2021, sensory-induced hallucinations | High | Strong: driven neural field, kernels, 1D and 2D amplitude equations, resonance tongues, orthogonal-response figures, and numerical method are available. | Source-panel pixel residuals and full-field half-space validation are still missing; equation-derived Figure 8 region thresholds are now report-backed diagnostics, not calibration claims. |
+| Nicks et al. 2021, sensory-induced hallucinations | High | Strong: driven neural field, kernels, 1D and 2D amplitude equations, resonance tongues, orthogonal-response figures, and numerical method are available. | Source-panel pixel residuals and full-field convergence studies are still missing; equation-derived Figure 8 region thresholds are now report-backed diagnostics, not calibration claims. |
 | Tamekue, Prandi, Chitour 2024, MacKay effect | High | Strong: Amari field, DoG kernel, retinocortical map, MacKay inputs, fixed-point map, parameter examples, and Gaussian-kernel negative control are available. | Current decision: keep MacKay diagnostic-only. Public validation should remain generated zero-level metrics unless a source-derived numeric target is extracted later. |
 | Bolelli and Prandi 2025, time-periodic inputs | High | Strong: periodic input theorem, linear periodic-state formula, DoG kernel, localized flicker inputs, contour-width pole diagnostics, and example parameters are available. | The current report layer is source-equation comparison; true source-panel digitization is only needed for later plot-image comparison or stronger calibration claims. |
 | Veltz, Chossat, Faugeras 2015, pinwheels | Medium | Good: neural field, local/long-range kernels, pinwheel lattices, symmetry groups, torus dynamics, and simulation parameters are available. | Requires pinwheel maps, wallpaper-group machinery, and large-domain FFT/continuation work. |
@@ -80,8 +80,8 @@ not all should become simulator code at the same depth.
    equation-derived principal-pole width comparison. The source-side pole-width
    convention is now accepted by residual threshold, and the report contains
    public-safe Figure 5 source-equation curve samples for all three source DoG
-   pairs. A generated decay-width estimate uses the same pole convention only
-   when its envelope fit passes the diagnostic quality gate; generated half-max
+   pairs. A generated phase-derived width estimate uses the same pole convention only
+   when its phase fit passes the diagnostic quality gate; generated half-max
    width remains an auxiliary renderer metric. True source-panel digitization is
    deferred unless a later plot-image comparison layer is explicitly required.
 
@@ -102,9 +102,9 @@ not all should become simulator code at the same depth.
    reproduction claim.
 
 7. `nicks_halfspace_forcing_full_field`
-   Full scalar driven neural-field simulation with half-space forcing. Higher
-   value than a diagram, but more sensitive to grid, boundary, initial
-   condition, and convolution performance.
+   The Nicks report includes four finite-time half-space runs with periodic
+   boundaries, two with adaptation. Each records final activity and gradient
+   energy on the unforced side.
 
 8. `bolelli_billock_tsou_nonlinear_flicker`
    Nonlinear localized static-plus-flicker input. Valuable, but it should wait
@@ -173,16 +173,16 @@ Initial implemented/planned model-family names:
 | Example id | Equation or reduction | Domain and symmetry | Kernel/connectivity | Input/forcing | Source parameters | Method | Output target | Difficulty | Missing evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `nicks_1d_resonance_tongues` | 1D forced scalar neural field and n:1 amplitude equation | Cortical line, weak forcing near Turing instability | Balanced Wizard-hat/Mexican-hat kernel | `cos(kf x)` multiplicative drive | Example uses `sigma = 0.8`, threshold `h = 0`, small detuning/distance-from-threshold constants | Amplitude-equation scan | Resonance tongue report; dominant 2:1 band | Medium | Needs source curve digitization for quantitative tongue comparison. |
-| `nicks_2d_orthogonal_response_amplitude` | 2D 2:1 reduced amplitude equations | 2D cortical plane; forcing along x; response allowed along y | Balanced isotropic source kernel with Appendix-B mode coefficients | Spatial stripe forcing | Generated default uses source Figure 8-style `sigma = 0.5`, `h = 0`, `epsilon^2 delta = 0.3`, `gamma = {0.1,0.4,0.65,1.1}`, `v2/k0 = {0,0.05,0.25,0.75,1}`, and kernel-derived `Phi` coefficients | Symmetric-branch amplitude solve, generated fields, source-grid checks, coefficient table, diagnostic classification, and source-derived Figure 8 acceptance policy | `reports/nicks-orthogonal-response.json` | Medium | Implemented as source-equation and Figure 8-style diagnostics; source-panel pixel residuals and full-field half-space validation are still missing. |
+| `nicks_2d_orthogonal_response_amplitude` | 2D 2:1 reduced amplitude equations | 2D cortical plane; forcing along x; response allowed along y | Balanced isotropic source kernel with Appendix-B mode coefficients | Spatial stripe forcing | Generated default uses source Figure 8-style `sigma = 0.5`, `h = 0`, `epsilon^2 delta = 0.3`, `gamma = {0.1,0.4,0.65,1.1}`, `v2/k0 = {0,0.05,0.25,0.75,1}`, and kernel-derived `Phi` coefficients | Symmetric-branch amplitude solve, generated fields, source-grid checks, coefficient table, diagnostic classification, and source-derived Figure 8 acceptance policy | `reports/nicks-orthogonal-response.json` | Medium | Implemented as source-equation and Figure 8-style diagnostics; source-panel pixel residuals and full-field convergence studies are still missing. |
 | `nicks_billock_tsou_generated_map` | Reduced-amplitude response mapped through an inverse log-polar visual-field frame | 2D cortical diagnostic frame plus generated retinal/log-polar frame | Same normalized mode-gain abstraction | Stripe forcing with orthogonal response mode | Uses the same generated Nicks defaults | Generated map diagnostic | `reports/nicks-orthogonal-response.json` | Medium/hard | Partially implemented; localized source-target geometry and source metrics remain missing. |
-| `nicks_halfspace_billock_tsou_full_field` | Full neural field with adaptation | 2D cortical half-space plus inverse log-polar retinal view | Isotropic local kernel plus adaptation | Half-space stripe/ring/fan forcing, optional flicker | Numerical method uses regular square mesh and FFT in source; repo can start smaller | Time stepping | Future Billock-Tsou-style ring/fan response report | Hard | Needs grid/boundary choices and private source-target metrics. |
+| `nicks_halfspace_billock_tsou_full_field` | Full neural field with adaptation | 2D cortical half-space plus inverse log-polar retinal view | Isotropic local kernel plus adaptation | Half-space stripe/ring/fan forcing, optional flicker | Numerical method uses regular square mesh and FFT in source; repo can start smaller | Time stepping | `full_field.half_space` in the Nicks report | Hard | Implemented four periodic field examples. Grid convergence and motion validation remain open. |
 | `tamekue_plain_funnel_tunnel_negative_control` | Stationary Amari fixed point `a = I + mu omega * f(a)` | 2D cortical plane; funnel/tunnel remain symmetric | 2D DoG | Pure `PF` or `PT` cosine input | DoG constraints and `mu < mu0`; generated defaults can use source-like DoG | Fixed-point iteration | Negative-control report showing no induced MacKay contours | Easy | Needs acceptance metric for "same zero-level structure." |
 | `mackay_rays_linear_stationary` | Linear stationary input-output map | 2D finite cortical diagnostic grid; retinal view deferred | 2D DoG, balanced case supported | `cos(5 pi x2) + epsilon H(2 - x1)` | Source examples use `L = 10`, `epsilon = 0.025`, `mu = 1`, `kappa = 1`, `2 pi^2 sigma1^2 = 1`, `2 pi^2 sigma2^2 = 2`; generated report uses `n = 112`, finite zero-padded convolution | Fixed-point iteration | `reports/mackay-localized-input.json` | Easy | Implemented as first-pass generated diagnostic; source-target numeric comparison is still missing. |
 | `mackay_target_linear_stationary` | Same fixed-point map | 2D finite cortical diagnostic grid; retinal view deferred | 2D DoG | Target cosine plus localized symmetric ray controls | Same source-like kernel and epsilon constants | Fixed-point iteration | Same report, second example row | Easy/medium | Implemented as first-pass generated diagnostic; input geometry needs source-target calibration. |
 | `tamekue_nonlinear_mackay_stationary` | Nonlinear Amari fixed point | 2D cortex and retinal view | 2D DoG | Same MacKay inputs | Source examples include odd saturating functions such as `s/(1 + |s|)` | Fixed-point iteration | Linear-vs-nonlinear comparison | Medium | Convergence and threshold choices need report fields. |
 | `mackay_gaussian_kernel_negative_check` | Same fixed point with excitatory Gaussian-only kernel | 2D finite cortical diagnostic grid | Gaussian-only comparator | Same localized input | No source reproduction expected | Negative-control report | Kernel-family diagnostic in `reports/mackay-localized-input.json` | Easy | Implemented as a diagnostic control, not a figure match. |
 | `bolelli_periodic_attractor` | Neural field with T-periodic input and unique periodic state under contraction assumptions | 1D/2D cortical domain, depending on input | Even kernel with `||omega||_1 < 1`; linear case explicit | Generic T-periodic input | Repo defines period/frequency grid | Time stepping plus period residual | `reports/bolelli-time-periodic-input.json` | Easy/medium | The theorem is broad; example-specific metrics must be defined. |
-| `bolelli_heaviside_flicker_stripes` | Linear periodic solution with kernel expansion | 1D cortical coordinate lifted to 2D display | 1D DoG | `H(x1) cos(lambda t)` or center/periphery variant | Source examples use `k = 1` and DoG pairs including `(0.4/sqrt(2 pi), 0.8/sqrt(2 pi))` | Periodic-state solver plus source-convention pole diagnostic | Moving-stripe/contour-width diagnostic | Medium | Implemented as source-target diagnostic; generated decay-width estimates share the source pole convention only when the fit passes and do not support calibration language yet. |
+| `bolelli_heaviside_flicker_stripes` | Linear periodic solution with kernel expansion | 1D cortical coordinate lifted to 2D display | 1D DoG | `H(x1) cos(lambda t)` or center/periphery variant | Source examples use `k = 1` and DoG pairs including `(0.4/(sqrt(2)*pi), 0.8/(sqrt(2)*pi))` | Periodic-state solver plus source-convention pole diagnostic | Moving-stripe/contour-width diagnostic | Medium | Implemented as source-target diagnostic; generated phase-derived width estimates share the source pole convention only when the fit passes and do not support calibration language yet. |
 | `bolelli_contour_width_frequency_sweep` | Principal-pole/stripe-width dependence | 1D cortical coordinate | DoG inhibitory scale | Frequency sweep `lambda` | Source sweep range includes `lambda` from about `2` to `100` in examples | Numeric pole/root search, source-equation Figure 5 curve samples, and generated simulation metric | `reports/bolelli-time-periodic-input.json` | Medium/hard | Implemented as an equation-derived source-target diagnostic; source-panel digitization thresholds and nonlinear examples remain missing. |
 | `bolelli_mackay_flicker_persistence` | Static MacKay input plus localized flicker | 1D cortical effective input, retinal display | DoG | Center localized flicker replacing static localized information | Frequency examples include `lambda = 0` and high-frequency comparison | Time stepping and width metric | MacKay flicker report row | Medium | Source examples are visual, not table-calibrated. |
 | `bolelli_billock_tsou_nonlinear_flicker` | Nonlinear periodic field | 2D display with effective 1D input | DoG | Static radial/fan term plus peripheral flicker | Source example uses clipped linear nonlinearity, `lambda = 60`, `k = 1`, source-like DoG pair | Time stepping over one period after convergence | Animated generated report frames | Hard | Nonlinear parameter calibration and source comparison are deferred. |
@@ -234,10 +234,9 @@ binary remains one crate, but its model-family code is split under
 The first MacKay path has a finite-grid input generator, separable Gaussian/DoG
 convolution, fixed-point iteration, generated report schema, and generated
 public-safe output report. The Bolelli path adds localized time-periodic
-diagnostics, and the Nicks path adds reduced amplitude-equation orthogonal
-response diagnostics. The next implementation should focus on source-derived
-numeric targets and deferred half-space/nonlinear extensions without
-re-expanding `main.rs`.
+diagnostics. The Nicks path compares reduced amplitude predictions with
+independently integrated cortical fields. Numerical convergence and independent
+source targets remain important before interpreting these differences.
 
 Keep the scalar driven-field abstraction smaller than the Bressloff
 orientation-hypercolumn and Rule E/I implementations:
@@ -278,14 +277,23 @@ fixed-point residuals, zero-crossing metrics, input-output correlation,
 validation flags, and a Gaussian-only negative-control row. Status language
 remains first-pass diagnostic until source-derived numeric targets exist.
 
+The Gaussian control solves the finite-grid equation
+`X = I + A X A^T` with `A = sqrt(mu) dx G`. Smith doubling sums increasingly
+large blocks of iterates by squaring the separable Gaussian factor. The
+balanced difference kernel retains ordinary fixed-point iteration. In each
+case the reported infinity norm measures the defect of the returned state in
+the original equation. Coarse grids and high coupling can fail to converge.
+Those outputs carry `generated-unconverged` and cannot serve as stationary
+controls. The iteration counts refer to different algorithms.
+
 ### Phase D3 - Localized Time-Periodic Input
 
 Status: implemented as a generated source-target diagnostic for the
 periodic-state, Heaviside-flicker, and frequency-sweep examples. The report now
 applies an accepted source-side principal-pole width convention under the paper
 Fourier convention, adds public-safe Figure 5 source-equation curve samples for
-the three source DoG pairs, and adds a generated decay-width estimate that
-shares that pole convention when the envelope fit passes the diagnostic gate.
+the three source DoG pairs, and adds a generated phase-derived width estimate that
+shares that pole convention when the phase fit passes the diagnostic gate.
 Generated half-max support remains an auxiliary renderer metric rather than a
 width residual.
 
@@ -312,7 +320,7 @@ Delivered fields:
 - top-level `figure5_source_curves` with source-equation curve samples for all
   three Figure 5 DoG pairs, pole residuals, principal-pole stripe widths, and
   Proposition 4.17 asymptotic-width residuals,
-- generated decay-width estimate, decay-rate fit, fit R-squared, fit-point
+- generated phase-derived width estimate, decay-rate fit, fit R-squared, fit-point
   count, and a documented minimum R-squared acceptance gate,
 - frequency sweep rows,
 - generated thumbnails or row-major compact frames.
@@ -334,15 +342,35 @@ Implemented numerical target:
 - 1D finite cortical coordinate with zero or periodic boundary option recorded
   in the report.
 - Linear DoG kernel using source Fig. 5 pairs such as
-  `k=1`, `(0.4/sqrt(2*pi), 0.8/sqrt(2*pi))`.
+  `k=1`, `(0.4/(sqrt(2)*pi), 0.8/(sqrt(2)*pi))`.
+- The [Equation 88 scale](https://link.springer.com/article/10.1007/s10851-025-01257-7#Equ88)
+  places π outside the radical. The earlier reading inflated every
+  predicted width by √π. The default grid now uses 384 sites to resolve
+  the narrower kernel. A regression test compares phase estimates against
+  a 768-site run. At λ = 100 the calculated widths are 0.5615, 2.8074 and
+  1.1230. The first two agree with approximate readings from Figure 5c.
+  The third plotted value appears closer to 0.84. Keep the printed pair
+  and treat this discrepancy as open. The five phase estimates differ
+  from the corresponding pole predictions by 0.06% to 2.12%. Those tests
+  share the same kernel and cannot resolve the disagreement with the plot.
 - Localized Heaviside or center/periphery periodic input with frequency rows.
 - Warmup over several periods, then compare the last two periods by residual and
   phase.
 - Stripe/contour width measured from generated threshold crossings or
   half-maximum support and kept as an auxiliary renderer metric.
-- Generated decay-width fitted from the unforced-side amplitude envelope and
-  converted to the same `1/(2*alpha)` pole-width convention only when the fit
-  passes the recorded R-squared and sample-count gate.
+- The default coupling is now 1.0, matching the source pole equation.
+  The earlier 0.35 setting remains available via `--mu 0.35`. A different
+  coupling disables the source-width gate. Periodic sampling excludes the
+  duplicate endpoint, and the discrete kernel already includes quadrature
+  weights in the L1 estimate.
+- Independently of the Euler traces, solve the harmonic equation
+  `(1+i lambda) U = drive + mu K U` by summing convolution powers. Require a
+  convergent norm bound and a relative tail bound of 1e-8 at each fit sample.
+  Fit unwrapped phase in cycles against distance in the unforced region,
+  from 8 to 13 inhibitory standard deviations and before 45% of the positive
+  domain. The stripe width is half the reciprocal of the absolute slope.
+  The log-amplitude slope measures spatial decay separately. Reject undersampled
+  windows, nondecaying responses and fits below the existing R-squared gate.
 - Principal-pole target width from the public-safe equation relation
   `1 +/- i*lambda = omega_hat(z)` with the source Fourier convention
   `omega_hat(z)=exp(-2*pi^2*sigma1^2*z^2)-k exp(-2*pi^2*sigma2^2*z^2)`.
@@ -358,8 +386,8 @@ Remaining work:
 - Add independently digitized source-panel targets only if the project needs to
   compare against the published plot image itself; current Figure 5 data are
   source-equation diagnostics.
-- Tighten or replace the generated decay-width fit after source-panel numeric
-  targets exist; current residuals are diagnostic and not calibration evidence.
+- Check phase slopes over alternate windows and wider domains before adopting
+  any calibration threshold. Finite-domain residuals remain diagnostic.
 - Add nonlinear Billock-Tsou-style flicker only after the linear periodic-state
   report has stable validation thresholds.
 
@@ -373,8 +401,8 @@ public residual field over the source grid, curve residual thresholds, and
 source-grid region-side margin checks. The v7 report makes the Figure 8
 acceptance policy explicit, including the source gamma-grid spacing, robust
 region-side threshold, robust/boundary-adjacent row counts, and
-`calibration_claim_allowed=false`. Full half-space simulations and source-panel
-calibration remain deferred.
+`calibration_claim_allowed=false`. Independent full-field simulations use
+the same report, under `full_field`. Source-panel calibration remains open.
 
 ```powershell
 .\rust-v1-sim\target\release\bressloff-v1.exe nicks-report --out reports\nicks-orthogonal-response.json
@@ -421,15 +449,68 @@ Implemented code shape:
 - `nicks-report` CLI command writes only generated numeric data and generated
   thumbnails to `reports/nicks-orthogonal-response.json`.
 
-Remaining work:
+The `figure3_resonance_tongues` section computes one-dimensional stripe existence
+thresholds from equations 3.13, 3.21, 3.25, 3.31 and 3.34. The balanced
+one-dimensional kernel peaks at `k0 = 1/sqrt(sigma)`. With `sigma = 0.8`,
+`h = 0` and `epsilon² delta = 0.0001`, each order from 1 through 4 has
+441 samples of the lower nonnegative drive bound. Singular sideband
+denominators are represented by null values. Only the resonance neighborhoods
+fall within the weak-forcing approximation. Existence does not imply stability.
 
-Only after these reduced examples are stable should the repo add a full
-half-space driven neural-field simulation.
+The `full_field.global` rows integrate equations 2.1–2.5 on the fixed 20-point
+Figure 8 grid, independently of CLI settings for the reduced sweep. Here
+`mu = 4 (beta_c + epsilon² delta)` at zero threshold. Each run starts from
+deterministic broadband activity and uses a 32 by 32 periodic grid. It
+reports the strongest non-DC Fourier mode, its discrepancy from the predicted
+absolute wavevector, and the final right-hand-side norm. Strong forcing can
+remove local damping. The zero-wavenumber endpoint has uniform drive.
 
-- Add source-panel or independent full-field residuals before any calibrated
-  Figure 8 source-figure match is reported.
-- Add localized half-space Billock-Tsou geometry and adaptation only after the
-  reduced diagnostic source-equation thresholds remain stable.
+The `full_field.half_space` rows use the Figure 10 domain dimensions,
+adaptation strengths and forcing sides on 64 by 64 periodic grids. The solver
+uses the balanced radial Fourier symbol, multiplicative cosine input and
+explicit Euler integration. Choosing the nearest periodic mode to twice the
+critical wavenumber in these four cases is a numerical assumption. Time
+step, horizon, seed, grid and boundary effects can influence the outcomes.
+
+Each field run includes a `refinement` comparison against the same starting
+conditions and horizon at half the time step. The reported difference uses
+the unnormalized final fields, divided by the refined RMS for its relative
+form. The peak shift measures the change in the absolute Fourier wavevector.
+Two resolutions alone cannot establish asymptotic convergence.
+
+All four default Figure 10 runs decay. Under the implemented normalization
+the balanced two-dimensional kernel at `sigma = 0.8` has peak absolute
+Fourier gain 0.778067 at wave number 0.912114 and zero DC gain. Subtracting
+the constant sigmoid value at zero leaves a Lipschitz bound of 0.5.
+The multiplicative forcing has magnitude at most 0.5. For field `u`,
+adaptation `a`, strength `g` and time constant `tau`, the cross terms
+cancel in the continuous-time energy balance,
+
+```text
+E  = (||u||² + g tau ||a||²) / 2
+E' ≤ -(1 - 0.5 - 0.5 × 0.778067) ||u||² - g ||a||².
+```
+
+This explains why refining the grid alone cannot recover persistent
+stripes under these assumptions. Reconcile the input and kernel
+normalization with the original simulation before interpreting the
+localized panels. In the global grid the `gamma = 1.1`
+rows instead grow strongly. Nearby requested wavenumbers can round to
+the same discrete forcing mode on this finite domain.
+
+The report omits normalized thumbnails when final RMS falls below 1e-9
+or reaches 100. These display limits distinguish decay and large growth
+from ordinary finite-time responses. The report also omits relative errors
+and peak shifts when either field falls below the floor. Absolute RMS
+differences remain available for all runs. These are diagnostic decisions,
+independent of the source-derived acceptance criteria for reduced amplitudes.
+
+Remaining work
+
+- Validate dominant mode and unforced-side energy under grid and time-step
+  refinement and multiple initial states.
+- Test motion and visual-field mapping separately before interpreting
+  half-space activity as travelling or stationary retinal patterns.
 
 ### Phase D5 - Public Website Abstraction
 
@@ -475,7 +556,7 @@ Current report status:
 - Bolelli: principal-pole width source-target comparisons and an accepted
   source-side pole-width convention are present. The report now includes
   public-safe Figure 5 source-equation curves for the three source DoG pairs. A
-  generated decay-width estimate shares the pole convention when its envelope
+  generated phase-derived width estimate shares the pole convention when its phase
   fit passes, but calibration remains false because source-panel digitization
   and stable generated residual thresholds are still missing.
 - Nicks: 2:1 wavevector geometry source-target comparisons, Appendix-B
@@ -488,7 +569,7 @@ Current report status:
 
 Defer these until the three core driven-input reports are implemented:
 
-- Full Nicks half-space simulations with adaptation and optional flicker.
+- Nicks half-space temporal flicker, wave speeds and boundary sensitivity.
 - Veltz pinwheel lattice dynamics and wallpaper-group torus reports.
 - Faugeras spatio-chromatic continuation and localized snaking.
 - Carroll laminar contrast-gradient neural field.

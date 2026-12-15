@@ -1,25 +1,127 @@
 # Bressloff Future Implementation Plan
 
-Updated: 2026-05-26
+Updated 13 December 2026
 
-This plan starts from the current Bressloff implementation state:
+The [paper draft](../manuscript/README.md), [GPU lab](../viewer/orientation-gpu/README.md),
+[bias sweep](BRESSLOFF_SCALING.md), [phase check](BRESSLOFF_TRIAD.md),
+[aperture experiments](BRESSLOFF_APERTURE_RUNS.md) and [wider grids](BRESSLOFF_WIDER.md)
+are now available for review. Remaining questions include continuation
+outside the real triad subspace and uniform continuum error estimates.
+
+The [classical reproduction report](BRESSLOFF_REPRODUCTION.md) supersedes
+the results below for the follow-up calculations. The original preset and
+Rust image scores remain as the baseline. Five new fitted reconstructions
+meet the six criteria. Figure 40 permits either odd hexagons or triangles.
+The [longer-period check](BRESSLOFF_SIDEBANDS.md) covers both angular
+two-wave states and the [larger-domain study](BRESSLOFF_DOMAINS.md)
+measures frequency and orientation from random starts.
+
+The [transient analysis](BRESSLOFF_TRANSIENTS.md) and [stationary comparison](BRESSLOFF_MATCH.md)
+now test when illustrated patterns emerge and persist. The [Rust comparison](BRESSLOFF_BRIDGE.md)
+introduces a separate periodic solver. The [figure audit](BRESSLOFF_AUDIT.md)
+records the journal discrepancies. A [comparison between versions](BRESSLOFF_RETINAL.md)
+resolves the parity of the manuscript's 34b. For Figure 38 the
+[roll](BRESSLOFF_EXCHANGE.md), [hexagon](BRESSLOFF_HEXAGON.md) and
+[unequal-wave](BRESSLOFF_RECTANGLE.md) tests separate scalar and contoured outcomes.
+
+The [grid and period study](BRESSLOFF_PERIOD.md) separates local stability
+from selection after a random start. The [square-cell study](BRESSLOFF_EPISODE_GRID.md)
+checks which starts pass through a temporary square pattern.
+The [40.9° match](BRESSLOFF_ALIGNMENT.md) and the [longer-period state](BRESSLOFF_THIRD.md)
+now have full-field tests against separately solved stationary references.
+
+## Validation work package
+
+The [matched starts](BRESSLOFF_BASIN.md) and [sampling study](BRESSLOFF_ANGULAR.md)
+vary period, periodic identifications, spatial and angular sampling.
+[Continuation](BRESSLOFF_CONTINUATION.md), [offsets](BRESSLOFF_BIAS.md)
+and [long waves](BRESSLOFF_MULTICELL.md) limit which Figure 38 statements
+survive model changes. Keep the [periodic extension](BRESSLOFF_PERIODIC.md)
+and [human image comparison](BRESSLOFF_CENTER.md) separate from the
+unforced reference. Both are diagnostics.
+
+The [sector search](BRESSLOFF_FIRST.md) and [phase diffusion](BRESSLOFF_CURVATURE.md)
+locate the first instability on the tested grids and describe its angular dependence.
+The [larger-gain comparison](BRESSLOFF_BEYOND.md) and [roll refinement](BRESSLOFF_ROLL_LIMIT.md)
+show where grid sensitivity limits branch claims.
+The [matched endpoint test](BRESSLOFF_ENDPOINT.md) distinguishes two
+solutions at identical parameters. The forward paths agree under step
+refinement. [Pseudo-arclength continuation](BRESSLOFF_ARC.md) from the
+second state turns back to a third solution at 10% above onset. Its
+connection to the first path and the [spatial limit](BRESSLOFF_ARC_REFINEMENT.md)
+remain open. The [99-site turn](BRESSLOFF_ARC_TURN99.md) connects the
+restart with a corrected reflection. All 18 [stability probes](BRESSLOFF_ARC_STABILITY.md)
+at 10% find growth on the original sampling grids. With [denser response
+sampling](BRESSLOFF_OVERSAMPLE.md), all five 99-site starts reach one
+pattern. The [leading rates](BRESSLOFF_OVERSAMPLE_STABILITY.md) approach
+zero for shifts and remain negative for the next mode at the finest sampling.
+The [resolution study](BRESSLOFF_BANDWIDTH.md) tests nearby and wider
+spatial steps and varies orientation count independently. The [one-cell
+rates](BRESSLOFF_BANDWIDTH_STABILITY.md) still move with the cutoff.
+The [two-cell test](BRESSLOFF_DOUBLE.md) checks one longer-period sector
+at 99 modes. The [larger-domain study](BRESSLOFF_SECTORS.md) covers
+every new sector of two-, three- and four-cell square repetitions at
+99 and 135 modes per side. It also checks selected longer waves and
+repeats the two- and 128-cell comparisons at 171 modes.
+The [directional calculation](BRESSLOFF_LONGWAVE.md) completes the
+8 × 8 tests and estimates long-wave decay at every angle. Separate
+[orientation](BRESSLOFF_ORIENTATION_STABILITY.md) and
+[translation](BRESSLOFF_TRANSLATIONS.md) checks distinguish angular
+resolution from response aliasing. The [finite-wave study](BRESSLOFF_GAPS.md)
+bounds higher-order terms on a small annulus and uses convex interpolation
+elsewhere. The [exact symmetry argument](BRESSLOFF_NEUTRALITY.md) and
+[spatial convergence test](BRESSLOFF_SPATIAL_RATES.md) identify the
+remaining spectral assumptions and rate uncertainty.
+The [new interpolation](BRESSLOFF_CLOSURE.md) and
+[near-zero calculation](BRESSLOFF_ANNULUS.md) cover all nonzero shifts
+conditionally. The [shifted polynomial checks](BRESSLOFF_GUARD.md) test
+the compressed gaps. The [diagram comparison](BRESSLOFF_FIGURE38.md)
+rules out literal threshold matching. [Corrected continuation](BRESSLOFF_CONNECTION.md)
+reaches a hexagon numerically.
+
+Next, bound missed leading eigenvalues at the outer vertices and
+roundoff in the polynomial recurrences. The [joint refinement](BRESSLOFF_JOINT.md)
+at 207 and 225 modes still misses the rate criterion. Bound the coupling
+to the high-frequency complement, test wider spatial steps with the
+refined aperture and vary preferred orientations independently.
+To establish a complete roll connection, track
+the three-wave product through a zero or a change of symmetry and test
+the largest transverse rate at any candidate roll junction.
+
+Work in parallel against the model-specific plans. Keep the existing preset
+catalog and report commands as the interface. Use one regression test per
+failure mode before implementation and verify regenerated JSON in isolation.
+
+- [x] Compare visual-field masks at a common resolution. Test rings, orientation
+  mapping, disjoint edges, missing targets and incompatible profiles.
+- [x] Fit renderer parameters per panel, retaining baseline scores and the
+  distinction between in-sample fit and independent evidence.
+- [x] Check stability and conditional phase selection against the source.
+- [x] Run Rule refinement, convergence and fit checks and the three driven
+  diagnostics. See the corresponding implementation status and plan.
+- [x] Regenerate reports, verify website hashes, check the browser and record
+  unresolved scientific targets. Keep exploratory extensions separately labeled.
+
+## Current results
 
 - 24 named paper presets are exposed through the Rust registry, CLI, API, and
   browser viewer.
 - `reports/paper-calibration.json` now uses
   `format: bressloff-paper-calibration-v4` with explicit
   `model_family = bressloff_orientation_hypercolumn` metadata.
-- The report currently has 17 preset passes, 7 preset review items, 4 passing
-  stability reports, and 1 stability review item.
-- The remaining work is calibration and model fidelity, not basic source
-  incorporation.
-- Workstream 1 now has a generated report plus a private source-profile pass:
-  `reports/figure-targets/bressloff-generated-stills.json` exports stable
-  Figures 29-36 stills, public-safe derived metrics, and source-profile
-  residual fields populated from ignored private page renders/profile JSON.
-  It also records a conservative `acceptance_policy`, source-angle residuals,
-  and per-still threshold checks. This is a source-target comparison layer, not
-  figure-level reproduction.
+- The default report has 17 preset passes and 7 review items. Three of
+  five stability checks pass. Figures 16, 17, 37 and 39 have digitized
+  comparisons. Figures 38 and 40 have schematic axes. The new positive
+  exchange check flags Figure 38. Figure 40 still depends on an independent
+  quintic sign estimate. See [stability](stability.md).
+- All 16 [visual-field targets](../reports/figure-targets/README.md) have
+  baseline and fitted scores. No panel passes all six thresholds.
+- Separate results cover [Rule](RULE_2011_IMPLEMENTATION_STATUS.md),
+  [driven fields](DRIVEN_NEURAL_FIELDS_IMPLEMENTATION_PLAN.md) and
+  [exploratory controls](EXTENSIONS.md).
+
+The workstreams below preserve the original design and effort estimates.
+Use the results above for current validation status.
 
 The implementation deliberately separates three claims:
 
@@ -52,7 +154,7 @@ only as named pattern families. It covers the non-contoured single-map figures
 1. Create a `reports/figure-targets/` convention for public-safe derived
    calibration data. Do not commit original figure scans unless reuse permission
    or a compatible license is confirmed.
-   Status: complete for the current v2 report schema.
+   The v3 report includes baseline and fitted parameters.
 2. Add a local/private extraction path for source-page screenshots and derived
    binary/edge masks.
    Status: first pass complete for Figures 29-36. Keep source PDFs, page
@@ -61,7 +163,7 @@ only as named pattern families. It covers the non-contoured single-map figures
    public-safe documentation.
 3. Add a calibration command mode that exports fixed-size rendered stills for
    each preset with stable viewport, scale, phase, and threshold settings.
-   Status: started as `bressloff-geometry`.
+   Implemented in `bressloff-geometry --fit-geometry`.
 4. Add image metrics:
    - edge/contour overlap for contoured figures,
    - radial/angular profile error for rings, tunnels, and cobwebs,
@@ -87,16 +189,10 @@ only as named pattern families. It covers the non-contoured single-map figures
   documented threshold gate and private crop/threshold/source-angle QA is
   explicitly reviewed.
 
-Near-term source-profile extraction should prioritize public-safe derived data:
-radial profiles for rings/tunnels, angular profiles for rays/spirals/cobwebs,
-edge-density masks for contoured examples, and lattice-angle summaries for
-square, rhombic, and hexagonal examples. The first private profile pass now
-populates profile, active-fraction, edge-density, and angle residuals for all
-Figure 29-36 presets. The current public report records zero
-threshold-accepted stills, which is the correct state for a first-pass renderer.
-The next refinement is improving the renderer/parameters and repeating private
-QA of crop/threshold/source-angle choices. These are calibration metrics, not
-source-figure republication.
+The next review should test registration and mask thresholds independently
+and assess angle measurements on synthetic patterns with known symmetries.
+The 24-bin angular maximum cannot resolve the fitted 36-ray example.
+Contoured panels also need a review of glyph placement and scale.
 
 **Effort**
 
@@ -331,9 +427,8 @@ models without forcing every paper into Bressloff-specific terms.
    preset registry and qualitative regime report.
 4. Return to Bressloff digitized calibration after Rule has a minimal working
    simulator and qualitative regime presets.
-   Status: unblocked. Rule now has sweep, Floquet, and Figure 8 diagnostic
-   reports, so the next Bressloff step is private source-profile extraction for
-   Figure 29-36 geometry metrics.
+   The v3 geometry report covers all 16 panels. Independent checks of
+   registration and orientation remain open.
 
 This sequence keeps the project moving while avoiding a false sense that the
 remaining Bressloff work is a blocker for Rule. The unresolved Bressloff items

@@ -1,0 +1,211 @@
+"""Build the offline classical atlas and its deterministic research source archive."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+
+ROOT=Path(__file__).resolve().parents[1]
+NAME="Bressloff-reproduction-1.13"
+ATLAS=("emergence","late","registration","domains","sidebands","relaxation","bridge","transients","match",
+       "period","episode-grid","detuning","competition","oblique","alignment","third","retinal","editions","exchange","hexagon","rectangle",
+       "center","basin","multicell","bias","continuation","angular","periodic","first","curvature","beyond","roll-limit")
+STUDIES=ATLAS+("selection","twomode","stencil","concordance","holdout","refinement","audit",
+               "sampling","endpoint","paths","arc","arc-grid","arc-refinement","arc-stability","arc-mirror",
+               "arc-turn99","oversample","oversample-stability","bandwidth","bandwidth-stability","double","sectors",
+               "longwave","translations","orientation-stability","gaps","neutrality",
+               "spatial-rates","figure38","filter","annulus","closure","connection","guard","continuum","joint",
+               "crosscheck","aperture","aperture-runs","triad","scaling","wider",
+               "phase-bridge","roll-bridge","odd-switch","tail-control","resolvent","tail-trial")
+# Keep local continuation experiments outside the 1.13 source archive.
+UNRELEASED_TOOLS = {
+    f"tools/{prefix}bressloff_{study}.py"
+    for study in ("odd_trace", "translation_form", "phase_path")
+    for prefix in ("", "test_")
+}
+
+
+def bundle():
+    def read(name):
+        return (ROOT/"viewer"/("reproduction."+name)).read_text(encoding="utf-8")
+    page=read("html")
+    script=read("js")
+    if re.search("</script",script,re.I):
+        raise ValueError("Script cannot be embedded")
+    data=[]
+    for stem in ATLAS:
+        report=json.loads((ROOT/"reports"/f"bressloff-{stem}.json").read_bytes())
+        if report["calibration_claim_allowed"] or report["model_family"]!="bressloff_orientation_hypercolumn":
+            raise ValueError("Unexpected atlas source")
+        data.append(report)
+    safe=json.dumps(data,allow_nan=False,separators=(",",":")).replace("<",r"\u003c")
+    page=page.replace('<link rel="stylesheet" href="reproduction.css">',"<style>"+read("css")+"</style>")
+    page=page.replace('<a href="index.html">Simulator</a><a href="validation.html">Other models</a>',"")
+    page=page.replace('<script src="reproduction.js"></script>',
+                      '<script type="application/json" id="atlasData">'+safe+'</script>\n'
+                      '<script>'+script+'</script>')
+    if 'script src=' in page or 'href="reproduction.css"' in page or 'id="atlasData"' not in page:
+        raise ValueError("Unresolved standalone dependencies")
+    return page.encode()
+
+
+def orientation_lab():
+    folder=ROOT/"viewer"/"orientation-gpu"
+    def read(name):
+        return (folder/name).read_text(encoding="utf-8")
+    page=read("index.html").replace('<link href="style.css" rel="stylesheet">',
+                                   "<style>"+read("style.css")+"</style>")
+    scripts=[]
+    for name in ("model.js","gpu.js","app.js"):
+        js=read(name)
+        tag=f'<script defer src="{name}"></script>'
+        if re.search("</script",js,re.I) or page.count(tag)!=1:
+            raise ValueError(f"Cannot inline {name}")
+        scripts.append("<script>"+js+"</script>")
+        page=page.replace(tag,"")
+    page=page.replace("See the included README for units and numerical checks.",
+                      "The research archive includes the solver tests.")
+    return page.replace("</body>","\n".join(scripts)+"\n</body>").encode()
+
+
+def sources():
+    files=["NOTICE.md","LICENSE","rust-v1-sim/Cargo.toml","rust-v1-sim/Cargo.lock",
+           "tools/recreations.py","reports/recreation-checks.json",
+           "tools/stability_targets.py","tools/test_emergence.py","tools/test_stencil.py",
+           "reports/paper-calibration.json","reports/figure-targets/bressloff-generated-stills.json",
+           "reports/figure-targets/README.md","docs/stability.md",
+           "viewer/index.html","viewer/app.js","viewer/styles.css","viewer/experiments.js"]
+    files.extend(f"reports/bressloff-{s}.json" for s in STUDIES)
+    files.extend("viewer/orientation-gpu/"+name for name in (
+        "index.html","style.css","app.js","gpu.js","model.js","README.md",
+        "app.test.cjs","model.test.cjs","check_reference.py"))
+    files.extend("manuscript/"+name for name in (
+        "paper-I.tex","paper-I.bib","README.md","novelty-review.md",
+        "claim-evidence-checklist.md","paper-II-outline.md"))
+    files.extend(f"viewer/reproduction.{ext}" for ext in ("html","css","js"))
+    for glob in ["rust-v1-sim/src/**/*.rs","rust-v1-sim/tests/*.rs",
+                 "tools/bressloff_*.py","tools/test_bressloff_*.py","docs/BRESSLOFF_*.md"]:
+        files.extend(p.relative_to(ROOT).as_posix() for p in ROOT.glob(glob))
+    result={}
+    for name in sorted(set(files) - UNRELEASED_TOOLS):
+        path=ROOT/name
+        if not path.resolve().is_relative_to(ROOT.resolve()) or "private" in path.parts:
+            raise ValueError(name)
+        raw=path.read_bytes()
+        if path.suffix==".json":
+            json.loads(raw)
+        result[name]=raw.replace(b"\r\n",b"\n")
+    return result
+
+
+def release(out):
+    files=sources()
+    html=bundle()
+    files[NAME+".html"]=html
+    lab_name="Bressloff-orientation-lab-1.13.html"
+    files[lab_name]=orientation_lab()
+    files["README.md"]=("""# Bressloff reproduction package 1.13
+
+Open [Orientation field](viewer/orientation-gpu/index.html) to run the
+interactive GPU experiment. See [the draft manuscript](manuscript/README.md)
+for build and review instructions. The [bias sweep](docs/BRESSLOFF_SCALING.md)
+compares measured roll thresholds with the cubic equations. The
+[phase test](docs/BRESSLOFF_TRIAD.md) and [wider grids](docs/BRESSLOFF_WIDER.md)
+address separate branch and resolution questions. See also the
+[operator check](docs/BRESSLOFF_CROSSCHECK.md), [aperture scan](docs/BRESSLOFF_APERTURE.md)
+and [nonlinear trajectories](docs/BRESSLOFF_APERTURE_RUNS.md).
+
+The [joint spatial and aperture study](docs/BRESSLOFF_JOINT.md)
+corrects both fine-grid fields with a wider angular rule and
+retests the weak disturbance at exactly the same wave vector.
+
+Start with the [Figure 38 branch connection](docs/BRESSLOFF_CONNECTION.md).
+The [finite-shift analysis](docs/BRESSLOFF_CLOSURE.md) and
+[near-zero calculation](docs/BRESSLOFF_ANNULUS.md) cover complementary
+parts of the wave-vector domain. See the [polynomial controls](docs/BRESSLOFF_GUARD.md)
+and [continuum checks](docs/BRESSLOFF_CONTINUUM.md) for their limits.
+The [quantitative comparison with Figure 38](docs/BRESSLOFF_FIGURE38.md)
+explains why the original schematic has no absolute gain calibration.
+The [finite-wave bounds](docs/BRESSLOFF_GAPS.md),
+[spatial convergence](docs/BRESSLOFF_SPATIAL_RATES.md) and
+[translation symmetry](docs/BRESSLOFF_NEUTRALITY.md) concern the corrected numerical field.
+The [polynomial check](docs/BRESSLOFF_FILTER.md) tests their spectral gap assumptions.
+See also the [Figure 38 directional study](docs/BRESSLOFF_LONGWAVE.md),
+[orientation refinement](docs/BRESSLOFF_ORIENTATION_STABILITY.md) and
+[translation checks](docs/BRESSLOFF_TRANSLATIONS.md).
+The [larger-domain study](docs/BRESSLOFF_SECTORS.md) gives the earlier comparison.
+It extends the [two-cell check](docs/BRESSLOFF_DOUBLE.md) to additional
+directions, longer periods and finer spatial grids.
+See the [spatial and angular resolution check](docs/BRESSLOFF_BANDWIDTH.md)
+and [one-cell stability comparison](docs/BRESSLOFF_BANDWIDTH_STABILITY.md).
+These extend the [Figure 38 sampling check](docs/BRESSLOFF_OVERSAMPLE.md)
+and [earlier stability results](docs/BRESSLOFF_OVERSAMPLE_STABILITY.md).
+The five solutions of the original 99-site equations converge to the
+same pattern when the response is sampled twice as densely on each axis.
+The [earlier turn](docs/BRESSLOFF_ARC_TURN99.md) and
+[growth measurements](docs/BRESSLOFF_ARC_STABILITY.md) remain available
+for comparison. The spatial limit is open.
+The [Figure 38 follow-up](docs/BRESSLOFF_FIGURE38_FOLLOWUP.md) indexes the six
+completed 1.13 standalone studies: [phase bridge](docs/BRESSLOFF_PHASE_BRIDGE.md),
+[roll bridge](docs/BRESSLOFF_ROLL_BRIDGE.md), [odd switch](docs/BRESSLOFF_ODD_SWITCH.md),
+[tail control](docs/BRESSLOFF_TAIL_CONTROL.md), [resolvent](docs/BRESSLOFF_RESOLVENT.md),
+and [tail trial](docs/BRESSLOFF_TAIL_TRIAL.md). The global branch connection
+and stability in the continuum remain open questions.
+The interactive atlas remains at version 1.6.
+Open **Bressloff-reproduction-1.13.html** in a browser. It works offline.
+See Robustness for the domain and branch tests. Human images compares
+fixed model patterns with aggregate measurements of archived recreations.
+The [reproduction report](docs/BRESSLOFF_REPRODUCTION.md) describes the
+model choices, results, commands, limitations and links to the papers.
+
+This is a research snapshot of the classical studies and the Rust source
+crate. The simulator entry page and scripts are included for the Rust
+server tests. Other lab pages require the full checkout.
+The archive omits the rest of the website, unrelated report data, external
+references, private source material and full upstream notebook. Some links
+in earlier project notes point to those separate resources. Start with the
+offline file. All its input reports are included. To compute new
+random starts, run the Rust server as described in docs/BRESSLOFF_BRIDGE.md.
+
+Check file integrity with python tools/bressloff_release.py --verify.
+The manifest excludes itself. No compilation or external data are required
+to inspect the results. Recomputing image comparisons requires separate
+authorized inputs. See LICENSE and NOTICE.md for attribution.
+""").encode()
+    files["SHA256SUMS"]=("".join(f"{hashlib.sha256(v).hexdigest()}  {k}\n"
+                                      for k,v in sorted(files.items()))).encode()
+    out.mkdir(exist_ok=True,parents=True)
+    (out/(NAME+".html")).write_bytes(html)
+    (out/lab_name).write_bytes(files[lab_name])
+    with ZipFile(out/(NAME+".zip"),"w") as archive:
+        for name,value in sorted(files.items()):
+            entry=ZipInfo(NAME+"/"+name,(2026,12,12,0,0,0))
+            entry.create_system=3
+            entry.external_attr=0o100644<<16
+            archive.writestr(entry,value,compress_type=ZIP_DEFLATED,compresslevel=9)
+    print(f"Exported {len(files)} files")
+
+
+def verify(folder):
+    lines=(folder/"SHA256SUMS").read_text(encoding="utf-8").splitlines()
+    if not lines:
+        raise ValueError("Empty manifest")
+    for line in lines:
+        digest,name=line.split("  ",1)
+        p=(folder/name).resolve()
+        if not p.is_relative_to(folder.resolve()) or hashlib.sha256(p.read_bytes()).hexdigest()!=digest:
+            raise ValueError("Manifest error for "+name)
+    print(f"Verified {len(lines)} files")
+
+
+if __name__=="__main__":
+    cli=argparse.ArgumentParser(description=__doc__)
+    opts=cli.add_mutually_exclusive_group(required=True)
+    opts.add_argument("--out",type=Path)
+    opts.add_argument("--verify",action="store_true")
+    args=cli.parse_args()
+    if args.verify:
+        verify(ROOT)
+    else:
+        release(args.out)

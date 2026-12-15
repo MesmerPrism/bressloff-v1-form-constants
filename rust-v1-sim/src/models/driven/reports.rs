@@ -202,18 +202,18 @@ pub(crate) struct BolelliReportConfig {
 impl Default for BolelliReportConfig {
     fn default() -> Self {
         Self {
-            n: 192,
+            n: 384,
             domain_min: -10.0,
             domain_max: 10.0,
             samples_per_period: 96,
             warmup_periods: 10,
             periodic_tolerance: 5.0e-3,
-            mu: 0.35,
+            mu: 1.0,
             drive_amplitude: 0.35,
             static_bias: 0.08,
             spatial_frequency: 1.0,
-            sigma_exc: 0.4 / (2.0 * std::f64::consts::PI).sqrt(),
-            sigma_inh: 0.8 / (2.0 * std::f64::consts::PI).sqrt(),
+            sigma_exc: super::bolelli::source_sigma(0.4),
+            sigma_inh: super::bolelli::source_sigma(0.8),
             inhibition: 1.0,
             frequencies: vec![2.0, 8.0, 20.0, 60.0, 100.0],
         }
@@ -343,6 +343,7 @@ pub(crate) struct BolelliPoleWidthComparison {
     pub(crate) generated_width_half_max: f64,
     pub(crate) generated_width_pole_convention: Option<f64>,
     pub(crate) generated_width_decay_rate: Option<f64>,
+    pub(crate) generated_spatial_frequency: Option<f64>,
     pub(crate) generated_width_fit_r_squared: Option<f64>,
     pub(crate) generated_width_fit_points: usize,
     pub(crate) generated_width_fit_min_r_squared: f64,
@@ -470,6 +471,8 @@ pub(crate) struct NicksOrthogonalResponseReport {
     pub(crate) figure8_source_curves: NicksFigure8SourceCurves,
     pub(crate) figure8_residual_field: NicksFigure8ResidualField,
     pub(crate) figure8_acceptance_policy: NicksFigure8AcceptancePolicy,
+    pub(super) full_field: super::nicks::field::FullFieldDiagnostics,
+    pub(super) figure3_resonance_tongues: super::nicks::tongues::Tongues,
     pub(crate) examples: Vec<NicksGeneratedExample>,
     pub(crate) parameter_sweep: Vec<NicksSweepRow>,
 }

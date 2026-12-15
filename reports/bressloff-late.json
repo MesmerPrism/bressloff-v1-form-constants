@@ -1,0 +1,1014 @@
+{
+  "format": "bressloff-late-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "extended_hexagonal_sensitivity",
+  "public_claim_level": "diagnostic",
+  "rights_status": "generated fields and metrics only",
+  "calibration_claim_allowed": false,
+  "excess": 0.012,
+  "end": 12000,
+  "dt": 1.0,
+  "trials": [
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 9,
+        "m": 24,
+        "cells": 1,
+        "bias": 0.0,
+        "scale": 1.0,
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "runs": [
+        {
+          "seed": 11,
+          "early_rate": 0.011999714239852076,
+          "rms": [
+            9.938794506540716e-05,
+            7.961108865418634e-06,
+            4.025989058898115e-05,
+            0.00488767835191001,
+            0.13569425203887905,
+            0.13666370592462998,
+            0.1366637087813071
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.06793957433827004,
+            0.06793961064726182,
+            1.0221162350180265e-05
+          ],
+          "star_share": 0.9885518804912119,
+          "phase_deg": null,
+          "last_change": 0.00010796820787961781,
+          "dominant": {
+            "mode": [
+              0,
+              1
+            ],
+            "q": 1.050438622264408,
+            "parity": "odd",
+            "azimuth_deg": 119.99999999999999
+          },
+          "field": {
+            "scale": 0.14015626416836136,
+            "xy_i8": "sdPNvwGkLZZAkzeVE57etLfNr9nKxf2rLJ1BlzqXF6HhubfUrQbH8//WNMFLt0O2HMbf6bQEtD/NMgYaPf5U7UnwHQzfMLlAvmTWXQhNOzJSH0cnGkTkXMNlwW7XagVbN0FQL0Y3HFHpZcdtu17RWQJFOSRTE0ocIDfnTsJZsTLKJwMGO+VS2knjHfrfF7cqrfjK5APCNK1IqT6vFb3b1rPw"
+          }
+        },
+        {
+          "seed": 23,
+          "early_rate": 0.011999714102922538,
+          "rms": [
+            9.879364279846328e-05,
+            1.054553826670146e-05,
+            5.2401893600250255e-05,
+            0.006358432337942436,
+            0.13175250382943202,
+            0.13666499639907986,
+            0.136665013601394
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.0679396114826033,
+            0.0679402252378462,
+            0.0002439081249866281
+          ],
+          "star_share": 0.9885488461557006,
+          "phase_deg": null,
+          "last_change": 0.0003178523758389487,
+          "dominant": {
+            "mode": [
+              0,
+              1
+            ],
+            "q": 1.050438622264408,
+            "parity": "odd",
+            "azimuth_deg": 119.99999999999999
+          },
+          "field": {
+            "scale": 0.14066931526698145,
+            "xy_i8": "sdC4y96yEp03lECSLZUAo828ruu05dvLE7M7p0WiM6UEt8zXryS1HN0HG+pG1VDNOtQE88oWuVW/UOVEHytKEFMGOhYDONBQwW3Ha+hiHE5GNFArOD0FWddowGnFaeRhGUtFL1EnOjgJU9hjt0q8TN8+Gh5IAFT7Pg0IKdE/rhS0E936G9ZEw03DN88C5ckCr+G23eDBF6c7nUOdLqP+ssnN"
+          }
+        },
+        {
+          "seed": 37,
+          "early_rate": 0.011999714221373147,
+          "rms": [
+            0.00010006736687580797,
+            1.1401712881227177e-05,
+            7.290045122523624e-05,
+            0.00883517484487696,
+            0.13547387935608482,
+            0.13665623906005891,
+            0.1366562424714435
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.06793700144676493,
+            0.00015342748422288386,
+            0.06793469748202155
+          ],
+          "star_share": 0.9885534795966149,
+          "phase_deg": null,
+          "last_change": 0.00015654233578090522,
+          "dominant": {
+            "mode": [
+              1,
+              0
+            ],
+            "q": 1.050438622264408,
+            "parity": "odd",
+            "azimuth_deg": 0.0
+          },
+          "field": {
+            "scale": 0.13951933599055913,
+            "xy_i8": "SuxU8TveBcLRr7mnwKbksR7PUNI3vwSl1pbAkseT6ZsesEfLNsoArNKbvpjGm+ulIrxK1VLd/9vKwLS6vMHl0SLtTAZUDzr/xwGs8rT73hQbL0RATEc2QAElryO2K99FFVs6ZUJoLmUAVMo2uTXjUBdlOW4/bipq/FvJQbAu4zEdTkBaRlkuUfo+xSKsD7YTIBNJKVEqOBoAAMflr9a31uHt"
+          }
+        },
+        {
+          "seed": 53,
+          "early_rate": 0.011999714219582161,
+          "rms": [
+            9.779876205876834e-05,
+            1.2297750292750217e-05,
+            8.368018442791544e-05,
+            0.010133726444211243,
+            0.13637762963362918,
+            0.13665607367936858,
+            0.13665607535824426
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.06793700326389024,
+            3.643300048511009e-05,
+            0.06793473814087393
+          ],
+          "star_share": 0.9885541365441555,
+          "phase_deg": null,
+          "last_change": 7.213001620913048e-05,
+          "dominant": {
+            "mode": [
+              1,
+              0
+            ],
+            "q": 1.050438622264408,
+            "parity": "odd",
+            "azimuth_deg": 0.0
+          },
+          "field": {
+            "scale": 0.14048258741610375,
+            "xy_i8": "MmFEYzlfElTaPLQjrx3NMgRQTj1DNRgi2gaz767oyvcFHDo3Svoe3+LGvbe3ss+5BNM89lQEHLXnocWYwJbWmgWqOcdR2UbP5ZzFlMGV2ZoJqjrEUdVFzBmxvay5rtO4Cs0+6VT7SPUZ1t+4r+HK8wQOOidQNEUzGx3c97XgySz/RzBYRV48XxdT3ze1G64YAV4taz9uNm0SZN5OuDWxMM5E"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 13,
+        "m": 24,
+        "cells": 1,
+        "bias": 0.0,
+        "scale": 1.0,
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "runs": [
+        {
+          "seed": 11,
+          "early_rate": 0.011999714267335612,
+          "rms": [
+            9.938794506540716e-05,
+            7.961108872655173e-06,
+            4.02598906246613e-05,
+            0.004887678356234658,
+            0.13569711109251822,
+            0.13666528102577624,
+            0.13666528251747556
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.06794019140038617,
+            0.06794019164162515,
+            9.138148139158747e-05
+          ],
+          "star_share": 0.9885474287033028,
+          "phase_deg": null,
+          "last_change": 0.00010166903853055355,
+          "dominant": {
+            "mode": [
+              0,
+              1
+            ],
+            "q": 1.050438622264408,
+            "parity": "odd",
+            "azimuth_deg": 119.99999999999999
+          },
+          "field": {
+            "scale": 0.14016561085624984,
+            "xy_i8": "sdPBx+C0BaIlmDmUQJM6lSaZB6LissPFsdKw08DH3bQCpCOZOJVAkzuTKJcJoOSxxMWy0q7nvNrbxwK1Jao8o0WfQJ8tpAyw5cTC2rDnrQq7/9rsBdgryUS/TLlGuTLADtLj68ACrgyxMsAp3hsJCDH0SuZT3kzgNewOBOIewi+yNblTx03kQw0zMx9MDlUGTQo0Gw0z5EfHUrlVv2fNZOhcDU8xPUosUiRKKTI6DU/oX81mv2jBbs5s52YKWS5HRzZRL0k0MkUPV+tl0GzCbr9py2fkYAhSLT5IK1IkSys1OxFO7FzPY8BnuFbFVOBKBzcwH0sNVAdODjceEjLpQ8pNulOxNr8y3SIICTHwSuJT30zmNvQPB+MawymyM60OvQXd8AnWLsNFu026Rr8vyQrX3+u+/q4Krum/3eDHCLIppT6gRaA+oympB7Tfxr/Zr+c="
+          }
+        },
+        {
+          "seed": 23,
+          "early_rate": 0.011999714099093445,
+          "rms": [
+            9.879364279846328e-05,
+            1.054553826938418e-05,
+            5.240189359401216e-05,
+            0.006358432337187256,
+            0.1317589931533894,
+            0.13666524326855167,
+            0.1366652562449575
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.06793990422324862,
+            0.06793991982268226,
+            0.0002823625936273176
+          ],
+          "star_share": 0.988547318520234,
+          "phase_deg": null,
+          "last_change": 0.000306255586589874,
+          "dominant": {
+            "mode": [
+              0,
+              1
+            ],
+            "q": 1.050438622264408,
+            "parity": "odd",
+            "azimuth_deg": 119.99999999999999
+          },
+          "field": {
+            "scale": 0.14095567198168113,
+            "xy_i8": "sdGy0MTC47AIoCeXOpNAkjiTJJgDot+ywcWv37DdwdDhvQesKKI8nUOaPJsnnwar377A063/rvy/7+DcCcktvEO0Sq9CsCy3CMfe3731sCixJMEZ4wkO9TTjStdR0UjTMN8I9twQviK2S7hIyEHoNRIkOBBOAFT5Sv0wDwco3j3DSb1jv2HPXexUEkU2MkwiUhtIIi01B0riWslhwW3DbdFq7WMQVTNDSTNQLUY0LUYJWOZlzWzBa8Jsz2nqYg5UMUBJL1EqSDEvQwxV6GHOaLxcvF3KW+ZRDD8zKEwXUxJLGzIsDUDmTspXtD+1QsQ94y4NFjX9TO9U7Uv1MgULGeErwziuGbAbwBLi/Q7iM89Ixk/GRs0u2Abp2/29Dq3yr/PB5uTPDbourEKnR6g+rCe0AsHa1LzmsNix18TK5bYLpCqaPJdBlzmZI54Cqdy6v8w="
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 9,
+        "m": 24,
+        "cells": 1,
+        "bias": 0.12,
+        "scale": 1.0,
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "runs": [
+        {
+          "seed": 11,
+          "early_rate": 0.01200017573614569,
+          "rms": [
+            9.938794506540716e-05,
+            7.961157162707824e-06,
+            4.026048372760203e-05,
+            0.00488804422225529,
+            0.14122959417872968,
+            0.14225367118246054,
+            0.1422536749180832
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.0707027470643501,
+            0.07070151306262121,
+            1.718957993404327e-05
+          ],
+          "star_share": 0.9880934291896623,
+          "phase_deg": null,
+          "last_change": 0.00011890271762945946,
+          "dominant": {
+            "mode": [
+              1,
+              0
+            ],
+            "q": 1.050438622264408,
+            "parity": "odd",
+            "azimuth_deg": 0.0
+          },
+          "field": {
+            "scale": 0.14571688578595693,
+            "xy_i8": "sdLNvgGkLZZAkjeVE5/ftLfNr9nKxv2sLJ1BlzqXF6DiuLjTrAbG9P7YM8JLt0O1HMXf6LQDsz/MMwQcPP9T7UrvHQvfL7o/vmTWXghOOzJTH0gmG0PlW8NkwW7XagZbOEBRLkc2HVHpZcdtu13RWANEOiNTEkocHzjnT8JasDHKJgMFO+RS2UjkHfzeGLYrrffK4wTBNaxIqT6vFb7a17Pw"
+          }
+        },
+        {
+          "seed": 23,
+          "early_rate": 0.011999954036532413,
+          "rms": [
+            9.879364279846328e-05,
+            1.0545566420861369e-05,
+            5.2402296754196815e-05,
+            0.006359129512472392,
+            0.13715601776125008,
+            0.14225419368672038,
+            0.1422542116920988
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.07070077069490122,
+            0.07070342465832431,
+            0.00027453068368915454
+          ],
+          "star_share": 0.988092486924445,
+          "phase_deg": null,
+          "last_change": 0.0003269370518297416,
+          "dominant": {
+            "mode": [
+              0,
+              1
+            ],
+            "q": 1.050438622264408,
+            "parity": "odd",
+            "azimuth_deg": 119.99999999999999
+          },
+          "field": {
+            "scale": 0.14671663846492078,
+            "xy_i8": "stC4y9+zEp02lECSLZUBo868r+q05drNE7Q7p0WiM6QFts3WryO0HdsIGuxF1k/MOtMF8soVuVS/UeRFHixJEVMFOxUEN9BOwWzHauhjHE5GNFArODwGWNhowWjFaOVgGUpFLlEmOzgJU9ljt0q8St89Gx1I/1P7PQ0IKtFArhS0Et35G9VEwk3DN9AB58gDr+G23ODBF6Y7nEOdLqT+s8rN"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "odd",
+        "angle": 120,
+        "n": 9,
+        "m": 24,
+        "cells": 1,
+        "bias": -0.12,
+        "scale": 1.0,
+        "critical_q": 1.050438622264408,
+        "critical_mu": 0.8923716003176351
+      },
+      "runs": [
+        {
+          "seed": 11,
+          "early_rate": 0.011999252805110053,
+          "rms": [
+            9.938794506540716e-05,
+            7.961060586079394e-06,
+            4.0259297863554136e-05,
+            0.004887900458793087,
+            0.1412196386737862,
+            0.14225332516056935,
+            0.1422533278241189
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.07070133023717051,
+            0.07070264942998357,
+            1.5782144141801484e-05
+          ],
+          "star_share": 0.9880943268933813,
+          "phase_deg": null,
+          "last_change": 0.00010639148564735408,
+          "dominant": {
+            "mode": [
+              0,
+              1
+            ],
+            "q": 1.050438622264408,
+            "parity": "odd",
+            "azimuth_deg": 119.99999999999999
+          },
+          "field": {
+            "scale": 0.14617254693251866,
+            "xy_i8": "sNTMwAClLJdAkzeVEp7etLfOr9rKxf2rLJ1BmDmYFqLgurfVrQbI8gDVNcBLt0K4G8je6rQFtD/OMQcZPf1U7knxHA3eMblBvmTXXQlMOzFSIEYoGUTjXcNlwW7XagVbN0FPL0U3HFHoZcdtu17QWgJGOSVTE0ocIDXnTcJZsTLKKAMHOuZS20njHvjgFbgqrfjK5QPDNK9Iqj6vFrzb1bTw"
+          }
+        },
+        {
+          "seed": 23,
+          "early_rate": 0.011999474238202312,
+          "rms": [
+            9.879364279846328e-05,
+            1.0545510140041946e-05,
+            5.24014912894905e-05,
+            0.006359032000866574,
+            0.13715580790441137,
+            0.14225543395055035,
+            0.14225545446794974
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.07070327617192977,
+            0.07070192714094951,
+            0.00027334879770784826
+          ],
+          "star_share": 0.9880892447177978,
+          "phase_deg": null,
+          "last_change": 0.0003365496702064494,
+          "dominant": {
+            "mode": [
+              1,
+              0
+            ],
+            "q": 1.050438622264408,
+            "parity": "odd",
+            "azimuth_deg": 0.0
+          },
+          "field": {
+            "scale": 0.14592701894311258,
+            "xy_i8": "sNG3zN2yEpw2lECSLZUAos28ruy05dvKFLI8pkaiMqUDt8vXryS1HN0FG+hH1VDNOtUE88kXuFa/UOVCICpKEFQHOxcDOc9RwW3Ha+hiHE5GNVAsNz4FWdZpwGnEauRiGExFMFEoOzgJUtljt0q7Td5AGh9IAVT7PwwJKNI+rhS0Fdz8GtdExE7DOc0D5MkBruG13t7CFqg7nUOdL6L/scrM"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 9,
+        "m": 24,
+        "cells": 1,
+        "bias": 0.0,
+        "scale": 1.0,
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "runs": [
+        {
+          "seed": 11,
+          "early_rate": 0.011999714020508298,
+          "rms": [
+            9.938794506540716e-05,
+            1.1364739734059123e-05,
+            4.724507023392512e-05,
+            0.005619865702743492,
+            0.14016911270685498,
+            0.14121658846529142,
+            0.14121659033984735
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.06933051620125973,
+            0.0693304323202952,
+            1.4019543466821102e-05
+          ],
+          "star_share": 0.9641328927922903,
+          "phase_deg": null,
+          "last_change": 7.318771229999589e-05,
+          "dominant": {
+            "mode": [
+              1,
+              0
+            ],
+            "q": 1.0058471725331024,
+            "parity": "even",
+            "azimuth_deg": 0.0
+          },
+          "field": {
+            "scale": 0.13358382358303456,
+            "xy_i8": "8aH9vR8ANz47VjRNJh0O1PmoJ586vFf5Yy9kRmE7Wg5G0C6mOaBLvGPzbSduP242ag5X0z6oH54yuEvzWC5cSF5AWBY/1SOn5qP1vgwAIUAsWi5QHCL52OWqr7O10MQO3krwYutYzye046y6lMCW26ERukjLYMRWqimX7pPHlr6X16MNvkbQYchYsC2d8JjHtq+5yc4G70f9YvRZ3CvG5by3"
+          }
+        },
+        {
+          "seed": 23,
+          "early_rate": 0.011999713826746658,
+          "rms": [
+            9.879364279846328e-05,
+            1.6088360747055027e-05,
+            8.874355742798371e-05,
+            0.01064119916390934,
+            0.13979682086540857,
+            0.14121305994209177,
+            0.1412130602585363
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.06933057393370468,
+            1.2951350712710936e-05,
+            0.06932654039797231
+          ],
+          "star_share": 0.9641277731557868,
+          "phase_deg": null,
+          "last_change": 2.9824782885000434e-05,
+          "dominant": {
+            "mode": [
+              1,
+              0
+            ],
+            "q": 1.0058471725331024,
+            "parity": "even",
+            "azimuth_deg": 0.0
+          },
+          "field": {
+            "scale": 0.13363965380032453,
+            "xy_i8": "r9meFZk8l0GYJqfuwrbSn8irlheTOpM+liGi6bu1yp/BrafcqketSrMqw+vdsu2d5qvI368i41zyPQn4HrsppSmxFOTxLuBXMUNKBlbNWrZcwlTuODEfXB1hZAht1W7Absxp91QyPFo5X01AZc9lu2LIW/hGNi9cKmA/P1sCPqo3tynrETP8W/VfBT8n+jy/9qre28kivky5Ub001fP2tQGe"
+          }
+        },
+        {
+          "seed": 37,
+          "early_rate": 0.011999714079123303,
+          "rms": [
+            0.00010006736687580797,
+            1.402976582724553e-05,
+            5.916927228890298e-05,
+            0.006878910196160178,
+            0.13974215691025796,
+            0.14121272819455197,
+            0.14121272989685996
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            1.0395517168893542e-05,
+            0.06933048414446451,
+            0.06932631380948405
+          ],
+          "star_share": 0.9641278785424235,
+          "phase_deg": null,
+          "last_change": 6.973249136845558e-05,
+          "dominant": {
+            "mode": [
+              0,
+              1
+            ],
+            "q": 1.0058471725331024,
+            "parity": "even",
+            "azimuth_deg": 119.99999999999999
+          },
+          "field": {
+            "scale": 0.13373569490650541,
+            "xy_i8": "mwiszuWqLK9c22IXPEn3Wbc+st/VnwaONqtR9UBHE2/habg13q33hhCLJ8ErKBZt/XzkYdMOA5AAgfyb+vH8Vv99AngFQwbVDIjtjdHCzCflawR7ImA3DSmv+ZLFr6r2u0PrayJlTjJT4S+j0beh35sUwUEKUUw4aAdX0x2yqu+R/qAO3Ro3GGgKbPpI6/TlmQ+V97ngDNdV5W79XxUiJ8ok"
+          }
+        },
+        {
+          "seed": 53,
+          "early_rate": 0.01199971424042614,
+          "rms": [
+            9.779876205876834e-05,
+            1.256524846212036e-05,
+            5.09717638209006e-05,
+            0.005704473403689764,
+            0.13670638345541786,
+            0.14121295990372063,
+            0.1412129602557548
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            1.402980621904903e-05,
+            0.069330557538497,
+            0.06932645511187346
+          ],
+          "star_share": 0.9641277275879956,
+          "phase_deg": null,
+          "last_change": 3.163531406483236e-05,
+          "dominant": {
+            "mode": [
+              0,
+              1
+            ],
+            "q": 1.0058471725331024,
+            "parity": "even",
+            "azimuth_deg": 119.99999999999999
+          },
+          "field": {
+            "scale": 0.13345742004072117,
+            "xy_i8": "Ga7OtqDhnRjFRQ5TTjdnBFTP7+Go7ZH/ohHiHzsbaQts+EXnxiCYDZX3vOMR21jpb/5eFB4kszqaBK3N6Ksxs1/fYhk6SPNXtTCx29aeCZA6r1P6QEkRb91nzwjdqveGEo0qxS0tFm77fOFeAtABjgCB/p7+9/5aAH4BdwI+JqsJhuyO0sbPLehuBXsiXjQIK6D2kcSwq/q+R+9tJGVOL1Hc"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 13,
+        "m": 24,
+        "cells": 1,
+        "bias": 0.0,
+        "scale": 1.0,
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "runs": [
+        {
+          "seed": 11,
+          "early_rate": 0.0119997140753101,
+          "rms": [
+            9.938794506540716e-05,
+            1.1364739743111678e-05,
+            4.724507031421407e-05,
+            0.005619865712568526,
+            0.14016983349659576,
+            0.14121425446422053,
+            0.14121425446510602
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.06932939662819194,
+            0.06932939671229818,
+            3.697590587509365e-07
+          ],
+          "star_share": 0.964134798050085,
+          "phase_deg": null,
+          "last_change": 1.321941375379377e-06,
+          "dominant": {
+            "mode": [
+              0,
+              1
+            ],
+            "q": 1.0058471725331024,
+            "parity": "even",
+            "azimuth_deg": 119.99999999999999
+          },
+          "field": {
+            "scale": 0.133817915238897,
+            "xy_i8": "8aH2sAjSIQUzMjpNOlc1UC04IQ0Q2gC09aIZnyOuN9FMAFgoW0JaS1dEUyxKAzvVKbIcoDOgPrBQ0GH6aSBrOWtCajtoJGH/U9VBtDWiOKBDr1TOY/drHW02bkBuOm0lZwFY2Ea2OaMpnzStRcxV914gYTtjRmVAYytcB0vaNrUpoQefEq0jzTT8QCpGRkpRTEtJNT0NJ9sRtAah3aXls/LVAggSNx1TJF0lVh0/CRPw39+52qe2sbvAwuLPEuE+8Vn5Yvdc6UPSF77mtcO0sp28n8uk664WwD7QWdhi1FvEQq8Zoe6czpu9ksGT0JbtoBWxPMFXyWHEWrVCox2X9JLUksOVv5XMmOmjEbY6x1bOYclbukSpH531mNSWwaa2psSr4bkO0DriWOhj4l3TRsEfs/CszKm4xqrHuNLY5wr/OQ1WEGAKWv1D7Bjc5dG/yqw="
+          }
+        },
+        {
+          "seed": 23,
+          "early_rate": 0.011999713843366414,
+          "rms": [
+            9.879364279846328e-05,
+            1.608836075380184e-05,
+            8.874355747491152e-05,
+            0.010641199169537416,
+            0.13980157737319876,
+            0.1412140715395239,
+            0.14121407154064503
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.06932936575945191,
+            2.395925207120681e-07,
+            0.069329236235298
+          ],
+          "star_share": 0.964134634897134,
+          "phase_deg": null,
+          "last_change": 1.4881471217623306e-06,
+          "dominant": {
+            "mode": [
+              1,
+              0
+            ],
+            "q": 1.0058471725331024,
+            "parity": "even",
+            "azimuth_deg": 0.0
+          },
+          "field": {
+            "scale": 0.13401801361284033,
+            "xy_i8": "r9miBJwomT6YQ5c5mh+j+LXNyK3Sn8+iwbaYBJMmkjuSP5I0lBqd9K3Lvq7IoMWkuLim25ksmD+ZQ5s3nhun8rjJyazTn9Cjwriu3p8JrUmvTrNBuSPE9tXI5qrwnvCi47fN4LkQrzXTWtlO5DDzAATPEa8aohymFLoB4ugX10DRVQZWFjkoCzXbPbtCrUWwQsM36SEbCkX+XP5hPDtNEVjmXMdfuWC8YM5Z8EkdNEUlXSJiK1dfEWnqbM1swG3DbNZn9logSEU5WzZgPlVPOWrnbcxswGzDatdl+VkjR0c5XDVgPlRPN2AOX8RfuFy8WdFT9kUjM0klXiBiKFY6N08KXOBCrD6wOMUu7R4fDUf/Xfph/1UPNigGOtdCuRWlCrn64OoU3T7UVM9Z0E7ZMe4BB88Wrxqi3rTM2bwJtDGvSKxNrEOwJ7781M3nrO+e66E="
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 9,
+        "m": 24,
+        "cells": 1,
+        "bias": 0.12,
+        "scale": 1.0,
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "runs": [
+        {
+          "seed": 11,
+          "early_rate": 0.011999323689412663,
+          "rms": [
+            9.938794506540716e-05,
+            1.1364718717777885e-05,
+            4.7244424116286765e-05,
+            0.005617917326472733,
+            0.14607385569666953,
+            0.1473877974793468,
+            0.14738779891263395
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.07197577741646205,
+            0.07200149164571538,
+            0.01048869618007106
+          ],
+          "star_share": 0.9643844178762053,
+          "phase_deg": null,
+          "last_change": 5.755662268871538e-05,
+          "dominant": {
+            "mode": [
+              0,
+              1
+            ],
+            "q": 1.0058471725331024,
+            "parity": "even",
+            "azimuth_deg": 119.99999999999999
+          },
+          "field": {
+            "scale": 0.13978485690624787,
+            "xy_i8": "8Kb7zR0UNkY+Uzw/MAcWxfykJag6y1cFZi9pPGksXwBHyiyoNahLxGX2cSF0NHMraglT1TmuGqMyuk/vXSVfQFw9UBoz3Rmt5KL4uRL3JDoqWCRUDCvq4duvs628yMoJ30rqZeFdxC6t56u4m7ac1aUUuk7HZr9apyuY6Zi9nbaa2KUYvlHOZ8dZsiak4qG5ua641M0a7lT8ZfdT5BrR0cSs"
+          }
+        },
+        {
+          "seed": 23,
+          "early_rate": 0.011999376752522585,
+          "rms": [
+            9.879364279846328e-05,
+            1.6088302070189008e-05,
+            8.87418221291497e-05,
+            0.010631439165446272,
+            0.14555088312860834,
+            0.14738418169833334,
+            0.14738418199973533
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.07197592764322705,
+            0.010474908745130497,
+            0.07199843029470135
+          ],
+          "star_share": 0.9643665423467569,
+          "phase_deg": null,
+          "last_change": 2.991849771026211e-05,
+          "dominant": {
+            "mode": [
+              1,
+              1
+            ],
+            "q": 1.0058471725331026,
+            "parity": "even",
+            "azimuth_deg": 59.99999999999999
+          },
+          "field": {
+            "scale": 0.13965566054709505,
+            "xy_i8": "suClJKFKnUmbI6jiwqvPmceqmByYRZpImyal5ruuxpm8qKXbqkqyUro0yO/dsuea3KW/2Koe4l33QxACIcEmph+tBdnjJNhTMkNODFvXXb5axEzpLigVVRldZwZy3XTMctZo+1AvN1Q2V005aNBrxWrXXwRGOSxZJ1c+MVv3Qa8/xjL/Fz/9XfNYAS4k5zq4+bHm7dM0xVa7Ubwo1ODzqgCc"
+          }
+        }
+      ]
+    },
+    {
+      "domain": {
+        "kind": "even",
+        "angle": 120,
+        "n": 9,
+        "m": 24,
+        "cells": 1,
+        "bias": -0.12,
+        "scale": 1.0,
+        "critical_q": 1.0058471725331024,
+        "critical_mu": 0.9049920429084171
+      },
+      "runs": [
+        {
+          "seed": 11,
+          "early_rate": 0.012000104443761907,
+          "rms": [
+            9.938794506540716e-05,
+            1.136476077964127e-05,
+            4.7245717125458983e-05,
+            0.005622766646005829,
+            0.14649314741798095,
+            0.14738784472779645,
+            0.1473878457512059
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.071997518933375,
+            0.07198260058518878,
+            0.01045563442056266
+          ],
+          "star_share": 0.9643578169486119,
+          "phase_deg": null,
+          "last_change": 5.38719967142877e-05,
+          "dominant": {
+            "mode": [
+              1,
+              0
+            ],
+            "q": 1.0058471725331024,
+            "parity": "even",
+            "azimuth_deg": 0.0
+          },
+          "field": {
+            "scale": 0.1393124308043642,
+            "xy_i8": "8p4AsCHrOTI6Vy1XGzAF5vWvKpk7sFbrYSxeTVhJUx5D2C+mPJpKs2DvaCxnSmhCaBRY0kKkJJoxt0b3UTdXUV1EXBRHziyh6aPxwwUJHEctXDVNKhgJzu+mrLqw2b8U3Ur0X/ZS2x693a+7jsuR4p8QukHPWspQryWY8JDQkMiU2KIDvjrSWctVsDCZ/JHVs7S6wtD08jgAXPNb1zi9+LPF"
+          }
+        },
+        {
+          "seed": 23,
+          "early_rate": 0.012000051025520597,
+          "rms": [
+            9.879364279846328e-05,
+            1.6088419485041554e-05,
+            8.87452971061804e-05,
+            0.010657395899316052,
+            0.146214897092091,
+            0.1473837037117092,
+            0.14738370493764275
+          ],
+          "times": [
+            0,
+            32,
+            200,
+            600,
+            1200,
+            11800,
+            12000
+          ],
+          "family": "mixed",
+          "amplitudes": [
+            0.07200113112344515,
+            0.010487446352136024,
+            0.07197176406856322
+          ],
+          "star_share": 0.9643776099336652,
+          "phase_deg": null,
+          "last_change": 5.384003282563397e-05,
+          "dominant": {
+            "mode": [
+              1,
+              0
+            ],
+            "q": 1.0058471725331024,
+            "parity": "even",
+            "azimuth_deg": 0.0
+          },
+          "field": {
+            "scale": 0.1396449235879483,
+            "xy_i8": "rtWZCZIvkjiXJqf4xMLVpsqulROOMY4zkRqg67y7zqbGs6rgq0SpQq0gvuTcsvKh77PS6bYn5FrtNQHtGbQqozC2Ie/+OOhbL0NE/07DVa5cv1jzQDkmYSFkYQlnzme1aMJn81Y1QF88ZUxHY89fs1q7VepEMDBeLWZAS1oNPKkwrR/ZCST6VvhiCUwrDT/J9afYz8AQuEC4TsA82QX6wwSj"
+          }
+        }
+      ]
+    }
+  ]
+}
