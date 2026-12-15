@@ -1,0 +1,269 @@
+{
+  "format": "bressloff-matched-extension-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "implementation_status": "independent reverse-45 fixed-gain continuation with 5N corrector and 7N check",
+  "public_claim_level": "bounded finite-grid same-gain comparison; no global separation claim",
+  "retained_grid": 45,
+  "orientations": 48,
+  "bias": 0.01,
+  "units_and_quadratures": "dimensionless excess gain; real physical field; Fourier wave coefficients use h.waves.conj() @ u.ravel() / u.size",
+  "inputs": {
+    "start_gain": 0.1,
+    "target_gain": 0.10499142804688863,
+    "connection_folder": "Figure38-connection",
+    "archive": "Figure38-115.zip",
+    "switched_archive_member": "switched-45-refined.npy",
+    "switched_archive_sha256": "3fe7f02e5673759f4c0a1283882a46c566c3282eed17860d4671c31cbb142518",
+    "recorded_sha256": "3fe7f02e5673759f4c0a1283882a46c566c3282eed17860d4671c31cbb142518"
+  },
+  "start_verification": {
+    "shape": [
+      45,
+      45,
+      48
+    ],
+    "gain": 0.1,
+    "residuals": {
+      "residual_3n_informational": 1.1574075031717257e-14,
+      "residual_5n_corrector": 2.2942536759273935e-11,
+      "residual_7n_independent": 2.294237022582024e-11,
+      "independent_residual_3n": 1.1574075031717257e-14
+    },
+    "guard": {
+      "minimum_magnitude": 0.003833949348201485,
+      "invariant_phase": 2.4566560459039256e-15,
+      "phase_error": 0.0,
+      "passed": true
+    },
+    "archive_metrics": {
+      "excess": 0.1,
+      "x": 0.003833949348201447,
+      "y": 0.21089324214382285,
+      "z": 0.2108720763599349,
+      "yz_sign": -1,
+      "ratio": 0.018180486540726737,
+      "residual": 1.1574075031717257e-14,
+      "independent": 1.1574075031717257e-14,
+      "mirror_error": 0.005430883903337984,
+      "rms": 0.44402299160095926
+    }
+  },
+  "step_size": 0.001,
+  "steps": [
+    {
+      "status": "converged",
+      "iterations": 5,
+      "residual_history": [
+        0.0006250752305113627,
+        5.451937092504355e-06,
+        3.407935611488e-08,
+        1.2725376308253544e-12,
+        1.6285750010927927e-15
+      ],
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": {
+        "residual_3n_informational": 2.7039259720140763e-11,
+        "residual_5n_corrector": 8.881784197001252e-16,
+        "residual_7n_independent": 9.992007221626409e-16,
+        "independent_residual_3n": 2.7039259720140763e-11,
+        "translation_gauge_residual": 1.6285750010927927e-15
+      },
+      "requested_gain": 0.101,
+      "attained_gain": 0.101,
+      "guard": {
+        "minimum_magnitude": 0.0038703573921445777,
+        "invariant_phase": 4.607179264686446e-14,
+        "phase_error": 4.3615136600960536e-14,
+        "passed": true
+      },
+      "rms": 0.4464198744602888
+    },
+    {
+      "status": "converged",
+      "iterations": 5,
+      "residual_history": [
+        0.0006274686573495281,
+        5.440891710728479e-06,
+        3.6872915332164524e-08,
+        1.4090950628542487e-12,
+        9.992007221626409e-16
+      ],
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": {
+        "residual_3n_informational": 3.175254503773317e-11,
+        "residual_5n_corrector": 9.992007221626409e-16,
+        "residual_7n_independent": 1.1102230246251565e-15,
+        "independent_residual_3n": 3.175254503773317e-11,
+        "translation_gauge_residual": 5.585203964088032e-16
+      },
+      "requested_gain": 0.10200000000000001,
+      "attained_gain": 0.10200000000000001,
+      "guard": {
+        "minimum_magnitude": 0.00390697873656843,
+        "invariant_phase": 4.486137459492924e-14,
+        "phase_error": 4.2404718549025314e-14,
+        "passed": true
+      },
+      "rms": 0.44880596713507037
+    },
+    {
+      "status": "converged",
+      "iterations": 5,
+      "residual_history": [
+        0.0006298447620097791,
+        5.429125006672919e-06,
+        3.988966240653369e-08,
+        1.5598078384471137e-12,
+        1.2212453270876722e-15
+      ],
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": {
+        "residual_3n_informational": 3.715389107483702e-11,
+        "residual_5n_corrector": 1.2212453270876722e-15,
+        "residual_7n_independent": 1.3322676295501878e-15,
+        "independent_residual_3n": 3.715378005253456e-11,
+        "translation_gauge_residual": 4.925915869592647e-16
+      },
+      "requested_gain": 0.10300000000000001,
+      "attained_gain": 0.10300000000000001,
+      "guard": {
+        "minimum_magnitude": 0.0039438148102980955,
+        "invariant_phase": 4.5073007093415323e-14,
+        "phase_error": 4.2616351047511394e-14,
+        "passed": true
+      },
+      "rms": 0.4511814297429269
+    },
+    {
+      "status": "converged",
+      "iterations": 5,
+      "residual_history": [
+        0.0006322037851334006,
+        5.420920692278397e-06,
+        4.3145457040427715e-08,
+        1.7262302698384246e-12,
+        2.3244700265362708e-15
+      ],
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": {
+        "residual_3n_informational": 4.332306735577163e-11,
+        "residual_5n_corrector": 9.992007221626409e-16,
+        "residual_7n_independent": 1.1102230246251565e-15,
+        "independent_residual_3n": 4.332312286692286e-11,
+        "translation_gauge_residual": 2.3244700265362708e-15
+      },
+      "requested_gain": 0.10400000000000001,
+      "attained_gain": 0.10400000000000001,
+      "guard": {
+        "minimum_magnitude": 0.0039808668961815626,
+        "invariant_phase": 4.45083659557137e-14,
+        "phase_error": 4.2051709909809775e-14,
+        "passed": true
+      },
+      "rms": 0.453546418721583
+    },
+    {
+      "status": "converged",
+      "iterations": 5,
+      "residual_history": [
+        0.0006291066614532159,
+        5.3392787200401415e-06,
+        4.40459373973745e-08,
+        1.7298384946684564e-12,
+        4.925467650197207e-15
+      ],
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": {
+        "residual_3n_informational": 5.0281834251819646e-11,
+        "residual_5n_corrector": 1.1102230246251565e-15,
+        "residual_7n_independent": 9.992007221626409e-16,
+        "independent_residual_3n": 5.028194527412211e-11,
+        "translation_gauge_residual": 4.925467650197207e-15
+      },
+      "requested_gain": 0.10499142804688863,
+      "attained_gain": 0.10499142804688863,
+      "guard": {
+        "minimum_magnitude": 0.00401781572050877,
+        "invariant_phase": 4.2618631034187754e-14,
+        "phase_error": 4.016197498828383e-14,
+        "passed": true
+      },
+      "rms": 0.45588094626888803
+    }
+  ],
+  "verified_endpoint": true,
+  "saved_endpoint": {
+    "path": "reverse-45-endpoint.npy",
+    "gain": 0.10499142804688863,
+    "shape": [
+      45,
+      45,
+      48
+    ],
+    "sha256": "b9ff65757ccd8cfa2b0a4a59ccf6f45c24a13c791f4e314768efbab063f0469e"
+  },
+  "saved_switched_checks": {
+    "residual_3n_informational": 8.863459965979814e-11,
+    "residual_5n_corrector": 8.659739592076221e-15,
+    "residual_7n_independent": 8.659739592076221e-15,
+    "independent_residual_3n": 8.863468292652499e-11
+  },
+  "reverse_reference_phase": 2.4566560459039256e-15,
+  "comparison": {
+    "reverse_rms": 0.45588094626888803,
+    "switched_rms": 0.4479274584833393,
+    "reverse_product_phase": 4.2618631034187754e-14,
+    "switched_product_phase": -1.5790017605950306,
+    "product_phase_difference_wrapped": 1.5790017605950732,
+    "sorted_wave_magnitude_delta": [
+      -0.13327956285506853,
+      0.07895744209792366,
+      -0.01159647473011316
+    ],
+    "sorted_wave_magnitude_lower_bound": 0.4819056239196762,
+    "translation_adjusted_upper_distance": {
+      "shift": [
+        -1.4338093028838053,
+        -2.4236188112448125
+      ],
+      "relative_distance": 0.9180538167890868,
+      "success": true
+    }
+  },
+  "limits": [
+    "3N is informational; 5N is the corrector grid and 7N is an independent finite-grid check.",
+    "Translation-adjusted distance is an upper comparison and the sorted-wave bound is a lower bound, both normalized by reverse RMS.",
+    "This finite-grid same-gain comparison does not infer a global branch separation or connection."
+  ],
+  "reproducible_cli": "python tools/bressloff_matched_extension.py --connection-folder Figure38-connection --archive Figure38-115.zip --out replay/matched-extension.json --save-path replay/reverse-45-endpoint.npy",
+  "next_discriminating_step": "If the bounded comparison is reproduced, continue both fields with independently checked smaller gain steps near any phase or distance change; do not infer global separation from this result."
+}

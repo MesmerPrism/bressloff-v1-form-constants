@@ -1,0 +1,131 @@
+{
+  "format": "bressloff-schur-modes-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "public_claim_level": "conditional finite-field operator diagnostic",
+  "implementation_status": "frequency-weighted high completion on projected trial spaces",
+  "response_metric": "C=S^-1-mu*D",
+  "orientation_count": 48,
+  "low_cutoff": 99,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "archive_sha256": "02f2e2023bad290866121a4016abe1ab3a4ad2259a0d3f511b77783782a994fe",
+  "rows": [
+    {
+      "n": 243,
+      "field_sha256": "8beb6f0dca5637ea3ba913ab4580ed3bab932095fed5807d24a2488cec2f7edb",
+      "q": 1.0036017573926368,
+      "schedule": {
+        "n": 243,
+        "max_wave_number": 211.2021419758895,
+        "h": 0.010354009185817265,
+        "nodes": 2273,
+        "tolerance": 1e-08,
+        "bound": 9.971349009969747e-09
+      },
+      "p": 729,
+      "radius_min_high": 86.90663615450477,
+      "radius_max_high": 210.3373310839855,
+      "gamma_min": 0.002671453272452662,
+      "gamma_max": 0.0037512522496103706,
+      "constant_cosine": {
+        "dimension": 1,
+        "relative_skew": 3.812235042082009e-33,
+        "gram_condition": 1.0,
+        "lower": [
+          0.17999605003572275
+        ],
+        "upper": [
+          0.17999873946420347
+        ],
+        "scalar_lower": [
+          0.1799957666992075
+        ],
+        "max_cost": 2.6894284807123043e-06,
+        "scalar_max_cost": 2.9727649960032965e-06
+      },
+      "translation_plane": {
+        "dimension": 2,
+        "relative_skew": 7.714926917893421e-18,
+        "gram_condition": 5.182692228775815,
+        "lower": [
+          1.031172898357061e-06,
+          2.7471276932334506e-06
+        ],
+        "upper": [
+          1.0311729472283586e-06,
+          2.7471277324095736e-06
+        ],
+        "scalar_lower": [
+          1.031172891830718e-06,
+          2.747127690503051e-06
+        ],
+        "max_cost": 5.926258070128261e-14,
+        "scalar_max_cost": 6.486593782116404e-14
+      }
+    },
+    {
+      "n": 279,
+      "field_sha256": "0532d64a92f788f26bf9c977f123ddbed7ce68a03f0b48fe1cb2f1895b87eb64",
+      "q": 1.0036017573926368,
+      "schedule": {
+        "n": 279,
+        "max_wave_number": 242.4913481945398,
+        "h": 0.009057387948151177,
+        "nodes": 2617,
+        "tolerance": 1e-08,
+        "bound": 9.993806944069527e-09
+      },
+      "p": 837,
+      "radius_min_high": 86.90663615450477,
+      "radius_max_high": 241.62653728949311,
+      "gamma_min": 0.0026714532500983212,
+      "gamma_max": 0.003849229272621102,
+      "constant_cosine": {
+        "dimension": 1,
+        "relative_skew": 8.388504987875232e-34,
+        "gram_condition": 1.0,
+        "lower": [
+          0.17999614020411364
+        ],
+        "upper": [
+          0.17999891822524772
+        ],
+        "scalar_lower": [
+          0.17999576624606095
+        ],
+        "max_cost": 2.7780211340746796e-06,
+        "scalar_max_cost": 3.1519791867577105e-06
+      },
+      "translation_plane": {
+        "dimension": 2,
+        "relative_skew": 4.0806865775494706e-17,
+        "gram_condition": 5.1843046366643915,
+        "lower": [
+          1.030776382173577e-06,
+          2.745043849342026e-06
+        ],
+        "upper": [
+          1.030776462451388e-06,
+          2.745043918362087e-06
+        ],
+        "scalar_lower": [
+          1.0307763703210771e-06,
+          2.7450438432835357e-06
+        ],
+        "max_cost": 1.0221709062468688e-13,
+        "scalar_max_cost": 1.1311716541554849e-13
+      }
+    }
+  ],
+  "scope": "Finite 3N compressed slope at one shift. Floating point, no interval rounding.",
+  "next_step": "Control the complementary low space and cross terms.",
+  "reproducible_cli": "python tools/bressloff_schur_modes.py --fields Figure38-wider-fields.zip --out replay/schur-modes.json"
+}

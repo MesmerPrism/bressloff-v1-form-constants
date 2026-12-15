@@ -1,0 +1,1917 @@
+{
+  "format": "bressloff-switched-forward-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "implementation_status": "bounded independent 5N pseudo-arclength continuation with 3N/7N checks",
+  "public_claim_level": "finite-grid diagnostic; no global branch or junction claim",
+  "retained_grid": 45,
+  "orientations": 48,
+  "bias": 0.01,
+  "start_gain": 0.10499142804688863,
+  "target_gain": 0.15,
+  "operator": "full 5N physical Jacobian and exact gain derivative (F+u)/(1+excess)",
+  "scaling": {
+    "field": "last accepted solution RMS held fixed throughout each step",
+    "gain": 0.01
+  },
+  "step_size": 0.1,
+  "replay_steps": [
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.6674103056335543e-05,
+        6.5542503091542414e-09,
+        1.1196599203344704e-13
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.10099821143315713,
+      "step": 1,
+      "attained_gain": 0.10099821143315713,
+      "residuals": {
+        "residual_3n": 6.216982484374967e-11,
+        "residual_5n": 1.1196599203344704e-13,
+        "residual_7n": 1.1185496973098452e-13
+      },
+      "guard": {
+        "minimum_magnitude": 0.13368499962279606,
+        "invariant_phase": -1.5784864255705107,
+        "phase_error": -0.00048642557051059576,
+        "passed": true
+      },
+      "defects": {
+        "gauge_defect": 1.7845989067283982e-15,
+        "hyperplane_defect": 4.718447854656915e-16,
+        "hyperplane_signed": 4.718447854656915e-16
+      }
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        2.587037272050452e-05,
+        1.4495128375369148e-08,
+        2.5807134207411764e-13
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.10199646128177027,
+      "step": 2,
+      "attained_gain": 0.10199646128177027,
+      "residuals": {
+        "residual_3n": 6.828809739900521e-11,
+        "residual_5n": 2.5807134207411764e-13,
+        "residual_7n": 2.578492974691926e-13
+      },
+      "guard": {
+        "minimum_magnitude": 0.13459438944299582,
+        "invariant_phase": -1.5786157867699997,
+        "phase_error": -0.0006157867699996266,
+        "passed": true
+      },
+      "defects": {
+        "gauge_defect": 2.0909040496841844e-15,
+        "hyperplane_defect": 4.718447854656915e-16,
+        "hyperplane_signed": 4.718447854656915e-16
+      }
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.7984262390080552e-05,
+        6.267913077451226e-09,
+        1.6042722705833512e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.1029947480898141,
+      "step": 3,
+      "attained_gain": 0.1029947480898141,
+      "residuals": {
+        "residual_3n": 6.862238555171984e-11,
+        "residual_5n": 1.6042722705833512e-14,
+        "residual_7n": 1.5931700403370996e-14
+      },
+      "guard": {
+        "minimum_magnitude": 0.13549952740350882,
+        "invariant_phase": -1.5787447984664125,
+        "phase_error": -0.0007447984664123997,
+        "passed": true
+      },
+      "defects": {
+        "gauge_defect": 8.25030692716897e-15,
+        "hyperplane_defect": 2.6922908347160046e-15,
+        "hyperplane_signed": 2.6922908347160046e-15
+      }
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.83425160925621e-05,
+        6.070013380821138e-09,
+        9.769962616701378e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.10399307076004792,
+      "step": 4,
+      "attained_gain": 0.10399307076004792,
+      "residuals": {
+        "residual_3n": 7.483369479643898e-11,
+        "residual_5n": 9.769962616701378e-15,
+        "residual_7n": 9.769962616701378e-15
+      },
+      "guard": {
+        "minimum_magnitude": 0.13640049711561378,
+        "invariant_phase": -1.5788734572221634,
+        "phase_error": -0.0008734572221633653,
+        "passed": true
+      },
+      "defects": {
+        "gauge_defect": 1.3982869623372417e-15,
+        "hyperplane_defect": 2.220446049250313e-16,
+        "hyperplane_signed": -2.220446049250313e-16
+      }
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.8655220633378988e-05,
+        6.10449035765015e-09,
+        1.033895191682177e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.1049914281465602,
+      "step": 5,
+      "attained_gain": 0.1049914281465602,
+      "residuals": {
+        "residual_3n": 8.86352380380373e-11,
+        "residual_5n": 8.215650382226158e-15,
+        "residual_7n": 8.271161533457416e-15
+      },
+      "guard": {
+        "minimum_magnitude": 0.13729737866491337,
+        "invariant_phase": -1.5790017606078142,
+        "phase_error": -0.001001760607814095,
+        "passed": true
+      },
+      "defects": {
+        "gauge_defect": 6.1519530705124515e-15,
+        "hyperplane_defect": 1.033895191682177e-14,
+        "hyperplane_signed": 1.033895191682177e-14
+      }
+    }
+  ],
+  "steps": [
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.8924462601821457e-05,
+        6.155906229210473e-09,
+        6.106226635438361e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.1059898190516815,
+      "step": 1,
+      "requested_step": 0.1,
+      "predictor_gain": 0.10598980274367327,
+      "attained_gain": 0.1059898190516815,
+      "gain_delta": 0.0009983910047928757,
+      "tangent_gain_component": 0.00998374696784644,
+      "guard": {
+        "minimum_magnitude": 0.13819024925660764,
+        "invariant_phase": -1.5791297076210975,
+        "phase_error": -0.001129707621097431,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 9.732736838685696e-11,
+        "residual_5n": 6.106226635438361e-15,
+        "residual_7n": 6.2727600891321345e-15
+      },
+      "defects": {
+        "gauge_defect": 4.9136327999790514e-15,
+        "hyperplane_defect": 1.7763568394002505e-15,
+        "hyperplane_signed": 1.7763568394002505e-15
+      },
+      "rms": 0.4502987662112978
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.9152090508567365e-05,
+        6.188087209313409e-09,
+        5.9396931817445875e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.1069882426221528,
+      "step": 2,
+      "requested_step": 0.1,
+      "predictor_gain": 0.10698822685106718,
+      "attained_gain": 0.1069882426221528,
+      "gain_delta": 0.0009984235704712935,
+      "tangent_gain_component": 0.009984077993856692,
+      "guard": {
+        "minimum_magnitude": 0.13907918390847976,
+        "invariant_phase": -1.5792572989438627,
+        "phase_error": -0.001257298943862617,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.0008618933632363e-10,
+        "residual_5n": 5.9396931817445875e-15,
+        "residual_7n": 6.050715484207103e-15
+      },
+      "defects": {
+        "gauge_defect": 7.812570570302433e-16,
+        "hyperplane_defect": 5.551115123125783e-17,
+        "hyperplane_signed": 5.551115123125783e-17
+      },
+      "rms": 0.4526597316578275
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.933976753559774e-05,
+        6.20302975651299e-09,
+        5.828670879282072e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.1079866977488631,
+      "step": 3,
+      "requested_step": 0.1,
+      "predictor_gain": 0.1079866824921101,
+      "attained_gain": 0.1079866977488631,
+      "gain_delta": 0.0009984551267103042,
+      "tangent_gain_component": 0.009984398699573037,
+      "guard": {
+        "minimum_magnitude": 0.13996425510228774,
+        "invariant_phase": -1.5793845369580897,
+        "phase_error": -0.0013845369580895992,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.1873257932393244e-10,
+        "residual_5n": 5.828670879282072e-15,
+        "residual_7n": 5.88418203051333e-15
+      },
+      "defects": {
+        "gauge_defect": 3.4266639629886773e-15,
+        "hyperplane_defect": 8.187894806610529e-16,
+        "hyperplane_signed": -8.187894806610529e-16
+      },
+      "rms": 0.455010501357798
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.9489097989822124e-05,
+        6.2051352944791915e-09,
+        5.88418203051333e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.10898518346351312,
+      "step": 4,
+      "requested_step": 0.1,
+      "predictor_gain": 0.10898516869953345,
+      "attained_gain": 0.10898518346351312,
+      "gain_delta": 0.0009984857146500131,
+      "tangent_gain_component": 0.009984709506703455,
+      "guard": {
+        "minimum_magnitude": 0.14084553324872445,
+        "invariant_phase": -1.5795114258221814,
+        "phase_error": -0.0015114258221813337,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.507651781196273e-10,
+        "residual_5n": 5.88418203051333e-15,
+        "residual_7n": 5.88418203051333e-15
+      },
+      "defects": {
+        "gauge_defect": 5.389017071433523e-15,
+        "hyperplane_defect": 8.604228440844963e-16,
+        "hyperplane_signed": -8.604228440844963e-16
+      },
+      "rms": 0.4573512187839561
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.9601639368482804e-05,
+        6.192010015837468e-09,
+        1.0313913384672917e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.10998369883705814,
+      "step": 5,
+      "requested_step": 0.1,
+      "predictor_gain": 0.10998368454522874,
+      "attained_gain": 0.10998369883705814,
+      "gain_delta": 0.0009985153735450197,
+      "tangent_gain_component": 0.009985010817156146,
+      "guard": {
+        "minimum_magnitude": 0.14172308666448472,
+        "invariant_phase": -1.579637971440016,
+        "phase_error": -0.0016379714400158731,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.7744422597942844e-10,
+        "residual_5n": 6.938893903907228e-15,
+        "residual_7n": 6.938893903907228e-15
+      },
+      "defects": {
+        "gauge_defect": 1.0313913384672917e-14,
+        "hyperplane_defect": 5.870304242705515e-15,
+        "hyperplane_signed": -5.870304242705515e-15
+      },
+      "rms": 0.45968202442155165
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.967891695431323e-05,
+        6.165108146216625e-09,
+        8.882307878429615e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.11098224297793251,
+      "step": 6,
+      "requested_step": 0.1,
+      "predictor_gain": 0.11098222913850506,
+      "attained_gain": 0.11098224297793251,
+      "gain_delta": 0.0009985441408743717,
+      "tangent_gain_component": 0.009985303014469196,
+      "guard": {
+        "minimum_magnitude": 0.14259698161670956,
+        "invariant_phase": -1.579764181412382,
+        "phase_error": -0.0017641814123818824,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 2.196119536224117e-10,
+        "residual_5n": 7.049916206369744e-15,
+        "residual_7n": 7.105427357601002e-15
+      },
+      "defects": {
+        "gauge_defect": 8.882307878429615e-15,
+        "hyperplane_defect": 8.604228440844963e-16,
+        "hyperplane_signed": -8.604228440844963e-16
+      },
+      "rms": 0.46200305584128565
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.9722429914881268e-05,
+        6.1257278693993555e-09,
+        6.5503158452884236e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.11198081503036418,
+      "step": 7,
+      "requested_step": 0.1,
+      "predictor_gain": 0.11198080162442267,
+      "attained_gain": 0.11198081503036418,
+      "gain_delta": 0.0009985720524316732,
+      "tangent_gain_component": 0.009985586464901625,
+      "guard": {
+        "minimum_magnitude": 0.1434672823567227,
+        "invariant_phase": -1.5798900649657217,
+        "phase_error": -0.0018900649657216384,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 2.70442106209412e-10,
+        "residual_5n": 6.5503158452884236e-15,
+        "residual_7n": 6.661338147750939e-15
+      },
+      "defects": {
+        "gauge_defect": 6.5434462773916544e-15,
+        "hyperplane_defect": 2.275957200481571e-15,
+        "hyperplane_signed": 2.275957200481571e-15
+      },
+      "rms": 0.46431444777060926
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.97336541231663e-05,
+        6.075040970277001e-09,
+        5.578870698741412e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.11297941417276744,
+      "step": 8,
+      "requested_step": 0.1,
+      "predictor_gain": 0.11297940118219625,
+      "attained_gain": 0.11297941417276744,
+      "gain_delta": 0.0009985991424032586,
+      "tangent_gain_component": 0.009985861518320734,
+      "guard": {
+        "minimum_magnitude": 0.1443340511497705,
+        "invariant_phase": -1.580015632863337,
+        "phase_error": -0.0020156328633369465,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 3.115780897178233e-10,
+        "residual_5n": 5.578870698741412e-15,
+        "residual_7n": 5.578870698741412e-15
+      },
+      "defects": {
+        "gauge_defect": 5.044165958788004e-15,
+        "hyperplane_defect": 1.2073675392798577e-15,
+        "hyperplane_signed": 1.2073675392798577e-15
+      },
+      "rms": 0.46661633216343046
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.971404374578878e-05,
+        6.0141101543287334e-09,
+        7.216449660063518e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.1139780396162044,
+      "step": 9,
+      "requested_step": 0.1,
+      "predictor_gain": 0.1139780270236632,
+      "attained_gain": 0.1139780396162044,
+      "gain_delta": 0.0009986254434369568,
+      "tangent_gain_component": 0.009986128508957675,
+      "guard": {
+        "minimum_magnitude": 0.14519734830493775,
+        "invariant_phase": -1.580140897302378,
+        "phase_error": -0.0021408973023779865,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 3.374806684108833e-10,
+        "residual_5n": 7.216449660063518e-15,
+        "residual_7n": 7.105427357601002e-15
+      },
+      "defects": {
+        "gauge_defect": 5.198969471926351e-15,
+        "hyperplane_defect": 6.827871601444713e-15,
+        "hyperplane_signed": 6.827871601444713e-15
+      },
+      "rms": 0.4689088382682493
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.96650326397263e-05,
+        5.943910474925929e-09,
+        8.951173136040325e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.11497669060290809,
+      "step": 10,
+      "requested_step": 0.1,
+      "predictor_gain": 0.11497667839181154,
+      "attained_gain": 0.11497669060290809,
+      "gain_delta": 0.0009986509867036947,
+      "tangent_gain_component": 0.009986387756071484,
+      "guard": {
+        "minimum_magnitude": 0.14605723220791836,
+        "invariant_phase": -1.5802658717993834,
+        "phase_error": -0.002265871799383312,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 3.4273475030266454e-10,
+        "residual_5n": 8.18789480661053e-15,
+        "residual_7n": 8.18789480661053e-15
+      },
+      "defects": {
+        "gauge_defect": 5.92114830691749e-15,
+        "hyperplane_defect": 8.951173136040325e-15,
+        "hyperplane_signed": 8.951173136040325e-15
+      },
+      "rms": 0.4711920926947637
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.9683936539949265e-05,
+        5.865333496668512e-09,
+        6.217248937900877e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.11597536640486264,
+      "step": 11,
+      "requested_step": 0.1,
+      "predictor_gain": 0.11597535455936268,
+      "attained_gain": 0.11597536640486264,
+      "gain_delta": 0.0009986758019545489,
+      "tangent_gain_component": 0.009986639564545907,
+      "guard": {
+        "minimum_magnitude": 0.14691375935828632,
+        "invariant_phase": -1.58039057106669,
+        "phase_error": -0.0023905710666898288,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 3.280933302818312e-10,
+        "residual_5n": 6.217248937900877e-15,
+        "residual_7n": 6.300515664747763e-15
+      },
+      "defects": {
+        "gauge_defect": 5.28610858359954e-15,
+        "hyperplane_defect": 2.0816681711721685e-15,
+        "hyperplane_signed": -2.0816681711721685e-15
+      },
+      "rms": 0.47346621947898193
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.9680130674326612e-05,
+        5.779193623656198e-09,
+        6.439293542825908e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.1169740663224367,
+      "step": 12,
+      "requested_step": 0.1,
+      "predictor_gain": 0.11697405482740625,
+      "attained_gain": 0.1169740663224367,
+      "gain_delta": 0.000998699917574064,
+      "tangent_gain_component": 0.00998688422543611,
+      "guard": {
+        "minimum_magnitude": 0.1477669844123107,
+        "invariant_phase": -1.5805150108813557,
+        "phase_error": -0.0025150108813556393,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 3.4874075849344877e-10,
+        "residual_5n": 6.439293542825908e-15,
+        "residual_7n": 6.38378239159465e-15
+      },
+      "defects": {
+        "gauge_defect": 5.73633899076671e-15,
+        "hyperplane_defect": 2.067790383364354e-15,
+        "hyperplane_signed": -2.067790383364354e-15
+      },
+      "rms": 0.47573134014685264
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.9650742145604916e-05,
+        5.6862396458079445e-09,
+        6.494804694057166e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.11797278968306639,
+      "step": 13,
+      "requested_step": 0.1,
+      "predictor_gain": 0.11797277852408451,
+      "attained_gain": 0.11797278968306639,
+      "gain_delta": 0.0009987233606296858,
+      "tangent_gain_component": 0.009987122016478068,
+      "guard": {
+        "minimum_magnitude": 0.14861696023179885,
+        "invariant_phase": -1.5806392079485092,
+        "phase_error": -0.002639207948509137,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 3.8235538346587106e-10,
+        "residual_5n": 6.494804694057166e-15,
+        "residual_7n": 6.439293542825908e-15
+      },
+      "defects": {
+        "gauge_defect": 5.746533113350616e-15,
+        "hyperplane_defect": 2.067790383364354e-15,
+        "hyperplane_signed": -2.067790383364354e-15
+      },
+      "rms": 0.4779875737764524
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.959653555011487e-05,
+        5.587157181352609e-09,
+        8.826273045769994e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.11897153583998663,
+      "step": 14,
+      "requested_step": 0.1,
+      "predictor_gain": 0.11897152500332343,
+      "attained_gain": 0.11897153583998663,
+      "gain_delta": 0.0009987461569202355,
+      "tangent_gain_component": 0.009987353202570489,
+      "guard": {
+        "minimum_magnitude": 0.14946373793912354,
+        "invariant_phase": -1.580763179760718,
+        "phase_error": -0.0027631797607179376,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 4.02585409453593e-10,
+        "residual_5n": 8.826273045769994e-15,
+        "residual_7n": 8.992806499463768e-15
+      },
+      "defects": {
+        "gauge_defect": 7.682273986803032e-15,
+        "hyperplane_defect": 8.18789480661053e-15,
+        "hyperplane_signed": -8.18789480661053e-15
+      },
+      "rms": 0.48023503705874315
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.9518305687193926e-05,
+        5.482577059012783e-09,
+        1.1504686092678185e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.11997030417100935,
+      "step": 15,
+      "requested_step": 0.1,
+      "predictor_gain": 0.11997029364361037,
+      "attained_gain": 0.11997030417100935,
+      "gain_delta": 0.0009987683310227202,
+      "tangent_gain_component": 0.00998757803623734,
+      "guard": {
+        "minimum_magnitude": 0.15030736697828204,
+        "invariant_phase": -1.5808869444548304,
+        "phase_error": -0.002886944454830287,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 4.007744969225513e-10,
+        "residual_5n": 1.0047518372857667e-14,
+        "residual_7n": 9.880984919163893e-15
+      },
+      "defects": {
+        "gauge_defect": 7.0060180621338e-15,
+        "hyperplane_defect": 1.1504686092678185e-14,
+        "hyperplane_signed": -1.1504686092678185e-14
+      },
+      "rms": 0.48247384435690915
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.9416879908695783e-05,
+        5.387959189917524e-09,
+        1.4835355166553654e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.12096909407734731,
+      "step": 16,
+      "requested_step": 0.1,
+      "predictor_gain": 0.12096908384681712,
+      "attained_gain": 0.12096909407734731,
+      "gain_delta": 0.000998789906337963,
+      "tangent_gain_component": 0.009987796758077712,
+      "guard": {
+        "minimum_magnitude": 0.15114789518153668,
+        "invariant_phase": -1.5810105206676455,
+        "phase_error": -0.0030105206676454,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 4.698303412986604e-10,
+        "residual_5n": 1.1102230246251565e-14,
+        "residual_7n": 1.0880185641326534e-14
+      },
+      "defects": {
+        "gauge_defect": 6.225666574314039e-15,
+        "hyperplane_defect": 1.4835355166553654e-14,
+        "hyperplane_signed": -1.4835355166553654e-14
+      },
+      "rms": 0.48470410776430733
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.929311981918591e-05,
+        5.318637641416046e-09,
+        7.605027718682322e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.12196790498248376,
+      "step": 17,
+      "requested_step": 0.1,
+      "predictor_gain": 0.12196789503706816,
+      "attained_gain": 0.12196790498248376,
+      "gain_delta": 0.0009988109051364547,
+      "tangent_gain_component": 0.009988009597208507,
+      "guard": {
+        "minimum_magnitude": 0.15198536884104757,
+        "invariant_phase": -1.5811339273917924,
+        "phase_error": -0.0031339273917923016,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 5.760669719023781e-10,
+        "residual_5n": 7.605027718682322e-15,
+        "residual_7n": 7.605027718682322e-15
+      },
+      "defects": {
+        "gauge_defect": 2.833670141226708e-15,
+        "hyperplane_defect": 5.828670879282072e-16,
+        "hyperplane_signed": 5.828670879282072e-16
+      },
+      "rms": 0.4869259371610237
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.9147922035056553e-05,
+        5.243785683450852e-09,
+        9.924818265379372e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.12296673633108682,
+      "step": 18,
+      "requested_step": 0.1,
+      "predictor_gain": 0.12296672665965418,
+      "attained_gain": 0.12296673633108682,
+      "gain_delta": 0.0009988313486030548,
+      "tangent_gain_component": 0.009988216771704184,
+      "guard": {
+        "minimum_magnitude": 0.152819832784709,
+        "invariant_phase": -1.5812571838330272,
+        "phase_error": -0.0032571838330270886,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 6.657302487056427e-10,
+        "residual_5n": 9.43689570931383e-15,
+        "residual_7n": 9.325873406851315e-15
+      },
+      "defects": {
+        "gauge_defect": 9.924818265379372e-15,
+        "hyperplane_defect": 1.0130785099704553e-15,
+        "hyperplane_signed": 1.0130785099704553e-15
+      },
+      "rms": 0.4891394402690576
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.898221805174405e-05,
+        5.163726557455561e-09,
+        8.271161533457416e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.12396558758797045,
+      "step": 19,
+      "requested_step": 0.1,
+      "predictor_gain": 0.12396557817999046,
+      "attained_gain": 0.12396558758797045,
+      "gain_delta": 0.0009988512568836344,
+      "tangent_gain_component": 0.009988418489036453,
+      "guard": {
+        "minimum_magnitude": 0.1536513304552552,
+        "invariant_phase": -1.5813803092699463,
+        "phase_error": -0.003380309269946258,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 8.278117566429266e-10,
+        "residual_5n": 8.271161533457416e-15,
+        "residual_7n": 8.493206138382448e-15
+      },
+      "defects": {
+        "gauge_defect": 2.305222761218191e-15,
+        "hyperplane_defect": 5.412337245047638e-16,
+        "hyperplane_signed": -5.412337245047638e-16
+      },
+      "rms": 0.4913447227061392
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.8796972965473557e-05,
+        5.1000014766877655e-09,
+        4.304300054621012e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.12496445823710071,
+      "step": 20,
+      "requested_step": 0.1,
+      "predictor_gain": 0.12496444908262214,
+      "attained_gain": 0.12496445823710071,
+      "gain_delta": 0.0009988706491302624,
+      "tangent_gain_component": 0.00998861494651681,
+      "guard": {
+        "minimum_magnitude": 0.15447990399166361,
+        "invariant_phase": -1.5815033229173199,
+        "phase_error": -0.0035033229173198066,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.016775996731667e-09,
+        "residual_5n": 9.2148511043888e-15,
+        "residual_7n": 9.103828801926284e-15
+      },
+      "defects": {
+        "gauge_defect": 4.304300054621012e-14,
+        "hyperplane_defect": 1.2712053631958042e-14,
+        "hyperplane_signed": -1.2712053631958042e-14
+      },
+      "rms": 0.49354188803819876
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.8593183258142076e-05,
+        5.136656211490731e-09,
+        4.3871315638627625e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.12596334778064872,
+      "step": 21,
+      "requested_step": 0.1,
+      "predictor_gain": 0.12596333887027492,
+      "attained_gain": 0.12596334778064872,
+      "gain_delta": 0.000998889543548001,
+      "tangent_gain_component": 0.009988806331741875,
+      "guard": {
+        "minimum_magnitude": 0.15530559431176494,
+        "invariant_phase": -1.5816262437936452,
+        "phase_error": -0.0036262437936451786,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.1798915733329807e-09,
+        "residual_5n": 8.881784197001252e-15,
+        "residual_7n": 9.103828801926284e-15
+      },
+      "defects": {
+        "gauge_defect": 4.3871315638627625e-14,
+        "hyperplane_defect": 1.2809198146612744e-14,
+        "hyperplane_signed": -1.2809198146612744e-14
+      },
+      "rms": 0.4957310378304878
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.8371873497846636e-05,
+        5.165919469973801e-09,
+        4.627455526579196e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.12696225573808967,
+      "step": 22,
+      "requested_step": 0.1,
+      "predictor_gain": 0.12696224706295306,
+      "attained_gain": 0.12696225573808967,
+      "gain_delta": 0.0009989079574409532,
+      "tangent_gain_component": 0.009988992823043314,
+      "guard": {
+        "minimum_magnitude": 0.1561284411949774,
+        "invariant_phase": -1.5817490905939111,
+        "phase_error": -0.003749090593911042,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.3032669665680174e-09,
+        "residual_5n": 8.770761894538737e-15,
+        "residual_7n": 8.93729534823251e-15
+      },
+      "defects": {
+        "gauge_defect": 4.627455526579196e-14,
+        "hyperplane_defect": 9.58955137519979e-15,
+        "hyperplane_signed": 9.58955137519979e-15
+      },
+      "rms": 0.4979122716973612
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.8134092124921786e-05,
+        5.18809983862667e-09,
+        7.494005416219807e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.12796118164534803,
+      "step": 23,
+      "requested_step": 0.1,
+      "predictor_gain": 0.12796117319708372,
+      "attained_gain": 0.12796118164534803,
+      "gain_delta": 0.0009989259072583634,
+      "tangent_gain_component": 0.009989174589940482,
+      "guard": {
+        "minimum_magnitude": 0.15694848336412606,
+        "invariant_phase": -1.581871881567963,
+        "phase_error": -0.0038718815679630314,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.3734766379780439e-09,
+        "residual_5n": 7.494005416219807e-15,
+        "residual_7n": 7.549516567451064e-15
+      },
+      "defects": {
+        "gauge_defect": 5.944435021075827e-16,
+        "hyperplane_defect": 9.575673587391975e-16,
+        "hyperplane_signed": 9.575673587391975e-16
+      },
+      "rms": 0.5000856873507433
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.788090644272433e-05,
+        5.203551589616495e-09,
+        1.8572760041767823e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.12896012505399077,
+      "step": 24,
+      "requested_step": 0.1,
+      "predictor_gain": 0.12896011682470754,
+      "attained_gain": 0.12896012505399077,
+      "gain_delta": 0.000998943408642733,
+      "tangent_gain_component": 0.009989351793594985,
+      "guard": {
+        "minimum_magnitude": 0.15776575856527175,
+        "invariant_phase": -1.581994634405139,
+        "phase_error": -0.003994634405138919,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.3858901942720436e-09,
+        "residual_5n": 7.993605777301127e-15,
+        "residual_7n": 8.049116928532385e-15
+      },
+      "defects": {
+        "gauge_defect": 1.8572760041767823e-14,
+        "hyperplane_defect": 4.121702978920894e-15,
+        "hyperplane_signed": -4.121702978920894e-15
+      },
+      "rms": 0.5022513806472799
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.7613396899873734e-05,
+        5.212641540630614e-09,
+        2.5213663878662638e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.12995908553046565,
+      "step": 25,
+      "requested_step": 0.1,
+      "predictor_gain": 0.12995907751271732,
+      "attained_gain": 0.12995908553046565,
+      "gain_delta": 0.0009989604764748805,
+      "tangent_gain_component": 0.009989524587265548,
+      "guard": {
+        "minimum_magnitude": 0.1585803036445986,
+        "invariant_phase": -1.5821173661252068,
+        "phase_error": -0.004117366125206745,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.3374118479347885e-09,
+        "residual_5n": 8.215650382226158e-15,
+        "residual_7n": 7.993605777301127e-15
+      },
+      "defects": {
+        "gauge_defect": 2.5213663878662638e-14,
+        "hyperplane_defect": 6.300515664747763e-15,
+        "hyperplane_signed": -6.300515664747763e-15
+      },
+      "rms": 0.5044094456342019
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.733265090031466e-05,
+        5.215764709021187e-09,
+        1.3818658494137637e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.13095806265538582,
+      "step": 26,
+      "requested_step": 0.1,
+      "predictor_gain": 0.13095805484214168,
+      "attained_gain": 0.13095806265538582,
+      "gain_delta": 0.0009989771249201695,
+      "tangent_gain_component": 0.009989693116760364,
+      "guard": {
+        "minimum_magnitude": 0.15939215462150758,
+        "invariant_phase": -1.58224009297626,
+        "phase_error": -0.004240092976259824,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.4294764261180148e-09,
+        "residual_5n": 8.43769498715119e-15,
+        "residual_7n": 8.1601392309949e-15
+      },
+      "defects": {
+        "gauge_defect": 1.3818658494137637e-14,
+        "hyperplane_defect": 5.828670879282072e-15,
+        "hyperplane_signed": 5.828670879282072e-15
+      },
+      "rms": 0.5065599745938986
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.7039756276426843e-05,
+        5.213327602948681e-09,
+        2.0246691198805303e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.1319570560228588,
+      "step": 27,
+      "requested_step": 0.1,
+      "predictor_gain": 0.13195704840747427,
+      "attained_gain": 0.1319570560228588,
+      "gain_delta": 0.0009989933674729723,
+      "tangent_gain_component": 0.00998985752088461,
+      "guard": {
+        "minimum_magnitude": 0.16020134675710568,
+        "invariant_phase": -1.5823628303390884,
+        "phase_error": -0.004362830339088353,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.46167855596957e-09,
+        "residual_5n": 8.43769498715119e-15,
+        "residual_7n": 8.215650382226158e-15
+      },
+      "defects": {
+        "gauge_defect": 2.0246691198805303e-14,
+        "hyperplane_defect": 7.382983113757291e-15,
+        "hyperplane_signed": 7.382983113757291e-15
+      },
+      "rms": 0.5087030580872403
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.6735794647337876e-05,
+        5.205745112757398e-09,
+        8.104628079763643e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.13295606523985992,
+      "step": 28,
+      "requested_step": 0.1,
+      "predictor_gain": 0.13295605781604683,
+      "attained_gain": 0.13295606523985992,
+      "gain_delta": 0.0009990092170011344,
+      "tangent_gain_component": 0.00999001793188036,
+      "guard": {
+        "minimum_magnitude": 0.16100791461747574,
+        "invariant_phase": -1.5824855926385477,
+        "phase_error": -0.004485592638547642,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.4226805844508306e-09,
+        "residual_5n": 8.104628079763643e-15,
+        "residual_7n": 7.827072323607354e-15
+      },
+      "defects": {
+        "gauge_defect": 7.434087562845569e-15,
+        "hyperplane_defect": 1.817990202823694e-15,
+        "hyperplane_signed": 1.817990202823694e-15
+      },
+      "rms": 0.51083878499566
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.6421834803326263e-05,
+        5.193425911542704e-09,
+        1.5316474479718303e-14
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.13395508992564817,
+      "step": 29,
+      "requested_step": 0.1,
+      "predictor_gain": 0.1339550826874455,
+      "attained_gain": 0.13395508992564817,
+      "gain_delta": 0.0009990246857882468,
+      "tangent_gain_component": 0.009990174475855769,
+      "guard": {
+        "minimum_magnitude": 0.16181189213120017,
+        "invariant_phase": -1.5826083932613166,
+        "phase_error": -0.004608393261316567,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.4179768331734621e-09,
+        "residual_5n": 9.936496070395151e-15,
+        "residual_7n": 9.43689570931383e-15
+      },
+      "defects": {
+        "gauge_defect": 1.5316474479718303e-14,
+        "hyperplane_defect": 2.914335439641036e-15,
+        "hyperplane_signed": 2.914335439641036e-15
+      },
+      "rms": 0.5129672425620161
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.609892631138088e-05,
+        5.1767735098628975e-09,
+        7.494005416219807e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.1349541297112223,
+      "step": 30,
+      "requested_step": 0.1,
+      "predictor_gain": 0.13495412265296827,
+      "attained_gain": 0.1349541297112223,
+      "gain_delta": 0.0009990397855741406,
+      "tangent_gain_component": 0.009990327273201068,
+      "guard": {
+        "minimum_magnitude": 0.16261331264074144,
+        "invariant_phase": -1.5827312444801047,
+        "phase_error": -0.004731244480104646,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.5171241762867993e-09,
+        "residual_5n": 7.494005416219807e-15,
+        "residual_7n": 6.938893903907228e-15
+      },
+      "defects": {
+        "gauge_defect": 4.138170657646083e-15,
+        "hyperplane_defect": 7.632783294297951e-16,
+        "hyperplane_signed": 7.632783294297951e-16
+      },
+      "rms": 0.5150885164302618
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.576809351855335e-05,
+        5.1561703795499625e-09,
+        9.603429163007604e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.13595318423881655,
+      "step": 31,
+      "requested_step": 0.1,
+      "predictor_gain": 0.1359531773551212,
+      "attained_gain": 0.13595318423881655,
+      "gain_delta": 0.0009990545275942453,
+      "tangent_gain_component": 0.009990476438988902,
+      "guard": {
+        "minimum_magnitude": 0.1634122089474282,
+        "invariant_phase": -1.5828541573840869,
+        "phase_error": -0.004854157384086787,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.6522968548926542e-09,
+        "residual_5n": 9.603429163007604e-15,
+        "residual_7n": 9.048317650695026e-15
+      },
+      "defects": {
+        "gauge_defect": 2.239595884272763e-15,
+        "hyperplane_defect": 1.0408340855860843e-15,
+        "hyperplane_signed": -1.0408340855860843e-15
+      },
+      "rms": 0.5172026906839584
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.5430330086552146e-05,
+        5.131987890205636e-09,
+        7.716050021144838e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.13695225316143295,
+      "step": 32,
+      "requested_step": 0.1,
+      "predictor_gain": 0.13695224644715223,
+      "attained_gain": 0.13695225316143295,
+      "gain_delta": 0.0009990689226163918,
+      "tangent_gain_component": 0.009990622083356689,
+      "guard": {
+        "minimum_magnitude": 0.16420861334993425,
+        "invariant_phase": -1.5829771418149148,
+        "phase_error": -0.0049771418149147095,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 1.8360181153198596e-09,
+        "residual_5n": 7.716050021144838e-15,
+        "residual_7n": 7.549516567451064e-15
+      },
+      "defects": {
+        "gauge_defect": 1.8222857997211572e-15,
+        "hyperplane_defect": 2.914335439641036e-16,
+        "hyperplane_signed": 2.914335439641036e-16
+      },
+      "rms": 0.5193098478836413
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.5086594008950627e-05,
+        5.104570044434098e-09,
+        8.770761894538737e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.13795133614240848,
+      "step": 33,
+      "requested_step": 0.1,
+      "predictor_gain": 0.13795132959261985,
+      "attained_gain": 0.13795133614240848,
+      "gain_delta": 0.0009990829809755353,
+      "tangent_gain_component": 0.009990764311869064,
+      "guard": {
+        "minimum_magnitude": 0.16500255767622354,
+        "invariant_phase": -1.5831002063083441,
+        "phase_error": -0.0051002063083440685,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 2.0781006915271405e-09,
+        "residual_5n": 8.770761894538737e-15,
+        "residual_7n": 8.548717289613705e-15
+      },
+      "defects": {
+        "gauge_defect": 6.1908919377582564e-15,
+        "hyperplane_defect": 3.0531133177191805e-16,
+        "hyperplane_signed": -3.0531133177191805e-16
+      },
+      "rms": 0.5214100691030873
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.4779676758669424e-05,
+        5.074230424728654e-09,
+        6.661338147750939e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.13895043285501485,
+      "step": 34,
+      "requested_step": 0.1,
+      "predictor_gain": 0.13895042646499442,
+      "attained_gain": 0.13895043285501485,
+      "gain_delta": 0.0009990967126063677,
+      "tangent_gain_component": 0.009990903225859273,
+      "guard": {
+        "minimum_magnitude": 0.16579407330903426,
+        "invariant_phase": -1.583223358040588,
+        "phase_error": -0.005223358040587822,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 2.6211016690425026e-09,
+        "residual_5n": 6.661338147750939e-15,
+        "residual_7n": 6.5503158452884236e-15
+      },
+      "defects": {
+        "gauge_defect": 6.074360580983274e-15,
+        "hyperplane_defect": 5.370703881624195e-15,
+        "hyperplane_signed": -5.370703881624195e-15
+      },
+      "rms": 0.5235034339645014
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.461608155695071e-05,
+        5.041251360804466e-09,
+        8.271161533457416e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.13994954298208848,
+      "step": 35,
+      "requested_step": 0.1,
+      "predictor_gain": 0.13994953674728966,
+      "attained_gain": 0.13994954298208848,
+      "gain_delta": 0.000999110127073627,
+      "tangent_gain_component": 0.00999103892274819,
+      "guard": {
+        "minimum_magnitude": 0.166583191205174,
+        "invariant_phase": -1.5833466027801548,
+        "phase_error": -0.005346602780154752,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 3.1461620531025858e-09,
+        "residual_5n": 8.271161533457416e-15,
+        "residual_7n": 8.715250743307479e-15
+      },
+      "defects": {
+        "gauge_defect": 2.278557095321274e-15,
+        "hyperplane_defect": 8.326672684688674e-16,
+        "hyperplane_signed": -8.326672684688674e-16
+      },
+      "rms": 0.5255900206726661
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.4722241381048828e-05,
+        5.005888314979501e-09,
+        7.716050021144838e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.14094866621568797,
+      "step": 36,
+      "requested_step": 0.1,
+      "predictor_gain": 0.14094866013172253,
+      "attained_gain": 0.14094866621568797,
+      "gain_delta": 0.0009991232335994915,
+      "tangent_gain_component": 0.009991171496340372,
+      "guard": {
+        "minimum_magnitude": 0.16736994190881402,
+        "invariant_phase": -1.5834699448423633,
+        "phase_error": -0.005469944842363184,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 3.6001835679311256e-09,
+        "residual_5n": 7.716050021144838e-15,
+        "residual_7n": 8.659739592076221e-15
+      },
+      "defects": {
+        "gauge_defect": 5.613496012653016e-15,
+        "hyperplane_defect": 9.298117831235686e-16,
+        "hyperplane_signed": -9.298117831235686e-16
+      },
+      "rms": 0.5276699060480711
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.482690554976962e-05,
+        4.968360445278819e-09,
+        9.325873406851315e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.1419478022567775,
+      "step": 37,
+      "requested_step": 0.1,
+      "predictor_gain": 0.1419477963193977,
+      "attained_gain": 0.1419478022567775,
+      "gain_delta": 0.0009991360410895322,
+      "tangent_gain_component": 0.009991301037097304,
+      "guard": {
+        "minimum_magnitude": 0.16815435555917013,
+        "invariant_phase": -1.5835933870501409,
+        "phase_error": -0.005593387050140786,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 3.95409693876303e-09,
+        "residual_5n": 9.325873406851315e-15,
+        "residual_7n": 1.099120794378905e-14
+      },
+      "defects": {
+        "gauge_defect": 4.050391303215695e-15,
+        "hyperplane_defect": 1.6792123247455493e-15,
+        "hyperplane_signed": -1.6792123247455493e-15
+      },
+      "rms": 0.5297431655590745
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.4999127000980828e-05,
+        4.928846775165141e-09,
+        8.215650382226158e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.14294695081493317,
+      "step": 38,
+      "requested_step": 0.1,
+      "predictor_gain": 0.14294694502001626,
+      "attained_gain": 0.14294695081493317,
+      "gain_delta": 0.0009991485581556658,
+      "tangent_gain_component": 0.009991427632387456,
+      "guard": {
+        "minimum_magnitude": 0.16893646189301526,
+        "invariant_phase": -1.5837169306967063,
+        "phase_error": -0.005716930696706202,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 4.180303853074108e-09,
+        "residual_5n": 8.215650382226158e-15,
+        "residual_7n": 9.71445146547012e-15
+      },
+      "defects": {
+        "gauge_defect": 3.1002446925939127e-15,
+        "hyperplane_defect": 2.3592239273284576e-15,
+        "hyperplane_signed": -2.3592239273284576e-15
+      },
+      "rms": 0.5318098733531121
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.5244623760679588e-05,
+        4.887494242655777e-09,
+        7.327471962526033e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.14394611160807042,
+      "step": 39,
+      "requested_step": 0.1,
+      "predictor_gain": 0.14394610595160454,
+      "attained_gain": 0.14394611160807042,
+      "gain_delta": 0.0009991607931372493,
+      "tangent_gain_component": 0.009991551366713567,
+      "guard": {
+        "minimum_magnitude": 0.16971629024235846,
+        "invariant_phase": -1.5838405755125051,
+        "phase_error": -0.005840575512505053,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 4.254007923698566e-09,
+        "residual_5n": 7.327471962526033e-15,
+        "residual_7n": 8.992806499463768e-15
+      },
+      "defects": {
+        "gauge_defect": 3.947432049653158e-15,
+        "hyperplane_defect": 9.992007221626409e-16,
+        "hyperplane_signed": 9.992007221626409e-16
+      },
+      "rms": 0.5338701022869975
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.547389676376243e-05,
+        4.844412371252105e-09,
+        7.605027718682322e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.14494528436219012,
+      "step": 40,
+      "requested_step": 0.1,
+      "predictor_gain": 0.14494527884026231,
+      "attained_gain": 0.14494528436219012,
+      "gain_delta": 0.0009991727541197037,
+      "tangent_gain_component": 0.009991672321918867,
+      "guard": {
+        "minimum_magnitude": 0.17049386952793244,
+        "invariant_phase": -1.5839643196354316,
+        "phase_error": -0.005964319635431537,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 4.505951556321719e-09,
+        "residual_5n": 7.605027718682322e-15,
+        "residual_7n": 9.43689570931383e-15
+      },
+      "defects": {
+        "gauge_defect": 4.246720877908425e-15,
+        "hyperplane_defect": 2.3592239273284576e-16,
+        "hyperplane_signed": 2.3592239273284576e-16
+      },
+      "rms": 0.5359239239563415
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.5687227657656955e-05,
+        4.799679487188513e-09,
+        7.93809462606987e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.14594446881114176,
+      "step": 41,
+      "requested_step": 0.1,
+      "predictor_gain": 0.14594446341992723,
+      "attained_gain": 0.14594446881114176,
+      "gain_delta": 0.00099918444895164,
+      "tangent_gain_component": 0.009991790577371127,
+      "guard": {
+        "minimum_magnitude": 0.17126922824882107,
+        "invariant_phase": -1.584088159584299,
+        "phase_error": -0.00608815958429898,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 4.987513846366198e-09,
+        "residual_5n": 7.93809462606987e-15,
+        "residual_7n": 9.325873406851315e-15
+      },
+      "defects": {
+        "gauge_defect": 4.996571213877732e-15,
+        "hyperplane_defect": 1.1379786002407855e-15,
+        "hyperplane_signed": -1.1379786002407855e-15
+      },
+      "rms": 0.5379714087241244
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.5884907291319195e-05,
+        4.753336613205761e-09,
+        8.548717289613705e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.14694366469640138,
+      "step": 42,
+      "requested_step": 0.1,
+      "predictor_gain": 0.14694365943215457,
+      "attained_gain": 0.14694366469640138,
+      "gain_delta": 0.0009991958852596239,
+      "tangent_gain_component": 0.00999190621012811,
+      "guard": {
+        "minimum_magnitude": 0.17204239446888417,
+        "invariant_phase": -1.584212090235496,
+        "phase_error": -0.0062120902354958485,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 5.3416133738437566e-09,
+        "residual_5n": 8.548717289613705e-15,
+        "residual_7n": 1.0103029524088925e-14
+      },
+      "defects": {
+        "gauge_defect": 5.391289722042371e-15,
+        "hyperplane_defect": 7.91033905045424e-16,
+        "hyperplane_signed": 7.91033905045424e-16
+      },
+      "rms": 0.5400126257484528
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.6067230995564508e-05,
+        4.705391132286962e-09,
+        8.992806499463768e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.14794287176686258,
+      "step": 43,
+      "requested_step": 0.1,
+      "predictor_gain": 0.1479428666259097,
+      "attained_gain": 0.14794287176686258,
+      "gain_delta": 0.0009992070704611944,
+      "tangent_gain_component": 0.009992019295083202,
+      "guard": {
+        "minimum_magnitude": 0.172813395800438,
+        "invariant_phase": -1.5843361048030216,
+        "phase_error": -0.006336104803021493,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 5.538409897365426e-09,
+        "residual_5n": 8.992806499463768e-15,
+        "residual_7n": 1.099120794378905e-14
+      },
+      "defects": {
+        "gauge_defect": 3.649465964261064e-15,
+        "hyperplane_defect": 1.457167719820518e-15,
+        "hyperplane_signed": -1.457167719820518e-15
+      },
+      "rms": 0.5420476430095289
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.6234494394584686e-05,
+        4.655825891486387e-09,
+        8.881784197001252e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.14894208977863918,
+      "step": 44,
+      "requested_step": 0.1,
+      "predictor_gain": 0.14894208475737197,
+      "attained_gain": 0.14894208977863918,
+      "gain_delta": 0.0009992180117766036,
+      "tangent_gain_component": 0.009992129905093893,
+      "guard": {
+        "minimum_magnitude": 0.17358225938572844,
+        "invariant_phase": -1.5844601948217778,
+        "phase_error": -0.006460194821777732,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 5.550822024247282e-09,
+        "residual_5n": 8.881784197001252e-15,
+        "residual_7n": 1.1213252548714081e-14
+      },
+      "defects": {
+        "gauge_defect": 3.567615723001809e-15,
+        "hyperplane_defect": 6.938893903907228e-16,
+        "hyperplane_signed": -6.938893903907228e-16
+      },
+      "rms": 0.5440765273358654
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.6408986498017697e-05,
+        4.604593817347791e-09,
+        8.93729534823251e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.14994131849487768,
+      "step": 45,
+      "requested_step": 0.1,
+      "predictor_gain": 0.14994131358974858,
+      "attained_gain": 0.14994131849487768,
+      "gain_delta": 0.0009992287162385038,
+      "tangent_gain_component": 0.009992238111093909,
+      "guard": {
+        "minimum_magnitude": 0.17434901187670826,
+        "invariant_phase": -1.584584350134585,
+        "phase_error": -0.006584350134585026,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 5.361738719678044e-09,
+        "residual_5n": 8.93729534823251e-15,
+        "residual_7n": 1.1102230246251565e-14
+      },
+      "defects": {
+        "gauge_defect": 3.627730359335051e-15,
+        "hyperplane_defect": 6.245004513516506e-16,
+        "hyperplane_signed": 6.245004513516506e-16
+      },
+      "rms": 0.5460993444297736
+    },
+    {
+      "status": "converged",
+      "iterations": 3,
+      "residual_history": [
+        1.6579510912440032e-05,
+        4.551624299686807e-09,
+        8.826273045769994e-15
+      ],
+      "gmres_codes": [
+        0,
+        0
+      ],
+      "excess": 0.15094055768557818,
+      "step": 46,
+      "requested_step": 0.1,
+      "predictor_gain": 0.15094055289309669,
+      "attained_gain": 0.15094055768557818,
+      "gain_delta": 0.000999239190700496,
+      "tangent_gain_component": 0.009992343982190077,
+      "guard": {
+        "minimum_magnitude": 0.175113679413691,
+        "invariant_phase": -1.5847085588830219,
+        "phase_error": -0.006708558883021798,
+        "passed": true
+      },
+      "residuals": {
+        "residual_3n": 5.055219964855695e-09,
+        "residual_5n": 8.826273045769994e-15,
+        "residual_7n": 1.0658141036401503e-14
+      },
+      "defects": {
+        "gauge_defect": 4.0616838968376525e-15,
+        "hyperplane_defect": 2.400857290751901e-15,
+        "hyperplane_signed": -2.400857290751901e-15
+      },
+      "rms": 0.5481161588921497
+    }
+  ],
+  "replay_endpoint_rms_difference": 5.702782540141204e-09,
+  "retained": {
+    "penultimate": {
+      "path": "switched-forward-penultimate.npy",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "sha256": "fe9e0c78447f18644363721000577c2fe205b445f7199f28c88fdb87c6b4af1c"
+    },
+    "endpoint": {
+      "path": "switched-forward-endpoint.npy",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "sha256": "845f2c7c0e227561719443f35e2b0785724075ac2e9655cee4d94ee00ea4a1c8"
+    }
+  },
+  "limits": [
+    "3N/5N/7N residuals are finite response-grid checks, not continuum evidence.",
+    "A failed guard, Newton solve, or residual check is unresolved; continuity is not inferred.",
+    "No junction comparison or local-spectrum conclusion is made in this report."
+  ],
+  "next_discriminating_step": "Repeat the attained endpoint with an independent 7N corrector and compare any equal-gain candidate after translation alignment.",
+  "reproducible_cli": "python tools/bressloff_switched_forward.py --endpoint Figure38-115/switched-45-refined.npy --previous Figure38-115/switched-45-prev.npy --out replay/switched_forward --status replay/switched_forward/status.txt --resume",
+  "replay_policy": "Second predictor spans two intervals. Restart from the archived field at its exact gain.",
+  "start_sha256": "3fe7f02e5673759f4c0a1283882a46c566c3282eed17860d4671c31cbb142518"
+}

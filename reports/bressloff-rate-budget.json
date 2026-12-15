@@ -1,0 +1,102 @@
+{
+  "format": "bressloff-rate-budget-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "frequency-weighted Schur test and conditional rate intervals",
+  "public_claim_level": "finite-band conditional diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "benchmark": 0.001,
+  "rows": [
+    {
+      "n": 243,
+      "field_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+      "vector_sha256": "fc13eb940003ea68b6364042a77f7db3f9f1c32d206c3be29048d6b3f5fc2d53",
+      "rate": -3.8847411731879333e-07,
+      "metric_residual": 1.9139854145256473e-13,
+      "transfer": {
+        "sign_aligned_change": 3.3722895435015695e-06,
+        "slope_norm_sq_lower": 0.9359854056392611,
+        "integration_allowance": 3.849119165681127e-12,
+        "total_radius": 4.040517709596343e-12
+      },
+      "schur": {
+        "lower": 3.8847001751615805e-07,
+        "upper": 3.8847815783650293e-07,
+        "penalty": 5.92849257027279e-14,
+        "scalar_penalty": 6.832896902374258e-14,
+        "min_high_margin": 0.0026714631978637104,
+        "max_high_margin": 0.0037512621750214192,
+        "cutoff": 99
+      },
+      "from_48_sampled": {
+        "relative": 1.0946070837268361e-05,
+        "relative_interval": [
+          0.0,
+          5.318531304876834e-05
+        ],
+        "classification": "below"
+      }
+    },
+    {
+      "n": 279,
+      "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+      "vector_sha256": "bdef38ad11891bb7877854c19addb73d0fca7db00d6dd7d39a3eb799ec8e2316",
+      "rate": -3.879125745065437e-07,
+      "metric_residual": 2.873081497297861e-13,
+      "transfer": {
+        "sign_aligned_change": 3.228638720261624e-06,
+        "slope_norm_sq_lower": 0.9360770148867706,
+        "integration_allowance": 3.0960892849340853e-12,
+        "total_radius": 3.383397437029598e-12
+      },
+      "schur": {
+        "lower": 3.8790908210712583e-07,
+        "upper": 3.879159579039807e-07,
+        "penalty": 1.090019808488531e-13,
+        "scalar_penalty": 1.2807877484836066e-13,
+        "min_high_margin": 0.0026714631978637104,
+        "max_high_margin": 0.003849239220386602,
+        "cutoff": 99
+      },
+      "from_48_sampled": {
+        "relative": 1.0936444190019634e-05,
+        "relative_interval": [
+          1.1382588230014853e-06,
+          2.0734644071135948e-05
+        ],
+        "classification": "below"
+      }
+    }
+  ],
+  "sampled": {
+    "relative": 0.0014476014678409302,
+    "relative_interval": [
+      0.0014463663383929397,
+      0.001448836599118524
+    ],
+    "classification": "above"
+  },
+  "continuous_integrals": {
+    "relative": 0.0014476014678409302,
+    "relative_interval": [
+      0.0014284508946140332,
+      0.0014667523751357063
+    ],
+    "classification": "above"
+  },
+  "scope": "One low projection per spatial grid, 96 orientations, frozen fields and one oblique shift.",
+  "limits": [
+    "Each residual controls distance to some eigenvalue, without ordering or uniqueness.",
+    "No root correction, full low-space margin, angular limit or spatial continuum proof.",
+    "Floating point evaluations without directed rounding."
+  ]
+}

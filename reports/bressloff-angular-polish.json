@@ -1,0 +1,44 @@
+{
+  "format": "bressloff-angular-polish-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "implementation_status": "tight warm-start oblique rate diagnostic",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "status": "both_verified",
+  "identity_shift": 2.0,
+  "residual_target_absolute": 5e-11,
+  "runs": {
+    "243": {
+      "rate": -3.8847411731879333e-07,
+      "eigen_residual": 1.9610266054414188e-13,
+      "physical_residual": 1.9671581570493506e-13,
+      "metric_residual": 1.9139854145256473e-13,
+      "field_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+      "warm_sha256": "a76540cfd8b151f8ebc84f983d5eec985aaf55f9453e4d1c36c2bbb5265dccca",
+      "vector_sha256": "fc13eb940003ea68b6364042a77f7db3f9f1c32d206c3be29048d6b3f5fc2d53",
+      "vector": "tight-243.npy",
+      "report": "polish-243.json"
+    },
+    "279": {
+      "rate": -3.879125745065437e-07,
+      "eigen_residual": 2.9467354391711893e-13,
+      "physical_residual": 2.946906589865848e-13,
+      "metric_residual": 2.873081497297861e-13,
+      "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+      "warm_sha256": "d3bcaccaa38432105f3ad3e625e673289329fded3ba268ed081ac05e8b8e979c",
+      "vector_sha256": "bdef38ad11891bb7877854c19addb73d0fca7db00d6dd7d39a3eb799ec8e2316",
+      "vector": "tight-279.npy",
+      "report": "polish-279.json"
+    }
+  },
+  "comparison": {
+    "absolute_rate_difference": 5.615428122496269e-10,
+    "relative_to_N279_percent": 0.14476014678409302,
+    "passes_0_1_percent": false
+  },
+  "scope": "Targeted oblique rates on frozen fields. No eigenvalue ordering or continuum inference.",
+  "reproducible_cli": "python tools/bressloff_angular_polish.py --assemble Figure38-116/angular_polish --report replay/polish.json"
+}

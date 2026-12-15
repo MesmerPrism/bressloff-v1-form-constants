@@ -7,7 +7,7 @@ import re
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 ROOT=Path(__file__).resolve().parents[1]
-NAME="Bressloff-reproduction-1.15"
+NAME="Bressloff-reproduction-1.16"
 ATLAS=("emergence","late","registration","domains","sidebands","relaxation","bridge","transients","match",
        "period","episode-grid","detuning","competition","oblique","alignment","third","retinal","editions","exchange","hexagon","rectangle",
        "center","basin","multicell","bias","continuation","angular","periodic","first","curvature","beyond","roll-limit")
@@ -24,7 +24,10 @@ NEW_114_STUDIES=("odd-trace","switch-stability","phase-path","odd-arc","odd-endp
 NEW_115_STUDIES=("angular-fields","angular-waves","angular-sampling","angular-rate",
                  "angular-envelope","schur-screen","coupling-witness","switched-arc",
                  "switched-growth","switched-eigenpair","switched-refined","angular-krylov")
-STUDIES += NEW_114_STUDIES + NEW_115_STUDIES
+NEW_116_STUDIES=("angular-polish","angular-neighbor","switched-forward","switched-modes",
+                 "matched-extension","schur-positive","schur-modes","mode-transfer",
+                 "rate-budget","mode-bridge","orbit-distance","matched-forward")
+STUDIES += NEW_114_STUDIES + NEW_115_STUDIES + NEW_116_STUDIES
 
 
 def study_files(studies):
@@ -49,8 +52,13 @@ def required_115_files():
             "tools/test_bressloff_response_ritz.py","tools/test_bressloff_bloch_metric.py") + study_files(NEW_115_STUDIES)
 
 
+def required_116_files():
+    return ("docs/BRESSLOFF_FIGURE38_116.md","reports/bressloff-angular-neighbor-fine.json") + study_files(NEW_116_STUDIES)
+
+
 def missing_required_files():
-    return tuple(name for name in required_114_files()+required_115_files() if not (ROOT/name).is_file())
+    required = required_114_files()+required_115_files()+required_116_files()
+    return tuple(name for name in required if not (ROOT/name).is_file())
 
 
 def bundle():
@@ -108,6 +116,7 @@ def sources():
            "viewer/index.html","viewer/app.js","viewer/styles.css","viewer/experiments.js"]
     files.extend(required_114_files())
     files.extend(required_115_files())
+    files.extend(required_116_files())
     files.extend(f"reports/bressloff-{s}.json" for s in STUDIES)
     files.extend("viewer/orientation-gpu/"+name for name in (
         "index.html","style.css","app.js","gpu.js","model.js","README.md",
@@ -135,11 +144,13 @@ def release(out):
     files=sources()
     html=bundle()
     files[NAME+".html"]=html
-    lab_name="Bressloff-orientation-lab-1.15.html"
+    lab_name="Bressloff-orientation-lab-1.16.html"
     files[lab_name]=orientation_lab()
-    files["README.md"]=("""# Bressloff reproduction package 1.15
+    files["README.md"]=("""# Bressloff reproduction package 1.16
 
-Start with the [branch and stability results](docs/BRESSLOFF_FIGURE38_115.md).
+Start with the [branch and stability results](docs/BRESSLOFF_FIGURE38_116.md).
+The [previous comparison](docs/BRESSLOFF_FIGURE38_115.md) describes the
+finite-grid instability and the first pair of 96-orientation fields.
 The [previous Figure 38 study](docs/BRESSLOFF_FIGURE38_114.md) summarizes the
 branch and stability checks. See the [phase plot](docs/BRESSLOFF_PHASE_PLOT.svg)
 for the turn along the switched branch. Replaying the larger field checks
@@ -191,7 +202,7 @@ The [previous Figure 38 study](docs/BRESSLOFF_FIGURE38_FOLLOWUP.md) covers the
 and [tail trial](docs/BRESSLOFF_TAIL_TRIAL.md). The global branch connection
 and stability in the continuum remain open questions.
 The interactive atlas remains at version 1.6.
-Open **Bressloff-reproduction-1.15.html** in a browser. It works offline.
+Open **Bressloff-reproduction-1.16.html** in a browser. It works offline.
 See Robustness for the domain and branch tests. Human images compares
 fixed model patterns with aggregate measurements of archived recreations.
 The [reproduction report](docs/BRESSLOFF_REPRODUCTION.md) describes the

@@ -1,0 +1,399 @@
+{
+  "format": "bressloff-mode-bridge-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "implementation_status": "bounded N25-to-N45 fixed-gain bridge with 3N correction and 5N/7N checks",
+  "public_claim_level": "finite-grid diagnostic; no global mode identity or branch claim",
+  "evidence": {
+    "inputs": {
+      "n25": {
+        "path": "Figure38-116/switched_modes/n25-alpha-28.npy",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "sha256": "3aa72c13542878b8d1e6737a0ba02b20e0ac41dc2190d4a99981b8c7cce66eb5",
+        "gain": 0.08391707638957276
+      },
+      "n45": {
+        "path": "Figure38-115/switched-45-10.npy",
+        "shape": [
+          45,
+          45,
+          48
+        ],
+        "sha256": "1fb7d50afa49e7fddb7dff070a6b4784e20e3151b32ed6b9427bd7f1e3a01a8e",
+        "gain": 0.1
+      }
+    },
+    "n25_checks": {
+      "3N": {
+        "stationary_residual_inf": 4.681949272722363e-13,
+        "independent_residual_inf": 4.682781939990832e-13
+      },
+      "5N": {
+        "stationary_residual_inf": 4.001557418753521e-11,
+        "independent_residual_inf": 4.001562969868644e-11
+      },
+      "7N": {
+        "stationary_residual_inf": 4.00153798985059e-11,
+        "independent_residual_inf": 4.001557418753521e-11
+      }
+    },
+    "n25_amplitudes": {
+      "magnitudes": [
+        0.20767997193767507,
+        0.11736069075386985,
+        0.11768069435580357
+      ],
+      "product_magnitude": 0.002868286280626181,
+      "product_phase": -1.5763209759015973
+    },
+    "n45_endpoint_checks": {
+      "3N": {
+        "stationary_residual_inf": 5.122291479864316e-14,
+        "independent_residual_inf": 5.122291479864316e-14
+      },
+      "5N": {
+        "stationary_residual_inf": 5.2273713135875255e-11,
+        "independent_residual_inf": 5.227368538029964e-11
+      },
+      "7N": {
+        "stationary_residual_inf": 5.2273463335694714e-11,
+        "independent_residual_inf": 5.227349109127033e-11
+      }
+    },
+    "n45_endpoint_amplitudes": {
+      "magnitudes": [
+        0.2234147670077328,
+        0.1327712698621138,
+        0.13284180250889646
+      ],
+      "product_magnitude": 0.003940494666730421,
+      "product_phase": -1.5783567184602472
+    },
+    "bridge": [
+      {
+        "gain": 0.0875,
+        "solver": {
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            0.004669697076689072,
+            0.0016738510930039419,
+            0.0003213868463890768,
+            2.7592609608911856e-05,
+            1.4528272432312583e-07,
+            5.009964665347866e-12,
+            3.1280533718813786e-14
+          ],
+          "gmres_codes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "physical_checks": {
+          "3N": {
+            "stationary_residual_inf": 3.1280533718813786e-14,
+            "independent_residual_inf": 3.121461422672667e-14
+          },
+          "5N": {
+            "stationary_residual_inf": 5.593775442847004e-12,
+            "independent_residual_inf": 5.593664420544542e-12
+          },
+          "7N": {
+            "stationary_residual_inf": 5.5936089093933106e-12,
+            "independent_residual_inf": 5.5936089093933106e-12
+          }
+        },
+        "amplitudes": {
+          "magnitudes": [
+            0.2114878588879849,
+            0.12092580888922887,
+            0.1209661818964217
+          ],
+          "product_magnitude": 0.003093630313467155,
+          "product_phase": -1.5767119563411123
+        },
+        "field_rms": 0.40451490924301514,
+        "field_change_from_n25_prolongation_rms": 0.0117657074882767,
+        "eigen_3n": {
+          "response_grid": 135,
+          "rates": [
+            0.009009068796766283
+          ],
+          "eigen_residuals_slope_metric": [
+            2.6465481425133527e-11
+          ],
+          "translation_leakage_metric_overlaps": [
+            [
+              5.947903832303084e-12,
+              1.4443986656093003e-11
+            ]
+          ]
+        },
+        "eigen_5n": {
+          "response_grid": 225,
+          "quotient": 0.009009068797132994,
+          "metric_residual": 2.9389631663845666e-11,
+          "method": "3N vector tested at 5N"
+        },
+        "mode_overlap_to_previous_3n_same_metric": 0.9942567682703212,
+        "field_file": "n45-gain-0.08750.npy",
+        "sha256": "e62447eff6ebb2eb5a3ba8835b3d9a10e59698536c7b75d92565724eeaacc51c"
+      },
+      {
+        "gain": 0.0925,
+        "solver": {
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            0.007771118723595982,
+            0.0009142776139348663,
+            2.9434330656774588e-05,
+            1.3998536720627452e-06,
+            1.1838062308200392e-08,
+            2.6197655156323663e-12,
+            1.7559564913227632e-13
+          ],
+          "gmres_codes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "physical_checks": {
+          "3N": {
+            "stationary_residual_inf": 1.7559564913227632e-13,
+            "independent_residual_inf": 1.7565116028350758e-13
+          },
+          "5N": {
+            "stationary_residual_inf": 1.4105688839194386e-11,
+            "independent_residual_inf": 1.4105577816891923e-11
+          },
+          "7N": {
+            "stationary_residual_inf": 1.4105577816891923e-11,
+            "independent_residual_inf": 1.4105439039013845e-11
+          }
+        },
+        "amplitudes": {
+          "magnitudes": [
+            0.21636027520824277,
+            0.1257611869986725,
+            0.12580929586107478
+          ],
+          "product_magnitude": 0.003423236346540904,
+          "product_phase": -1.577375307146344
+        },
+        "field_rms": 0.4173111357609815,
+        "field_change_from_n25_prolongation_rms": 0.02490057819441697,
+        "eigen_3n": {
+          "response_grid": 135,
+          "rates": [
+            0.008536307826836006
+          ],
+          "eigen_residuals_slope_metric": [
+            3.411395962599897e-11
+          ],
+          "translation_leakage_metric_overlaps": [
+            [
+              3.2043443571970866e-11,
+              3.0073287214109934e-11
+            ]
+          ]
+        },
+        "eigen_5n": {
+          "response_grid": 225,
+          "quotient": 0.008536307827458317,
+          "metric_residual": 4.562844786951996e-11,
+          "method": "3N vector tested at 5N"
+        },
+        "mode_overlap_to_previous_3n_same_metric": 0.9991718493185365,
+        "field_file": "n45-gain-0.09250.npy",
+        "sha256": "79ca4edef06e74da656db0deb064bad230216da1f092cf330928e7f376ff1880"
+      },
+      {
+        "gain": 0.09625,
+        "solver": {
+          "status": "converged",
+          "iterations": 5,
+          "residual_history": [
+            0.0002677585936353144,
+            2.8873453610800404e-06,
+            1.4171677485963485e-06,
+            3.2143515626970043e-10,
+            1.4690332283961993e-13
+          ],
+          "gmres_codes": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "physical_checks": {
+          "3N": {
+            "stationary_residual_inf": 1.4690332283961993e-13,
+            "independent_residual_inf": 1.467645449615418e-13
+          },
+          "5N": {
+            "stationary_residual_inf": 2.2356005935364465e-11,
+            "independent_residual_inf": 2.2355950424213233e-11
+          },
+          "7N": {
+            "stationary_residual_inf": 2.2356061446515696e-11,
+            "independent_residual_inf": 2.2356116957666927e-11
+          }
+        },
+        "amplitudes": {
+          "magnitudes": [
+            0.21992366220283627,
+            0.12929757196272793,
+            0.12936161634106352
+          ],
+          "product_magnitude": 0.003678474600672277,
+          "product_phase": -1.577866186906723
+        },
+        "field_rms": 0.42669595605024885,
+        "field_change_from_n25_prolongation_rms": 0.034846754181381265,
+        "eigen_3n": {
+          "response_grid": 135,
+          "rates": [
+            0.008213975267429518
+          ],
+          "eigen_residuals_slope_metric": [
+            1.7052746720093446e-11
+          ],
+          "translation_leakage_metric_overlaps": [
+            [
+              2.1255735590051787e-10,
+              2.5853467412016373e-10
+            ]
+          ]
+        },
+        "eigen_5n": {
+          "response_grid": 225,
+          "quotient": 0.008213975268733008,
+          "metric_residual": 6.634909130787e-11,
+          "method": "3N vector tested at 5N"
+        },
+        "mode_overlap_to_previous_3n_same_metric": 0.999435832777038,
+        "field_file": "n45-gain-0.09625.npy",
+        "sha256": "fb695266e9f90e502c55bac583cebabf9846a5fdb9a6b7f3cd1f969f20840b21"
+      },
+      {
+        "gain": 0.1,
+        "solver": {
+          "status": "converged",
+          "iterations": 5,
+          "residual_history": [
+            0.00023895834188919496,
+            2.657107463888142e-06,
+            4.186397808414455e-07,
+            4.1918246651562185e-11,
+            3.754115074361408e-14
+          ],
+          "gmres_codes": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "physical_checks": {
+          "3N": {
+            "stationary_residual_inf": 3.754115074361408e-14,
+            "independent_residual_inf": 3.735206588473261e-14
+          },
+          "5N": {
+            "stationary_residual_inf": 5.224370935863476e-11,
+            "independent_residual_inf": 5.2243931403239685e-11
+          },
+          "7N": {
+            "stationary_residual_inf": 5.22435983363323e-11,
+            "independent_residual_inf": 5.224379262536161e-11
+          }
+        },
+        "amplitudes": {
+          "magnitudes": [
+            0.22341476700773405,
+            0.1327712698621155,
+            0.13284180250889263
+          ],
+          "product_magnitude": 0.00394049466673038,
+          "product_phase": -1.5783567184600695
+        },
+        "field_rms": 0.43591043280088027,
+        "field_change_from_n25_prolongation_rms": 0.04465350316895078,
+        "eigen_3n": {
+          "response_grid": 135,
+          "rates": [
+            0.007916969749889586
+          ],
+          "eigen_residuals_slope_metric": [
+            1.0650742760542681e-11
+          ],
+          "translation_leakage_metric_overlaps": [
+            [
+              6.782803251607393e-10,
+              6.211119390049676e-10
+            ]
+          ]
+        },
+        "eigen_5n": {
+          "response_grid": 225,
+          "quotient": 0.007916969752339124,
+          "metric_residual": 1.28285158886428e-10,
+          "method": "3N vector tested at 5N"
+        },
+        "mode_overlap_to_previous_3n_same_metric": 0.9996088811237898,
+        "field_file": "n45-gain-0.10000.npy",
+        "sha256": "8b753f3b3af37dd3bcaaef7c154af68aad7ac32913c0225302ec95f234d61e00"
+      }
+    ],
+    "n25_mode": {
+      "response_grid": 75,
+      "rates": [
+        0.009424191867078349
+      ],
+      "eigen_residuals_slope_metric": [
+        3.0106552186825566e-11
+      ],
+      "translation_leakage_metric_overlaps": [
+        [
+          6.73873001577426e-11,
+          3.3583841581398462e-12
+        ]
+      ]
+    },
+    "comparison": {
+      "endpoint_gain": 0.1,
+      "endpoint_vs_last_bridge_field_rms": 4.65405645567389e-06,
+      "endpoint_vs_last_bridge_translation_distance": {
+        "shift": [
+          9.827140015133232e-06,
+          -6.268511232295027e-06
+        ],
+        "relative_distance": 4.991346548724342e-13,
+        "success": true
+      }
+    }
+  },
+  "limits": [
+    "A prolongated N25 start is a seed, not a proof of branch connection.",
+    "A positive ARPACK pair is an actual witness, not a maximum-spectrum proof.",
+    "Residuals above strict tolerance remain reported and unresolved."
+  ],
+  "next_discriminating_step": "At the smallest same-metric overlap or largest residual, independently repeat a midpoint with a smaller gain step and a fresh 7N correction.",
+  "reproducible_cli": "python tools/bressloff_mode_bridge.py --n25 Figure38-116/switched_modes/n25-alpha-28.npy --n45 Figure38-115/switched-45-10.npy --out-dir replay/mode_bridge --out replay/bressloff-mode-bridge.json --status replay/mode_bridge/status.txt"
+}

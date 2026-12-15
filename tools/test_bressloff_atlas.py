@@ -12,9 +12,121 @@ def load(stem):
 
 
 class AtlasTest(unittest.TestCase):
+    def test_116_offline_contents(self):
+        import bressloff_release as release
+        import posixpath
+        self.assertEqual(release.NAME, "Bressloff-reproduction-1.16")
+        archive=sources()
+        for path in release.required_116_files():
+            self.assertIn(path, archive)
+            self.assertNotRegex(archive[path],rb"(?i)(?:[A-Z]:[\\/](?:Users|Work)|/Users/\w|/home/\w)")
+        for name in release.NEW_116_STUDIES:
+            data=load(name)
+            self.assertEqual(data["model_family"],"bressloff_orientation_hypercolumn")
+            self.assertEqual(data["source_key"],"bressloff-2001")
+            self.assertIs(data["calibration_claim_allowed"],False)
+            for key in ("public_claim_level","rights_status","implementation_status"):
+                self.assertTrue(data[key])
+            self.assertNotRegex(str(data.get("status","")),r"blocked|pending|running")
+        overview=archive["docs/BRESSLOFF_FIGURE38_116.md"].decode()
+        for name in release.NEW_116_STUDIES:
+            self.assertIn("BRESSLOFF_"+name.replace("-","_").upper()+".md",overview)
+        for link in re.findall(r"\]\(([^)]+)\)",overview):
+            if not link.startswith(("https://","#")):
+                self.assertIn(posixpath.normpath("docs/"+link.split("#")[0]),archive)
+
+    def test_116_rate_intervals_and_schur_projections(self):
+        target = load("rate-budget")
+        self.assertEqual(target["benchmark"], .001)
+        self.assertGreater(target["continuous_integrals"]["relative_interval"][0], .001)
+        for row, suffix in zip(target["rows"], ("", "-fine")):
+            n = row["n"]
+            tight = load("angular-polish")["runs"][str(n)]
+            alt = load("angular-neighbor"+suffix)
+            self.assertEqual(tight["vector_sha256"], row["vector_sha256"])
+            self.assertEqual(tight["field_sha256"], alt["input"]["sha256"])
+            self.assertEqual(tight["warm_sha256"], alt["saved_mode"]["sha256"])
+            self.assertEqual(alt["shift"], target["shift"])
+            self.assertEqual(alt["n"], n)
+            self.assertEqual(alt["status"], "converged")
+            pair = alt["eigenpair"]
+            check = pair["independent_check"]
+            self.assertLess(pair["d_weighted_orthogonality"], 1e-12)
+            self.assertAlmostEqual(check["physical_residual"], pair["original_full_unprojected_residual"], delta=1e-12)
+            self.assertLess(pair["shifted_rate"] + check["metric_residual"], row["rate"] - row["metric_residual"])
+            self.assertLess(row["rate"] + row["transfer"]["total_radius"], 0.)
+            self.assertLess(row["from_48_sampled"]["relative_interval"][1], .001)
+            self.assertGreater(row["schur"]["lower"], 0.)
+            self.assertLess(row["schur"]["penalty"], row["schur"]["scalar_penalty"])
+        for row in load("schur-modes")["rows"]:
+            plane = row["translation_plane"]
+            self.assertEqual(plane["dimension"], 2)
+            self.assertLess(plane["relative_skew"], 1.e-12)
+            self.assertGreater(min(plane["lower"]), 0.)
+            self.assertLess(plane["max_cost"], plane["scalar_max_cost"])
+            self.assertTrue(all(x <= y for x,y in zip(plane["lower"],plane["upper"])))
+        for row in load("schur-positive")["rows"]:
+            for channel in row["orientation_rows"]:
+                self.assertLess(channel["reduced_form_rayleigh_upper_bound"], 0.)
+
+    def test_116_growing_mode_bridge(self):
+        states = load("switched-modes")["states"]
+        bridge = load("mode-bridge")["evidence"]
+        self.assertEqual(states[-1]["field"]["sha256"], bridge["inputs"]["n25"]["sha256"])
+        self.assertEqual(states[-1]["gain"], bridge["inputs"]["n25"]["gain"])
+        for i, state in enumerate(states):
+            pair = state["eigenpairs_3n"]
+            self.assertGreater(pair["rates"][0], pair["eigen_residuals_slope_metric"][0])
+            self.assertLess(pair["translation_overlap_squared"][0],1e-12)
+            if i:
+                self.assertTrue(.99 < pair["mode_overlap_to_previous"][0][0] <= 1.+1.e-12)
+        self.assertEqual([x["gain"] for x in bridge["bridge"]], [.0875,.0925,.09625,.10])
+        for x in bridge["bridge"]:
+            self.assertEqual(x["solver"]["status"], "converged")
+            self.assertGreater(x["eigen_5n"]["quotient"], x["eigen_5n"]["metric_residual"])
+            self.assertGreater(x["mode_overlap_to_previous_3n_same_metric"], .9)
+            for checks in x["physical_checks"].values():
+                self.assertLess(max(checks.values()),1.e-10)
+        self.assertLess(bridge["comparison"]["endpoint_vs_last_bridge_translation_distance"]["relative_distance"],1.e-7)
+
+    def test_116_guarded_same_gain_comparisons(self):
+        extension = load("matched-extension")
+        forward = load("switched-forward")
+        matched = load("matched-forward")
+        self.assertTrue(matched["verified_endpoint"])
+        self.assertEqual(extension["saved_endpoint"]["sha256"], matched["inputs"]["reverse_endpoint_sha256"])
+        self.assertEqual(forward["steps"][25]["attained_gain"], matched["inputs"]["target_gain"])
+        self.assertGreaterEqual(forward["steps"][-1]["attained_gain"], forward["target_gain"])
+        for step in forward["steps"]:
+            self.assertEqual(step["status"], "converged")
+            self.assertTrue(step["guard"]["passed"])
+            for name in ("residual_5n", "residual_7n"):
+                self.assertLess(step["residuals"][name], 1e-10)
+        orbits = load("orbit-distance")["comparisons"]
+        self.assertEqual(orbits[1]["reverse_sha256"], extension["saved_endpoint"]["sha256"])
+        self.assertEqual(orbits[1]["gain"], forward["start_gain"])
+        for orbit in orbits + [matched["orbit_distance_1024"]]:
+            self.assertEqual(len(orbit["symmetries"]), 12)
+            for bound in ["lower","upper"]:
+                self.assertEqual(orbit["global_"+bound], min(x["relative_distance_"+bound] for x in orbit["symmetries"]))
+            self.assertGreater(orbit["global_lower"], .5)
+            self.assertLessEqual(orbit["global_lower"], orbit["global_upper"])
+            self.assertLess(orbit["global_upper"]-orbit["global_lower"], .0001)
+
+    def test_116_integration_bound(self):
+        rows=load("mode-transfer")["rows"]
+        self.assertEqual([r["n"] for r in rows],[243,279])
+        for row, name in zip(rows, ("angular-krylov","angular-krylov-fine")):
+            prior=load(name)
+            self.assertEqual(prior["input"]["sha256"],row["field_sha256"])
+            self.assertEqual(prior["eigenpair"]["vector_sha256"],row["vector_sha256"])
+            self.assertLess(row["max_imaginary_bound"],1.4)
+            self.assertLess(row["integration_radius_only"],5e-12)
+            self.assertLess(row["original_metric_residual"],row["transferred_radius"])
+            self.assertLess(row["transferred_radius"],abs(row["rate"]))
+
     def test_115_source_and_evidence(self):
         import bressloff_release as release
-        self.assertEqual(release.NAME, "Bressloff-reproduction-1.15")
         archive=sources()
         self.assertTrue(set(release.required_115_files()).issubset(archive))
         for study in release.NEW_115_STUDIES + ("angular-krylov-fine",):

@@ -1,0 +1,83 @@
+{
+  "format": "bressloff-angular-neighbor-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded N279 neighboring-mode solve",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "status": "converged",
+  "input": {
+    "file": "m96-279.npy",
+    "sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+    "shape": [
+      279,
+      279,
+      96
+    ],
+    "dtype": "float64"
+  },
+  "saved_mode": {
+    "file": "krylov-279.npy",
+    "sha256": "d3bcaccaa38432105f3ad3e625e673289329fded3ba268ed081ac05e8b8e979c",
+    "rate": -3.8791931267212476e-07,
+    "provenance": "reports/bressloff-angular-krylov-fine.json"
+  },
+  "n": 279,
+  "m": 96,
+  "p": 837,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "aperture_nodes": 2617,
+  "deflation_metric": "D = retained 3N response slope; real D-inner product",
+  "ncv": 10,
+  "maxiter": 100,
+  "seed": "translation combination with deterministic noise, projected in D metric",
+  "eigenpair": {
+    "eigenvalue_two_I_plus_J": [
+      1.9999978699544176,
+      0.0
+    ],
+    "shifted_rate": -2.130045582360296e-06,
+    "projected_residual": 2.8441565766052582e-08,
+    "original_full_unprojected_residual": 2.844155947465448e-08,
+    "d_weighted_orthogonality": 1.9486101337887007e-16,
+    "saved_mode_d_norm": 0.9360832631162753,
+    "neighbor_mode_d_norm": 0.9362029464280754,
+    "vector_norm": 1.0000000000000004,
+    "vector_sha256": "27b65afd5ab9cf78969f2294242e765ec5fe9d1ab2d0a268ca0941715b86317b",
+    "independent_check": {
+      "physical_residual": 2.8441559486604635e-08,
+      "metric_residual": 2.705886480474003e-08,
+      "metric_quotient": [
+        -2.130020076772497e-06,
+        1.2774479551014345e-18
+      ]
+    }
+  },
+  "observed_pair": {
+    "saved_rate": -3.8791931267212476e-07,
+    "neighbor_rate": -2.130045582360296e-06,
+    "observed_gap": 1.7421262696881712e-06,
+    "interpretation": "observed pair only; not a proof of spectral dominance"
+  },
+  "output_written": true,
+  "evidence": [
+    "Both input hashes checked before construction.",
+    "Saved mode was Euclidean-normalized and D-deflated before ARPACK.",
+    "The reported residual is recomputed for the original unprojected operator."
+  ],
+  "unresolved_limits": [
+    "One deflated Ritz solve does not certify the full spectrum.",
+    "The observed gap is not a spectral-dominance proof.",
+    "No stability, continuum, or calibration claim follows."
+  ],
+  "next_discriminating_step": "Use an independent k=2 solve or a certified finite-spectrum bound to test spectral dominance.",
+  "reproducible_cli": "python tools/bressloff_angular_neighbor.py --input Figure38-115/m96-279.npy --saved Figure38-115/krylov-279.npy --out replay/neighbor-279.npy --report replay/neighbor-279.json --max-seconds 1500"
+}

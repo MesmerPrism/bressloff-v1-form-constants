@@ -1,0 +1,985 @@
+{
+  "format": "bressloff-orbit-distance-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "implementation_status": "global 12-symmetry all-translation Fourier distance bracket",
+  "public_claim_level": "finite-grid diagnostic; no global branch claim",
+  "retained_grid": 45,
+  "orientations": 48,
+  "method": {
+    "fft": "fft2(norm='forward')",
+    "normalization": "RMS of reverse reference",
+    "translation_grid": 1024,
+    "rotated_coefficient_policy": "zero extension outside retained square",
+    "full_norms": "unmodified Parseval field norms",
+    "symmetry_matrices": {
+      "R": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "F": [
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ]
+    },
+    "channel_axes": "handed*(arange(M)-turn*M//3) mod M, turn=0..5",
+    "bracket": "local polynomial optimization; Taylor upper error with sum abs(cij)(|i|+|j|)^2 * 0.5*(pi/p)^2"
+  },
+  "input_verification": [
+    {
+      "path": "Figure38-115/switched-45-10.npy",
+      "sha256": "1fb7d50afa49e7fddb7dff070a6b4784e20e3151b32ed6b9427bd7f1e3a01a8e",
+      "shape": [
+        45,
+        45,
+        48
+      ]
+    },
+    {
+      "path": "Figure38-115/switched-45-refined.npy",
+      "sha256": "3fe7f02e5673759f4c0a1283882a46c566c3282eed17860d4671c31cbb142518",
+      "shape": [
+        45,
+        45,
+        48
+      ]
+    },
+    {
+      "path": "Figure38-connection/reverse-45-0.npy",
+      "sha256": "a3ac0feb64d14f8aec1eec166ec2432e8c72aea60a73b1b3c13a7b6a16d1cefa",
+      "shape": [
+        45,
+        45,
+        48
+      ]
+    },
+    {
+      "path": "Figure38-116/matched_extension/reverse-45-endpoint.npy",
+      "sha256": "b9ff65757ccd8cfa2b0a4a59ccf6f45c24a13c791f4e314768efbab063f0469e",
+      "shape": [
+        45,
+        45,
+        48
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "global_lower": 0.6095560299277578,
+      "global_upper": 0.6095734275604393,
+      "reference_rms": 0.4440229916009593,
+      "candidate_rms": 0.4359104328008802,
+      "symmetry_count": 12,
+      "symmetries": [
+        {
+          "handed": 1,
+          "turn": 0,
+          "matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "relative_distance_lower": 0.9224753893039667,
+          "relative_distance_upper": 0.9224851204098026,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.1096990763575274,
+            "lower": 0.10969919590060365,
+            "upper": 0.10970096572506038,
+            "hessian_error": 1.8893675329749642e-06,
+            "grid_index": [
+              234,
+              395
+            ],
+            "theta_rad": [
+              1.434506022787073,
+              2.4232539144040666
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": 1,
+          "turn": 1,
+          "matrix": [
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "relative_distance_lower": 0.6096107147510155,
+          "relative_distance_upper": 0.609633749378563,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.15695012272849934,
+            "lower": 0.15695024391106802,
+            "upper": 0.15695301246449125,
+            "hessian_error": 2.88973599192507e-06,
+            "grid_index": [
+              367,
+              628
+            ],
+            "theta_rad": [
+              2.252188356414784,
+              3.8520831640198185
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": 1,
+          "turn": 2,
+          "matrix": [
+            [
+              0,
+              -1
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          "relative_distance_lower": 0.6098241407209428,
+          "relative_distance_upper": 0.6098417059135224,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.15692514709718403,
+            "lower": 0.15692524468536867,
+            "upper": 0.15692735659193183,
+            "hessian_error": 2.2094947477932865e-06,
+            "grid_index": [
+              657,
+              995
+            ],
+            "theta_rad": [
+              4.03311927358622,
+              6.104372330099727
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": 1,
+          "turn": 3,
+          "matrix": [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          "relative_distance_lower": 0.922475389303967,
+          "relative_distance_upper": 0.9224851204098026,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.10969907635752736,
+            "lower": 0.10969919590060363,
+            "upper": 0.10970096572506034,
+            "hessian_error": 1.8893675329749642e-06,
+            "grid_index": [
+              790,
+              629
+            ],
+            "theta_rad": [
+              4.848679281288685,
+              3.8599313961039687
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": 1,
+          "turn": 4,
+          "matrix": [
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "relative_distance_lower": 0.6096107147510151,
+          "relative_distance_upper": 0.609633749378563,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.15695012272849937,
+            "lower": 0.15695024391106802,
+            "upper": 0.15695301246449128,
+            "hessian_error": 2.88973599192507e-06,
+            "grid_index": [
+              657,
+              396
+            ],
+            "theta_rad": [
+              4.030996954765875,
+              2.431102146701331
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": 1,
+          "turn": 5,
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "relative_distance_lower": 0.6098241407209432,
+          "relative_distance_upper": 0.6098417059135226,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.156925147097184,
+            "lower": 0.15692524468536864,
+            "upper": 0.1569273565919318,
+            "hessian_error": 2.2094947477932865e-06,
+            "grid_index": [
+              367,
+              29
+            ],
+            "theta_rad": [
+              2.2500660722826957,
+              0.17881294778624202
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 0,
+          "matrix": [
+            [
+              1,
+              -1
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          "relative_distance_lower": 0.9224829207394875,
+          "relative_distance_upper": 0.9224926048336604,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.10969770896711786,
+            "lower": 0.10969783467401621,
+            "upper": 0.10969959596266012,
+            "hessian_error": 1.8869955422582271e-06,
+            "grid_index": [
+              234,
+              395
+            ],
+            "theta_rad": [
+              1.4347219919258272,
+              2.4254309230360382
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 1,
+          "matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          "relative_distance_lower": 0.6098624616115093,
+          "relative_distance_upper": 0.6098857296166993,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.15691985443667208,
+            "lower": 0.15691995133933134,
+            "upper": 0.15692274909803972,
+            "hessian_error": 2.8946613676349903e-06,
+            "grid_index": [
+              367,
+              628
+            ],
+            "theta_rad": [
+              2.2500819127748874,
+              3.8542739098269214
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 2,
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "relative_distance_lower": 0.6095560299277581,
+          "relative_distance_upper": 0.6095734275604393,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.15695737690345732,
+            "lower": 0.15695749382506644,
+            "upper": 0.15695958466556634,
+            "hessian_error": 2.2077621090069393e-06,
+            "grid_index": [
+              657,
+              995
+            ],
+            "theta_rad": [
+              4.03092390265742,
+              6.104325140848507
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 3,
+          "matrix": [
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "relative_distance_lower": 0.9224829207394875,
+          "relative_distance_upper": 0.9224926048336602,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.10969770896711786,
+            "lower": 0.10969783467401623,
+            "upper": 0.10969959596266012,
+            "hessian_error": 1.8869955422582271e-06,
+            "grid_index": [
+              790,
+              629
+            ],
+            "theta_rad": [
+              4.848463295619681,
+              3.8577543880818386
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 4,
+          "matrix": [
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "relative_distance_lower": 0.6098624616115089,
+          "relative_distance_upper": 0.6098857296166993,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.1569198544366721,
+            "lower": 0.15691995133933134,
+            "upper": 0.15692274909803974,
+            "hessian_error": 2.8946613676349903e-06,
+            "grid_index": [
+              657,
+              396
+            ],
+            "theta_rad": [
+              4.03310339920113,
+              2.4289113891493543
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 5,
+          "matrix": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "relative_distance_lower": 0.6095560299277578,
+          "relative_distance_upper": 0.6095734275604395,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.15695737690345735,
+            "lower": 0.1569574938250664,
+            "upper": 0.15695958466556637,
+            "hessian_error": 2.2077621090069393e-06,
+            "grid_index": [
+              367,
+              29
+            ],
+            "theta_rad": [
+              2.252261400441972,
+              0.1788601755553646
+            ],
+            "optimizer_success": true
+          }
+        }
+      ],
+      "best": {
+        "handed": -1,
+        "turn": 2,
+        "matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "relative_distance_lower": 0.6095560299277581,
+        "relative_distance_upper": 0.6095734275604393,
+        "correlation": {
+          "grid": 1024,
+          "grid_lower": 0.15695737690345732,
+          "lower": 0.15695749382506644,
+          "upper": 0.15695958466556634,
+          "hessian_error": 2.2077621090069393e-06,
+          "grid_index": [
+            657,
+            995
+          ],
+          "theta_rad": [
+            4.03092390265742,
+            6.104325140848507
+          ],
+          "optimizer_success": true
+        }
+      },
+      "name": "exact_10_percent",
+      "gain": 0.1,
+      "reference": "reverse",
+      "candidate": "switched",
+      "switched_sha256": "1fb7d50afa49e7fddb7dff070a6b4784e20e3151b32ed6b9427bd7f1e3a01a8e",
+      "reverse_sha256": "a3ac0feb64d14f8aec1eec166ec2432e8c72aea60a73b1b3c13a7b6a16d1cefa",
+      "switched_gain_metrics": {
+        "x": -0.22021351944017958,
+        "y": 0.10171966073639516,
+        "z": 0.10196624322241936,
+        "rms": 0.4359104328008802
+      },
+      "reverse_gain_metrics": {
+        "x": 0.003833949348201447,
+        "y": -0.21089324214382285,
+        "z": -0.2108720763599349,
+        "rms": 0.4440229916009593
+      },
+      "shapes": [
+        45,
+        45,
+        48
+      ]
+    },
+    {
+      "global_lower": 0.6128789070089432,
+      "global_upper": 0.6128963726131247,
+      "reference_rms": 0.45588094626888803,
+      "candidate_rms": 0.4479274584833393,
+      "symmetry_count": 12,
+      "symmetries": [
+        {
+          "handed": 1,
+          "turn": 0,
+          "matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "relative_distance_lower": 0.9180440787543752,
+          "relative_distance_upper": 0.9180538167890866,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.11665218607359057,
+            "lower": 0.11665237026725271,
+            "upper": 0.11665422824298652,
+            "hessian_error": 2.042169395949768e-06,
+            "grid_index": [
+              234,
+              395
+            ],
+            "theta_rad": [
+              1.4338093002922194,
+              2.4236188205279694
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": 1,
+          "turn": 1,
+          "matrix": [
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "relative_distance_lower": 0.6129430977015093,
+          "relative_distance_upper": 0.6129660321179444,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.1651898416843875,
+            "lower": 0.16518999582580146,
+            "upper": 0.16519291741304692,
+            "hessian_error": 3.075728659438738e-06,
+            "grid_index": [
+              367,
+              628
+            ],
+            "theta_rad": [
+              2.25211437417578,
+              3.852021970581932
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": 1,
+          "turn": 2,
+          "matrix": [
+            [
+              0,
+              -1
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          "relative_distance_lower": 0.6131743310073522,
+          "relative_distance_upper": 0.6131920281499491,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.16516108188695727,
+            "lower": 0.16516120062192496,
+            "upper": 0.1651634558800986,
+            "hessian_error": 2.3739931413239842e-06,
+            "grid_index": [
+              657,
+              995
+            ],
+            "theta_rad": [
+              4.033184104681046,
+              6.104227609108843
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": 1,
+          "turn": 3,
+          "matrix": [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          "relative_distance_lower": 0.9180440787543743,
+          "relative_distance_upper": 0.9180538167890857,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.11665218607359074,
+            "lower": 0.11665237026725289,
+            "upper": 0.11665422824298669,
+            "hessian_error": 2.042169395949767e-06,
+            "grid_index": [
+              790,
+              629
+            ],
+            "theta_rad": [
+              4.849376008534957,
+              3.859566485999304
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": 1,
+          "turn": 4,
+          "matrix": [
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "relative_distance_lower": 0.6129430977015097,
+          "relative_distance_upper": 0.612966032117945,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.16518984168438744,
+            "lower": 0.1651899958258014,
+            "upper": 0.16519291741304687,
+            "hessian_error": 3.075728659438739e-06,
+            "grid_index": [
+              657,
+              396
+            ],
+            "theta_rad": [
+              4.031070941064124,
+              2.431163326687674
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": 1,
+          "turn": 5,
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "relative_distance_lower": 0.613174331007351,
+          "relative_distance_upper": 0.6131920281499482,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.16516108188695744,
+            "lower": 0.16516120062192508,
+            "upper": 0.16516345588009876,
+            "hessian_error": 2.3739931413239834e-06,
+            "grid_index": [
+              367,
+              29
+            ],
+            "theta_rad": [
+              2.250001157276569,
+              0.1789577246871889
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 0,
+          "matrix": [
+            [
+              1,
+              -1
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          "relative_distance_lower": 0.9180537932013174,
+          "relative_distance_upper": 0.9180635166573993,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.11665033614705442,
+            "lower": 0.11665051955391356,
+            "upper": 0.11665237476772289,
+            "hessian_error": 2.038620668464693e-06,
+            "grid_index": [
+              234,
+              395
+            ],
+            "theta_rad": [
+              1.4340643612037884,
+              2.4257671312252493
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 1,
+          "matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          "relative_distance_lower": 0.6132178717083215,
+          "relative_distance_upper": 0.6132411251125959,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.1651548251308535,
+            "lower": 0.16515494354644406,
+            "upper": 0.16515790709782988,
+            "hessian_error": 3.0819669763873955e-06,
+            "grid_index": [
+              367,
+              628
+            ],
+            "theta_rad": [
+              2.250020559073541,
+              3.854186072920486
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 2,
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "relative_distance_lower": 0.6128789070089441,
+          "relative_distance_upper": 0.6128963726131256,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.16519872162699575,
+            "lower": 0.16519886932665673,
+            "upper": 0.16520109400567437,
+            "hessian_error": 2.3723786786151753e-06,
+            "grid_index": [
+              657,
+              995
+            ],
+            "theta_rad": [
+              4.030979452101736,
+              6.104202817156226
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 3,
+          "matrix": [
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "relative_distance_lower": 0.9180537932013165,
+          "relative_distance_upper": 0.9180635166573983,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.11665033614705458,
+            "lower": 0.11665051955391376,
+            "upper": 0.11665237476772305,
+            "hessian_error": 2.0386206684646923e-06,
+            "grid_index": [
+              790,
+              629
+            ],
+            "theta_rad": [
+              4.849120918061719,
+              3.8574181942584085
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 4,
+          "matrix": [
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "relative_distance_lower": 0.6132178717083221,
+          "relative_distance_upper": 0.6132411251125959,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.16515482513085344,
+            "lower": 0.16515494354644406,
+            "upper": 0.16515790709782982,
+            "hessian_error": 3.081966976387398e-06,
+            "grid_index": [
+              657,
+              396
+            ],
+            "theta_rad": [
+              4.033164752049947,
+              2.4289992093108284
+            ],
+            "optimizer_success": true
+          }
+        },
+        {
+          "handed": -1,
+          "turn": 5,
+          "matrix": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "relative_distance_lower": 0.6128789070089432,
+          "relative_distance_upper": 0.6128963726131247,
+          "correlation": {
+            "grid": 1024,
+            "grid_lower": 0.16519872162699586,
+            "lower": 0.16519886932665684,
+            "upper": 0.16520109400567448,
+            "hessian_error": 2.3723786786151753e-06,
+            "grid_index": [
+              367,
+              29
+            ],
+            "theta_rad": [
+              2.252205853275851,
+              0.1789824897007175
+            ],
+            "optimizer_success": true
+          }
+        }
+      ],
+      "best": {
+        "handed": -1,
+        "turn": 5,
+        "matrix": [
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "relative_distance_lower": 0.6128789070089432,
+        "relative_distance_upper": 0.6128963726131247,
+        "correlation": {
+          "grid": 1024,
+          "grid_lower": 0.16519872162699586,
+          "lower": 0.16519886932665684,
+          "upper": 0.16520109400567448,
+          "hessian_error": 2.3723786786151753e-06,
+          "grid_index": [
+            367,
+            29
+          ],
+          "theta_rad": [
+            2.252205853275851,
+            0.1789824897007175
+          ],
+          "optimizer_success": true
+        }
+      },
+      "name": "refined_10.4991428047_percent",
+      "gain": 0.10499142804688863,
+      "reference": "reverse",
+      "candidate": "switched",
+      "switched_sha256": "3fe7f02e5673759f4c0a1283882a46c566c3282eed17860d4671c31cbb142518",
+      "reverse_sha256": "b9ff65757ccd8cfa2b0a4a59ccf6f45c24a13c791f4e314768efbab063f0469e",
+      "switched_gain_metrics": {
+        "x": -0.22469550602828517,
+        "y": 0.10520962027938949,
+        "z": 0.10547112045611019,
+        "rms": 0.4479274584833393
+      },
+      "reverse_gain_metrics": {
+        "x": 0.004017815720508812,
+        "y": -0.21636033295814386,
+        "z": -0.21633552418802068,
+        "rms": 0.45588094626888803
+      },
+      "shapes": [
+        45,
+        45,
+        48
+      ]
+    }
+  ],
+  "limits": [
+    "The bracket is for the finite N45, M48 torus orbit only.",
+    "No continuum or global connection claim follows.",
+    "The 1024^2 grid and Taylor bound certify translation sampling up to the stated numeric error."
+  ],
+  "next_discriminating_step": "Repeat the same-gain orbit bracket after independently continuing both states with smaller gain steps near any phase or distance turn.",
+  "reproducible_cli": "python tools/bressloff_orbit_distance.py --root . --switched10 Figure38-115/switched-45-10.npy --switched-refined Figure38-115/switched-45-refined.npy --connection-folder Figure38-connection --reverse-endpoint Figure38-116/matched_extension/reverse-45-endpoint.npy --out replay/bressloff-orbit-distance.json"
+}

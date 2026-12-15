@@ -1,6 +1,11 @@
 # Bressloff V1 Form Constants Lab
 
-The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_115.md) identify a
+The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_116.md) compare the
+two pattern families over every translation and lattice symmetry. They also
+separate two weak decay rates and test how much the retained spatial band
+changes the slower rate.
+
+The [1.15 results](docs/BRESSLOFF_FIGURE38_115.md) identify a
 growing perturbation on the roll-derived branch at 10% above onset. They
 also compare the hexagon-side solutions on two grids at 96 orientations.
 

@@ -1,0 +1,164 @@
+{
+  "format": "bressloff-schur-positive-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "public_claim_level": "conditional finite-field operator diagnostic",
+  "implementation_status": "verified positive Schur reduction and corrected M48/M96 low-plane-wave obstruction",
+  "premises": [
+    "V=M^-1-1/slope_max is self-adjoint and positive",
+    "H >= delta I + P_H V P_H with delta>0",
+    "cross block is P_H V P_L because the identity and D preserve the Fourier split"
+  ],
+  "derivation": "For l in the low space, the Schur penalty is sup_z [2 Re<z,Vl>-<z,Hz>] over high z. Replace H by its lower bound delta I+P_HVP_H, then relax z from the high space to the entire space. Completing that square gives <l,V(delta I+V)^-1 V l>=<l,V^2/(V+delta)l>. Hence the reduced low form is T=cI-mu D+V delta/(V+delta) <= (c+delta)I-mu D.",
+  "dense_exact_checks": {
+    "seed": 116,
+    "trials": 192,
+    "max_eigenvalue_violation": 0.0,
+    "max_entry_difference_not_a_test": 1.2277269106769373,
+    "commuting_lhs_max_abs": 0.0,
+    "commuting_rhs_min_eigenvalue": 0.12121212121212123,
+    "passed": true
+  },
+  "rows": [
+    {
+      "n": 243,
+      "slope_min": 0.6448678605287779,
+      "slope_max": 1.000100010001,
+      "delta_uniform": 0.0030196927266070484,
+      "c": 0.9999000000000001,
+      "orientation_rows": [
+        {
+          "orientation_count": 48,
+          "witness": {
+            "spatial_index": [
+              1,
+              0
+            ],
+            "q": 1.0036017573926368,
+            "angular_vector": "cos(2*pi*j/m), unit normalized",
+            "local_rayleigh": 1.0,
+            "lateral_rayleigh": 0.10460273772770154,
+            "D_rayleigh": 1.1046027377277015,
+            "direct_small_order_96_lateral": 0.10460273772770062,
+            "direct_vs_validated_abs_error": 9.159339953157541e-16,
+            "positive_midpoint_lateral_lower_bound": 0.10408493933753485,
+            "positive_midpoint_intervals": 4096,
+            "lateral_symbol_min": 0.0878583330947575,
+            "lateral_symbol_max": 0.12634969920180655,
+            "signed_formula": ".1 * raw Legendre weights * (exp(-z)-exp(-9*z)), z=.5*(x*cos(phi)+y*sin(phi))^2"
+          },
+          "quadrature_lower_allowance": 1e-14,
+          "D_lower_bound": 1.104084939337525,
+          "reduced_form_rayleigh_upper_bound": -0.09607873268414746,
+          "minimum_delta_to_avoid_this_obstruction": 0.09909842541075442,
+          "actual_uniform_delta": 0.0030196927266070484,
+          "margin_source": "bressloff-tail-envelope-v3",
+          "strictly_negative_upper_bound": true
+        },
+        {
+          "orientation_count": 96,
+          "witness": {
+            "spatial_index": [
+              1,
+              0
+            ],
+            "q": 1.0036017573926368,
+            "angular_vector": "cos(2*pi*j/m), unit normalized",
+            "local_rayleigh": 1.0,
+            "lateral_rayleigh": 0.10460273772770154,
+            "D_rayleigh": 1.1046027377277015,
+            "direct_small_order_96_lateral": 0.10460273772770062,
+            "direct_vs_validated_abs_error": 9.159339953157541e-16,
+            "positive_midpoint_lateral_lower_bound": 0.10408493436475022,
+            "positive_midpoint_intervals": 4096,
+            "lateral_symbol_min": 0.0878320269451559,
+            "lateral_symbol_max": 0.12634969920180655,
+            "signed_formula": ".1 * raw Legendre weights * (exp(-z)-exp(-9*z)), z=.5*(x*cos(phi)+y*sin(phi))^2"
+          },
+          "quadrature_lower_allowance": 1e-14,
+          "D_lower_bound": 1.1040849343647403,
+          "reduced_form_rayleigh_upper_bound": -0.09607872773427206,
+          "minimum_delta_to_avoid_this_obstruction": 0.09909842046087924,
+          "actual_uniform_delta": 0.0030196927266070974,
+          "margin_source": "bressloff-angular-envelope-v1",
+          "strictly_negative_upper_bound": true
+        }
+      ]
+    },
+    {
+      "n": 279,
+      "slope_min": 0.6448676844026824,
+      "slope_max": 1.000100010001,
+      "delta_uniform": 0.0030196927266070484,
+      "c": 0.9999000000000001,
+      "orientation_rows": [
+        {
+          "orientation_count": 48,
+          "witness": {
+            "spatial_index": [
+              1,
+              0
+            ],
+            "q": 1.0036017573926368,
+            "angular_vector": "cos(2*pi*j/m), unit normalized",
+            "local_rayleigh": 1.0,
+            "lateral_rayleigh": 0.10460273772770058,
+            "D_rayleigh": 1.1046027377277006,
+            "direct_small_order_96_lateral": 0.10460273772770062,
+            "direct_vs_validated_abs_error": 4.163336342344337e-17,
+            "positive_midpoint_lateral_lower_bound": 0.10408493933753485,
+            "positive_midpoint_intervals": 4096,
+            "lateral_symbol_min": 0.08785833309475269,
+            "lateral_symbol_max": 0.12634969920180847,
+            "signed_formula": ".1 * raw Legendre weights * (exp(-z)-exp(-9*z)), z=.5*(x*cos(phi)+y*sin(phi))^2"
+          },
+          "quadrature_lower_allowance": 1e-14,
+          "D_lower_bound": 1.104084939337525,
+          "reduced_form_rayleigh_upper_bound": -0.09607873268414746,
+          "minimum_delta_to_avoid_this_obstruction": 0.09909842541075442,
+          "actual_uniform_delta": 0.0030196927266070484,
+          "margin_source": "bressloff-tail-envelope-v3",
+          "strictly_negative_upper_bound": true
+        },
+        {
+          "orientation_count": 96,
+          "witness": {
+            "spatial_index": [
+              1,
+              0
+            ],
+            "q": 1.0036017573926368,
+            "angular_vector": "cos(2*pi*j/m), unit normalized",
+            "local_rayleigh": 1.0,
+            "lateral_rayleigh": 0.10460273772770057,
+            "D_rayleigh": 1.1046027377277006,
+            "direct_small_order_96_lateral": 0.10460273772770062,
+            "direct_vs_validated_abs_error": 5.551115123125783e-17,
+            "positive_midpoint_lateral_lower_bound": 0.10408493436475022,
+            "positive_midpoint_intervals": 4096,
+            "lateral_symbol_min": 0.08783202694515141,
+            "lateral_symbol_max": 0.12634969920180847,
+            "signed_formula": ".1 * raw Legendre weights * (exp(-z)-exp(-9*z)), z=.5*(x*cos(phi)+y*sin(phi))^2"
+          },
+          "quadrature_lower_allowance": 1e-14,
+          "D_lower_bound": 1.1040849343647403,
+          "reduced_form_rayleigh_upper_bound": -0.09607872773427206,
+          "minimum_delta_to_avoid_this_obstruction": 0.09909842046087924,
+          "actual_uniform_delta": 0.0030196927266070974,
+          "margin_source": "bressloff-angular-envelope-v1",
+          "strictly_negative_upper_bound": true
+        }
+      ]
+    }
+  ],
+  "conclusion": "For both M48 and M96, the exact k=(1,0) cosine witness has a strictly negative upper bound for the reduced form, using positive midpoint lower integration with an analytic Lipschitz error. Therefore this positive-coercivity screen cannot certify C positivity under the stated premises. It does not prove a physical unstable eigenvalue.",
+  "unresolved_limits": [
+    "finite WIDER fields and sampled slope bounds",
+    "midpoint lower bound is for the stated finite witness and does not certify the full spectrum",
+    "no continuum or full-spectrum claim"
+  ],
+  "next_discriminating_step": "Use a frequency-dependent Schur estimate or a different coercivity decomposition; the present reduced-form positivity test is ruled out by the low plane wave.",
+  "reproducible_cli": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python tools/bressloff_schur_positive.py --out reports/bressloff-schur-positive.json"
+}
