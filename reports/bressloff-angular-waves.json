@@ -1,0 +1,100 @@
+{
+  "format": "bressloff-angular-waves-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "implementation_status": "Parseval and weak-wave checks using saved finite fields",
+  "public_claim_level": "finite field comparison only",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "excess": 0.1,
+  "bias": 0.01,
+  "kernel": "finite",
+  "orientations": 96,
+  "source_sha256": {
+    "243": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+    "279": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd"
+  },
+  "relative_limits": {
+    "field": 0.001,
+    "wave": 0.01,
+    "projection": 0.01
+  },
+  "spatial_243_to_279": {
+    "field": 0.00024694390012789893,
+    "wave": 9.971848933750323e-06,
+    "projection": 1.0131051736972374e-05,
+    "within": true,
+    "source": {
+      "projection": 0.003652909604393258,
+      "imaginary": -6.51090222732629e-16,
+      "wave_rms": 0.0037208195662059938
+    },
+    "target": {
+      "projection": 0.0036529466125843823,
+      "imaginary": -2.7968856576678534e-17,
+      "wave_rms": 0.00372085617655621
+    },
+    "spatial": {
+      "shared_rms": 4.9443161177238874e-05,
+      "outside_rms": 9.788205712535437e-05,
+      "relative": 0.00024694390012789893,
+      "outside_share_of_squared_error": 0.7967135294345754
+    }
+  },
+  "angular_lift_to_corrected": {
+    "243": {
+      "field": 2.6260957915439733e-06,
+      "wave": 1.665001454776047e-07,
+      "projection": 1.6953453374490834e-07,
+      "within": true,
+      "source": {
+        "projection": 0.0036529102236875846,
+        "imaginary": -1.5556489163016943e-19,
+        "wave_rms": 0.003720820172676138
+      },
+      "target": {
+        "projection": 0.003652909604393258,
+        "imaginary": -6.51090222732629e-16,
+        "wave_rms": 0.0037208195662059938
+      },
+      "spatial": {
+        "shared_rms": 1.16617607443715e-06,
+        "outside_rms": 0.0,
+        "relative": 2.6260957915439733e-06,
+        "outside_share_of_squared_error": 0.0
+      }
+    },
+    "279": {
+      "field": 2.6270020600469615e-06,
+      "wave": 1.661268703099821e-07,
+      "projection": 1.6915429235098145e-07,
+      "within": true,
+      "source": {
+        "projection": 0.003652947230495982,
+        "imaginary": -5.3306000305445744e-21,
+        "wave_rms": 0.003720856781666838
+      },
+      "target": {
+        "projection": 0.0036529466125843823,
+        "imaginary": -2.7968856576678534e-17,
+        "wave_rms": 0.00372085617655621
+      },
+      "spatial": {
+        "shared_rms": 1.1665788606027041e-06,
+        "outside_rms": 0.0,
+        "relative": 2.6270020600469615e-06,
+        "outside_share_of_squared_error": 0.0
+      }
+    }
+  },
+  "prior_field_bounds_percent": [
+    0.024168989151483036,
+    0.025219738315032714
+  ],
+  "denominator": "finer corrected field or its corresponding observable",
+  "limits": "No inference of an infinite-grid error or of a growth rate."
+}

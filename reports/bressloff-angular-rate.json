@@ -1,0 +1,144 @@
+{
+  "format": "bressloff-angular-rate-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded 96-orientation weak Bloch translated trial",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "orientations": 96,
+  "response_grid": "3N, streamed one orientation at a time",
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "shift_units": "native WIDER coordinate; verbatim",
+  "method": "2D translated trial with full matrix-free Jacobian residual",
+  "eigenvalue_claim": false,
+  "continuum_inference": false,
+  "memory_limit_bytes": 1503238553.6,
+  "resource_estimate": {
+    "streamed_operator_peak": "Two real translations, projected responses, two complex images, field, symbol and streamed FFT scratch.",
+    "full_arpack_not_run": "a full 96-orientation eigensolve would retain multiple native vectors and is not launched under this timebox"
+  },
+  "earlier_48_reference": {
+    "n243_rate": -3.884698650535867e-07,
+    "n279_rate": -3.87908332e-07,
+    "source": "reports/bressloff-wider.json",
+    "comparison_limit": "48-orientation eigenpairs only; not substituted for 96"
+  },
+  "rows": [
+    {
+      "n": 243,
+      "m": 96,
+      "p": 729,
+      "source": "m96-243.npy",
+      "source_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+      "q": 1.0036017573926368,
+      "mu": 0.9953930048807454,
+      "bias": 0.01,
+      "aperture_nodes": 2273,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "trial_rate": [
+        -9.708891021237125e-07,
+        0.0
+      ],
+      "trial_residual": 0.00017452456018085083,
+      "metric": "3N response slope projected onto the retained band",
+      "hermitian_defect_per_gram_norm": 1.0832878685787474e-16,
+      "ritz_values": [
+        -2.5788851952754926e-06,
+        -9.708891021237125e-07
+      ],
+      "translation_basis_gram": [
+        [
+          841604.3061961578,
+          711241.6513794782
+        ],
+        [
+          711241.65137948,
+          1424533.342926935
+        ]
+      ],
+      "candidate_coefficients": [
+        [
+          -0.0011759054830191734,
+          -4.266988564976516e-15
+        ],
+        [
+          0.0010664366391260885,
+          5.049079934799797e-15
+        ]
+      ],
+      "basis_norms": [
+        947.8956465411026,
+        1236.6487109787356
+      ]
+    },
+    {
+      "n": 279,
+      "m": 96,
+      "p": 837,
+      "source": "m96-279.npy",
+      "source_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+      "q": 1.0036017573926368,
+      "mu": 0.9953930048807454,
+      "bias": 0.01,
+      "aperture_nodes": 2617,
+      "shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "trial_rate": [
+        -9.694331159630866e-07,
+        0.0
+      ],
+      "trial_residual": 0.00017440300593365995,
+      "metric": "3N response slope projected onto the retained band",
+      "hermitian_defect_per_gram_norm": 4.205629386700496e-17,
+      "ritz_values": [
+        -2.5742709468606015e-06,
+        -9.694331159630866e-07
+      ],
+      "translation_basis_gram": [
+        [
+          1111502.795200013,
+          939243.9868526862
+        ],
+        [
+          939243.9868526836,
+          1880762.725926356
+        ]
+      ],
+      "candidate_coefficients": [
+        [
+          -0.0010234826550951607,
+          -4.3497251304146573e-16
+        ],
+        [
+          0.0009281097437048663,
+          5.147471486092073e-16
+        ]
+      ],
+      "basis_norms": [
+        1089.2687808903763,
+        1420.8663361941724
+      ]
+    }
+  ],
+  "unresolved_limits": [
+    "A 2D trial is not a full eigenvalue or spectral bound.",
+    "No continuum or translation-neutrality inference follows.",
+    "The 96-orientation stationary field itself is accepted as input; no equilibrium solve is run."
+  ],
+  "next_discriminating_step": "Compare with the full signed Krylov eigenpair and replay its residual in physical space.",
+  "reproducible_cli": "python tools/bressloff_angular_rate.py --field-root Figure38-115 --out replay/angular-rate.json",
+  "status": "verified_translated_trial"
+}

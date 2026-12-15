@@ -1,0 +1,94 @@
+{
+  "format": "bressloff-switched-eigenpair-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded nonsymmetric ARPACK actual eigenpair at fixed switched field",
+  "public_claim_level": "finite-field positive-eigenpair diagnostic; not a maximum-spectrum claim",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated summary metrics only",
+  "field": {
+    "shape": [
+      45,
+      45,
+      48
+    ],
+    "sha256": "1fb7d50afa49e7fddb7dff070a6b4784e20e3151b32ed6b9427bd7f1e3a01a8e",
+    "rms": 0.4359104328008802
+  },
+  "retained_grid": 45,
+  "orientations": 48,
+  "bias": 0.01,
+  "excess": 0.1,
+  "physical_checks": {
+    "3": {
+      "stationary_residual": 5.122291479864316e-14,
+      "independent_residual": 5.122291479864316e-14
+    },
+    "5": {
+      "stationary_residual": 5.2273713135875255e-11,
+      "independent_residual": 5.227368538029964e-11
+    }
+  },
+  "eigenpairs": {
+    "three_n": {
+      "response_grid": 135,
+      "arpack_eigenvalue_of_J_plus_I": [
+        1.0079169697499644,
+        0.0
+      ],
+      "rate_after_one_identity_subtraction": 0.007916969749964364,
+      "eigen_residual_euclidean": 5.233068158275345e-11,
+      "eigen_residual_slope_metric": 4.790283742276427e-11,
+      "finite_difference_step": 0.001313938902851186,
+      "finite_difference_rayleigh": 0.007916969633389597,
+      "finite_difference_rayleigh_error": 1.1657476720050575e-10,
+      "translation_leakage_metric_overlaps": [
+        -3.2612038102849716e-11,
+        -9.212059371100798e-10
+      ],
+      "translation_leakage_metric_squared": 8.496839235960821e-19,
+      "arpack": {
+        "which": "LR",
+        "k": 1,
+        "ncv": 12,
+        "tol": 1e-10,
+        "maxiter": 220,
+        "operator": "v -> Jv + v"
+      }
+    },
+    "five_n": {
+      "response_grid": 225,
+      "arpack_eigenvalue_of_J_plus_I": [
+        1.007916969752343,
+        0.0
+      ],
+      "rate_after_one_identity_subtraction": 0.007916969752342906,
+      "eigen_residual_euclidean": 1.2334894181427868e-11,
+      "eigen_residual_slope_metric": 1.1424043358977725e-11,
+      "finite_difference_step": 0.0013139389028565681,
+      "finite_difference_rayleigh": 0.007916969635136911,
+      "finite_difference_rayleigh_error": 1.1720599490949724e-10,
+      "translation_leakage_metric_overlaps": [
+        1.313708717582674e-11,
+        3.71941298986108e-10
+      ],
+      "translation_leakage_metric_squared": 1.3851291295093864e-19,
+      "arpack": {
+        "which": "LR",
+        "k": 1,
+        "ncv": 12,
+        "tol": 1e-10,
+        "maxiter": 220,
+        "operator": "v -> Jv + v"
+      }
+    },
+    "cross_resolution_metric_overlap": 0.9999999999988239
+  },
+  "evidence": "The positive rate is an actual converged ARPACK eigenpair witness. It is a lower witness for the spectral maximum, not the maximum itself; no near-onset mode identity is assumed.",
+  "limits": [
+    "ARPACK computes one right eigenpair seeded at 3N and reused at 5N; spectrum coverage and maximality are not claimed.",
+    "The centered nonlinear finite-difference Rayleigh check is local and does not prove a global branch result.",
+    "3N/5N and the physical residual controls remain finite response-sampling diagnostics."
+  ],
+  "next_discriminating_step": "Repeat this same right-eigenpair check from an independently seeded 3N vector and compare the positive pair only after both residuals and nonlinear checks remain small; do not identify it with a near-onset mode from another calculation."
+}

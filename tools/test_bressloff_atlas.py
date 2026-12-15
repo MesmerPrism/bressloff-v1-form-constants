@@ -12,6 +12,85 @@ def load(stem):
 
 
 class AtlasTest(unittest.TestCase):
+    def test_115_source_and_evidence(self):
+        import bressloff_release as release
+        self.assertEqual(release.NAME, "Bressloff-reproduction-1.15")
+        archive=sources()
+        self.assertTrue(set(release.required_115_files()).issubset(archive))
+        for study in release.NEW_115_STUDIES + ("angular-krylov-fine",):
+            row=load(study)
+            self.assertEqual(row["model_family"],"bressloff_orientation_hypercolumn")
+            self.assertEqual(row["source_key"],"bressloff-2001")
+            self.assertFalse(row["calibration_claim_allowed"])
+            for key in ("public_claim_level","rights_status","implementation_status"):
+                self.assertTrue(row[key])
+            self.assertNotIn(row.get("status"),("pending_generation","blocked_missing_atomic_96_input"))
+        for path in release.required_115_files():
+            self.assertNotRegex(archive[path],rb"(?i)(?:[A-Z]:[\\/](?:Users|Work)|/Users/\w|/home/\w)")
+
+    def test_115_summary_links_resolve(self):
+        import posixpath
+        archive=sources()
+        overview=archive["docs/BRESSLOFF_FIGURE38_115.md"].decode()
+        links=re.findall(r"\]\(([^)]+)\)",overview)
+        self.assertGreaterEqual(len(links),9)
+        for link in links:
+            if not link.startswith(("https://","#")):
+                self.assertIn(posixpath.normpath("docs/"+link.split("#")[0]),archive)
+
+    def test_115_identical_switched_state_and_positive_mode(self):
+        arc, growth, pairs, refined = [load("switched-"+s) for s in ("arc","growth","eigenpair","refined")]
+        self.assertEqual(len(arc["replay_steps"]),17)
+        self.assertEqual(arc["arc_steps"][0]["status"],"converged")
+        for study in (growth,pairs):
+            self.assertEqual(study["field"]["sha256"],arc["endpoint"]["sha256"])
+            self.assertEqual(study["excess"],0.10)
+        self.assertEqual(len(refined["steps"]),5)
+        for step in refined["steps"]:
+            self.assertTrue(step["guard"]["passed"])
+            self.assertGreater(step["gain_delta"],0)
+            self.assertLess(max(step["residuals"].values()),1e-10)
+            self.assertLess(max(map(abs,step["defects"].values())),1e-10)
+        self.assertEqual(refined["saved_last_verified"]["gain"],refined["steps"][-1]["attained_gain"])
+        self.assertGreater(pairs["eigenpairs"]["cross_resolution_metric_overlap"],.99999999)
+        for row,key in zip(growth["rows"],("three_n","five_n")):
+            pair=pairs["eigenpairs"][key]
+            self.assertEqual(pair["response_grid"],row["response_grid"])
+            witness=row["leading"]["ritz_rate"]
+            rate=pair["rate_after_one_identity_subtraction"]
+            self.assertGreater(witness,0)
+            self.assertAlmostEqual(rate, pair["arpack_eigenvalue_of_J_plus_I"][0]-1)
+            self.assertLess(abs(rate-witness),1e-7)
+            for name in ("eigen_residual_euclidean","eigen_residual_slope_metric","finite_difference_rayleigh_error"):
+                self.assertLess(pair[name],1e-9)
+
+    def test_115_matched_fields_and_shift_conventions(self):
+        fields,waves,sampling,trial = [load("angular-"+s) for s in ("fields","waves","sampling","rate")]
+        self.assertTrue(fields["pair_comparison"]["triangle_comparison"]["within_range"])
+        self.assertTrue(waves["spatial_243_to_279"]["within"])
+        self.assertAlmostEqual(fields["pair_comparison"]["relative_rms"],
+                               waves["spatial_243_to_279"]["field"],places=14)
+        self.assertEqual(sampling["field_sha256"],waves["source_sha256"]["243"])
+        self.assertEqual([r["n"] for r in trial["rows"]],[243,279])
+        for i,suffix in enumerate(("","-fine")):
+            result=load("angular-krylov"+suffix)
+            n=(243,279)[i]
+            self.assertEqual(result["n"],n)
+            self.assertEqual(result["shift"],trial["shift"])
+            for digest in (fields["rows"][i]["field_sha256"],trial["rows"][i]["source_sha256"],
+                           result["input"]["sha256"]):
+                self.assertEqual(digest,waves["source_sha256"][str(n)])
+            self.assertEqual(result["identity_shift"],2.)
+            self.assertEqual(result["status"],"converged")
+            pair=result["eigenpair"]
+            rate=pair["shifted_rate"]
+            self.assertAlmostEqual(rate,pair["eigenvalue_two_I_plus_J"][0]-2,places=14)
+            check=pair["independent_check"]
+            self.assertAlmostEqual(pair["eigen_residual"],check["physical_residual"],places=12)
+            self.assertLess(abs(rate-check["metric_quotient"][0]),check["metric_residual"])
+            self.assertLess(check["metric_residual"],abs(rate))
+            self.assertLess(rate,0.)
+
     def test_self_contained_lab(self):
         from bressloff_release import orientation_lab
         page=orientation_lab().decode()

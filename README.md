@@ -1,6 +1,10 @@
 # Bressloff V1 Form Constants Lab
 
-The [Figure 38 study](docs/BRESSLOFF_FIGURE38_114.md) follows two families
+The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_115.md) identify a
+growing perturbation on the roll-derived branch at 10% above onset. They
+also compare the hexagon-side solutions on two grids at 96 orientations.
+
+The [previous Figure 38 study](docs/BRESSLOFF_FIGURE38_114.md) follows two families
 of patterns to the same gain. One connects to a hexagon. The other emerges
 near a roll and retains a different phase at 10% above onset. Whether the
 families meet elsewhere and whether the hexagon-side pattern is stable in

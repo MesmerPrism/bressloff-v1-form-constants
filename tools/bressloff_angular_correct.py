@@ -151,7 +151,31 @@ def scaled_type2_candidate(x, d, history_x, history_d, memory=6):
     return candidate, count, regularizer
 
 
-def run_alternative(source, n=279, steps=4, tolerance=1e-12, max_calls=60):
+def _save_field_atomic(field, save_path):
+    """Write a validated real float64 field with an atomic final rename."""
+    if not np.isrealobj(field) or not np.isfinite(field).all():
+        raise ValueError("refusing to replace a saved field with invalid data")
+    target = Path(save_path)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    fd, temporary = tempfile.mkstemp(prefix=f".{target.stem}.", suffix=".tmp",
+                                     dir=target.parent)
+    os.close(fd)
+    try:
+        with open(temporary, "wb") as stream:
+            np.save(stream, np.asarray(field, dtype=np.float64), allow_pickle=False)
+            stream.flush()
+            os.fsync(stream.fileno())
+        loaded = np.load(temporary, allow_pickle=False)
+        if loaded.dtype != np.dtype(np.float64) or not np.array_equal(loaded, field):
+            raise ValueError("serialized field failed dtype or equality check")
+        os.replace(temporary, target)
+    finally:
+        if os.path.exists(temporary):
+            os.unlink(temporary)
+
+
+def run_alternative(source, n=279, steps=4, tolerance=1e-12, max_calls=60,
+                    save_path=None):
     """Fast alternative: four raw steps, then Type-II Anderson on 0.5 P F."""
     with tempfile.TemporaryDirectory(prefix="bressloff-angular-alt-") as temp:
         fields = load_fields(source, Path(temp))
@@ -227,6 +251,10 @@ def run_alternative(source, n=279, steps=4, tolerance=1e-12, max_calls=60):
         fresh_metrics = angular_rms(fresh_residual)
         if fresh_metrics["max"] < tolerance:
             status = "converged_to_tolerance"
+        saved_field = None
+        if save_path is not None and fresh_metrics["max"] <= tolerance:
+            _save_field_atomic(x, save_path)
+            saved_field = dict(name=Path(save_path).name, shape=list(x.shape), dtype="float64")
         return dict(format="bressloff-angular-correct-v1",
                     model_family="bressloff_orientation_hypercolumn",
                     source_key="bressloff-2001",
@@ -249,15 +277,17 @@ def run_alternative(source, n=279, steps=4, tolerance=1e-12, max_calls=60):
                     alternative_calls=len(attempts), nonlinear_calls=nonlinear_calls,
                     tolerance=tolerance, status=status, raw_rows=raw_rows, rows=rows,
                     alternative_attempts=attempts, fresh_map_validation=fresh_metrics,
+                    **({"saved_field": saved_field} if saved_field else {}),
                     independent_projection=independent_projection_check(x, original),
                     mismatch_relative_to_interpolated=mismatch(x, initial),
                     unresolved_limit="The stationary residual applies only to this finite grid. Stability and continuum convergence remain open.",
                     next_discriminating_step="Check the spatial change between corrected fields, then recompute the weak growth rate at 96 orientations.")
 
 
-def run(source, n=279, steps=4, tolerance=1e-12, accel_calls=30, precond_calls=40, solver="primary"):
+def run(source, n=279, steps=4, tolerance=1e-12, accel_calls=30, precond_calls=40,
+        solver="primary", *, save_path=None):
     if solver == "alternative":
-        return run_alternative(source, n, steps, tolerance, precond_calls)
+        return run_alternative(source, n, steps, tolerance, precond_calls, save_path)
     with tempfile.TemporaryDirectory(prefix="bressloff-angular-correct-") as temp:
         fields = load_fields(source, Path(temp))
         original, meta = fields[n]
@@ -416,15 +446,17 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--fields", type=Path, required=True)
     cli.add_argument("--out", type=Path, required=True)
-    cli.add_argument("--n", type=int, default=279, choices=(279,))
+    cli.add_argument("--n", type=int, default=279, choices=(243, 279))
     cli.add_argument("--steps", type=int, default=4, choices=range(1, 5))
     cli.add_argument("--accel-calls", type=int, default=30, choices=range(1, 31))
     cli.add_argument("--precond-calls", type=int, default=40, choices=range(1, 41))
     cli.add_argument("--alternative-calls", type=int, default=60, choices=range(1, 61))
     cli.add_argument("--solver", choices=("primary", "alternative"), default="primary")
+    cli.add_argument("--save-field", type=Path, default=None)
     args = cli.parse_args()
     precond_calls = args.alternative_calls if args.solver == "alternative" else args.precond_calls
     result = run(args.fields, args.n, args.steps, accel_calls=args.accel_calls,
-                 precond_calls=precond_calls, solver=args.solver)
+                 precond_calls=precond_calls, solver=args.solver,
+                 save_path=args.save_field)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_bytes((json.dumps(result, indent=2, allow_nan=False) + "\n").encode())

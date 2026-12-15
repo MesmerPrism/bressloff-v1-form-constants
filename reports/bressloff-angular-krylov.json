@@ -1,0 +1,71 @@
+{
+  "format": "bressloff-angular-krylov-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded full M=96 angular Krylov attempt",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "status": "converged",
+  "input": {
+    "file": "m96-243.npy",
+    "sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+    "shape": [
+      243,
+      243,
+      96
+    ],
+    "dtype": "float64"
+  },
+  "n": 243,
+  "m": 96,
+  "p": 729,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "aperture_nodes": 2273,
+  "response_grid": "3N",
+  "operator": "real Fourier Toeplitz sectors.Field.symbol/multiply; 2I+J",
+  "identity_shift": 2.0,
+  "inversion_defect": 5.497650945596178e-13,
+  "slope_fft_imaginary_defect": 7.055392649803181e-15,
+  "ncv": 12,
+  "maxiter": 80,
+  "seed": "translation derivative Fourier-real combination + seeded noise",
+  "eigenpair": {
+    "eigenvalue_two_I_plus_J": [
+      1.9999996115199479,
+      0.0
+    ],
+    "shifted_rate": -3.8848005212699377e-07,
+    "eigen_residual": 2.4880540449485685e-08,
+    "vector_norm": 1.0,
+    "independent_check": {
+      "physical_residual": 2.4880540437511184e-08,
+      "metric_residual": 2.368740418371523e-08,
+      "metric_quotient": [
+        -3.8847413203342407e-07,
+        4.829910915669786e-17
+      ]
+    },
+    "vector_sha256": "a76540cfd8b151f8ebc84f983d5eec985aaf55f9453e4d1c36c2bbb5265dccca"
+  },
+  "output_written": true,
+  "iteration_budget_seconds": 850.0,
+  "evidence": [
+    "Input hash and shape were checked before construction.",
+    "Inversion and real-slope Fourier defects were checked fail-closed."
+  ],
+  "unresolved_limits": [
+    "One bounded ARPACK attempt does not certify the full spectrum.",
+    "No stability, continuum, or 0.1% matching claim follows.",
+    "A non-converged partial Ritz value is not a resolved eigenpair."
+  ],
+  "next_discriminating_step": "Resolve the neighboring translation mode and bound the rest of the finite spectrum.",
+  "reproducible_cli": "python tools/bressloff_angular_krylov.py --input Figure38-115/m96-243.npy --out Figure38-115/krylov-243.npy --report replay/angular-krylov-243.json --max-seconds 850"
+}

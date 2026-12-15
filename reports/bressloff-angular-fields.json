@@ -1,0 +1,124 @@
+{
+  "format": "bressloff-angular-fields-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "sequential converged M=96 field export",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stationary_solve_performed": true,
+  "stability_claim_allowed": false,
+  "source_archive": "Figure38-wider-fields.zip",
+  "orientations": 96,
+  "nonlinear_response_grid": "3N",
+  "solver": "alternative",
+  "preconditioner": "pointwise native-grid (I - mu local diag(slope_native))^-1, chunk=128",
+  "raw_steps": 4,
+  "type2_history": 6,
+  "tolerance": 1e-12,
+  "status": "complete",
+  "rows": [
+    {
+      "n": 243,
+      "m": 96,
+      "p": 729,
+      "q": 1.0036017573926368,
+      "mu": 0.9953930048807454,
+      "bias": 0.01,
+      "aperture_nodes": 2273,
+      "source_field_sha256": "8beb6f0dca5637ea3ba913ab4580ed3bab932095fed5807d24a2488cec2f7edb",
+      "upstream_source_sha256": "c4d0ba00c0dd0a397744ccbd5380c078e4bd5a84b31d100df2f8fdc7feb62129",
+      "field_file": "m96-243.npy",
+      "field_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+      "field_shape": [
+        243,
+        243,
+        96
+      ],
+      "field_dtype": "float64",
+      "solver": "alternative",
+      "raw_steps": 4,
+      "alternative_calls": 24,
+      "nonlinear_calls": 30,
+      "fresh_map_validation": {
+        "rms": 7.967167462685072e-14,
+        "max": 8.101991300080158e-13,
+        "low_rms": 7.967048304045314e-14,
+        "high_rms": 4.357406885251421e-16,
+        "parseval_error": 3.1724083515003554e-43
+      },
+      "mismatch_relative_to_interpolated": {
+        "rms": 1.1661760744369642e-06,
+        "max": 1.0812275778482316e-05,
+        "relative_l2": 2.6260957938165013e-06
+      },
+      "relative_rms_distance_from_interpolated_114": 2.6260957938165013e-06
+    },
+    {
+      "n": 279,
+      "m": 96,
+      "p": 837,
+      "q": 1.0036017573926368,
+      "mu": 0.9953930048807454,
+      "bias": 0.01,
+      "aperture_nodes": 2617,
+      "source_field_sha256": "0532d64a92f788f26bf9c977f123ddbed7ce68a03f0b48fe1cb2f1895b87eb64",
+      "upstream_source_sha256": "c4d0ba00c0dd0a397744ccbd5380c078e4bd5a84b31d100df2f8fdc7feb62129",
+      "field_file": "m96-279.npy",
+      "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+      "field_shape": [
+        279,
+        279,
+        96
+      ],
+      "field_dtype": "float64",
+      "solver": "alternative",
+      "raw_steps": 4,
+      "alternative_calls": 23,
+      "nonlinear_calls": 29,
+      "fresh_map_validation": {
+        "rms": 6.312279461542976e-14,
+        "max": 5.056788321411432e-13,
+        "low_rms": 6.311454038802248e-14,
+        "high_rms": 1.0207799324079056e-15,
+        "parseval_error": 9.479784111157387e-43
+      },
+      "mismatch_relative_to_interpolated": {
+        "rms": 1.1665788606026417e-06,
+        "max": 1.0894264084765348e-05,
+        "relative_l2": 2.6270020623221254e-06
+      },
+      "relative_rms_distance_from_interpolated_114": 2.6270020623221254e-06
+    }
+  ],
+  "evidence": [
+    "Each row records a fresh full 3N map check immediately before saving the field.",
+    "The archived M=48 field and upstream source hash are retained per row."
+  ],
+  "unresolved_limits": [
+    "This is a finite-grid M=96 stationary replay, not a continuum or stability claim.",
+    "The comparison range is the archived 1.14 triangle bound, not a new uncertainty estimate."
+  ],
+  "next_discriminating_step": "Repeat the same hash-checked export at an independently selected angular resolution.",
+  "pair_comparison": {
+    "resampler": "scipy.signal.resample",
+    "angle_batch": 4,
+    "comparison": "corrected m96 N243 resampled to N279 versus corrected m96 N279",
+    "rms": 0.00010966094698792994,
+    "max": 0.008102158417852307,
+    "denominator_rms": 0.444072305212372,
+    "relative_rms": 0.00024694390012789915,
+    "triangle_range": {
+      "lower": 0.00024168989151483037,
+      "upper": 0.0002521973831503271,
+      "source": "reports/bressloff-angular-pair.json"
+    },
+    "triangle_comparison": {
+      "lower": 0.00024168989151483037,
+      "upper": 0.0002521973831503271,
+      "pair_relative_rms": 0.00024694390012789915,
+      "within_range": true
+    }
+  },
+  "triangle_scope": "corrected m96 N243-to-N279 pair only"
+}

@@ -1,0 +1,149 @@
+{
+  "format": "bressloff-switched-growth-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded switched-state full non-even Ritz and eigen-residual probe",
+  "public_claim_level": "finite-field diagnostic; no continuation or endpoint solve",
+  "calibration_claim_allowed": false,
+  "rights_status": "generated summary metrics only",
+  "field": {
+    "shape": [
+      45,
+      45,
+      48
+    ],
+    "rms": 0.4359104328008802,
+    "sha256": "1fb7d50afa49e7fddb7dff070a6b4784e20e3151b32ed6b9427bd7f1e3a01a8e"
+  },
+  "retained_grid": 45,
+  "orientations": 48,
+  "bias": 0.01,
+  "excess": 0.1,
+  "translation_basis": "spectral x/y derivatives of supplied field, removed in the slope-weighted response metric",
+  "physics": "full non-even field space; no inversion-even restriction",
+  "response_factors": [
+    3,
+    5
+  ],
+  "rows": [
+    {
+      "response_grid": 135,
+      "stationary_defect": 5.122291479864316e-14,
+      "translation_residuals": [
+        5.984946913580703e-10,
+        3.9670206999191126e-10
+      ],
+      "operator": "Full physical Jacobian, slope-weighted metric on the padded grid",
+      "dimension": 36,
+      "ritz_history": [
+        -0.023850218248245954,
+        -0.0034588746175331533,
+        0.0011795257208733754,
+        0.0038127655900546016,
+        0.005297955873323206,
+        0.0065771396485170925,
+        0.0074009684444097295,
+        0.007574855319482005,
+        0.007728238049243528,
+        0.007792607005397433,
+        0.007847879664847814,
+        0.007883806924006285,
+        0.007896177368463389,
+        0.007904046613122743,
+        0.007907080473205833,
+        0.007909982687590288,
+        0.00791208835225362,
+        0.007913792077238838,
+        0.007914814075137925,
+        0.007915526237899576,
+        0.007916049490290292,
+        0.007916373316657288,
+        0.007916674821899072,
+        0.007916766396293762,
+        0.007916859597086778,
+        0.007916889824600424,
+        0.007916915290340401,
+        0.007916932417887724,
+        0.007916940659571553,
+        0.007916948473129301,
+        0.007916951315696762
+      ],
+      "matrix_asymmetry": 3.0531133177191805e-16,
+      "leading": {
+        "ritz_rate": 0.007916951315696762,
+        "eigen_residual": 2.6067813277998812e-05,
+        "projected_eigen_residual": 2.606781327799779e-05,
+        "translation_share": 3.4168705552413864e-32
+      }
+    },
+    {
+      "response_grid": 225,
+      "stationary_defect": 5.2273713135875255e-11,
+      "translation_residuals": [
+        9.21435870908132e-11,
+        1.1613055328480329e-10
+      ],
+      "operator": "Full physical Jacobian, slope-weighted metric on the padded grid",
+      "dimension": 36,
+      "ritz_history": [
+        -0.023850218248250583,
+        -0.0034588746175187265,
+        0.0011795257209279775,
+        0.003812765590494131,
+        0.005297955874215997,
+        0.006577139649956492,
+        0.007400968446289722,
+        0.007574855321478743,
+        0.007728238051436614,
+        0.007792607007702483,
+        0.007847879667241726,
+        0.007883806926434953,
+        0.007896177370895725,
+        0.007904046615553616,
+        0.00790708047563406,
+        0.007909982690012437,
+        0.007912088354665864,
+        0.007913792079642384,
+        0.007914814077535238,
+        0.00791552624029294,
+        0.007916049492678712,
+        0.007916373319042432,
+        0.007916674824280908,
+        0.007916766398674318,
+        0.007916859599465897,
+        0.007916889826978453,
+        0.007916915292717808,
+        0.007916932420264661,
+        0.007916940661947562,
+        0.00791694847550544,
+        0.007916951318071703
+      ],
+      "matrix_asymmetry": 6.106226635438361e-16,
+      "leading": {
+        "ritz_rate": 0.007916951318071703,
+        "eigen_residual": 2.6067811654377595e-05,
+        "projected_eigen_residual": 2.606781165437758e-05,
+        "translation_share": 3.7954361599350015e-34
+      }
+    }
+  ],
+  "comparison": {
+    "ritz_rates": [
+      0.007916951315696762,
+      0.007916951318071703
+    ],
+    "projected_residuals": [
+      2.606781327799779e-05,
+      2.606781165437758e-05
+    ],
+    "minimum_ritz_witness": 0.007916951315696762,
+    "status": "signed_instability_witness"
+  },
+  "limits": [
+    "The supplied field is probed as-is; no endpoint correction or continuation was run.",
+    "3N and 5N are response-sampling comparisons at fixed retained N=45, not a continuum bound.",
+    "If the signed lower margin is nonpositive, the result is unresolved rather than stable or unstable.",
+    "A positive Ritz quotient witnesses a positive eigenvalue by self-adjointness in the response metric. The quotient need not be an eigenvalue."
+  ],
+  "next_discriminating_step": "If unresolved, independently verify the stationary field residual at 5N, then repeat the same projected probe at a separately generated field or higher response sampling; do not infer persistence of a near-onset mode."
+}

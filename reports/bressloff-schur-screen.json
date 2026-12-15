@@ -1,0 +1,115 @@
+{
+  "format": "bressloff-schur-screen-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "source_url": "https://doi.org/10.1098/rstb.2000.0769",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "public_claim_level": "conditional finite-field operator diagnostic",
+  "implementation_status": "reproducible low-witness Schur obstruction; no field solve",
+  "references": [
+    "bressloff-tail-envelope-v3",
+    "bressloff-tail-control-v1",
+    "bressloff-tail-trial-v1",
+    "bressloff-translation-form-v2",
+    "bressloff-resolvent-v2"
+  ],
+  "response_coordinates": {
+    "orientation_count": 48,
+    "low_cutoff": 99,
+    "field_grids": [
+      243,
+      279
+    ],
+    "form": "C=M^-1-mu*D",
+    "cross_block": "P_H M^-1 P_L"
+  },
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "rows": [
+    {
+      "n": 243,
+      "field_sha256": "8beb6f0dca5637ea3ba913ab4580ed3bab932095fed5807d24a2488cec2f7edb",
+      "slope_min": 0.6448678605287779,
+      "mu": 0.9953930048807454,
+      "low_witness": {
+        "spatial_periodic_index": [
+          0,
+          0
+        ],
+        "bloch_shift": [
+          0.009003755154396532,
+          0.004017676080134898
+        ],
+        "angular_vector": "cos(2*pi*j/48), unit-normalized in the Rayleigh quotient",
+        "local_rayleigh": 1.0,
+        "lateral_rayleigh": 2.45873854894007e-05,
+        "lateral_symbol_min": 1.4421424468251949e-05,
+        "lateral_symbol_max": 3.4753790231568486e-05,
+        "entirely_in_low_block": true,
+        "local_positive_checked": true,
+        "lateral_nonnegative_checked": true
+      },
+      "low_minimum_upper_bound_using_local_only": 0.5553122809742844,
+      "low_minimum_upper_bound_using_local_plus_lateral": 0.5552878068627599,
+      "finite_rule_high_gap": 0.0026714632263831195,
+      "uniform_tail_envelope_high_gap": 0.0030196927276070484,
+      "global_midpoint_coupling": 0.2754026429275149,
+      "finite_rule_penalty_coupling_squared_over_gap": 28.391412983868246,
+      "uniform_tail_penalty_coupling_squared_over_gap": 25.11732900438675,
+      "finite_rule_closes_with_low_witness": false,
+      "uniform_tail_closes_with_low_witness": false
+    },
+    {
+      "n": 279,
+      "field_sha256": "0532d64a92f788f26bf9c977f123ddbed7ce68a03f0b48fe1cb2f1895b87eb64",
+      "slope_min": 0.6448676844026824,
+      "mu": 0.9953930048807454,
+      "low_witness": {
+        "spatial_periodic_index": [
+          0,
+          0
+        ],
+        "bloch_shift": [
+          0.009003755154396532,
+          0.004017676080134898
+        ],
+        "angular_vector": "cos(2*pi*j/48), unit-normalized in the Rayleigh quotient",
+        "local_rayleigh": 1.0,
+        "lateral_rayleigh": 2.4587385489400712e-05,
+        "lateral_symbol_min": 1.4421424468248442e-05,
+        "lateral_symbol_max": 3.475379023157174e-05,
+        "entirely_in_low_block": true,
+        "local_positive_checked": true,
+        "lateral_nonnegative_checked": true
+      },
+      "low_minimum_upper_bound_using_local_only": 0.5553127045025118,
+      "low_minimum_upper_bound_using_local_plus_lateral": 0.5552882303909873,
+      "finite_rule_high_gap": 0.002671463204029445,
+      "uniform_tail_envelope_high_gap": 0.0030196927276070484,
+      "global_midpoint_coupling": 0.27540285469162823,
+      "finite_rule_penalty_coupling_squared_over_gap": 28.391456883215266,
+      "uniform_tail_penalty_coupling_squared_over_gap": 25.117367631110845,
+      "finite_rule_closes_with_low_witness": false,
+      "uniform_tail_closes_with_low_witness": false
+    }
+  ],
+  "low_witness_claim": "The unit constant-spatial response times the first angular cosine harmonic has periodic spatial index (0,0), hence lies in the low block for every shift. Its local Rayleigh quotient is 1 by the finite-even normalization; the shifted k=0 lateral symbol is nonnegative.",
+  "criterion": "For a positive-coercivity Schur proof, a certified low-block lower margin must dominate coupling^2/high_gap. The witness instead gives an upper bound on the true low minimum, so it is an obstruction, not a low-block certificate.",
+  "obstruction": "The low minimum is at most about 0.55529 using the sampled positive slope and the nonnegative lateral witness, while the global midpoint coupling penalties are about 28.39 (finite-rule gaps) and 25.12 (uniform tail-envelope gap). Therefore sharpening the low-block estimate alone cannot close this sufficient condition.",
+  "assumption_separation": {
+    "finite_rule": "Per-field finite angular schedule error included in the tail-control high gap.",
+    "uniform_tail_envelope": "Continuous-aperture 48-channel mask certificate with fixed sampled slope bounds; not a replacement for finite schedule or field certification."
+  },
+  "translation_trial_role": "Prerequisite/hash and sign compatibility only. Its quadratic form is not identified with a low-block C margin and supplies no coupling threshold.",
+  "interpretation": "This is a positive-coercivity sufficient-condition obstruction for the stated finite fields and fixed shift. It is not a physical-instability proof, a continuum claim, or a claim that the actual low spectrum equals the witness value.",
+  "compatibility": {
+    "cutoff_field_response_signs_checked": true,
+    "field_hashes_cross_checked": true,
+    "sign_convention": "C=M^-1-mu*D",
+    "positive_coercivity_direction": "C positive; high block represented by a positive gap after sign reversal"
+  },
+  "next_discriminating_step": "Keep the low witness fixed and obtain either a sharper, non-midpoint coupling bound in the same response metric or a genuinely nonuniform Schur complement that resolves the low/high coupling. Low-block sharpening alone cannot close the current global bound."
+}

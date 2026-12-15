@@ -1,0 +1,76 @@
+{
+  "format": "bressloff-angular-sampling-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "streamed fixed-field aliasing and translation defect check",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stationary_solve_performed": false,
+  "stability_claim_allowed": false,
+  "n": 243,
+  "m": 96,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "wider_aperture_nodes": 2273,
+  "field_path_label": "Figure38-115/m96-243.npy",
+  "field_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+  "field_shape": [
+    243,
+    243,
+    96
+  ],
+  "residual_definition": "mu*K(response(u)) - u; each nonlinear response plane is independently FFT projected",
+  "normalization": "RMS and max divided by RMS of the frozen field; translation Jacobian uses the same denominator",
+  "translation_definition": "J(u) applied to periodic x+y derivative Jt = d(u(x+t,y+t))/dt at t=0",
+  "rows": [
+    {
+      "response_grid_factor": 3,
+      "response_grid": 729,
+      "residual": {
+        "rms": 7.967167462685072e-14,
+        "max": 8.101991300080158e-13,
+        "rms_normalized": 1.794115434445139e-13,
+        "max_normalized": 1.824476228131798e-12
+      },
+      "field_rms": 0.4440721767241836,
+      "translation_jacobian": {
+        "rms": 6.118165748679863e-12,
+        "max": 2.4280133459342323e-10,
+        "rms_normalized": 1.3777412928258958e-11,
+        "max_normalized": 5.467609711207574e-10
+      },
+      "translation_norm": 5.2482519622587285
+    },
+    {
+      "response_grid_factor": 5,
+      "response_grid": 1215,
+      "residual": {
+        "rms": 7.968202907779789e-14,
+        "max": 8.253120409307257e-13,
+        "rms_normalized": 1.7943486048955724e-13,
+        "max_normalized": 1.8585087834569133e-12
+      },
+      "field_rms": 0.4440721767241836,
+      "translation_jacobian": {
+        "rms": 5.219854915515696e-12,
+        "max": 1.0349765489081619e-10,
+        "rms_normalized": 1.175451917303476e-11,
+        "max_normalized": 2.330649392499529e-10
+      },
+      "translation_norm": 5.2482519622587285
+    }
+  ],
+  "five_n_minus_three_n": {
+    "residual_rms_absolute": 1.035445094717804e-17,
+    "residual_rms_relative_to_3n": 0.00012996401789822087,
+    "residual_max_absolute": 1.5112910922709943e-14,
+    "translation_jacobian_rms_absolute": -8.983108331641673e-13,
+    "translation_jacobian_rms_relative_to_3n": -0.14682682196996688,
+    "translation_jacobian_max_absolute": -1.3930367970260704e-10
+  },
+  "unresolved_limit": "This is a finite frozen-field aliasing/Jt diagnostic; it does not solve, test Bloch modes, or establish angular or continuum convergence.",
+  "next_discriminating_step": "Repeat the same hash-checked streamed comparison on an independently saved corrected field or evaluate nonzero-shift linear defects.",
+  "replay": "python tools/bressloff_angular_sampling.py --field Figure38-115/m96-243.npy --out replay/angular-sampling.json"
+}
