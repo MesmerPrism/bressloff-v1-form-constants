@@ -1,0 +1,210 @@
+{
+  "format": "bressloff-spatial-step-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "assembled verified N423-to-N459 spatial step",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "aperture_nodes": 4349,
+  "rows": {
+    "423-first": {
+      "n": 423,
+      "m": 96,
+      "field_sha256": "d56e9810cf6cea5538de27798be7059cac5f7eaf6725975fd1da39581bbc569a",
+      "vector_sha256": "ef5485fa1f54d3375decefd7c472ce1334392c243aeab4d1517b05251e5d35ae",
+      "vector": "Figure38-120/spatial_modes_423/first-423.npy",
+      "rate": -3.866930582407946e-07,
+      "residual": 3.4356845130856054e-12,
+      "field": "Figure38-120/spatial_423/m96-423.npy",
+      "transfer": {
+        "n": 423,
+        "m": 96,
+        "aperture_nodes": 4002,
+        "min_strip_width": 0.013600000000000001,
+        "max_imaginary_bound": 1.3993492805154712,
+        "max_field_l1": 2.20114152649776,
+        "slope_floor": 0.04689895448939173,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9362821784601534,
+        "alias_10n": 4.2740493621663735e-17,
+        "slope_operator_difference_3n_10n": 9.081072448630769e-11,
+        "slope_vector_difference_3n_10n": 1.1520358898473147e-13,
+        "aperture_operator_bound": 8.875728693287672e-09,
+        "aperture_vector_bound": 1.271232021247612e-12,
+        "connectivity_norm_bound": 1.2,
+        "integration_radius_only": 1.450061797830166e-12,
+        "original_metric_residual": 3.4356845130856054e-12,
+        "transferred_radius": 4.885746317568311e-12
+      },
+      "radius": 4.885746317568311e-12
+    },
+    "423-neighbor": {
+      "n": 423,
+      "m": 96,
+      "field_sha256": "d56e9810cf6cea5538de27798be7059cac5f7eaf6725975fd1da39581bbc569a",
+      "vector_sha256": "957e41d137ea4dd7f28685087e314903d07d0a017621283088d3465387ac0412",
+      "vector": "Figure38-120/spatial_modes_423/neighbor-423.npy",
+      "rate": -2.121339094607322e-06,
+      "residual": 2.6412203971825717e-12,
+      "field": "Figure38-120/spatial_423/m96-423.npy",
+      "transfer": {
+        "n": 423,
+        "m": 96,
+        "aperture_nodes": 4002,
+        "min_strip_width": 0.013600000000000001,
+        "max_imaginary_bound": 1.3993492805154712,
+        "max_field_l1": 2.20114152649776,
+        "slope_floor": 0.04689895448939173,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9364571005399615,
+        "alias_10n": 4.2740493621663735e-17,
+        "slope_operator_difference_3n_10n": 9.081072448630769e-11,
+        "slope_vector_difference_3n_10n": 5.072424066799469e-14,
+        "aperture_operator_bound": 8.875728693287672e-09,
+        "aperture_vector_bound": 5.790038869088629e-13,
+        "connectivity_norm_bound": 1.2,
+        "integration_radius_only": 6.582652582048475e-13,
+        "original_metric_residual": 2.6412203971825717e-12,
+        "transferred_radius": 3.2994856605016326e-12
+      },
+      "radius": 3.2994856605016326e-12
+    },
+    "459-first": {
+      "n": 459,
+      "m": 96,
+      "field_sha256": "6dfe90ff6f97613deb3012dccc2f3e7c71f9770a9bc7082f0a1efa4d0de58e2a",
+      "vector_sha256": "989521546b7db7f317fff85e051bb0d876286356854b0d9fd565e53ccfd4847e",
+      "vector": "Figure38-122/spatial_modes_459/first-459.npy",
+      "rate": -3.865233288991021e-07,
+      "residual": 3.0747872405644102e-12,
+      "field": "Figure38-122/spatial_459/m96-459.npy",
+      "transfer": {
+        "n": 459,
+        "m": 96,
+        "aperture_nodes": 4349,
+        "min_strip_width": 0.0126,
+        "max_imaginary_bound": 1.3998786483096106,
+        "max_field_l1": 2.2084538793431836,
+        "slope_floor": 0.04623398835235617,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9363099240242572,
+        "alias_10n": 2.3796889350876688e-17,
+        "slope_operator_difference_3n_10n": 6.563332675930988e-11,
+        "slope_vector_difference_3n_10n": 7.577596810848858e-14,
+        "aperture_operator_bound": 9.036837602438915e-09,
+        "aperture_vector_bound": 1.1364828658940199e-12,
+        "connectivity_norm_bound": 1.2,
+        "integration_radius_only": 1.2627217852402059e-12,
+        "original_metric_residual": 3.0747872405644102e-12,
+        "transferred_radius": 4.337509030169556e-12
+      },
+      "radius": 4.337509030169556e-12
+    },
+    "459-neighbor": {
+      "n": 459,
+      "m": 96,
+      "field_sha256": "6dfe90ff6f97613deb3012dccc2f3e7c71f9770a9bc7082f0a1efa4d0de58e2a",
+      "vector_sha256": "b2e4a041f8046c4f4a7cafb0f54d902e005f26eb196ce5e5419158694c84af72",
+      "vector": "Figure38-122/spatial_modes_459/neighbor-459.npy",
+      "rate": -2.1201060302900032e-06,
+      "residual": 2.8697519474673263e-12,
+      "field": "Figure38-122/spatial_459/m96-459.npy",
+      "transfer": {
+        "n": 459,
+        "m": 96,
+        "aperture_nodes": 4349,
+        "min_strip_width": 0.0126,
+        "max_imaginary_bound": 1.3998786483096106,
+        "max_field_l1": 2.2084538793431836,
+        "slope_floor": 0.04623398835235617,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9364933838061463,
+        "alias_10n": 2.3796889350876688e-17,
+        "slope_operator_difference_3n_10n": 6.563332675930988e-11,
+        "slope_vector_difference_3n_10n": 3.340104993690068e-14,
+        "aperture_operator_bound": 9.036837602438915e-09,
+        "aperture_vector_bound": 5.17131998791869e-13,
+        "connectivity_norm_bound": 1.2,
+        "integration_radius_only": 5.732019267844777e-13,
+        "original_metric_residual": 2.8697519474673263e-12,
+        "transferred_radius": 3.442953878325678e-12
+      },
+      "radius": 3.442953878325678e-12
+    }
+  },
+  "changes": {
+    "459-first": {
+      "comparison": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.00043911797555889706,
+          "relative_interval": [
+            0.00042227094548308736,
+            0.0004559652736725783
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 0.00043911797555889706,
+          "relative_interval": [
+            0.00041525122337619205,
+            0.0004629852634061123
+          ],
+          "classification": "below"
+        }
+      },
+      "motion": {
+        "absolute_cosine": 0.9999309138148074,
+        "retained_change_norm": 0.004620251658036663,
+        "shell_norm": 0.010808591259131719,
+        "squared_change": 0.00013817237039056915,
+        "shell_fraction_of_squared_change": 0.8455065558819743
+      }
+    },
+    "459-neighbor": {
+      "comparison": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.0005816050233817572,
+          "relative_interval": [
+            0.0005790048543967163,
+            0.0005842051994059273
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 0.0005816050233817572,
+          "relative_interval": [
+            0.0005784238470966576,
+            0.0005847862099990391
+          ],
+          "classification": "below"
+        }
+      },
+      "motion": {
+        "absolute_cosine": 0.9999261801477144,
+        "retained_change_norm": 0.005137228535857066,
+        "shell_norm": 0.011011293636689958,
+        "squared_change": 0.00014763970458303287,
+        "shell_fraction_of_squared_change": 0.8212464790270445
+      }
+    }
+  },
+  "forecast": null,
+  "limits": [
+    "Rows are built only from the validated N423 and N459 field and mode sidecars; values are not synthesized.",
+    "The comparison reports raw solver residual/rate changes separately from transfer-radius uncertainty and records centered-vector motion.",
+    "Targeted first/neighbor modes do not establish a full spectrum, stability, calibration, or continuum claim; forecast scoring is outside this API.",
+    "The N423 control is copied only after report-level and, when present, original-array hash guards."
+  ],
+  "reproducible_cli": "python tools/bressloff_spatial_step_459.py --root . --out reports/bressloff-spatial-step-459.json"
+}

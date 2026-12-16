@@ -1,6 +1,10 @@
 # Bressloff V1 Form Constants Lab
 
-The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_121.md) locate
+The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_122.md) trace
+two shape modes through the hexagon junction, test damping across
+a band of long wavelengths and refine the spatial grid to 459 sites.
+
+The [1.21 results](docs/BRESSLOFF_FIGURE38_121.md) locate
 the low-gain turn on the unequal branch, estimate the damping beyond
 translations and test seven forecasts against a finer spatial grid.
 

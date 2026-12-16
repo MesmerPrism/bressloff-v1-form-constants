@@ -1,0 +1,1721 @@
+{
+  "format": "bressloff-positive-even-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded inversion-even four-rate diagnostic with independent physical probes",
+  "public_claim_level": "finite-grid sampled evidence; no global branch or stability claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "kernel": "finite",
+  "bias": 0.01,
+  "orientations": 48,
+  "parity": "inversion-even",
+  "translation_policy": "inversion-even sector is separated from translation-odd directions; shape modes are tracked by normalized overlap",
+  "mode_tracking": {
+    "modes_per_state": 4,
+    "matching": "maximum-sum one-to-one permutation",
+    "phase_invariant": true,
+    "cross_resolution": "centered Fourier padding then unit normalization",
+    "overlap_threshold": 0.9,
+    "ambiguous_gap": 0.02
+  },
+  "sample_counts": {
+    "N25": 8,
+    "N31": 4
+  },
+  "unique_gain_count": 12,
+  "gain_range": [
+    0.0007193404319843489,
+    0.017199455747998037
+  ],
+  "key_finding": {
+    "description": "the independently cross-checked first tracked inversion-even mode across the measured states",
+    "tracked_mode": 1,
+    "sign": "positive",
+    "rate_range": [
+      1.2520693977169373e-06,
+      0.0026582056748269967
+    ],
+    "sample_count": 12,
+    "shape_crosscheck_max_rate_difference": 1.0436096431476471e-14,
+    "interpretation": "amplification on these measured samples only"
+  },
+  "states": [
+    {
+      "gain": 0.0007193404319843489,
+      "x": 0.012999999999999871,
+      "y": 0.012722180804062195,
+      "z": 0.012722180798894983,
+      "ratio_2x_over_y_plus_z": 1.0218373880120455,
+      "product_magnitude": 2.104100496491614e-06,
+      "product_phase": 1.1341114630052476e-16,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 6.938893903907228e-17
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 1.2520693977169373e-06,
+          "physical_observed_rate": 1.2520693959104646e-06,
+          "eigen_residual": 3.848266982175942e-15,
+          "physical_finite_difference_residual": 1.6627814222782696e-13,
+          "shape_difference_share": 0.9959677112462709,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -4.3998886456453334e-07,
+          "physical_observed_rate": -4.3998885997481406e-07,
+          "eigen_residual": 2.7412148734057702e-15,
+          "physical_finite_difference_residual": 1.7136362380947047e-13,
+          "shape_difference_share": 0.9959821821863707,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.001426906583210985,
+          "physical_observed_rate": -0.0014269065832233333,
+          "eigen_residual": 5.492779085660998e-15,
+          "physical_finite_difference_residual": 1.4264558170401343e-13,
+          "shape_difference_share": 9.373272759219532e-05,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.007222249515331458,
+          "physical_observed_rate": -0.007222249515328726,
+          "eigen_residual": 3.4282713245679656e-12,
+          "physical_finite_difference_residual": 3.4323149183183266e-12,
+          "shape_difference_share": 3.319888021628941e-07,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 75,
+      "probe_grid": 125,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 1.361900736307719e-12,
+        "observed_rate": 1.2520693946395183e-06,
+        "rate_error": 6.973393555848896e-16,
+        "imaginary_residual": 4.92594624048317e-16,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 1.252069393942179e-06,
+        "eigen_residual": 1.3615500955101897e-12,
+        "difference_share": 0.9959677112464038,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 3.774758283725532e-15
+      },
+      "source": {
+        "path": "arm-x-0.013000.npy",
+        "sha256": "0f29d3a2f4af050de6c29b21c430b9f7e9fc4926ac83941c57c6b6d8312883c0",
+        "expected_sha256": "0f29d3a2f4af050de6c29b21c430b9f7e9fc4926ac83941c57c6b6d8312883c0"
+      },
+      "grid": "N25",
+      "x_target": 0.012999999999999871,
+      "tracked_rates": [
+        1.2520693977169373e-06,
+        -4.3998886456453334e-07,
+        -0.001426906583210985,
+        -0.007222249515331458
+      ],
+      "tracked_overlaps_with_previous": null,
+      "mode_matching": null
+    },
+    {
+      "gain": 0.0007591391878635375,
+      "x": 0.014000000000000328,
+      "y": 0.012732113047703856,
+      "z": 0.01273211304687589,
+      "ratio_2x_over_y_plus_z": 1.0995818170951863,
+      "product_magnitude": 2.2694938370856194e-06,
+      "product_phase": 1.9010451699563628e-16,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 9.71445146547012e-17
+        },
+        "5": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 9.71445146547012e-17
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 6.1276437417490115e-06,
+          "physical_observed_rate": 6.127643743741118e-06,
+          "eigen_residual": 1.4879219282646531e-15,
+          "physical_finite_difference_residual": 1.7138807661303487e-13,
+          "shape_difference_share": 0.9953633398754936,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -2.5197860584746934e-06,
+          "physical_observed_rate": -2.5197860549046003e-06,
+          "eigen_residual": 1.6884503545808531e-15,
+          "physical_finite_difference_residual": 1.749333577595166e-13,
+          "shape_difference_share": 0.9940423881074184,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.0015041433037847884,
+          "physical_observed_rate": -0.0015041433037855493,
+          "eigen_residual": 2.124901413825949e-15,
+          "physical_finite_difference_residual": 1.4694159003310258e-13,
+          "shape_difference_share": 0.0018509102296151159,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.00722243598059924,
+          "physical_observed_rate": -0.007222435980602768,
+          "eigen_residual": 1.395188054361159e-11,
+          "physical_finite_difference_residual": 1.39510611187067e-11,
+          "shape_difference_share": 6.855286287341118e-06,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 75,
+      "probe_grid": 125,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 4.675452493715062e-13,
+        "observed_rate": 6.127643742103263e-06,
+        "rate_error": 2.0882394527769674e-15,
+        "imaginary_residual": 5.1767167992060695e-16,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 6.127643744191502e-06,
+        "eigen_residual": 4.673110921334255e-13,
+        "difference_share": 0.9953633398755131,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 2.4424906541753444e-15
+      },
+      "source": {
+        "path": "arm-x-0.014000.npy",
+        "sha256": "3b4524881a006572eeb3196919d3b110327a542a16056cc2a93948869ae53830",
+        "expected_sha256": "3b4524881a006572eeb3196919d3b110327a542a16056cc2a93948869ae53830"
+      },
+      "grid": "N25",
+      "x_target": 0.014000000000000328,
+      "mode_matching": {
+        "permutation": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "overlaps": [
+          0.999989085895148,
+          0.9994288648547787,
+          0.99941480792194,
+          0.999503047918455
+        ],
+        "ambiguous": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mode_overlap_matrix_with_previous": [
+        [
+          0.999989085895148,
+          5.906934534970101e-09,
+          7.537440575169045e-11,
+          7.016406326631978e-05
+        ],
+        [
+          6.027474991900943e-09,
+          0.9994288648547787,
+          0.03374669077337845,
+          7.741232378429344e-13
+        ],
+        [
+          1.2437612588343835e-10,
+          0.033757830637079295,
+          0.99941480792194,
+          2.292176864981954e-14
+        ],
+        [
+          9.647472487921487e-05,
+          2.2926810189921598e-14,
+          9.008991469494632e-13,
+          0.999503047918455
+        ]
+      ],
+      "tracked_overlaps_with_previous": [
+        0.999989085895148,
+        0.9994288648547787,
+        0.99941480792194,
+        0.999503047918455
+      ],
+      "tracked_rates": [
+        6.1276437417490115e-06,
+        -2.5197860584746934e-06,
+        -0.0015041433037847884,
+        -0.00722243598059924
+      ]
+    },
+    {
+      "gain": 0.000857426277458305,
+      "x": 0.0160000000000006,
+      "y": 0.01289227221703969,
+      "z": 0.012892272217331052,
+      "ratio_2x_over_y_plus_z": 1.241053534277118,
+      "product_magnitude": 2.659370926752257e-06,
+      "product_phase": 2.857325131508368e-16,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 9.71445146547012e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 9.71445146547012e-17
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 1.744787543200843e-05,
+          "physical_observed_rate": 1.7447875429559208e-05,
+          "eigen_residual": 2.596517567539756e-15,
+          "physical_finite_difference_residual": 1.8567961352861063e-13,
+          "shape_difference_share": 0.9938988438386023,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -8.779454120921848e-06,
+          "physical_observed_rate": -8.779454120209336e-06,
+          "eigen_residual": 3.1861603481369165e-15,
+          "physical_finite_difference_residual": 1.84541280440009e-13,
+          "shape_difference_share": 0.9855437417707201,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.001693350704814689,
+          "physical_observed_rate": -0.001693350704815239,
+          "eigen_residual": 3.271858976846e-15,
+          "physical_finite_difference_residual": 1.55803636283308e-13,
+          "shape_difference_share": 0.009855760327995539,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.007223076266686279,
+          "physical_observed_rate": -0.007223076266686204,
+          "eigen_residual": 1.2342515191541386e-11,
+          "physical_finite_difference_residual": 1.2342074712424007e-11,
+          "shape_difference_share": 4.056397926898823e-05,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 75,
+      "probe_grid": 125,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 7.505440828915795e-13,
+        "observed_rate": 1.7447875430378153e-05,
+        "rate_error": 1.922436141483727e-15,
+        "imaginary_residual": 5.363048649996475e-16,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 1.7447875428455717e-05,
+        "eigen_residual": 7.505615921324014e-13,
+        "difference_share": 0.9938988438385908,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 3.552713678800501e-15
+      },
+      "source": {
+        "path": "arm-x-0.016000.npy",
+        "sha256": "62934cc8f6f4ce8db292de2f208345bb1f75f902459d9f709b4468d136c4d1c7",
+        "expected_sha256": "62934cc8f6f4ce8db292de2f208345bb1f75f902459d9f709b4468d136c4d1c7"
+      },
+      "grid": "N25",
+      "x_target": 0.0160000000000006,
+      "mode_matching": {
+        "permutation": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "overlaps": [
+          0.9999483652152965,
+          0.9983556157441026,
+          0.9982956724236404,
+          0.998642305125759
+        ],
+        "ambiguous": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mode_overlap_matrix_with_previous": [
+        [
+          0.9999483652152965,
+          2.370733223414892e-10,
+          1.7373974678505438e-11,
+          0.00027321004596088025
+        ],
+        [
+          2.508999422764e-10,
+          0.9983556157441026,
+          0.057192940935947,
+          2.7412452733091563e-14
+        ],
+        [
+          3.091876263514265e-11,
+          0.05723618323575165,
+          0.9982956724236404,
+          5.56368102630489e-13
+        ],
+        [
+          0.00030898352037458563,
+          3.591727474249948e-13,
+          2.462548394366326e-13,
+          0.998642305125759
+        ]
+      ],
+      "tracked_overlaps_with_previous": [
+        0.9999483652152965,
+        0.9983556157441026,
+        0.9982956724236404,
+        0.998642305125759
+      ],
+      "tracked_rates": [
+        1.744787543200843e-05,
+        -8.779454120921848e-06,
+        -0.001693350704814689,
+        -0.007223076266686279
+      ]
+    },
+    {
+      "gain": 0.0011188280558530762,
+      "x": 0.020000000000000535,
+      "y": 0.013625460022498266,
+      "z": 0.013625460022608834,
+      "ratio_2x_over_y_plus_z": 1.4678403493823713,
+      "product_magnitude": 3.7130632165241987e-06,
+      "product_phase": 1.123246890268258e-16,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 9.71445146547012e-17,
+          "independent": 9.71445146547012e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 1.249000902703301e-16
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 4.8913573678532885e-05,
+          "physical_observed_rate": 4.89135736777359e-05,
+          "eigen_residual": 2.1386014285675728e-15,
+          "physical_finite_difference_residual": 2.185845920672114e-13,
+          "shape_difference_share": 0.9898021367502002,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -3.003134918899697e-05,
+          "physical_observed_rate": -3.003134918946544e-05,
+          "eigen_residual": 2.3337803865899324e-15,
+          "physical_finite_difference_residual": 2.1287810099563466e-13,
+          "shape_difference_share": 0.9621463162749905,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.0021903974848554997,
+          "physical_observed_rate": -0.0021903974848518594,
+          "eigen_residual": 2.2230999597144164e-15,
+          "physical_finite_difference_residual": 1.767203598128574e-13,
+          "shape_difference_share": 0.03171791705666098,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.007225252142303851,
+          "physical_observed_rate": -0.007225252142305424,
+          "eigen_residual": 6.36616633307763e-13,
+          "physical_finite_difference_residual": 6.671510701422688e-13,
+          "shape_difference_share": 0.00016599867472474406,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 75,
+      "probe_grid": 125,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 4.814477189902336e-13,
+        "observed_rate": 4.891357367780896e-05,
+        "rate_error": 3.4949257030070235e-15,
+        "imaginary_residual": 6.622255956351497e-16,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 4.891357367431404e-05,
+        "eigen_residual": 4.812673000233808e-13,
+        "difference_share": 0.9898021367502419,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 4.218847493575595e-15
+      },
+      "source": {
+        "path": "arm-x-0.020000.npy",
+        "sha256": "040428917312fa3851b72e1756a2181d93483f77bcf4bb533be68b443acb18ba",
+        "expected_sha256": "040428917312fa3851b72e1756a2181d93483f77bcf4bb533be68b443acb18ba"
+      },
+      "grid": "N25",
+      "x_target": 0.020000000000000535,
+      "mode_matching": {
+        "permutation": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "overlaps": [
+          0.9997316454039149,
+          0.9966396142321852,
+          0.9963383861318945,
+          0.997572750874655
+        ],
+        "ambiguous": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mode_overlap_matrix_with_previous": [
+        [
+          0.9997316454039149,
+          3.209764581504719e-11,
+          5.245175130276676e-12,
+          0.0012301340969124467
+        ],
+        [
+          2.966669117193698e-11,
+          0.9966396142321852,
+          0.08140424796467396,
+          8.958369527960197e-14
+        ],
+        [
+          2.640700229691222e-12,
+          0.08158783481454776,
+          0.9963383861318945,
+          1.3523622326150342e-13
+        ],
+        [
+          0.0004884660336493841,
+          1.45196029678607e-13,
+          4.4190280774902835e-13,
+          0.997572750874655
+        ]
+      ],
+      "tracked_overlaps_with_previous": [
+        0.9997316454039149,
+        0.9966396142321852,
+        0.9963383861318945,
+        0.997572750874655
+      ],
+      "tracked_rates": [
+        4.8913573678532885e-05,
+        -3.003134918899697e-05,
+        -0.0021903974848554997,
+        -0.007225252142303851
+      ]
+    },
+    {
+      "gain": 0.0015511734475072948,
+      "x": 0.02500000000000067,
+      "y": 0.015047436767863636,
+      "z": 0.015047436767876378,
+      "ratio_2x_over_y_plus_z": 1.661412530629924,
+      "product_magnitude": 5.660633832076306e-06,
+      "product_phase": 2.3986865906759415e-16,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 9.020562075079397e-17,
+          "independent": 9.71445146547012e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 1.1102230246251565e-16
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 0.00011061700739234404,
+          "physical_observed_rate": 0.00011061700738181897,
+          "eigen_residual": 5.3613719984093734e-15,
+          "physical_finite_difference_residual": 2.6593719763722096e-13,
+          "shape_difference_share": 0.9822269744967479,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -7.6155624542662e-05,
+          "physical_observed_rate": -7.615562454510833e-05,
+          "eigen_residual": 2.8661992565419395e-15,
+          "physical_finite_difference_residual": 2.499169657184545e-13,
+          "shape_difference_share": 0.9357311565950093,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.0029976675777607653,
+          "physical_observed_rate": -0.002997667577772282,
+          "eigen_residual": 1.878328728778455e-15,
+          "physical_finite_difference_residual": 2.0360295356405332e-13,
+          "shape_difference_share": 0.05492789007007553,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.007229396022842449,
+          "physical_observed_rate": -0.007229396022842985,
+          "eigen_residual": 5.196938508835261e-13,
+          "physical_finite_difference_residual": 5.646952110973009e-13,
+          "shape_difference_share": 0.0003861851196620942,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 75,
+      "probe_grid": 125,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 1.684064977784215e-11,
+        "observed_rate": 0.00011061700738870537,
+        "rate_error": 1.196173151848945e-15,
+        "imaginary_residual": 7.802712080111944e-16,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 0.00011061700738990154,
+        "eigen_residual": 1.684074873058724e-11,
+        "difference_share": 0.9822269744969245,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 2.4424906541753444e-15
+      },
+      "source": {
+        "path": "arm-x-0.025000.npy",
+        "sha256": "44f8977d068613aba4828bdc5974e5c30fbdab474efb907d00a8deda929e61cd",
+        "expected_sha256": "44f8977d068613aba4828bdc5974e5c30fbdab474efb907d00a8deda929e61cd"
+      },
+      "grid": "N25",
+      "x_target": 0.02500000000000067,
+      "mode_matching": {
+        "permutation": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "overlaps": [
+          0.9994639388977338,
+          0.9980610001942489,
+          0.9973277725602389,
+          0.9989708474157026
+        ],
+        "ambiguous": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mode_overlap_matrix_with_previous": [
+        [
+          0.9994639388977338,
+          1.105092454584079e-11,
+          7.559770138446803e-13,
+          0.0024354216080092615
+        ],
+        [
+          1.3508886595610912e-11,
+          0.9980610001942489,
+          0.0608079558999758,
+          1.137585712478531e-13
+        ],
+        [
+          1.4687572989433018e-12,
+          0.06120061093605392,
+          0.9973277725602389,
+          1.4979792579972173e-13
+        ],
+        [
+          0.0007562089224802154,
+          5.930634672593471e-14,
+          2.3500450717361954e-13,
+          0.9989708474157026
+        ]
+      ],
+      "tracked_overlaps_with_previous": [
+        0.9994639388977338,
+        0.9980610001942489,
+        0.9973277725602389,
+        0.9989708474157026
+      ],
+      "tracked_rates": [
+        0.00011061700739234404,
+        -7.6155624542662e-05,
+        -0.0029976675777607653,
+        -0.007229396022842449
+      ]
+    },
+    {
+      "gain": 0.0020891434376774814,
+      "x": 0.03000000000000015,
+      "y": 0.01681652820035133,
+      "z": 0.016816528200363175,
+      "ratio_2x_over_y_plus_z": 1.7839591883991148,
+      "product_magnitude": 8.483868621402365e-06,
+      "product_phase": 1.675295831207734e-16,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 1.0408340855860843e-16,
+          "independent": 1.249000902703301e-16
+        },
+        "5": {
+          "stationary": 1.1796119636642288e-16,
+          "independent": 1.249000902703301e-16
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 0.00020262937995818575,
+          "physical_observed_rate": 0.00020262937996162977,
+          "eigen_residual": 1.19684682925916e-15,
+          "physical_finite_difference_residual": 3.113282411042946e-13,
+          "shape_difference_share": 0.9719661271312585,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -0.00015022144761545064,
+          "physical_observed_rate": -0.00015022144761257244,
+          "eigen_residual": 1.5927579178711418e-15,
+          "physical_finite_difference_residual": 2.907753994933046e-13,
+          "shape_difference_share": 0.9162855700123855,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.0039778087608338675,
+          "physical_observed_rate": -0.003977808760831838,
+          "eigen_residual": 2.4286810189796006e-15,
+          "physical_finite_difference_residual": 2.261386267613199e-13,
+          "shape_difference_share": 0.06909564666030212,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.00723475245258276,
+          "physical_observed_rate": -0.007234752452583408,
+          "eigen_residual": 1.2502468519497972e-13,
+          "physical_finite_difference_residual": 2.934377975780799e-13,
+          "shape_difference_share": 0.0006268667869287558,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 75,
+      "probe_grid": 125,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 9.09280800145566e-12,
+        "observed_rate": 0.0002026293799592533,
+        "rate_error": 9.308417751874298e-16,
+        "imaginary_residual": 9.970159076603955e-16,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 0.00020262937996018415,
+        "eigen_residual": 9.092647313564445e-12,
+        "difference_share": 0.9719661271309292,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 1.9984014443252818e-15
+      },
+      "source": {
+        "path": "arm-x-0.030000.npy",
+        "sha256": "400bd4193ab84f5a65a934ca046f9994148633ba39b7890db2bb6fe7c50245fc",
+        "expected_sha256": "400bd4193ab84f5a65a934ca046f9994148633ba39b7890db2bb6fe7c50245fc"
+      },
+      "grid": "N25",
+      "x_target": 0.03000000000000015,
+      "mode_matching": {
+        "permutation": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "overlaps": [
+          0.9993998312410176,
+          0.9992801733675347,
+          0.9979945973275142,
+          0.9997816078185742
+        ],
+        "ambiguous": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mode_overlap_matrix_with_previous": [
+        [
+          0.9993998312410176,
+          8.359091708615629e-12,
+          3.5599770202045244e-13,
+          0.0030114194159427832
+        ],
+        [
+          9.721977688631521e-12,
+          0.9992801733675347,
+          0.03480090724071584,
+          6.0007744216369896e-15
+        ],
+        [
+          3.485285790440912e-14,
+          0.03538972388670271,
+          0.9979945973275142,
+          8.778568150180632e-15
+        ],
+        [
+          0.0020273942067799587,
+          3.504634733461631e-14,
+          2.0861567681662585e-14,
+          0.9997816078185742
+        ]
+      ],
+      "tracked_overlaps_with_previous": [
+        0.9993998312410176,
+        0.9992801733675347,
+        0.9979945973275142,
+        0.9997816078185742
+      ],
+      "tracked_rates": [
+        0.00020262937995818575,
+        -0.00015022144761545064,
+        -0.0039778087608338675,
+        -0.00723475245258276
+      ]
+    },
+    {
+      "gain": 0.0027259364569147205,
+      "x": 0.03500000000000008,
+      "y": 0.018809109445211636,
+      "z": 0.01880910944521678,
+      "ratio_2x_over_y_plus_z": 1.860800486165786,
+      "product_magnitude": 1.238239093427165e-05,
+      "product_phase": -7.368005443224435e-18,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 1.3877787807814457e-16,
+          "independent": 1.3877787807814457e-16
+        },
+        "5": {
+          "stationary": 1.1102230246251565e-16,
+          "independent": 1.3877787807814457e-16
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 0.00032709915309570015,
+          "physical_observed_rate": 0.0003270991530945218,
+          "eigen_residual": 2.171711022218428e-15,
+          "physical_finite_difference_residual": 3.665450055287171e-13,
+          "shape_difference_share": 0.9595610818705277,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -0.00025922150499146923,
+          "physical_observed_rate": -0.0002592215049873359,
+          "eigen_residual": 2.1740814785895216e-15,
+          "physical_finite_difference_residual": 3.3402438416621397e-13,
+          "shape_difference_share": 0.9021506959281745,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.005100723783772687,
+          "physical_observed_rate": -0.005100723783764122,
+          "eigen_residual": 1.9460290221256335e-14,
+          "physical_finite_difference_residual": 2.5298006744989976e-13,
+          "shape_difference_share": 0.07461164203621715,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.007240731055244476,
+          "physical_observed_rate": -0.007240731055249306,
+          "eigen_residual": 1.2470460849626757e-11,
+          "physical_finite_difference_residual": 1.247273676636649e-11,
+          "shape_difference_share": 0.0008409815134060116,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 75,
+      "probe_grid": 125,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 4.349027503056891e-12,
+        "observed_rate": 0.0003270991530951536,
+        "rate_error": 7.685909200749741e-16,
+        "imaginary_residual": 1.2162988108985592e-15,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 0.0003270991530959222,
+        "eigen_residual": 4.348813178800711e-12,
+        "difference_share": 0.9595610818699193,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 2.220446049250313e-16
+      },
+      "source": {
+        "path": "arm-x-0.035000.npy",
+        "sha256": "34b8694b136852c907778d06fc0d6fddb917c88a0f8429c268e5e1f2a6a9a611",
+        "expected_sha256": "34b8694b136852c907778d06fc0d6fddb917c88a0f8429c268e5e1f2a6a9a611"
+      },
+      "grid": "N25",
+      "x_target": 0.03500000000000008,
+      "mode_matching": {
+        "permutation": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "overlaps": [
+          0.999409233416137,
+          0.999657805682305,
+          0.9971699074496064,
+          0.9999416555323066
+        ],
+        "ambiguous": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mode_overlap_matrix_with_previous": [
+        [
+          0.999409233416137,
+          2.7215507408459572e-14,
+          1.2111074946738465e-13,
+          0.0031237423400263453
+        ],
+        [
+          1.4840056538224095e-13,
+          0.999657805682305,
+          0.020075568260712696,
+          2.6623131867478667e-13
+        ],
+        [
+          9.79381777500149e-14,
+          0.020997510994509437,
+          0.9971699074496064,
+          3.3651553765778885e-13
+        ],
+        [
+          0.0025211444206908753,
+          5.2985637795724405e-14,
+          3.4336726170702825e-13,
+          0.9999416555323066
+        ]
+      ],
+      "tracked_overlaps_with_previous": [
+        0.999409233416137,
+        0.999657805682305,
+        0.9971699074496064,
+        0.9999416555323066
+      ],
+      "tracked_rates": [
+        0.00032709915309570015,
+        -0.00025922150499146923,
+        -0.005100723783772687,
+        -0.007240731055244476
+      ]
+    },
+    {
+      "gain": 0.0034574496169749503,
+      "x": 0.03999999999999974,
+      "y": 0.02095688654434917,
+      "z": 0.020956886544358268,
+      "ratio_2x_over_y_plus_z": 1.908680467174485,
+      "product_magnitude": 1.7567643745316442e-05,
+      "product_phase": 9.421167785299351e-17,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 2.7755575615628914e-16,
+          "independent": 2.498001805406602e-16
+        },
+        "5": {
+          "stationary": 2.7755575615628914e-16,
+          "independent": 2.498001805406602e-16
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 0.0004824700773116142,
+          "physical_observed_rate": 0.0004824700773114312,
+          "eigen_residual": 3.3732127216879893e-15,
+          "physical_finite_difference_residual": 4.267248701531787e-13,
+          "shape_difference_share": 0.9458522183770616,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -0.00040955164853750947,
+          "physical_observed_rate": -0.00040955164852656857,
+          "eigen_residual": 5.6234925165120315e-15,
+          "physical_finite_difference_residual": 3.797129781734952e-13,
+          "shape_difference_share": 0.8913036554378719,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.0063295282019752985,
+          "physical_observed_rate": -0.006329528201981145,
+          "eigen_residual": 1.989741757829103e-13,
+          "physical_finite_difference_residual": 3.448115084955732e-13,
+          "shape_difference_share": 0.07086178819918826,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.007246610262917952,
+          "physical_observed_rate": -0.007246610262921246,
+          "eigen_residual": 2.8463263176183512e-12,
+          "physical_finite_difference_residual": 2.86877940736715e-12,
+          "shape_difference_share": 0.0009943831875806023,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 75,
+      "probe_grid": 125,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 1.8412133970142406e-12,
+        "observed_rate": 0.00048247007731480883,
+        "rate_error": 2.8005484216386822e-15,
+        "imaginary_residual": 1.5848937684092639e-15,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 0.0004824700773176094,
+        "eigen_residual": 1.8407766543012223e-12,
+        "difference_share": 0.94585221837654,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 5.995204332975845e-15
+      },
+      "source": {
+        "path": "arm-x-0.040000.npy",
+        "sha256": "a052577b04f487c5a7d5c69f617bef7f8d3596b095ce1705f784616a2cb840a6",
+        "expected_sha256": "a052577b04f487c5a7d5c69f617bef7f8d3596b095ce1705f784616a2cb840a6"
+      },
+      "grid": "N25",
+      "x_target": 0.03999999999999974,
+      "mode_matching": {
+        "permutation": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "overlaps": [
+          0.9994706347931896,
+          0.9997752117756278,
+          0.9941151232548547,
+          0.9999541229824157
+        ],
+        "ambiguous": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mode_overlap_matrix_with_previous": [
+        [
+          0.9994706347931896,
+          1.9063096743244645e-12,
+          8.568205823664132e-14,
+          0.002836981635680996
+        ],
+        [
+          1.2661348342381598e-12,
+          0.9997752117756278,
+          0.010801763220414694,
+          4.169678925053377e-14
+        ],
+        [
+          9.57043689089887e-14,
+          0.012358903599540033,
+          0.9941151232548547,
+          3.3906558116747476e-13
+        ],
+        [
+          0.002416744842647141,
+          2.4563516368494853e-13,
+          5.91109626524311e-13,
+          0.9999541229824157
+        ]
+      ],
+      "tracked_overlaps_with_previous": [
+        0.9994706347931896,
+        0.9997752117756278,
+        0.9941151232548547,
+        0.9999541229824157
+      ],
+      "tracked_rates": [
+        0.0004824700773116142,
+        -0.00040955164853750947,
+        -0.0063295282019752985,
+        -0.007246610262917952
+      ]
+    },
+    {
+      "gain": 0.003703196929453915,
+      "x": 0.04155116271336972,
+      "y": 0.021647945522809683,
+      "z": 0.021647945522815404,
+      "ratio_2x_over_y_plus_z": 1.9194044381524897,
+      "product_magnitude": 1.9472268696140996e-05,
+      "product_phase": -2.3214370157914475e-16,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 5.509481759702339e-15,
+          "independent": 5.4817261840867104e-15
+        },
+        "5": {
+          "stationary": 5.509481759702339e-15,
+          "independent": 5.502542865798432e-15
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 0.0005363151992057169,
+          "physical_observed_rate": 0.0005363151992048287,
+          "eigen_residual": 1.989138298604263e-15,
+          "physical_finite_difference_residual": 4.4932712909667754e-13,
+          "shape_difference_share": 0.9414722456192519,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -0.00046545305379452895,
+          "physical_observed_rate": -0.00046545305379802257,
+          "eigen_residual": 5.278812280487606e-15,
+          "physical_finite_difference_residual": 3.919880042206199e-13,
+          "shape_difference_share": 0.8883660988916396,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.006723253282628128,
+          "physical_observed_rate": -0.00672325328262352,
+          "eigen_residual": 5.262271314958273e-13,
+          "physical_finite_difference_residual": 5.999323723478724e-13,
+          "shape_difference_share": 0.06730658118753922,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.00724830061432169,
+          "physical_observed_rate": -0.007248300614326324,
+          "eigen_residual": 1.2956222583385771e-12,
+          "physical_finite_difference_residual": 1.3466142787627803e-12,
+          "shape_difference_share": 0.0010266896905623691,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 93,
+      "probe_grid": 155,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 5.3918202904009e-12,
+        "observed_rate": 0.0005363151992057264,
+        "rate_error": 1.5638532135930916e-15,
+        "imaginary_residual": 1.4372951171351353e-15,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 0.0005363151992041626,
+        "eigen_residual": 5.39243601053529e-12,
+        "difference_share": 0.9414722456194247,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 1.5543122344752192e-15
+      },
+      "source": {
+        "path": "positive-match-alpha-4-n31.npy",
+        "sha256": "f65ccfc0148ea197a7c23bd7869f1c9e9979bfacbce8a9bfefb791f088ed4be2",
+        "expected_sha256": "f65ccfc0148ea197a7c23bd7869f1c9e9979bfacbce8a9bfefb791f088ed4be2"
+      },
+      "grid": "N31",
+      "alpha": 4.0,
+      "mode_matching": {
+        "permutation": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "overlaps": [
+          0.9999542253167102,
+          0.999980865032944,
+          0.9989675687065774,
+          0.9999947576326389
+        ],
+        "ambiguous": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mode_overlap_matrix_with_previous": [
+        [
+          0.9999542253167102,
+          1.5795122100450282e-12,
+          2.008672091505237e-13,
+          0.0009461702005933406
+        ],
+        [
+          1.6039619177114772e-12,
+          0.999980865032944,
+          0.0019849100850906297,
+          1.1492597238454971e-13
+        ],
+        [
+          1.6811394941071423e-13,
+          0.002502430860478806,
+          0.9989675687065774,
+          5.53449430382158e-13
+        ],
+        [
+          0.0005028820441308011,
+          1.9852492588214032e-13,
+          1.5369556755767677e-12,
+          0.9999947576326389
+        ]
+      ],
+      "tracked_overlaps_with_previous": [
+        0.9999542253167102,
+        0.999980865032944,
+        0.9989675687065774,
+        0.9999947576326389
+      ],
+      "tracked_rates": [
+        0.0005363151992057169,
+        -0.00046545305379452895,
+        -0.006723253282628128,
+        -0.00724830061432169
+      ]
+    },
+    {
+      "gain": 0.006998253351922062,
+      "x": 0.05870278858653799,
+      "y": 0.029827372896331486,
+      "z": 0.02982737289632837,
+      "ratio_2x_over_y_plus_z": 1.9680844434596854,
+      "product_magnitude": 5.222623753558465e-05,
+      "product_phase": 4.171125845656286e-17,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 1.0824674490095276e-15,
+          "independent": 1.1102230246251565e-15
+        },
+        "5": {
+          "stationary": 9.992007221626409e-16,
+          "independent": 1.1379786002407855e-15
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 0.0012464707301653721,
+          "physical_observed_rate": 0.0012464707301617136,
+          "eigen_residual": 3.3933261739419594e-15,
+          "physical_finite_difference_residual": 6.778126913054658e-13,
+          "shape_difference_share": 0.8953470740442909,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -0.0014087563231500733,
+          "physical_observed_rate": -0.001408756323147258,
+          "eigen_residual": 2.982152765841298e-15,
+          "physical_finite_difference_residual": 5.531598446252695e-13,
+          "shape_difference_share": 0.8604654426038361,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.0072574132524392265,
+          "physical_observed_rate": -0.0072574132524406455,
+          "eigen_residual": 1.6069590229432333e-15,
+          "physical_finite_difference_residual": 4.805575450023011e-13,
+          "shape_difference_share": 0.0009453638598993377,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.010164515411732356,
+          "physical_observed_rate": -0.010164515411748414,
+          "eigen_residual": 4.9950941216203014e-12,
+          "physical_finite_difference_residual": 5.024789877487683e-12,
+          "shape_difference_share": 0.0002711115499007496,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 93,
+      "probe_grid": 155,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 1.844618301381474e-13,
+        "observed_rate": 0.001246470730162361,
+        "rate_error": 1.9008232488015864e-15,
+        "imaginary_residual": 2.9894849106685724e-15,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 0.001246470730164262,
+        "eigen_residual": 1.8305858584289803e-13,
+        "difference_share": 0.8953470740441878,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 1.1102230246251565e-15
+      },
+      "source": {
+        "path": "positive-match-alpha-6-n31.npy",
+        "sha256": "816fdbe438117dcbeebf58000445a3c8fa741c067c5d6276cf8211142933ddd4",
+        "expected_sha256": "816fdbe438117dcbeebf58000445a3c8fa741c067c5d6276cf8211142933ddd4"
+      },
+      "grid": "N31",
+      "alpha": 6.0,
+      "mode_matching": {
+        "permutation": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "overlaps": [
+          0.9962350505498527,
+          0.9975970538838554,
+          0.6473520086527681,
+          0.999145542133872
+        ],
+        "ambiguous": [
+          false,
+          false,
+          true,
+          false
+        ]
+      },
+      "mode_overlap_matrix_with_previous": [
+        [
+          0.9962350505498527,
+          1.7999344554967336e-12,
+          0.0032806064620571965,
+          3.9176778141025714e-14
+        ],
+        [
+          1.786632202859656e-12,
+          0.9975970538838554,
+          1.6275137704538367e-13,
+          0.03292408026137658
+        ],
+        [
+          3.3050276924961874e-15,
+          0.00734133600723256,
+          1.1437166318184477e-12,
+          0.6473520086527681
+        ],
+        [
+          0.004443302127518576,
+          1.4478880334262145e-13,
+          0.999145542133872,
+          8.612539934699237e-13
+        ]
+      ],
+      "tracked_overlaps_with_previous": [
+        0.9962350505498527,
+        0.9975970538838554,
+        0.6473520086527681,
+        0.999145542133872
+      ],
+      "tracked_rates": [
+        0.0012464707301653721,
+        -0.0014087563231500733,
+        -0.010164515411732356,
+        -0.0072574132524392265
+      ]
+    },
+    {
+      "gain": 0.011553728575541886,
+      "x": 0.07661754988386256,
+      "y": 0.039029784022542514,
+      "z": 0.039029784024086356,
+      "ratio_2x_over_y_plus_z": 1.9630533911767252,
+      "product_magnitude": 0.00011671335569344626,
+      "product_phase": 3.096929044532212e-16,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 7.743805596760467e-15,
+          "independent": 7.688294445529209e-15
+        },
+        "5": {
+          "stationary": 7.632783294297951e-15,
+          "independent": 7.716050021144838e-15
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 0.002023942740064788,
+          "physical_observed_rate": 0.0020239427400598788,
+          "eigen_residual": 1.5165627439663593e-15,
+          "physical_finite_difference_residual": 8.953395663146609e-13,
+          "shape_difference_share": 0.8580060635813407,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -0.0029921590803004827,
+          "physical_observed_rate": -0.002992159080308721,
+          "eigen_residual": 1.1834448048901816e-15,
+          "physical_finite_difference_residual": 7.063476326845743e-13,
+          "shape_difference_share": 0.8253627330246336,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.007243036414174897,
+          "physical_observed_rate": -0.007243036414170936,
+          "eigen_residual": 4.647532637620871e-15,
+          "physical_finite_difference_residual": 5.926998992233852e-13,
+          "shape_difference_share": 0.0004965563602132458,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.01209122781511962,
+          "physical_observed_rate": -0.012091227815110947,
+          "eigen_residual": 7.738109833675936e-12,
+          "physical_finite_difference_residual": 7.752051510914788e-12,
+          "shape_difference_share": 0.03057553867921701,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 93,
+      "probe_grid": 155,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 1.5376486275758775e-11,
+        "observed_rate": 0.0020239427400592404,
+        "rate_error": 4.888450755302642e-15,
+        "imaginary_residual": 4.476894917905129e-15,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 0.002023942740054352,
+        "eigen_residual": 1.5376746773545522e-11,
+        "difference_share": 0.8580060635797861,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 1.0436096431476471e-14
+      },
+      "source": {
+        "path": "positive-match-alpha-8-n31.npy",
+        "sha256": "d53f8e39abd4a0766b4fd2e2f402565411e0fd0015e89d7f5aea02f89809e54c",
+        "expected_sha256": "d53f8e39abd4a0766b4fd2e2f402565411e0fd0015e89d7f5aea02f89809e54c"
+      },
+      "grid": "N31",
+      "alpha": 8.0,
+      "mode_matching": {
+        "permutation": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "overlaps": [
+          0.9979661820018559,
+          0.9959087212122795,
+          0.9453773899760921,
+          0.9990095906068415
+        ],
+        "ambiguous": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mode_overlap_matrix_with_previous": [
+        [
+          0.9979661820018559,
+          1.6948734760493037e-11,
+          0.0025028329557035814,
+          2.4912997012571658e-11
+        ],
+        [
+          2.2319449023353033e-11,
+          0.9959087212122795,
+          1.8476639814489493e-11,
+          0.05876373439035153
+        ],
+        [
+          1.6536682179851825e-11,
+          0.04513732922694194,
+          7.025266219456983e-12,
+          0.9453773899760921
+        ],
+        [
+          0.0016274226777377636,
+          1.4373774197794231e-11,
+          0.9990095906068415,
+          2.3534051823200647e-11
+        ]
+      ],
+      "tracked_overlaps_with_previous": [
+        0.9979661820018559,
+        0.9959087212122795,
+        0.9453773899760921,
+        0.9990095906068415
+      ],
+      "tracked_rates": [
+        0.002023942740064788,
+        -0.0029921590803004827,
+        -0.01209122781511962,
+        -0.007243036414174897
+      ]
+    },
+    {
+      "gain": 0.017199455747998037,
+      "x": 0.09439873772126053,
+      "y": 0.048509326913384374,
+      "z": 0.04850932703953075,
+      "ratio_2x_over_y_plus_z": 1.945991494936096,
+      "product_magnitude": 0.00022213484313283823,
+      "product_phase": 3.198036340612914e-17,
+      "parity_residual": 0.0,
+      "residuals": {
+        "3": {
+          "stationary": 4.884981308350689e-15,
+          "independent": 4.954370247389761e-15
+        },
+        "5": {
+          "stationary": 4.8780424144467815e-15,
+          "independent": 4.954370247389761e-15
+        }
+      },
+      "spectrum": [
+        {
+          "rank_by_even_sector_rate": 1,
+          "rate": 0.0026582056748269967,
+          "physical_observed_rate": 0.0026582056747957014,
+          "eigen_residual": 6.096619043618349e-15,
+          "physical_finite_difference_residual": 1.1366125314841198e-12,
+          "shape_difference_share": 0.8292074434190613,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 2,
+          "rate": -0.00485489921529747,
+          "physical_observed_rate": -0.004854899215319499,
+          "eigen_residual": 1.3881770157124816e-15,
+          "physical_finite_difference_residual": 9.675068131835268e-13,
+          "shape_difference_share": 0.7677522651108819,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 3,
+          "rate": -0.007209800866027627,
+          "physical_observed_rate": -0.007209800866044353,
+          "eigen_residual": 3.768710393064346e-15,
+          "physical_finite_difference_residual": 7.145374806701483e-13,
+          "shape_difference_share": 0.00016975127434033508,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_even_sector_rate": 4,
+          "rate": -0.013650630596282576,
+          "physical_observed_rate": -0.01365063059629656,
+          "eigen_residual": 3.640183400734133e-12,
+          "physical_finite_difference_residual": 3.769153848298928e-12,
+          "shape_difference_share": 0.07850739217697209,
+          "inversion_even_leak": 0.0,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "spectrum_grid": 93,
+      "probe_grid": 155,
+      "independent_shape_crosscheck": {
+        "finite_difference_residual": 1.4592293021262545e-12,
+        "observed_rate": 0.0026582056748186257,
+        "rate_error": 2.3757038003502373e-15,
+        "imaginary_residual": 6.917520967933103e-15,
+        "max_perturbation": 0.0002,
+        "phase_pairs": 3,
+        "richardson_ratio": 2,
+        "rate": 0.0026582056748210015,
+        "eigen_residual": 1.4591486306976846e-12,
+        "difference_share": 0.8292074434192022,
+        "sign": "positive",
+        "rate_difference_from_measured_first_mode": 5.995204332975845e-15
+      },
+      "source": {
+        "path": "positive-match-alpha-10-n31.npy",
+        "sha256": "7bc30b0d058fd57a69ce4e2eef12a453b9aeb95882fab7ce10c683a11917ddef",
+        "expected_sha256": "7bc30b0d058fd57a69ce4e2eef12a453b9aeb95882fab7ce10c683a11917ddef"
+      },
+      "grid": "N31",
+      "alpha": 10.0,
+      "mode_matching": {
+        "permutation": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "overlaps": [
+          0.9984870594879558,
+          0.9931634801956666,
+          0.9839811335811117,
+          0.9991851271788056
+        ],
+        "ambiguous": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mode_overlap_matrix_with_previous": [
+        [
+          0.9984870594879558,
+          7.243816889639793e-10,
+          0.004482533858136571,
+          2.723634541425962e-09
+        ],
+        [
+          1.3303333450576278e-09,
+          0.9931634801956666,
+          2.4712105353577943e-09,
+          0.08354156615027292
+        ],
+        [
+          3.765481370720386e-10,
+          0.07250622560294281,
+          4.861661826967897e-10,
+          0.9839811335811117
+        ],
+        [
+          0.0037840973201185867,
+          2.1309605752607534e-09,
+          0.9991851271788056,
+          1.8868718922927276e-09
+        ]
+      ],
+      "tracked_overlaps_with_previous": [
+        0.9984870594879558,
+        0.9931634801956666,
+        0.9839811335811117,
+        0.9991851271788056
+      ],
+      "tracked_rates": [
+        0.0026582056748269967,
+        -0.00485489921529747,
+        -0.013650630596282576,
+        -0.007209800866027627
+      ]
+    }
+  ],
+  "real_rate_sign_change_brackets": [],
+  "conclusion": "The independently cross-checked first tracked mode has measured sign positive over the reported gain range; this is sampled evidence only, not a full stability result or global branch claim.",
+  "limits": [
+    "Eight N25 and four N31 measured fields are finite samples, not a continuous branch.",
+    "Four leading compressed rates are not a complete spectrum; separated amplitude modes are not identified by eigenvalue order alone.",
+    "Centered Fourier padding is used only for cross-resolution shape overlap.",
+    "3N stationary and independent 5N residuals and 5N physical probes are finite-model controls; no continuum or global stability claim follows."
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; python tools/bressloff_positive_even.py --input-base $FIGURE38_BASE --odd-report reports/bressloff-odd-onset.json --positive-report reports/bressloff-positive-match.json --work-dir $FIGURE38_BASE/Figure38-122/positive_even --status $FIGURE38_BASE/Figure38-122/positive_even/status.txt --out reports/bressloff-positive-even.json --pause-marker $FIGURE38_BASE/Figure38-122/PAUSE"
+}

@@ -1,0 +1,624 @@
+{
+  "format": "bressloff-hexagon-junction-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded local positive-product hexagon-junction projection diagnostic",
+  "public_claim_level": "finite-grid local branch-identity diagnostic; no global connection claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "kernel": "finite",
+  "kind": "even",
+  "cell_degrees": 120,
+  "m": 48,
+  "bias": 0.01,
+  "aperture_nodes": 96,
+  "excess_convention": "mu / mu_c - 1",
+  "junction_excess_reference": 0.0007097290827631816,
+  "fields": {
+    "equal_n19": "Figure38-122/hexagon_junction/equal-center-n19.npy",
+    "equal_n25": "Figure38-122/hexagon_junction/equal-center-n25.npy"
+  },
+  "inputs": {
+    "n19": {
+      "source_report": "reports/bressloff-continuation.json",
+      "generator": "tools/bressloff_connection.py:near",
+      "cache_directory": "Figure38-122/hexagon_junction/near-cache-n19",
+      "states": 47,
+      "cache_reused": true
+    },
+    "n25": {
+      "source_report": "reports/bressloff-continuation.json",
+      "generator": "tools/bressloff_connection.py:near",
+      "cache_directory": "Figure38-122/hexagon_junction/near-cache-n25",
+      "states": 47,
+      "cache_reused": true
+    }
+  },
+  "cases": [
+    {
+      "excess": 0.0007097290827631816,
+      "stationary": {
+        "x": 0.012728947957300254,
+        "y": 0.012728947957323095,
+        "z": 0.01272894795727108,
+        "product": 2.062421999555013e-06,
+        "ratio": 1.000000000000249,
+        "residual_3n": 6.175615574477433e-15,
+        "residual_5n": 6.196432256189155e-15,
+        "parity": 0.0
+      },
+      "solve_residual": 6.175615574477433e-15,
+      "shape_modes": [
+        {
+          "rate": -1.8095944935351703e-12,
+          "residual": 4.695856359436147e-16,
+          "parity": "even",
+          "parity_even_residual": 1.7939402181827455e-16,
+          "parity_odd_residual": 2.0000000000000004,
+          "difference_share": 0.9961179071799687
+        },
+        {
+          "rate": -1.809805472369288e-12,
+          "residual": 4.83394266731199e-16,
+          "parity": "even",
+          "parity_even_residual": 2.0194373821005087e-16,
+          "parity_odd_residual": 2.0,
+          "difference_share": 0.9961179071799959
+        }
+      ],
+      "shape_rate_split": 2.109788341176602e-16,
+      "full_modes": [
+        {
+          "rate": 3.527017209890149e-16,
+          "residual": 4.886461359410822e-16,
+          "parity": "even",
+          "parity_even_residual": 0.9999999999594111,
+          "parity_odd_residual": 1.0000000001217673,
+          "difference_share": 0.9961179072005857
+        },
+        {
+          "rate": 2.312399869045871e-16,
+          "residual": 5.398009503552579e-16,
+          "parity": "even",
+          "parity_even_residual": 0.9999999998750853,
+          "parity_odd_residual": 1.0000000003747438,
+          "difference_share": 0.9961179071842118
+        },
+        {
+          "rate": -1.8095434675820892e-12,
+          "residual": 6.493822049415061e-16,
+          "parity": "even",
+          "parity_even_residual": 1.0166668360042631e-05,
+          "parity_odd_residual": 1.9999999999224796,
+          "difference_share": 0.9961179071799824
+        },
+        {
+          "rate": -1.809786749955846e-12,
+          "residual": 5.225512317676316e-16,
+          "parity": "even",
+          "parity_even_residual": 1.8575572444607905e-05,
+          "parity_odd_residual": 1.9999999997412115,
+          "difference_share": 0.99611790718
+        },
+        {
+          "rate": -3.9769474117409536e-05,
+          "residual": 6.774181460055859e-16,
+          "parity": "even",
+          "parity_even_residual": 1.0,
+          "parity_odd_residual": 1.0,
+          "difference_share": 0.9960460103665841
+        },
+        {
+          "rate": -0.0014081675049633835,
+          "residual": 6.665812965888588e-16,
+          "parity": "even",
+          "parity_even_residual": 2.4151653329623635e-14,
+          "parity_odd_residual": 2.0,
+          "difference_share": 2.4711471952555426e-24
+        },
+        {
+          "rate": -0.007222216498267068,
+          "residual": 5.647447513835779e-16,
+          "parity": "even",
+          "parity_even_residual": 9.010873638262665e-14,
+          "parity_odd_residual": 2.0000000000000004,
+          "difference_share": 1.1400034550113131e-26
+        },
+        {
+          "rate": -0.007386448478150011,
+          "residual": 5.895899577065963e-16,
+          "parity": "even",
+          "parity_even_residual": 1.0,
+          "parity_odd_residual": 1.0,
+          "difference_share": 0.003097932386396362
+        }
+      ],
+      "translation_modes": [
+        {
+          "rate_residual": 2.8496499847934167e-13,
+          "inversion_even_leak": 0.0
+        },
+        {
+          "rate_residual": 2.8494862155185357e-13,
+          "inversion_even_leak": 0.0
+        }
+      ],
+      "field": {
+        "path": "Figure38-122/hexagon_junction/equal-center-n19.npy",
+        "sha256": "f8b478599997ecba46a0826b52a6c4778089cb8846b3f5535afc7360065dc21a",
+        "shape": [
+          19,
+          19,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "n": 19,
+      "tangent_pairs": [
+        {
+          "label": "outer",
+          "minus_ratio": 0.995,
+          "plus_ratio": 1.005,
+          "paired_dot": -0.9999974190847647,
+          "centered_residual": 1.1803532732271789e-08
+        },
+        {
+          "label": "inner",
+          "minus_ratio": 0.9975,
+          "plus_ratio": 1.0025,
+          "paired_dot": -0.999999354772205,
+          "centered_residual": 2.9569076303352413e-09
+        }
+      ]
+    },
+    {
+      "excess": 0.0007097290827631816,
+      "stationary": {
+        "x": 0.01272894795729981,
+        "y": 0.012728947957300077,
+        "z": 0.01272894795730003,
+        "product": 2.0624219995559024e-06,
+        "ratio": 0.9999999999999809,
+        "residual_3n": 9.409140133698202e-15,
+        "residual_5n": 9.43689570931383e-15,
+        "parity": 0.0
+      },
+      "solve_residual": 9.409140133698202e-15,
+      "shape_modes": [
+        {
+          "rate": -1.8097512838463323e-12,
+          "residual": 5.223849081846659e-16,
+          "parity": "even",
+          "parity_even_residual": 1.994869965243329e-16,
+          "parity_odd_residual": 2.0,
+          "difference_share": 0.9961179071799866
+        },
+        {
+          "rate": -1.809985999983326e-12,
+          "residual": 4.549005085659746e-16,
+          "parity": "even",
+          "parity_even_residual": 1.7687036043416457e-16,
+          "parity_odd_residual": 2.0,
+          "difference_share": 0.9961179071799798
+        }
+      ],
+      "shape_rate_split": 2.347161369937859e-16,
+      "full_modes": [
+        {
+          "rate": 4.455158419622514e-17,
+          "residual": 5.664614512362854e-16,
+          "parity": "even",
+          "parity_even_residual": 0.9999999999346662,
+          "parity_odd_residual": 1.000000000196002,
+          "difference_share": 0.9961179071968155
+        },
+        {
+          "rate": -4.205101400600384e-18,
+          "residual": 4.216518160242723e-16,
+          "parity": "even",
+          "parity_even_residual": 0.9999999999524926,
+          "parity_odd_residual": 1.0000000001425229,
+          "difference_share": 0.9961179071509659
+        },
+        {
+          "rate": -1.8097729338197456e-12,
+          "residual": 5.836502217857441e-16,
+          "parity": "even",
+          "parity_even_residual": 1.7869780403761027e-05,
+          "parity_odd_residual": 1.9999999997605034,
+          "difference_share": 0.9961179071799862
+        },
+        {
+          "rate": -1.8099572957427925e-12,
+          "residual": 5.455113481765524e-16,
+          "parity": "even",
+          "parity_even_residual": 1.7388701047337823e-05,
+          "parity_odd_residual": 1.9999999997732252,
+          "difference_share": 0.996117907179986
+        },
+        {
+          "rate": -3.9769474117665726e-05,
+          "residual": 6.784854963937931e-16,
+          "parity": "even",
+          "parity_even_residual": 1.0,
+          "parity_odd_residual": 1.0,
+          "difference_share": 0.992068872280968
+        },
+        {
+          "rate": -0.0014081675049637166,
+          "residual": 6.793917740108723e-16,
+          "parity": "even",
+          "parity_even_residual": 2.2862028822859076e-14,
+          "parity_odd_residual": 2.0,
+          "difference_share": 3.5119882994034717e-28
+        },
+        {
+          "rate": -0.007222216498267203,
+          "residual": 6.197914261158125e-16,
+          "parity": "even",
+          "parity_even_residual": 2.736069852763301e-13,
+          "parity_odd_residual": 2.0,
+          "difference_share": 1.6964379992217775e-27
+        },
+        {
+          "rate": -0.007386448478150842,
+          "residual": 5.465485334541009e-16,
+          "parity": "even",
+          "parity_even_residual": 0.9999999999999999,
+          "parity_odd_residual": 1.0,
+          "difference_share": 0.006442100365232827
+        }
+      ],
+      "translation_modes": [
+        {
+          "rate_residual": 7.764995643109098e-13,
+          "inversion_even_leak": 6.543513179165312e-16
+        },
+        {
+          "rate_residual": 7.764853569667746e-13,
+          "inversion_even_leak": 6.619956153331029e-16
+        }
+      ],
+      "field": {
+        "path": "Figure38-122/hexagon_junction/equal-center-n25.npy",
+        "sha256": "358134e286df6ba3e8e846cfa1539fbfbaeb97fa8f0dc39bfd4c905a5294c706",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "n": 25,
+      "tangent_pairs": [
+        {
+          "label": "outer",
+          "minus_ratio": 0.995,
+          "plus_ratio": 1.005,
+          "paired_dot": -0.9999974190844552,
+          "centered_residual": 1.1803564704796496e-08
+        },
+        {
+          "label": "inner",
+          "minus_ratio": 0.9975,
+          "plus_ratio": 1.0025,
+          "paired_dot": -0.9999993547722841,
+          "centered_residual": 2.95709789057202e-09
+        }
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "ratio": 0.995,
+      "side": "less_than_one",
+      "excess": 0.0007076207575131192,
+      "stationary": {
+        "x": 0.012667431333443354,
+        "y": 0.012731086767584485,
+        "z": 0.012731086766975076,
+        "product": 2.05314449445665e-06,
+        "ratio": 0.9949999999999979,
+        "residual_3n": 8.239936510889834e-17,
+        "residual_5n": 6.938893903907228e-17,
+        "parity": 0.0
+      },
+      "same_gain_equal_residual_3n": 6.099287741534454e-15,
+      "same_gain_equal_residual_5n": 6.099287741534454e-15,
+      "ordinary_projection": [
+        0.004933982751466405,
+        0.008344876962582468
+      ],
+      "weighted_projection": [
+        0.004933982429272161,
+        0.008344876417653397
+      ],
+      "amplitude_invariant": 0.009694387928714613,
+      "critical_subspace_share": 0.9999993526678518,
+      "field": {
+        "path": "Figure38-122/hexagon_junction/branch-r0.995-n19.npy",
+        "sha256": "6e40c5563b25bf45224acda59a5a62275ea38c78fd08a391d3038b0b442afb49",
+        "shape": [
+          19,
+          19,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "n": 19
+    },
+    {
+      "ratio": 0.9975,
+      "side": "less_than_one",
+      "excess": 0.0007086706540926528,
+      "stationary": {
+        "x": 0.012698164856137546,
+        "y": 0.012729989831022925,
+        "z": 0.012729989830405691,
+        "product": 2.057771151934448e-06,
+        "ratio": 0.9975000000000019,
+        "residual_3n": 5.689893001203927e-15,
+        "residual_5n": 5.703770789011742e-15,
+        "parity": 0.0
+      },
+      "same_gain_equal_residual_3n": 6.175615574477433e-15,
+      "same_gain_equal_residual_5n": 6.161737786669619e-15,
+      "ordinary_projection": [
+        0.0024667881277345067,
+        0.004172094801422707
+      ],
+      "weighted_projection": [
+        0.0024667880469116847,
+        0.004172094664726617
+      ],
+      "amplitude_invariant": 0.004846794683003427,
+      "critical_subspace_share": 0.9999998384307965,
+      "field": {
+        "path": "Figure38-122/hexagon_junction/branch-r0.9975-n19.npy",
+        "sha256": "28b9a65b4901047626fbedc85a8f49bc444b72ec8e618d3f2809a8022623adeb",
+        "shape": [
+          19,
+          19,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "n": 19
+    },
+    {
+      "ratio": 1.0025,
+      "side": "greater_than_one",
+      "excess": 0.0007107961055309274,
+      "stationary": {
+        "x": 0.012759781369584148,
+        "y": 0.012727961466237236,
+        "z": 0.012727961465601463,
+        "product": 2.0670973809276877e-06,
+        "ratio": 1.0025,
+        "residual_3n": 9.71445146547012e-17,
+        "residual_5n": 7.632783294297951e-17,
+        "parity": 0.0
+      },
+      "same_gain_equal_residual_3n": 6.25888230132432e-15,
+      "same_gain_equal_residual_5n": 6.2450045135165055e-15,
+      "ordinary_projection": [
+        -0.0024664140952890875,
+        -0.004171461898370303
+      ],
+      "weighted_projection": [
+        -0.0024664141766665925,
+        -0.004171462036004495
+      ],
+      "amplitude_invariant": 0.004846059518721975,
+      "critical_subspace_share": 0.9999998389549885,
+      "field": {
+        "path": "Figure38-122/hexagon_junction/branch-r1.0025-n19.npy",
+        "sha256": "b16e48abfca041331bf1a94bf15d21798cc2c9f4fb89ce152df10908d6a785ab",
+        "shape": [
+          19,
+          19,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "n": 19
+    },
+    {
+      "ratio": 1.005,
+      "side": "greater_than_one",
+      "excess": 0.0007118716687586858,
+      "stationary": {
+        "x": 0.012790664779064688,
+        "y": 0.01272702963123355,
+        "z": 0.012727029630586672,
+        "product": 2.0717971315682016e-06,
+        "ratio": 1.0050000000000021,
+        "residual_3n": 5.745404152435185e-15,
+        "residual_5n": 5.7592819402429996e-15,
+        "parity": 0.0
+      },
+      "same_gain_equal_residual_3n": 2.3592239273284576e-15,
+      "same_gain_equal_residual_5n": 2.3592239273284576e-15,
+      "ordinary_projection": [
+        -0.004932488125126733,
+        -0.008342345314970053
+      ],
+      "weighted_projection": [
+        -0.004932488451735416,
+        -0.008342345867365061
+      ],
+      "amplitude_invariant": 0.009691448006294984,
+      "critical_subspace_share": 0.9999993568695021,
+      "field": {
+        "path": "Figure38-122/hexagon_junction/branch-r1.005-n19.npy",
+        "sha256": "8f762855465b823f123f18b7893c617d633bbaf350e7146f1f768e6c4276f366",
+        "shape": [
+          19,
+          19,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "n": 19
+    },
+    {
+      "ratio": 0.995,
+      "side": "less_than_one",
+      "excess": 0.0007076207567006605,
+      "stationary": {
+        "x": 0.012667431326125604,
+        "y": 0.012731086760283675,
+        "z": 0.012731086759566693,
+        "product": 2.053144490898431e-06,
+        "ratio": 0.9950000000000035,
+        "residual_3n": 8.326672684688674e-17,
+        "residual_5n": 8.326672684688674e-17,
+        "parity": 0.0
+      },
+      "same_gain_equal_residual_3n": 9.256484467812243e-15,
+      "same_gain_equal_residual_5n": 9.284240043427872e-15,
+      "ordinary_projection": [
+        0.007513859033332352,
+        0.010307845660964326
+      ],
+      "weighted_projection": [
+        0.007513858542669324,
+        0.010307844987850985
+      ],
+      "amplitude_invariant": 0.012755773584657704,
+      "critical_subspace_share": 0.9999993526678733,
+      "field": {
+        "path": "Figure38-122/hexagon_junction/branch-r0.995-n25.npy",
+        "sha256": "7109a87bcf4a0253629b6d1c1cc2cf1a2528137f0cbd335ddaa877e956c4d5b5",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "n": 25
+    },
+    {
+      "ratio": 0.9975,
+      "side": "less_than_one",
+      "excess": 0.0007086706514669677,
+      "stationary": {
+        "x": 0.012698164832461492,
+        "y": 0.012729989807340423,
+        "z": 0.0127299898066176,
+        "product": 2.057771140424178e-06,
+        "ratio": 0.9974999999999943,
+        "residual_3n": 5.745404152435185e-15,
+        "residual_5n": 5.689893001203927e-15,
+        "parity": 0.0
+      },
+      "same_gain_equal_residual_3n": 9.381384558082573e-15,
+      "same_gain_equal_residual_5n": 9.409140133698202e-15,
+      "ordinary_projection": [
+        0.003756620088555654,
+        0.005153498235875677
+      ],
+      "weighted_projection": [
+        0.0037566199654719226,
+        0.005153498067023928
+      ],
+      "amplitude_invariant": 0.00637736141024747,
+      "critical_subspace_share": 0.999999838430866,
+      "field": {
+        "path": "Figure38-122/hexagon_junction/branch-r0.9975-n25.npy",
+        "sha256": "4d1e0e569ab959dcf3449eebb8de067aff4ab5d10a26048b1becb00a123033a8",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "n": 25
+    },
+    {
+      "ratio": 1.0025,
+      "side": "greater_than_one",
+      "excess": 0.0007107961085649881,
+      "stationary": {
+        "x": 0.012759781397001768,
+        "y": 0.012727961493636001,
+        "z": 0.012727961492901195,
+        "product": 2.067097394252734e-06,
+        "ratio": 1.0024999999999997,
+        "residual_3n": 6.938893903907228e-17,
+        "residual_5n": 9.71445146547012e-17,
+        "parity": 0.0
+      },
+      "same_gain_equal_residual_3n": 9.520162436160717e-15,
+      "same_gain_equal_residual_5n": 9.547918011776346e-15,
+      "ordinary_projection": [
+        -0.0037560500937568646,
+        -0.005152716721131258
+      ],
+      "weighted_projection": [
+        -0.0037560502176854083,
+        -0.005152716891141935
+      ],
+      "amplitude_invariant": 0.006376394115410105,
+      "critical_subspace_share": 0.9999998389549627,
+      "field": {
+        "path": "Figure38-122/hexagon_junction/branch-r1.0025-n25.npy",
+        "sha256": "d6300bc97a9c44da09bfa6c8562ddef0406a86e45e27e8cfa63ec3ce1ba77843",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "n": 25
+    },
+    {
+      "ratio": 1.005,
+      "side": "greater_than_one",
+      "excess": 0.0007118716697487388,
+      "stationary": {
+        "x": 0.01279066478802032,
+        "y": 0.012727029640191801,
+        "z": 0.012727029639450547,
+        "product": 2.071797135920024e-06,
+        "ratio": 1.005000000000003,
+        "residual_3n": 5.800915303666443e-15,
+        "residual_5n": 5.800915303666443e-15,
+        "parity": 0.0
+      },
+      "same_gain_equal_residual_3n": 9.617306950815419e-15,
+      "same_gain_equal_residual_5n": 9.658940314238862e-15,
+      "ordinary_projection": [
+        -0.007511579376404634,
+        -0.010304718755766102
+      ],
+      "weighted_projection": [
+        -0.007511579873790149,
+        -0.010304719438101743
+      ],
+      "amplitude_invariant": 0.01275190391131713,
+      "critical_subspace_share": 0.99999935686932,
+      "field": {
+        "path": "Figure38-122/hexagon_junction/branch-r1.005-n25.npy",
+        "sha256": "2451a38f326003e16a5b56d82758e921ac572583cd187be0f58afcdd7f29a8f7",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "n": 25
+    }
+  ],
+  "limits": [
+    "The sampled positive-product unequal branches are local finite-grid continuations.",
+    "Mode splitting and projection scales do not establish a continuum or global roll/switched connection.",
+    "The archived report junction value is used as a reference convention, not as an exact root claim."
+  ],
+  "reproducible_cli": "python tools/bressloff_hexagon_junction.py --out reports/bressloff-hexagon-junction.json --work Figure38-122/hexagon_junction"
+}

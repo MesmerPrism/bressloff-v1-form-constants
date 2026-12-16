@@ -1,0 +1,562 @@
+{
+  "format": "bressloff-junction-angular-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "generated angular junction diagnostic",
+  "public_claim_level": "finite-grid diagnostic; no continuum or global connection claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "false_claim_flags": [
+    "not_a_source_figure_reproduction",
+    "not_a_global_branch_claim"
+  ],
+  "conventions": {
+    "parity": "physical real-space b.even inversion for fields; centered Fourier coefficient reversal without conjugation",
+    "residuals": "signed independent 3N/5N checks",
+    "fixed_wavenumber_separate": true,
+    "revised_onset_separate": true
+  },
+  "source_report": {
+    "path": "reports/bressloff-hexagon-junction.json",
+    "sha256": "56132e173fa2dafbfd71abff9d942106813350eede0e5d660c31f09dc0a55d17"
+  },
+  "branch_controls": {
+    "0.9975": {
+      "field": {
+        "path": "Figure38-122/hexagon_junction/branch-r0.9975-n25.npy",
+        "sha256": "4d1e0e569ab959dcf3449eebb8de067aff4ab5d10a26048b1becb00a123033a8",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "array_used_as_control": true,
+      "source_row_excess": 0.0007086706514669677
+    },
+    "1.0025": {
+      "field": {
+        "path": "Figure38-122/hexagon_junction/branch-r1.0025-n25.npy",
+        "sha256": "d6300bc97a9c44da09bfa6c8562ddef0406a86e45e27e8cfa63ec3ce1ba77843",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "array_used_as_control": true,
+      "source_row_excess": 0.0007107961085649881
+    }
+  },
+  "models": [
+    {
+      "label": "m48",
+      "m": 48,
+      "n": 25,
+      "critical_q": 1.0036017573926368,
+      "critical_mu": 0.9049027317097685,
+      "fixed_wavenumber": false,
+      "onset_convention": "mu / mu_c - 1"
+    },
+    {
+      "label": "m72",
+      "m": 72,
+      "n": 25,
+      "critical_q": 1.0036018145617858,
+      "critical_mu": 0.9049027317097689,
+      "fixed_wavenumber": false,
+      "onset_convention": "mu / mu_c - 1"
+    },
+    {
+      "label": "m72-fixed",
+      "m": 72,
+      "n": 25,
+      "critical_q": 1.0036017573926368,
+      "critical_mu": 0.9049027317097685,
+      "fixed_wavenumber": true,
+      "onset_convention": "mu / mu_c - 1"
+    }
+  ],
+  "bracket": {
+    "reference_excess": 0.0007097290827631816,
+    "minus_1e-8": 0.0007097190827631815,
+    "plus_1e-8": 0.0007097390827631816,
+    "signed_shape_rate_check": [
+      {
+        "label": "m48",
+        "excess": 0.0007097190827631815,
+        "shape_rates": [
+          -4.435868115121174e-10,
+          -4.4358690699846405e-10
+        ],
+        "shape_rate_sign": [
+          -1,
+          -1
+        ],
+        "stationary": {
+          "x": 0.01272885768615068,
+          "y": 0.012728857686150868,
+          "z": 0.012728857686150773,
+          "product": 2.06237812101598e-06,
+          "ratio": 0.999999999999989,
+          "residual_3n": 9.46465128492946e-15,
+          "residual_5n": 9.46465128492946e-15,
+          "physical_parity": 0.0,
+          "fourier_centered_parity": 3.010996540464737e-16
+        },
+        "five_n_eigen_residual_max": 5.309863420765681e-16
+      },
+      {
+        "label": "m48",
+        "excess": 0.0007097390827631816,
+        "shape_rates": [
+          4.399762013084097e-10,
+          4.399761446392522e-10
+        ],
+        "shape_rate_sign": [
+          1,
+          1
+        ],
+        "stationary": {
+          "x": 0.012729038227838644,
+          "y": 0.012729038227838822,
+          "z": 0.012729038227838784,
+          "product": 2.062465878421468e-06,
+          "ratio": 0.9999999999999875,
+          "residual_3n": 9.43689570931383e-15,
+          "residual_5n": 9.43689570931383e-15,
+          "physical_parity": 0.0,
+          "fourier_centered_parity": 3.017330760956223e-16
+        },
+        "five_n_eigen_residual_max": 6.403013860439109e-16
+      },
+      {
+        "label": "m72",
+        "excess": 0.0007097190827631815,
+        "shape_rates": [
+          -4.412360434507794e-10,
+          -4.412360762832209e-10
+        ],
+        "shape_rate_sign": [
+          -1,
+          -1
+        ],
+        "stationary": {
+          "x": 0.012728857667287569,
+          "y": 0.012728857667287643,
+          "z": 0.012728857667287532,
+          "product": 2.062378111847121e-06,
+          "ratio": 0.9999999999999984,
+          "residual_3n": 9.575673587391975e-15,
+          "residual_5n": 9.58955137519979e-15,
+          "physical_parity": 0.0,
+          "fourier_centered_parity": 2.981447871825822e-16
+        },
+        "five_n_eigen_residual_max": 6.562093952452852e-16
+      },
+      {
+        "label": "m72",
+        "excess": 0.0007097390827631816,
+        "shape_rates": [
+          4.4232691737318265e-10,
+          4.423267633344045e-10
+        ],
+        "shape_rate_sign": [
+          1,
+          1
+        ],
+        "stationary": {
+          "x": 0.012729038208975139,
+          "y": 0.012729038208975122,
+          "z": 0.01272903820897511,
+          "product": 2.0624658692521375e-06,
+          "ratio": 1.0000000000000018,
+          "residual_3n": 9.547918011776346e-15,
+          "residual_5n": 9.575673587391975e-15,
+          "physical_parity": 0.0,
+          "fourier_centered_parity": 3.0092050208287883e-16
+        },
+        "five_n_eigen_residual_max": 6.467091207247124e-16
+      },
+      {
+        "label": "m72-fixed",
+        "excess": 0.0007097190827631815,
+        "shape_rates": [
+          -4.4358683929298743e-10,
+          -4.435868675164896e-10
+        ],
+        "shape_rate_sign": [
+          -1,
+          -1
+        ],
+        "stationary": {
+          "x": 0.012728857686150301,
+          "y": 0.0127288576861503,
+          "z": 0.012728857686150364,
+          "product": 2.0623781210157604e-06,
+          "ratio": 0.9999999999999977,
+          "residual_3n": 9.547918011776346e-15,
+          "residual_5n": 9.603429163007604e-15,
+          "physical_parity": 0.0,
+          "fourier_centered_parity": 2.9575917949602083e-16
+        },
+        "five_n_eigen_residual_max": 5.984412567458624e-16
+      },
+      {
+        "label": "m72-fixed",
+        "excess": 0.0007097390827631816,
+        "shape_rates": [
+          4.399761515758044e-10,
+          4.3997611715398465e-10
+        ],
+        "shape_rate_sign": [
+          1,
+          1
+        ],
+        "stationary": {
+          "x": 0.012729038227838378,
+          "y": 0.012729038227838482,
+          "z": 0.012729038227838394,
+          "product": 2.062465878421307e-06,
+          "ratio": 0.9999999999999953,
+          "residual_3n": 9.575673587391975e-15,
+          "residual_5n": 9.617306950815419e-15,
+          "physical_parity": 0.0,
+          "fourier_centered_parity": 3.001078201850628e-16
+        },
+        "five_n_eigen_residual_max": 5.956473240752101e-16
+      }
+    ],
+    "fixed_wavenumber_and_revised_onset_separate": true
+  },
+  "cases": [
+    {
+      "label": "m48",
+      "n": 25,
+      "m": 48,
+      "ratio_target": 0.9975,
+      "excess": 0.0007086706514669677,
+      "stationary": {
+        "x": 0.012698164832461488,
+        "y": 0.012729989807340423,
+        "z": 0.0127299898066176,
+        "product": 2.057771140424177e-06,
+        "ratio": 0.9974999999999941,
+        "residual_3n": 5.745404152435185e-15,
+        "residual_5n": 5.703770789011742e-15,
+        "physical_parity": 0.0,
+        "fourier_centered_parity": 3.017415304145829e-16
+      },
+      "eigen": {
+        "shape_rates": [
+          4.655980297163537e-08,
+          -1.4057296307942895e-07
+        ],
+        "shape_rate_split": 1.8713276605106432e-07,
+        "five_n_eigen_residuals": [
+          5.101423039874112e-16,
+          5.778496959632947e-16
+        ],
+        "five_n_eigen_residual_max": 5.778496959632947e-16
+      },
+      "field": {
+        "path": "Figure38-122/junction_angular/angular-m48-r0.9975-n25-m48.npy",
+        "sha256": "e44c7ddc20ac01a891700f033b2413b20d2879a3e9f5f854a589333091204468",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_branch": {
+        "field": {
+          "path": "Figure38-122/hexagon_junction/branch-r0.9975-n25.npy",
+          "sha256": "4d1e0e569ab959dcf3449eebb8de067aff4ab5d10a26048b1becb00a123033a8",
+          "shape": [
+            25,
+            25,
+            48
+          ],
+          "dtype": "float64"
+        },
+        "array_used_as_control": true,
+        "source_row_excess": 0.0007086706514669677
+      }
+    },
+    {
+      "label": "m48",
+      "n": 25,
+      "m": 48,
+      "ratio_target": 1.0025,
+      "excess": 0.0007107961085649881,
+      "stationary": {
+        "x": 0.012759781397001764,
+        "y": 0.012727961493635998,
+        "z": 0.012727961492901195,
+        "product": 2.067097394252733e-06,
+        "ratio": 1.0024999999999997,
+        "residual_3n": 8.326672684688674e-17,
+        "residual_5n": 9.020562075079397e-17,
+        "physical_parity": 0.0,
+        "fourier_centered_parity": 2.937217464601398e-16
+      },
+      "eigen": {
+        "shape_rates": [
+          1.4112176820317537e-07,
+          -4.733659541782935e-08
+        ],
+        "shape_rate_split": 1.8845836362100472e-07,
+        "five_n_eigen_residuals": [
+          5.628707928977897e-16,
+          5.384575944117705e-16
+        ],
+        "five_n_eigen_residual_max": 5.628707928977897e-16
+      },
+      "field": {
+        "path": "Figure38-122/junction_angular/angular-m48-r1.0025-n25-m48.npy",
+        "sha256": "bb1fea2eade689978b7bc83be9f79dad1a3b4123424c01e759cf08fb03463313",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_branch": {
+        "field": {
+          "path": "Figure38-122/hexagon_junction/branch-r1.0025-n25.npy",
+          "sha256": "d6300bc97a9c44da09bfa6c8562ddef0406a86e45e27e8cfa63ec3ce1ba77843",
+          "shape": [
+            25,
+            25,
+            48
+          ],
+          "dtype": "float64"
+        },
+        "array_used_as_control": true,
+        "source_row_excess": 0.0007107961085649881
+      }
+    },
+    {
+      "label": "m72",
+      "n": 25,
+      "m": 72,
+      "ratio_target": 0.9975,
+      "excess": 0.0007086706274623352,
+      "stationary": {
+        "x": 0.012698164597145291,
+        "y": 0.01272998957143461,
+        "z": 0.012729989570711185,
+        "product": 2.0577710260232974e-06,
+        "ratio": 0.9975000000000059,
+        "residual_3n": 8.326672684688674e-17,
+        "residual_5n": 9.71445146547012e-17,
+        "physical_parity": 0.0,
+        "fourier_centered_parity": 2.9838675362847923e-16
+      },
+      "eigen": {
+        "shape_rates": [
+          4.6561086078847045e-08,
+          -1.4057166027004563e-07
+        ],
+        "shape_rate_split": 1.8713274634889268e-07,
+        "five_n_eigen_residuals": [
+          6.27742054750208e-16,
+          6.151561053338292e-16
+        ],
+        "five_n_eigen_residual_max": 6.27742054750208e-16
+      },
+      "field": {
+        "path": "Figure38-122/junction_angular/angular-m72-r0.9975-n25-m72.npy",
+        "sha256": "0d860956f7661d4cf23f88a5388fd51ed657b75c0062198b2b29ab20587b5942",
+        "shape": [
+          25,
+          25,
+          72
+        ],
+        "dtype": "float64"
+      },
+      "input_branch": {
+        "field": {
+          "path": "Figure38-122/hexagon_junction/branch-r0.9975-n25.npy",
+          "sha256": "4d1e0e569ab959dcf3449eebb8de067aff4ab5d10a26048b1becb00a123033a8",
+          "shape": [
+            25,
+            25,
+            48
+          ],
+          "dtype": "float64"
+        },
+        "array_used_as_control": true,
+        "source_row_excess": 0.0007086706514669677
+      }
+    },
+    {
+      "label": "m72",
+      "n": 25,
+      "m": 72,
+      "ratio_target": 1.0025,
+      "excess": 0.0007107960548528258,
+      "stationary": {
+        "x": 0.012759780892765214,
+        "y": 0.012727960990657412,
+        "z": 0.012727960989921565,
+        "product": 2.067097149192259e-06,
+        "ratio": 1.0025000000000002,
+        "residual_3n": 7.632783294297951e-17,
+        "residual_5n": 8.326672684688674e-17,
+        "physical_parity": 0.0,
+        "fourier_centered_parity": 3.0864584528159904e-16
+      },
+      "eigen": {
+        "shape_rates": [
+          1.4112172564041873e-07,
+          -4.7336603456314e-08
+        ],
+        "shape_rate_split": 1.8845832909673273e-07,
+        "five_n_eigen_residuals": [
+          6.190303698874521e-16,
+          6.018147301409567e-16
+        ],
+        "five_n_eigen_residual_max": 6.190303698874521e-16
+      },
+      "field": {
+        "path": "Figure38-122/junction_angular/angular-m72-r1.0025-n25-m72.npy",
+        "sha256": "b3dbbbdac72bf4ec645ad8bca845a42260bf970b162d7ff61a46a703f406b5f9",
+        "shape": [
+          25,
+          25,
+          72
+        ],
+        "dtype": "float64"
+      },
+      "input_branch": {
+        "field": {
+          "path": "Figure38-122/hexagon_junction/branch-r1.0025-n25.npy",
+          "sha256": "d6300bc97a9c44da09bfa6c8562ddef0406a86e45e27e8cfa63ec3ce1ba77843",
+          "shape": [
+            25,
+            25,
+            48
+          ],
+          "dtype": "float64"
+        },
+        "array_used_as_control": true,
+        "source_row_excess": 0.0007107961085649881
+      }
+    },
+    {
+      "label": "m72-fixed",
+      "n": 25,
+      "m": 72,
+      "ratio_target": 0.9975,
+      "excess": 0.0007086706793621994,
+      "stationary": {
+        "x": 0.012698165084013276,
+        "y": 0.012729990059522522,
+        "z": 0.012729990058799507,
+        "product": 2.0577712627179965e-06,
+        "ratio": 0.9975000000000129,
+        "residual_3n": 8.326672684688674e-17,
+        "residual_5n": 8.326672684688674e-17,
+        "physical_parity": 0.0,
+        "fourier_centered_parity": 2.969462077456524e-16
+      },
+      "eigen": {
+        "shape_rates": [
+          4.6561041655059586e-08,
+          -1.405717381868571e-07
+        ],
+        "shape_rate_split": 1.871327798419167e-07,
+        "five_n_eigen_residuals": [
+          6.454686165265521e-16,
+          6.673255893545411e-16
+        ],
+        "five_n_eigen_residual_max": 6.673255893545411e-16
+      },
+      "field": {
+        "path": "Figure38-122/junction_angular/angular-m72-fixed-r0.9975-n25-m72.npy",
+        "sha256": "2a215eb8cba3f2c439e1a6fa01c9625f6de5386af106f3c549d255404270e9a9",
+        "shape": [
+          25,
+          25,
+          72
+        ],
+        "dtype": "float64"
+      },
+      "input_branch": {
+        "field": {
+          "path": "Figure38-122/hexagon_junction/branch-r0.9975-n25.npy",
+          "sha256": "4d1e0e569ab959dcf3449eebb8de067aff4ab5d10a26048b1becb00a123033a8",
+          "shape": [
+            25,
+            25,
+            48
+          ],
+          "dtype": "float64"
+        },
+        "array_used_as_control": true,
+        "source_row_excess": 0.0007086706514669677
+      }
+    },
+    {
+      "label": "m72-fixed",
+      "n": 25,
+      "m": 72,
+      "ratio_target": 1.0025,
+      "excess": 0.0007107961085649881,
+      "stationary": {
+        "x": 0.012759781397001735,
+        "y": 0.012727961493636033,
+        "z": 0.01272796149290103,
+        "product": 2.0670973942527074e-06,
+        "ratio": 1.0025000000000026,
+        "residual_3n": 6.938893903907228e-17,
+        "residual_5n": 9.71445146547012e-17,
+        "physical_parity": 0.0,
+        "fourier_centered_parity": 2.970682323699666e-16
+      },
+      "eigen": {
+        "shape_rates": [
+          1.4112176825250496e-07,
+          -4.733659537564395e-08
+        ],
+        "shape_rate_split": 1.884583636281489e-07,
+        "five_n_eigen_residuals": [
+          5.87050959278558e-16,
+          6.46613168408587e-16
+        ],
+        "five_n_eigen_residual_max": 6.46613168408587e-16
+      },
+      "field": {
+        "path": "Figure38-122/junction_angular/angular-m72-fixed-r1.0025-n25-m72.npy",
+        "sha256": "3fdda81b8cbf7f3f7fb6ebaea015bd3e829ce7077ecfc8abf0cce0d68aa7b71a",
+        "shape": [
+          25,
+          25,
+          72
+        ],
+        "dtype": "float64"
+      },
+      "input_branch": {
+        "field": {
+          "path": "Figure38-122/hexagon_junction/branch-r1.0025-n25.npy",
+          "sha256": "d6300bc97a9c44da09bfa6c8562ddef0406a86e45e27e8cfa63ec3ce1ba77843",
+          "shape": [
+            25,
+            25,
+            48
+          ],
+          "dtype": "float64"
+        },
+        "array_used_as_control": true,
+        "source_row_excess": 0.0007107961085649881
+      }
+    }
+  ],
+  "reproducible_cli": "python tools/bressloff_junction_angular.py --source reports/bressloff-hexagon-junction.json --data-root Figure38-122/hexagon_junction --work Figure38-122/junction_angular --out reports/bressloff-junction-angular.json"
+}

@@ -1,0 +1,608 @@
+{
+  "format": "bressloff-translation-expansion-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "finite weak-to-zero two-mode expansion",
+  "public_claim_level": "conditional finite N15/M96 sampled-form diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "n": 15,
+  "m": 96,
+  "input": {
+    "path": "Figure38-120/schur_spectrum/corrected-n15-5n.npy",
+    "shape": [
+      15,
+      15,
+      96
+    ],
+    "sha256": "7f3e6ba1433be985fcf1759e0e823d1db5b97f03a967708144f7f3e549c5752a"
+  },
+  "spectrum_source": "reports/bressloff-schur-spectrum.json",
+  "source_hash_guards": {
+    "spectrum_binary_sha256": "671b7977fba4ff36a16c8dc3edafd6ff4ea94e54179a23357cc190c9365c5f67",
+    "spectrum_normalized_lf_sha256": "efd4c6fd198f916e6d56749ab3781abefc23dd71244b5d45f389514d6639b67f",
+    "crlf_normalization_policy": "CRLF and bare CR are normalized to LF before the source guard"
+  },
+  "prior_controls": [
+    "reports/bressloff-schur-gap.json",
+    "reports/bressloff-schur-window.json",
+    "reports/bressloff-schur-spectrum.json sector zero with 450 ordered values"
+  ],
+  "method": "ordinary H eigsh k=4 with deterministic v0 and ncv=48; analytic Gauss first/second shift derivatives; positive-complement first-order relaxation; direct full-H eigsh controls",
+  "control": {
+    "weak_local": {
+      "base_shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "ray_to_zero": [
+        -0.9132079971364367,
+        -0.4074937471496436
+      ],
+      "shift_metric": "Euclidean norm in native WIDER shift coordinates",
+      "untrimmed_cutoff": {
+        "implemented_symbol": "Gauss quadrature with |u|>10 endpoint trim",
+        "additive_two_endpoint_bound": 7.714999391855672e-23
+      },
+      "ordinary_eigenvalues_first_four": [
+        4.1178505127604317e-07,
+        2.335776743554154e-06,
+        0.002833196021994409,
+        0.005085199396594248
+      ],
+      "ordinary_low_basis_orthonormality_error": 8.903103149385416e-16,
+      "ordinary_low_projected_eigenvalues": [
+        4.117850512459064e-07,
+        2.335776743850956e-06
+      ],
+      "baseline_invariance_residual": 8.363637838658669e-16,
+      "analytic_diagonal_finite_difference": {
+        "step": 1e-05,
+        "first_axis_relative_errors": [
+          2.979431973597932e-10,
+          2.751208839978976e-10
+        ],
+        "second_axis_relative_errors": [
+          9.33102239707732e-07,
+          1.1199301894851174e-06
+        ],
+        "first_max_relative_error": 2.979431973597932e-10,
+        "second_max_relative_error": 1.1199301894851174e-06
+      },
+      "complement_gap_eigsh": 0.0028331960219943417,
+      "complement_solve_max_relative_residual": 9.333085891281586e-11,
+      "high_coercivity": {
+        "slope_range": [
+          0.6411537105203723,
+          1.000100009985753
+        ],
+        "low_leakage": 0.2799221883735597,
+        "local_bound": 0.6699999999999999,
+        "delta": 0.33,
+        "lateral_upper": 0.12684026998283868,
+        "coercivity": 0.07440195608959731,
+        "norm_bound": 2.1219732957488207
+      },
+      "projected_first_derivative": [
+        [
+          [
+            9.384378929058309e-05,
+            3.3858680648230784e-05
+          ],
+          [
+            3.385868064823183e-05,
+            0.0003744511252653189
+          ]
+        ],
+        [
+          [
+            -5.2601189465621535e-06,
+            -7.589774911426745e-05
+          ],
+          [
+            -7.58977491142669e-05,
+            0.00032353271515348446
+          ]
+        ]
+      ],
+      "effective_hessian": [
+        [
+          [
+            [
+              0.032161013680027974,
+              0.005927720920900095
+            ],
+            [
+              0.005927720920900095,
+              0.034087696683136354
+            ]
+          ],
+          [
+            [
+              -0.048692760382997025,
+              -0.004872189063371115
+            ],
+            [
+              -0.004872189063371115,
+              0.016779672059485978
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -0.04869276038302432,
+              -0.004872189063348855
+            ],
+            [
+              -0.004872189063348855,
+              0.016779672059486002
+            ]
+          ],
+          [
+            [
+              0.10782547326177931,
+              -0.007966238923070449
+            ],
+            [
+              -0.007966238923070449,
+              0.042941775658621936
+            ]
+          ]
+        ]
+      ],
+      "complement_relaxation": [
+        [
+          [
+            [
+              0.01051537788981384,
+              -0.006926547111273497
+            ],
+            [
+              -0.006926547111273497,
+              0.010005179188268844
+            ]
+          ],
+          [
+            [
+              -0.003043603170197634,
+              0.0035868302188571993
+            ],
+            [
+              0.0035868302188571993,
+              -0.007291299624199605
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -0.003043603170183982,
+              0.003586830218846069
+            ],
+            [
+              0.003586830218846069,
+              -0.007291299624199618
+            ]
+          ],
+          [
+            [
+              0.002833686459818284,
+              -0.00039528050240145103
+            ],
+            [
+              -0.00039528050240145103,
+              0.007446793459567999
+            ]
+          ]
+        ]
+      ],
+      "directional_linear": [
+        [
+          -8.355543328175974e-05,
+          7.840246343323459e-09
+        ],
+        [
+          7.840246342144389e-09,
+          -0.0004737893205524185
+        ]
+      ],
+      "directional_hessian": [
+        [
+          0.008485446773717542,
+          -5.528945679904914e-06
+        ],
+        [
+          -5.528945679904914e-06,
+          0.04804624961728479
+        ]
+      ],
+      "global_variation_bound_per_native_shift": 0.09370840517171922,
+      "conservative_radius_to_zero": 3.5154588363023923e-06,
+      "certificate": {
+        "status": "conditional_finite_sampled_model",
+        "remainder_limit": "No third-shift derivative envelope is promoted to a positivity certificate. The radius is a conservative variation-scale diagnostic and direct controls are required.",
+        "crude_scale_before_slack": 4.39432354537799e-06,
+        "safety_slack": 0.8,
+        "denominator_floor": 1e-300
+      },
+      "direct_eigsh_controls": [
+        {
+          "distance_native": 0.0,
+          "shift": [
+            0.009003755154396532,
+            0.004017676080134898
+          ],
+          "predicted_first_two": [
+            4.117850512459064e-07,
+            2.335776743850956e-06
+          ],
+          "actual_first_four": [
+            4.11785051246505e-07,
+            2.3357767435922697e-06,
+            0.002833196021994442,
+            0.005085199396594385
+          ]
+        },
+        {
+          "distance_native": 8.788647090755981e-07,
+          "shift": [
+            0.009002952568115804,
+            0.0040173179482613595
+          ],
+          "predicted_first_two": [
+            4.117116206014365e-07,
+            2.3353603656931235e-06
+          ],
+          "actual_first_four": [
+            4.1171162060849865e-07,
+            2.335360365523372e-06,
+            0.0028331956540867615,
+            0.0050851996146482545
+          ]
+        },
+        {
+          "distance_native": 1.7577294181511961e-06,
+          "shift": [
+            0.009002149981835074,
+            0.004016959816387821
+          ],
+          "predicted_first_two": [
+            4.1163819651115264e-07,
+            2.334944024646367e-06
+          ],
+          "actual_first_four": [
+            4.116381965876902e-07,
+            2.334944024741938e-06,
+            0.0028331952862118855,
+            0.005085199832688606
+          ]
+        },
+        {
+          "distance_native": 2.636594127226794e-06,
+          "shift": [
+            0.009001347395554346,
+            0.004016601684514282
+          ],
+          "predicted_first_two": [
+            4.115647789750547e-07,
+            2.334527720710687e-06
+          ],
+          "actual_first_four": [
+            4.115647789896387e-07,
+            2.3345277206118462e-06,
+            0.002833194918370008,
+            0.005085200050715654
+          ]
+        },
+        {
+          "distance_native": 3.5154588363023923e-06,
+          "shift": [
+            0.009000544809273618,
+            0.004016243552640743
+          ],
+          "predicted_first_two": [
+            4.1149136799314287e-07,
+            2.3341114538860818e-06
+          ],
+          "actual_first_four": [
+            4.1149136802271867e-07,
+            2.3341114538925302e-06,
+            0.0028331945505607027,
+            0.0050852002687291386
+          ]
+        }
+      ]
+    },
+    "zero_centered": {
+      "base_shift": [
+        0.0,
+        0.0
+      ],
+      "ray_direction_to_weak": [
+        0.9132079971364367,
+        0.4074937471496436
+      ],
+      "exact_derivative_plane_overlap_singular_values": [
+        1.0,
+        0.9999999999999951
+      ],
+      "exact_full_translation_plane_h_residuals": [
+        1.3999745302840733e-12,
+        1.4793907856677033e-12
+      ],
+      "exact_full_translation_plane_max_h_residual": 1.4793907856677033e-12,
+      "projected_first_derivative": [
+        [
+          [
+            -2.2029196940204815e-17,
+            5.435854076565366e-18
+          ],
+          [
+            4.112479313028951e-18,
+            -1.0765455671586685e-17
+          ]
+        ],
+        [
+          [
+            -2.795335226960824e-19,
+            3.695467979335131e-18
+          ],
+          [
+            2.7109607606748064e-18,
+            5.6654138679042685e-18
+          ]
+        ]
+      ],
+      "projected_first_derivative_direction": [
+        [
+          -2.0231146978905928e-17,
+          6.4699455083569874e-18
+        ],
+        [
+          4.860248555459223e-18,
+          -7.522479485924905e-18
+        ]
+      ],
+      "first_order_projection_norm": 2.2413117176480417e-17,
+      "ordinary_eigenvalues_first_four": [
+        -1.9347045620374278e-13,
+        6.217304476403143e-15,
+        0.0028311322376477818,
+        0.005086526971880227
+      ],
+      "ordinary_low_projected_eigenvalues": [
+        -1.9352808341418748e-13,
+        6.1656781400610625e-15
+      ],
+      "ordinary_low_basis_orthonormality_error": 4.8922536500968065e-15,
+      "baseline_invariance_residual": 8.051611076878855e-16,
+      "complement_solve_max_relative_residual": 9.997930656771722e-11,
+      "effective_hessian_direction": [
+        [
+          0.01613788666698683,
+          0.01564543754200958
+        ],
+        [
+          0.01564543754200958,
+          0.04039083298763753
+        ]
+      ],
+      "relaxed_quadratic_coefficient_direction": [
+        [
+          0.008068943333493415,
+          0.00782271877100479
+        ],
+        [
+          0.00782271877100479,
+          0.020195416493818764
+        ]
+      ],
+      "intercept_statement": "The zero-centered intercept is the measured ordinary H block, not an asserted exact zero. Its nonzero values and baseline residual are reported separately from Schur uncertainty.",
+      "intercept_uncertainty_scale": 8.051611076878855e-16,
+      "zero_schur_certificate": {
+        "ordinary_schur_third": 0.002833992184585382,
+        "estimated_error": 3.2002179933511556e-11,
+        "schur_lower": 0.002833992151583202,
+        "high_block_lower": 0.07449915937070473,
+        "lifting_norm_upper": 0.042075281597773045,
+        "full_complement_lower_by_weyl": 0.002609759303013533,
+        "ordering_statement": "The complete zero Schur spectrum supplies the third ordinary value. The gap-report lifting norm transfers it by the stated congruence factor. Raw constrained eigsh is diagnostic only and is not used as a lower bound."
+      },
+      "weyl_projected_max": 6.1656781400610625e-15,
+      "weyl_residual": 8.053820893480731e-16,
+      "weyl_approximate_basis_allowance": 8.051611076878855e-16,
+      "weyl_gap_after_basis_allowance": 0.0026097593030127274,
+      "weyl_ordering_satisfied": true,
+      "raw_constrained_eigsh_gap_not_used_as_lower_bound": true,
+      "gaussian_third_scalar_max": 1.3801190461607493,
+      "third_directional_quadrature_factor": 0.3714078884651304,
+      "third_derivative_bound_formula": "0.1*sum(weights)*(1+3^3)*gs*(Q*sqrt(1.5))^3, with sum(weights)=2",
+      "third_directional_diagonal_envelope": 14.352438821422066,
+      "third_directional_H_envelope": 14.289174897474517,
+      "variation_bound_per_native_shift": 0.09349789474576736,
+      "third_remainder_bound_at_weak_distance": 2.2825369290853337e-06,
+      "remainder_limit": "The third Gaussian envelope and endpoint allowance bound the direct multiplier Taylor remainder. A uniform resolvent-difference bound for the relaxed term over the full interval was not established, so sampled consistency is not promoted to a neighborhood positivity bound.",
+      "controls": [
+        {
+          "fraction_of_weak_shift": 0.0,
+          "distance_native": 0.0,
+          "shift": [
+            0.0,
+            0.0
+          ],
+          "predicted_first_two": [
+            -1.9352808341418748e-13,
+            6.1656781400610625e-15
+          ],
+          "actual_first_four": [
+            -1.9357954906693081e-13,
+            6.2514467927270725e-15,
+            0.002831132237647935,
+            0.005086526971879958
+          ],
+          "absolute_errors_first_two": [
+            5.146565274333955e-17,
+            8.576865266600992e-17
+          ],
+          "eigsh_residuals": [
+            4.777923679418291e-16,
+            7.254567059585885e-16,
+            7.253975083374627e-16,
+            9.357438768392627e-16
+          ]
+        },
+        {
+          "fraction_of_weak_shift": 0.015625,
+          "distance_native": 0.00015405436081220294,
+          "shift": [
+            0.00014068367428744582,
+            6.277618875210779e-05
+          ],
+          "predicted_first_two": [
+            1.0034901453043445e-10,
+            5.702544981039374e-10
+          ],
+          "actual_first_four": [
+            1.0034899377952696e-10,
+            5.702543725851777e-10,
+            0.0028311327415062293,
+            0.005086526619310548
+          ],
+          "absolute_errors_first_two": [
+            2.0750907488886948e-17,
+            1.2551875964016656e-16
+          ],
+          "eigsh_residuals": [
+            6.667529392692885e-16,
+            6.543967015109311e-16,
+            6.674358436244513e-16,
+            6.476799798564422e-16
+          ]
+        },
+        {
+          "fraction_of_weak_shift": 0.0625,
+          "distance_native": 0.0006162174432488117,
+          "shift": [
+            0.0005627346971497833,
+            0.00025110475500843114
+          ],
+          "predicted_first_two": [
+            1.6079070404682675e-09,
+            9.124559597812103e-09
+          ],
+          "actual_first_four": [
+            1.6079089834455471e-09,
+            9.124557832795304e-09,
+            0.0028311402993834315,
+            0.005086521332631276
+          ],
+          "absolute_errors_first_two": [
+            1.942977279614035e-15,
+            1.7650167986983568e-15
+          ],
+          "eigsh_residuals": [
+            5.633804856527336e-16,
+            6.674858981937362e-16,
+            6.757793852235375e-16,
+            8.515977387388732e-16
+          ]
+        },
+        {
+          "fraction_of_weak_shift": 0.25,
+          "distance_native": 0.002464869772995247,
+          "shift": [
+            0.002250938788599133,
+            0.0010044190200337246
+          ],
+          "predicted_first_two": [
+            2.5728835257534827e-08,
+            1.4599344139123543e-07
+          ],
+          "actual_first_four": [
+            2.572930973755365e-08,
+            1.459929775674253e-07,
+            0.0028312612253460394,
+            0.005086437217998006
+          ],
+          "absolute_errors_first_two": [
+            4.744800188210479e-13,
+            4.638238101215707e-13
+          ],
+          "eigsh_residuals": [
+            8.515843209532037e-16,
+            8.466998477146181e-16,
+            6.675070181014586e-16,
+            1.747303945605709e-13
+          ]
+        },
+        {
+          "fraction_of_weak_shift": 0.5,
+          "distance_native": 0.004929739545990494,
+          "shift": [
+            0.004501877577198266,
+            0.002008838040067449
+          ],
+          "predicted_first_two": [
+            1.0291580554977514e-07,
+            5.839738631326585e-07
+          ],
+          "actual_first_four": [
+            1.0292339295551981e-07,
+            5.839664386115082e-07,
+            0.0028316481875015806,
+            0.005086173848689508
+          ],
+          "absolute_errors_first_two": [
+            7.587405744670062e-12,
+            7.424521150292905e-12
+          ],
+          "eigsh_residuals": [
+            7.813648233934355e-16,
+            7.701341768337544e-16,
+            6.878661709502834e-16,
+            5.340031564187179e-14
+          ]
+        },
+        {
+          "fraction_of_weak_shift": 1.0,
+          "distance_native": 0.009859479091980988,
+          "shift": [
+            0.009003755154396532,
+            0.004017676080134898
+          ],
+          "predicted_first_two": [
+            4.116636867186972e-07,
+            2.3358955500985266e-06
+          ],
+          "actual_first_four": [
+            4.117850514232776e-07,
+            2.335776744006506e-06,
+            0.0028331960219943565,
+            0.005085199396594179
+          ],
+          "absolute_errors_first_two": [
+            1.2136470458043027e-10,
+            1.1880609202042885e-10
+          ],
+          "eigsh_residuals": [
+            7.079762960990331e-16,
+            7.935022590932399e-16,
+            6.910713313695866e-16,
+            3.645945612423703e-13
+          ]
+        }
+      ]
+    }
+  },
+  "limits": [
+    "N15/M96 finite WIDER band and one ray from the confirmed weak shift toward zero",
+    "The effective second-order expansion is a model of the two-mode block and is not a full spectral certificate",
+    "No stationary, continuum, calibration, or global stability claim follows"
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:PYTHONPATH='tools'; python tools/bressloff_translation_expansion.py --field Figure38-120/schur_spectrum/corrected-n15-5n.npy --spectrum reports/bressloff-schur-spectrum.json --work Figure38-122/translation_expansion --out reports/bressloff-translation-expansion.json"
+}

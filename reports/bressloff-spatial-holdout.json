@@ -1,0 +1,342 @@
+{
+  "format": "bressloff-spatial-holdout-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "N459 out-of-sample score of frozen 1.21 predictions",
+  "public_claim_level": "descriptive numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "scored_target": 459,
+  "fit_exclusion": {
+    "excluded_423_from_fitting": true,
+    "description": "all forecasts were frozen before N459; 423 rows are anchors only"
+  },
+  "source_hashes_lf": {
+    "forecast": "686b081e854c5790d51caef26caef1eead4a824b832de2509fa75c77d584ffac",
+    "spatial_backtest": "7f331694b33600d6ec16082ed4dcde0cdf65e3a47128cf8a91e0f892fda71bee"
+  },
+  "data_consistency": {
+    "required_rows": true,
+    "m96": true,
+    "finite_rate_and_radius": true,
+    "same_field_sha256_within_n": true
+  },
+  "field_sha256_by_n": {
+    "423": "d56e9810cf6cea5538de27798be7059cac5f7eaf6725975fd1da39581bbc569a",
+    "459": "6dfe90ff6f97613deb3012dccc2f3e7c71f9770a9bc7082f0a1efa4d0de58e2a"
+  },
+  "modes": {
+    "first": {
+      "anchor_423": {
+        "rate": -3.866930582407946e-07,
+        "radius": 4.885746317568311e-12,
+        "field_sha256": "d56e9810cf6cea5538de27798be7059cac5f7eaf6725975fd1da39581bbc569a"
+      },
+      "forecasts": {
+        "constant": {
+          "estimate": -3.8775046190686565e-07,
+          "observed": -3.865233288991021e-07,
+          "signed_miss": 1.2271330077635278e-09,
+          "absolute_miss": 1.2271330077635278e-09,
+          "relative_absolute_miss": 0.003174796748384256,
+          "observed_radius": 4.337509030169556e-12,
+          "input_sensitivity": 4.382100169061756e-12,
+          "compatibility_allowance": 8.719609199231312e-12,
+          "compatible_with_data_radius": false,
+          "asymptote": -3.8775046190686565e-07,
+          "source": "spatial_backtest+spatial_tail"
+        },
+        "power_p0.25": {
+          "estimate": -3.863150152856639e-07,
+          "observed": -3.865233288991021e-07,
+          "signed_miss": -2.0831361343824883e-10,
+          "absolute_miss": 2.0831361343824883e-10,
+          "relative_absolute_miss": 0.0005389418900835011,
+          "observed_radius": 4.337509030169556e-12,
+          "input_sensitivity": 1.0741953338441755e-11,
+          "compatibility_allowance": 1.507946236861131e-11,
+          "compatible_with_data_radius": false,
+          "asymptote": -3.7402189144026013e-07,
+          "source": "spatial_backtest"
+        },
+        "power_p0.5": {
+          "estimate": -3.8636950544385494e-07,
+          "observed": -3.865233288991021e-07,
+          "signed_miss": -1.5382345524718388e-10,
+          "absolute_miss": 1.5382345524718388e-10,
+          "relative_absolute_miss": 0.0003979668075541642,
+          "observed_radius": 4.337509030169556e-12,
+          "input_sensitivity": 1.050537945605366e-11,
+          "compatibility_allowance": 1.4842888486223217e-11,
+          "compatible_with_data_radius": false,
+          "asymptote": -3.808263171087394e-07,
+          "source": "spatial_backtest"
+        },
+        "power_p0.75": {
+          "estimate": -3.864216941045044e-07,
+          "observed": -3.865233288991021e-07,
+          "signed_miss": -1.0163479459774884e-10,
+          "absolute_miss": 1.0163479459774884e-10,
+          "relative_absolute_miss": 0.0002629460811258809,
+          "observed_radius": 4.337509030169556e-12,
+          "input_sensitivity": 1.027640477588295e-11,
+          "compatibility_allowance": 1.4613913806052506e-11,
+          "compatible_with_data_radius": false,
+          "asymptote": -3.830941620380239e-07,
+          "source": "spatial_backtest"
+        },
+        "inverse": {
+          "estimate": -3.864716553757921e-07,
+          "observed": -3.865233288991021e-07,
+          "signed_miss": -5.167352331001539e-11,
+          "absolute_miss": 5.167352331001539e-11,
+          "relative_absolute_miss": 0.00013368798063804376,
+          "observed_radius": 4.337509030169556e-12,
+          "input_sensitivity": 1.0054874490567501e-11,
+          "compatibility_allowance": 1.4392383520737057e-11,
+          "compatible_with_data_radius": false,
+          "asymptote": -3.8422795444918177e-07,
+          "source": "spatial_backtest+spatial_tail"
+        },
+        "power_p1.5": {
+          "estimate": -3.8656518495016826e-07,
+          "observed": -3.865233288991021e-07,
+          "signed_miss": 4.1856051066135804e-11,
+          "absolute_miss": 4.1856051066135804e-11,
+          "relative_absolute_miss": 0.00010828855061698459,
+          "observed_radius": 4.337509030169556e-12,
+          "input_sensitivity": 9.633557664470989e-12,
+          "compatibility_allowance": 1.3971066694640545e-11,
+          "compatible_with_data_radius": false,
+          "asymptote": -3.8536172493148585e-07,
+          "source": "spatial_backtest"
+        },
+        "power_p2": {
+          "estimate": -3.866506601458711e-07,
+          "observed": -3.865233288991021e-07,
+          "signed_miss": 1.27331246768962e-10,
+          "absolute_miss": 1.27331246768962e-10,
+          "relative_absolute_miss": 0.0003294270675243007,
+          "observed_radius": 4.337509030169556e-12,
+          "input_sensitivity": 9.240287836040141e-12,
+          "compatibility_allowance": 1.3577796866209697e-11,
+          "compatible_with_data_radius": false,
+          "asymptote": -3.8592886514260337e-07,
+          "source": "spatial_backtest"
+        }
+      },
+      "responses": {
+        "observed_anchor_351": -3.8716025430041157e-07,
+        "observed_anchor_351_radius": 5.3206171488571175e-12,
+        "observed_adjacent_423_to_459": 1.6972934169245946e-10,
+        "observed_adjacent_radius_sum": 9.223255347737866e-12,
+        "observed_cumulative_351_to_459": 6.369254013094405e-10,
+        "observed_cumulative_radius_sum": 9.658126179026674e-12,
+        "predictions": {
+          "constant": {
+            "predicted_adjacent_423_to_459": 0.0,
+            "observed_minus_predicted_adjacent": 1.6972934169245946e-10,
+            "predicted_cumulative_351_to_459": -5.902076064540873e-10,
+            "observed_minus_predicted_cumulative": 1.2271330077635278e-09
+          },
+          "power_p0.25": {
+            "predicted_adjacent_423_to_459": 2.5359991881877584e-10,
+            "observed_minus_predicted_adjacent": -8.387057712631638e-11,
+            "predicted_cumulative_351_to_459": 8.452390147476894e-10,
+            "observed_minus_predicted_cumulative": -2.0831361343824883e-10
+          },
+          "power_p0.5": {
+            "predicted_adjacent_423_to_459": 2.3106446327449727e-10,
+            "observed_minus_predicted_adjacent": -6.133512158203782e-11,
+            "predicted_cumulative_351_to_459": 7.907488565566244e-10,
+            "observed_minus_predicted_cumulative": -1.5382345524718388e-10
+          },
+          "power_p0.75": {
+            "predicted_adjacent_423_to_459": 2.1021262498675544e-10,
+            "observed_minus_predicted_adjacent": -4.0483283294295986e-11,
+            "predicted_cumulative_351_to_459": 7.385601959071894e-10,
+            "observed_minus_predicted_cumulative": -1.0163479459774884e-10
+          },
+          "inverse": {
+            "predicted_adjacent_423_to_459": 1.9095327034985473e-10,
+            "observed_minus_predicted_adjacent": -2.1223928657395276e-11,
+            "predicted_cumulative_351_to_459": 6.885989246194559e-10,
+            "observed_minus_predicted_cumulative": -5.167352331001539e-11
+          },
+          "power_p1.5": {
+            "predicted_adjacent_423_to_459": 1.5685703915516018e-10,
+            "observed_minus_predicted_adjacent": 1.2872302537299278e-11,
+            "predicted_cumulative_351_to_459": 5.950693502433047e-10,
+            "observed_minus_predicted_cumulative": 4.1856051066135804e-11
+          },
+          "power_p2": {
+            "predicted_adjacent_423_to_459": 1.2808675476732303e-10,
+            "observed_minus_predicted_adjacent": 4.164258692513643e-11,
+            "predicted_cumulative_351_to_459": 5.095941545404785e-10,
+            "observed_minus_predicted_cumulative": 1.27331246768962e-10
+          }
+        }
+      }
+    },
+    "neighbor": {
+      "anchor_423": {
+        "rate": -2.121339094607322e-06,
+        "radius": 3.2994856605016326e-12,
+        "field_sha256": "d56e9810cf6cea5538de27798be7059cac5f7eaf6725975fd1da39581bbc569a"
+      },
+      "forecasts": {
+        "constant": {
+          "estimate": -2.125985598810267e-06,
+          "observed": -2.1201060302900032e-06,
+          "signed_miss": 5.87956852026396e-09,
+          "absolute_miss": 5.87956852026396e-09,
+          "relative_absolute_miss": 0.0027732426757258507,
+          "observed_radius": 3.442953878325678e-12,
+          "input_sensitivity": 2.9917395775973343e-12,
+          "compatibility_allowance": 6.434693455923012e-12,
+          "compatible_with_data_radius": false,
+          "asymptote": -2.125985598810267e-06,
+          "source": "spatial_backtest+spatial_tail"
+        },
+        "power_p0.25": {
+          "estimate": -2.1190422831439957e-06,
+          "observed": -2.1201060302900032e-06,
+          "signed_miss": -1.0637471460074871e-09,
+          "absolute_miss": 1.0637471460074871e-09,
+          "relative_absolute_miss": 0.0005017424274115103,
+          "observed_radius": 3.442953878325678e-12,
+          "input_sensitivity": 5.044793909749858e-12,
+          "compatibility_allowance": 8.487747788075536e-12,
+          "compatible_with_data_radius": false,
+          "asymptote": -2.0345724236190934e-06,
+          "source": "spatial_backtest"
+        },
+        "power_p0.5": {
+          "estimate": -2.1193360827994293e-06,
+          "observed": -2.1201060302900032e-06,
+          "signed_miss": -7.699474905739471e-10,
+          "absolute_miss": 7.699474905739471e-10,
+          "relative_absolute_miss": 0.0003631646151530583,
+          "observed_radius": 3.442953878325678e-12,
+          "input_sensitivity": 4.900021917986863e-12,
+          "compatibility_allowance": 8.342975796312541e-12,
+          "compatible_with_data_radius": false,
+          "asymptote": -2.080963071273839e-06,
+          "source": "spatial_backtest"
+        },
+        "power_p0.75": {
+          "estimate": -2.1196169954925293e-06,
+          "observed": -2.1201060302900032e-06,
+          "signed_miss": -4.890347974739656e-10,
+          "absolute_miss": 4.890347974739656e-10,
+          "relative_absolute_miss": 0.00023066525470288477,
+          "observed_radius": 3.442953878325678e-12,
+          "input_sensitivity": 4.7600159267861384e-12,
+          "compatibility_allowance": 8.202969805111816e-12,
+          "compatible_with_data_radius": false,
+          "asymptote": -2.0964099659565518e-06,
+          "source": "spatial_backtest"
+        },
+        "inverse": {
+          "estimate": -2.119885387937759e-06,
+          "observed": -2.1201060302900032e-06,
+          "signed_miss": -2.2064235224429992e-10,
+          "absolute_miss": 2.2064235224429992e-10,
+          "relative_absolute_miss": 0.00010407137619155722,
+          "observed_radius": 3.442953878325678e-12,
+          "input_sensitivity": 4.6247406395605904e-12,
+          "compatibility_allowance": 8.067694517886268e-12,
+          "compatible_with_data_radius": false,
+          "asymptote": -2.1041204963307347e-06,
+          "source": "spatial_backtest+spatial_tail"
+        },
+        "power_p1.5": {
+          "estimate": -2.1203860474988524e-06,
+          "observed": -2.1201060302900032e-06,
+          "signed_miss": 2.800172088491637e-10,
+          "absolute_miss": 2.800172088491637e-10,
+          "relative_absolute_miss": 0.00013207698334354576,
+          "observed_radius": 3.442953878325678e-12,
+          "input_sensitivity": 4.3682394075159885e-12,
+          "compatibility_allowance": 7.811193285841667e-12,
+          "compatible_with_data_radius": false,
+          "asymptote": -2.1118041706966176e-06,
+          "source": "spatial_backtest"
+        },
+        "power_p2": {
+          "estimate": -2.1208408946360633e-06,
+          "observed": -2.1201060302900032e-06,
+          "signed_miss": 7.348643460600711e-10,
+          "absolute_miss": 7.348643460600711e-10,
+          "relative_absolute_miss": 0.0003466167897081785,
+          "observed_radius": 3.442953878325678e-12,
+          "input_sensitivity": 4.130207952766e-12,
+          "compatibility_allowance": 7.573161831091678e-12,
+          "compatible_with_data_radius": false,
+          "asymptote": -2.1156180791959176e-06,
+          "source": "spatial_backtest"
+        }
+      },
+      "responses": {
+        "observed_anchor_351": -2.124697243255369e-06,
+        "observed_anchor_351_radius": 4.199061287730567e-12,
+        "observed_adjacent_423_to_459": 1.2330643173186218e-09,
+        "observed_adjacent_radius_sum": 6.7424395388273105e-12,
+        "observed_cumulative_351_to_459": 4.5912129653657985e-09,
+        "observed_cumulative_radius_sum": 7.642015166056245e-12,
+        "predictions": {
+          "constant": {
+            "predicted_adjacent_423_to_459": 0.0,
+            "observed_minus_predicted_adjacent": 1.2330643173186218e-09,
+            "predicted_cumulative_351_to_459": -1.2883555548981613e-09,
+            "observed_minus_predicted_cumulative": 5.87956852026396e-09
+          },
+          "power_p0.25": {
+            "predicted_adjacent_423_to_459": 1.7425635491465416e-09,
+            "observed_minus_predicted_adjacent": -5.094992318279199e-10,
+            "predicted_cumulative_351_to_459": 5.654960111373286e-09,
+            "observed_minus_predicted_cumulative": -1.0637471460074871e-09
+          },
+          "power_p0.5": {
+            "predicted_adjacent_423_to_459": 1.5995558469875134e-09,
+            "observed_minus_predicted_adjacent": -3.6649152966889163e-10,
+            "predicted_cumulative_351_to_459": 5.361160455939746e-09,
+            "observed_minus_predicted_cumulative": -7.699474905739471e-10
+          },
+          "power_p0.75": {
+            "predicted_adjacent_423_to_459": 1.4660747062495848e-09,
+            "observed_minus_predicted_adjacent": -2.3301038893096303e-10,
+            "predicted_cumulative_351_to_459": 5.080247762839764e-09,
+            "observed_minus_predicted_cumulative": -4.890347974739656e-10
+          },
+          "inverse": {
+            "predicted_adjacent_423_to_459": 1.341692902725715e-09,
+            "observed_minus_predicted_adjacent": -1.0862858540709329e-10,
+            "predicted_cumulative_351_to_459": 4.811855317610098e-09,
+            "observed_minus_predicted_cumulative": -2.2064235224429992e-10
+          },
+          "power_p1.5": {
+            "predicted_adjacent_423_to_459": 1.1185479905401506e-09,
+            "observed_minus_predicted_adjacent": 1.145163267784712e-10,
+            "predicted_cumulative_351_to_459": 4.311195756516635e-09,
+            "observed_minus_predicted_cumulative": 2.800172088491637e-10
+          },
+          "power_p2": {
+            "predicted_adjacent_423_to_459": 9.268192179888499e-10,
+            "observed_minus_predicted_adjacent": 3.062450993297719e-10,
+            "predicted_cumulative_351_to_459": 3.856348619305727e-09,
+            "observed_minus_predicted_cumulative": 7.348643460600711e-10
+          }
+        }
+      }
+    }
+  },
+  "limits": [
+    "N459 scoring is a single out-of-sample point comparison, not a confidence interval.",
+    "Observed radii and propagated sensitivities define a diagnostic compatibility heuristic only.",
+    "Adjacent and cumulative responses share observations and are descriptive, not independent evidence.",
+    "No model is refit using N423 or N459 rows."
+  ],
+  "reproducible_cli": "python tools/bressloff_spatial_holdout.py --forecast reports/bressloff-forecast-score.json --backtest reports/bressloff-spatial-backtest.json --spatial-step-459 reports/bressloff-spatial-step-459.json --output reports/bressloff-spatial-holdout.json --status Figure38-122/spatial_holdout/status.txt"
+}

@@ -1,0 +1,1228 @@
+{
+  "format": "bressloff-gap-extension-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded generalized zero-shift gap extension",
+  "public_claim_level": "conditional finite-grid numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "orientations": 96,
+  "shift": [
+    0.0,
+    0.0
+  ],
+  "response_oversampling_schedule": {
+    "stationary_correction_spatial_response": "5N",
+    "stationary_check_spatial_response": "7N",
+    "angular_sensitivity_spatial_response": "fixed 7N",
+    "angular_sensitivity": "scheduled angular order versus scheduled plus 50 angular nodes"
+  },
+  "canonical_source": {
+    "path": "Figure38-115/m96-243.npy",
+    "sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0"
+  },
+  "control": {
+    "n": 33,
+    "source": "canonical N243 regenerated with factor=5 correction"
+  },
+  "fields": {
+    "33": {
+      "path": "Figure38-122/gap_extension/corrected-n33-5n.npy",
+      "shape": [
+        33,
+        33,
+        96
+      ],
+      "sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+      "stationary_5n_7n": {
+        "5": {
+          "max": 9.397569528113436e-13,
+          "rms": 2.1364013516849142e-13,
+          "finite": true
+        },
+        "7": {
+          "max": 9.39656338849737e-13,
+          "rms": 2.1364358904033075e-13,
+          "finite": true
+        }
+      },
+      "correction_iterations": 81,
+      "provenance": {
+        "source_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+        "initial_sha256": "f7ab4c89813a6b804a7ede875e8753b1dbc427047872ea0a28763b64ff5604be",
+        "corrected_sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+        "correction_iterations": 81
+      },
+      "third_mode": {
+        "path": "Figure38-122/gap_extension/third-mode-n33.npy",
+        "shape": [
+          33,
+          33,
+          96
+        ],
+        "sha256": "66ac5cccb4648399dddd1aedd4a15d6a06e7a1861e4366d3fbf943e0d1fbe972"
+      }
+    },
+    "39": {
+      "path": "Figure38-122/gap_extension/corrected-n39-5n.npy",
+      "shape": [
+        39,
+        39,
+        96
+      ],
+      "sha256": "6366740be6e75c0f046871645ff932699570d656f9af3d38e0b1860fae6e5f80",
+      "stationary_5n_7n": {
+        "5": {
+          "max": 7.571165916431255e-13,
+          "rms": 1.3443168690059067e-13,
+          "finite": true
+        },
+        "7": {
+          "max": 7.57227613945588e-13,
+          "rms": 1.3442817460472994e-13,
+          "finite": true
+        }
+      },
+      "correction_iterations": 59,
+      "provenance": {
+        "source_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+        "initial_sha256": "b2c5727343dd63b779c645c11f42236ecacb5c089164b177324f6d9e5c37fd74",
+        "corrected_sha256": "6366740be6e75c0f046871645ff932699570d656f9af3d38e0b1860fae6e5f80",
+        "correction_iterations": 59
+      },
+      "third_mode": {
+        "path": "Figure38-122/gap_extension/third-mode-n39.npy",
+        "shape": [
+          39,
+          39,
+          96
+        ],
+        "sha256": "be4571f036eb4e4c5b5670c3e5fc2196ffeebdbc6eba053da24c205355e614f5"
+      }
+    },
+    "45": {
+      "path": "Figure38-122/gap_extension/corrected-n45-5n.npy",
+      "shape": [
+        45,
+        45,
+        96
+      ],
+      "sha256": "3943bf8c8eb0a7c39c9bd5de0e8676dbb92ecbbf4d1bc15fe309b45d0ca02018",
+      "stationary_5n_7n": {
+        "5": {
+          "max": 7.973066651345562e-13,
+          "rms": 1.2273773502527912e-13,
+          "finite": true
+        },
+        "7": {
+          "max": 7.971401316808624e-13,
+          "rms": 1.227378572525748e-13,
+          "finite": true
+        }
+      },
+      "correction_iterations": 73,
+      "provenance": {
+        "source_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+        "initial_sha256": "23b38821583187da26764e62b04eb004ad39e67c4c2895f904196978039f602b",
+        "corrected_sha256": "3943bf8c8eb0a7c39c9bd5de0e8676dbb92ecbbf4d1bc15fe309b45d0ca02018",
+        "correction_iterations": 73
+      },
+      "third_mode": {
+        "path": "Figure38-122/gap_extension/third-mode-n45.npy",
+        "shape": [
+          45,
+          45,
+          96
+        ],
+        "sha256": "c5939272b67656071975f63afc46bb6b2b9687d65131f17755754917623b1e91"
+      }
+    }
+  },
+  "rows": [
+    {
+      "n": 33,
+      "field": {
+        "path": "Figure38-122/gap_extension/corrected-n33-5n.npy",
+        "shape": [
+          33,
+          33,
+          96
+        ],
+        "sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+        "stationary_5n_7n": {
+          "5": {
+            "max": 9.397569528113436e-13,
+            "rms": 2.1364013516849142e-13,
+            "finite": true
+          },
+          "7": {
+            "max": 9.39656338849737e-13,
+            "rms": 2.1364358904033075e-13,
+            "finite": true
+          }
+        },
+        "correction_iterations": 81,
+        "provenance": {
+          "source_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+          "initial_sha256": "f7ab4c89813a6b804a7ede875e8753b1dbc427047872ea0a28763b64ff5604be",
+          "corrected_sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+          "correction_iterations": 81
+        },
+        "third_mode": {
+          "path": "Figure38-122/gap_extension/third-mode-n33.npy",
+          "shape": [
+            33,
+            33,
+            96
+          ],
+          "sha256": "66ac5cccb4648399dddd1aedd4a15d6a06e7a1861e4366d3fbf943e0d1fbe972"
+        }
+      },
+      "scan": {
+        "operator_dimension": 104544,
+        "response_nodes": 165,
+        "response_oversampling_factor": 5,
+        "eigenvalue_method": "scipy.sparse.linalg.eigs on 2I+J, which=LR; no shift-invert",
+        "seed": 380121,
+        "eigenpairs": [
+          {
+            "index": 0,
+            "rate": [
+              -1.3677947663381929e-13,
+              2.3520311617683905e-17
+            ],
+            "shifted_eigenvalue": [
+              2.000000000000137,
+              -2.3520311617683905e-17
+            ],
+            "j_residual": 2.4903648905998753e-10,
+            "h_minus_rate_s_residual": 2.153172614738237e-10,
+            "real_part_norm_ratio": 0.9999999971819059
+          },
+          {
+            "index": 1,
+            "rate": [
+              1.5942802633617248e-13,
+              3.2512512647409064e-17
+            ],
+            "shifted_eigenvalue": [
+              1.9999999999998406,
+              -3.2512512647409064e-17
+            ],
+            "j_residual": 1.5364707207823115e-10,
+            "h_minus_rate_s_residual": 1.328434469178676e-10,
+            "real_part_norm_ratio": 0.9999999999596373
+          },
+          {
+            "index": 2,
+            "rate": [
+              0.0015102728358586948,
+              1.795379224561438e-17
+            ],
+            "shifted_eigenvalue": [
+              1.9984897271641413,
+              -1.795379224561438e-17
+            ],
+            "j_residual": 3.130747267666615e-15,
+            "h_minus_rate_s_residual": 2.9051847052305023e-15,
+            "real_part_norm_ratio": 1.000000000000001
+          },
+          {
+            "index": 3,
+            "rate": [
+              0.00461638756628191,
+              2.622661327192289e-17
+            ],
+            "shifted_eigenvalue": [
+              1.995383612433718,
+              -2.622661327192289e-17
+            ],
+            "j_residual": 1.346957966557437e-14,
+            "h_minus_rate_s_residual": 1.2436835726577974e-14,
+            "real_part_norm_ratio": 3.3920113315011815e-09
+          }
+        ],
+        "weighted_orthogonality": [
+          [
+            [
+              0.9356555273727042,
+              -1.7616026065841412e-17
+            ],
+            [
+              -0.4408023879752074,
+              6.253733864958805e-06
+            ],
+            [
+              3.2508165944019046e-10,
+              -1.1509152304469179e-14
+            ],
+            [
+              2.3434369471098667e-15,
+              2.5751503699073842e-11
+            ]
+          ],
+          [
+            [
+              -0.44080238797520727,
+              -6.253733864937778e-06
+            ],
+            [
+              0.9308322402425353,
+              -2.5402761382654134e-17
+            ],
+            [
+              -2.0041224163205732e-10,
+              -7.728855037097913e-15
+            ],
+            [
+              -1.3873425670854158e-17,
+              -1.5852681919449087e-11
+            ]
+          ],
+          [
+            [
+              3.2508162978726104e-10,
+              1.1507778328313612e-14
+            ],
+            [
+              -2.0041223415106233e-10,
+              7.733209615695364e-15
+            ],
+            [
+              0.9385651049831456,
+              -1.2744587205972927e-17
+            ],
+            [
+              6.991723753307641e-16,
+              -4.5282042547035994e-15
+            ]
+          ],
+          [
+            [
+              2.3471140982864518e-15,
+              -2.575141979537822e-11
+            ],
+            [
+              -1.6846336987402657e-17,
+              1.5853135536085528e-11
+            ],
+            [
+              7.027911614277455e-16,
+              4.5484923878562344e-15
+            ],
+            [
+              0.9439068717048034,
+              -1.8960207849285697e-17
+            ]
+          ]
+        ],
+        "translation_j_residuals": [
+          2.376972097015827e-12,
+          1.7661931621805618e-12
+        ],
+        "translation_metric_gram": [
+          [
+            [
+              14289.88109248817,
+              0.0
+            ],
+            [
+              12130.853730264236,
+              3.446462617006435e-14
+            ]
+          ],
+          [
+            [
+              12130.853730264236,
+              -3.446462617006435e-14
+            ],
+            [
+              24540.458744740034,
+              0.0
+            ]
+          ]
+        ],
+        "translation_metric_eigenvalues": [
+          6246.031838379805,
+          32584.3079988484
+        ],
+        "numerical_first_plane_metric_gram": [
+          [
+            [
+              0.9356555273727042,
+              0.0
+            ],
+            [
+              -0.4408023879752073,
+              6.2537338649482915e-06
+            ]
+          ],
+          [
+            [
+              -0.4408023879752073,
+              -6.2537338649482915e-06
+            ],
+            [
+              0.9308322402425352,
+              0.0
+            ]
+          ]
+        ],
+        "numerical_first_plane_metric_eigenvalues": [
+          0.4924348987489673,
+          1.3740528688662725
+        ],
+        "translation_plane_principal_cosines": [
+          1.0,
+          1.0
+        ],
+        "third_mode": {
+          "parity_even_fraction": 1.0000000000000018,
+          "parity_odd_fraction": 2.0384317784249944e-25,
+          "spatial_frequency_top10": [
+            {
+              "kx": 1,
+              "ky": 0,
+              "energy_fraction": 0.22134392304692696
+            },
+            {
+              "kx": -1,
+              "ky": 0,
+              "energy_fraction": 0.22134392304692693
+            },
+            {
+              "kx": 1,
+              "ky": 2,
+              "energy_fraction": 0.07367598093858913
+            },
+            {
+              "kx": -1,
+              "ky": -2,
+              "energy_fraction": 0.07367598093858913
+            },
+            {
+              "kx": -1,
+              "ky": 2,
+              "energy_fraction": 0.02210340332087722
+            },
+            {
+              "kx": 1,
+              "ky": -2,
+              "energy_fraction": 0.02210340332087722
+            },
+            {
+              "kx": 3,
+              "ky": 2,
+              "energy_fraction": 0.02077095534884602
+            },
+            {
+              "kx": -3,
+              "ky": -2,
+              "energy_fraction": 0.02077095534884602
+            },
+            {
+              "kx": 2,
+              "ky": 0,
+              "energy_fraction": 0.017140231573472352
+            },
+            {
+              "kx": -2,
+              "ky": 0,
+              "energy_fraction": 0.017140231573472352
+            }
+          ],
+          "rate": [
+            0.0015102728358586948,
+            1.795379224561438e-17
+          ]
+        },
+        "three_vector_ritz_upper_bound": 0.0015102728358611505,
+        "three_vector_ritz_values": [
+          -1.1648458807670455e-13,
+          2.9557532689556487e-13,
+          0.0015102728358611505
+        ],
+        "three_vector_basis": "two Fourier translation derivatives plus real third eigs mode",
+        "comparison_0015": {
+          "threshold": 0.0015,
+          "third_rate_real": 0.0015102728358586948,
+          "rising_or_falling_vs_threshold": "above"
+        }
+      }
+    },
+    {
+      "n": 39,
+      "field": {
+        "path": "Figure38-122/gap_extension/corrected-n39-5n.npy",
+        "shape": [
+          39,
+          39,
+          96
+        ],
+        "sha256": "6366740be6e75c0f046871645ff932699570d656f9af3d38e0b1860fae6e5f80",
+        "stationary_5n_7n": {
+          "5": {
+            "max": 7.571165916431255e-13,
+            "rms": 1.3443168690059067e-13,
+            "finite": true
+          },
+          "7": {
+            "max": 7.57227613945588e-13,
+            "rms": 1.3442817460472994e-13,
+            "finite": true
+          }
+        },
+        "correction_iterations": 59,
+        "provenance": {
+          "source_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+          "initial_sha256": "b2c5727343dd63b779c645c11f42236ecacb5c089164b177324f6d9e5c37fd74",
+          "corrected_sha256": "6366740be6e75c0f046871645ff932699570d656f9af3d38e0b1860fae6e5f80",
+          "correction_iterations": 59
+        },
+        "third_mode": {
+          "path": "Figure38-122/gap_extension/third-mode-n39.npy",
+          "shape": [
+            39,
+            39,
+            96
+          ],
+          "sha256": "be4571f036eb4e4c5b5670c3e5fc2196ffeebdbc6eba053da24c205355e614f5"
+        }
+      },
+      "scan": {
+        "operator_dimension": 146016,
+        "response_nodes": 195,
+        "response_oversampling_factor": 5,
+        "eigenvalue_method": "scipy.sparse.linalg.eigs on 2I+J, which=LR; no shift-invert",
+        "seed": 380121,
+        "eigenpairs": [
+          {
+            "index": 0,
+            "rate": [
+              -1.3322676295501878e-15,
+              8.912141857830846e-17
+            ],
+            "shifted_eigenvalue": [
+              2.0000000000000013,
+              -8.912141857830846e-17
+            ],
+            "j_residual": 1.6744186260894366e-11,
+            "h_minus_rate_s_residual": 1.434155192201802e-11,
+            "real_part_norm_ratio": 0.9999999987339455
+          },
+          {
+            "index": 1,
+            "rate": [
+              6.510347816401918e-13,
+              -1.8246309527106961e-16
+            ],
+            "shifted_eigenvalue": [
+              1.999999999999349,
+              1.8246309527106961e-16
+            ],
+            "j_residual": 1.8310846287430326e-10,
+            "h_minus_rate_s_residual": 1.568342458634793e-10,
+            "real_part_norm_ratio": 0.9999999544529804
+          },
+          {
+            "index": 2,
+            "rate": [
+              0.0017823747544274404,
+              1.0207093589835986e-16
+            ],
+            "shifted_eigenvalue": [
+              1.9982176252455726,
+              -1.0207093589835986e-16
+            ],
+            "j_residual": 3.904382352338966e-15,
+            "h_minus_rate_s_residual": 3.600318385795346e-15,
+            "real_part_norm_ratio": 0.999999999999999
+          },
+          {
+            "index": 3,
+            "rate": [
+              0.004659616824925106,
+              1.0862255966502789e-16
+            ],
+            "shifted_eigenvalue": [
+              1.995340383175075,
+              -1.0862255966502789e-16
+            ],
+            "j_residual": 3.38007892317505e-15,
+            "h_minus_rate_s_residual": 2.9592797663465393e-15,
+            "real_part_norm_ratio": 2.105529411900162e-08
+          }
+        ],
+        "weighted_orthogonality": [
+          [
+            [
+              0.9290419756342524,
+              -5.791200573606542e-17
+            ],
+            [
+              0.6909326604877896,
+              -0.00012950317156553651
+            ],
+            [
+              -2.1718775205619963e-12,
+              3.3057272643692322e-15
+            ],
+            [
+              7.902909456053764e-15,
+              -3.2045745655055573e-12
+            ]
+          ],
+          [
+            [
+              0.6909326604877899,
+              0.00012950317156543696
+            ],
+            [
+              0.934953386781436,
+              -6.118790441880051e-17
+            ],
+            [
+              2.4614588148898784e-11,
+              2.2964543409164563e-14
+            ],
+            [
+              -1.1580582501300881e-14,
+              3.538156763014874e-11
+            ]
+          ],
+          [
+            [
+              -2.171860761168102e-12,
+              -3.3105314666304606e-15
+            ],
+            [
+              2.4614603680094905e-11,
+              -2.29721430838931e-14
+            ],
+            [
+              0.9386045531923348,
+              -5.0505467353752814e-17
+            ],
+            [
+              5.216265485657697e-15,
+              2.3920005448488206e-14
+            ]
+          ],
+          [
+            [
+              7.925766332010643e-15,
+              3.2046608815510143e-12
+            ],
+            [
+              -1.1542657107322105e-14,
+              -3.538163972281695e-11
+            ],
+            [
+              5.227800126936793e-15,
+              -2.3914776714104805e-14
+            ],
+            [
+              0.9449402974026576,
+              -5.918243435885159e-17
+            ]
+          ]
+        ],
+        "translation_j_residuals": [
+          1.9186714539037787e-12,
+          1.4169493928616726e-12
+        ],
+        "translation_metric_gram": [
+          [
+            [
+              20243.47824276618,
+              0.0
+            ],
+            [
+              17210.01336273401,
+              1.016026239204261e-15
+            ]
+          ],
+          [
+            [
+              17210.01336273401,
+              -1.016026239204261e-15
+            ],
+            [
+              34746.418095916284,
+              0.0
+            ]
+          ]
+        ],
+        "translation_metric_eigenvalues": [
+          8819.606779114773,
+          46170.28955956769
+        ],
+        "numerical_first_plane_metric_gram": [
+          [
+            [
+              0.9290419756342525,
+              0.0
+            ],
+            [
+              0.6909326604877897,
+              -0.00012950317156548675
+            ]
+          ],
+          [
+            [
+              0.6909326604877897,
+              0.00012950317156548675
+            ],
+            [
+              0.9349533867814361,
+              0.0
+            ]
+          ]
+        ],
+        "numerical_first_plane_metric_eigenvalues": [
+          0.24105868658151403,
+          1.622936675834175
+        ],
+        "translation_plane_principal_cosines": [
+          0.9999999999999997,
+          0.9999999999999971
+        ],
+        "third_mode": {
+          "parity_even_fraction": 0.9999999999999997,
+          "parity_odd_fraction": 2.638444836433388e-26,
+          "spatial_frequency_top10": [
+            {
+              "kx": -1,
+              "ky": 0,
+              "energy_fraction": 0.2204442423595519
+            },
+            {
+              "kx": 1,
+              "ky": 0,
+              "energy_fraction": 0.2204442423595519
+            },
+            {
+              "kx": -1,
+              "ky": -2,
+              "energy_fraction": 0.07325871829412696
+            },
+            {
+              "kx": 1,
+              "ky": 2,
+              "energy_fraction": 0.07325871829412696
+            },
+            {
+              "kx": -3,
+              "ky": -2,
+              "energy_fraction": 0.021197792414696486
+            },
+            {
+              "kx": 3,
+              "ky": 2,
+              "energy_fraction": 0.021197792414696486
+            },
+            {
+              "kx": 1,
+              "ky": -2,
+              "energy_fraction": 0.021043859582064738
+            },
+            {
+              "kx": -1,
+              "ky": 2,
+              "energy_fraction": 0.021043859582064735
+            },
+            {
+              "kx": -2,
+              "ky": 0,
+              "energy_fraction": 0.018174697249400823
+            },
+            {
+              "kx": 2,
+              "ky": 0,
+              "energy_fraction": 0.018174697249400816
+            }
+          ],
+          "rate": [
+            0.0017823747544274404,
+            1.0207093589835986e-16
+          ]
+        },
+        "three_vector_ritz_upper_bound": 0.0017823747544273908,
+        "three_vector_ritz_values": [
+          -1.0268319928543907e-13,
+          4.958367454724648e-14,
+          0.0017823747544273908
+        ],
+        "three_vector_basis": "two Fourier translation derivatives plus real third eigs mode",
+        "comparison_0015": {
+          "threshold": 0.0015,
+          "third_rate_real": 0.0017823747544274404,
+          "rising_or_falling_vs_threshold": "above"
+        }
+      }
+    },
+    {
+      "n": 45,
+      "field": {
+        "path": "Figure38-122/gap_extension/corrected-n45-5n.npy",
+        "shape": [
+          45,
+          45,
+          96
+        ],
+        "sha256": "3943bf8c8eb0a7c39c9bd5de0e8676dbb92ecbbf4d1bc15fe309b45d0ca02018",
+        "stationary_5n_7n": {
+          "5": {
+            "max": 7.973066651345562e-13,
+            "rms": 1.2273773502527912e-13,
+            "finite": true
+          },
+          "7": {
+            "max": 7.971401316808624e-13,
+            "rms": 1.227378572525748e-13,
+            "finite": true
+          }
+        },
+        "correction_iterations": 73,
+        "provenance": {
+          "source_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+          "initial_sha256": "23b38821583187da26764e62b04eb004ad39e67c4c2895f904196978039f602b",
+          "corrected_sha256": "3943bf8c8eb0a7c39c9bd5de0e8676dbb92ecbbf4d1bc15fe309b45d0ca02018",
+          "correction_iterations": 73
+        },
+        "third_mode": {
+          "path": "Figure38-122/gap_extension/third-mode-n45.npy",
+          "shape": [
+            45,
+            45,
+            96
+          ],
+          "sha256": "c5939272b67656071975f63afc46bb6b2b9687d65131f17755754917623b1e91"
+        }
+      },
+      "scan": {
+        "operator_dimension": 194400,
+        "response_nodes": 225,
+        "response_oversampling_factor": 5,
+        "eigenvalue_method": "scipy.sparse.linalg.eigs on 2I+J, which=LR; no shift-invert",
+        "seed": 380121,
+        "eigenpairs": [
+          {
+            "index": 0,
+            "rate": [
+              -4.440892098500626e-15,
+              3.93574062229618e-14
+            ],
+            "shifted_eigenvalue": [
+              2.0000000000000044,
+              -3.93574062229618e-14
+            ],
+            "j_residual": 1.3704357632590635e-11,
+            "h_minus_rate_s_residual": 1.1971826416920047e-11,
+            "real_part_norm_ratio": 0.7458456055582952
+          },
+          {
+            "index": 1,
+            "rate": [
+              -4.440892098500626e-15,
+              -3.952393967665557e-14
+            ],
+            "shifted_eigenvalue": [
+              2.0000000000000044,
+              3.952393967665557e-14
+            ],
+            "j_residual": 1.3649637326071134e-11,
+            "h_minus_rate_s_residual": 1.1924026166551387e-11,
+            "real_part_norm_ratio": 0.7415707147185115
+          },
+          {
+            "index": 2,
+            "rate": [
+              0.0015653075079284928,
+              2.882776091014563e-17
+            ],
+            "shifted_eigenvalue": [
+              1.9984346924920715,
+              -2.882776091014563e-17
+            ],
+            "j_residual": 3.3524183158852065e-15,
+            "h_minus_rate_s_residual": 3.099956307517585e-15,
+            "real_part_norm_ratio": 1.0000000000000007
+          },
+          {
+            "index": 3,
+            "rate": [
+              0.0044974308027661,
+              1.372125724204514e-17
+            ],
+            "shifted_eigenvalue": [
+              1.995502569197234,
+              -1.372125724204514e-17
+            ],
+            "j_residual": 1.6517551245298795e-14,
+            "h_minus_rate_s_residual": 1.5638625190155055e-14,
+            "real_part_norm_ratio": 0.9999999999999998
+          }
+        ],
+        "weighted_orthogonality": [
+          [
+            [
+              0.9328008454333904,
+              1.3621983857743658e-17
+            ],
+            [
+              0.09734892095160594,
+              0.07879598567241183
+            ],
+            [
+              -4.1233052412669965e-13,
+              4.083022808891184e-12
+            ],
+            [
+              2.994819121155106e-13,
+              -2.432972429750567e-12
+            ]
+          ],
+          [
+            [
+              0.09734892095160586,
+              -0.07879598567241171
+            ],
+            [
+              0.9328100388249873,
+              8.03834266944331e-18
+            ],
+            [
+              -8.512135662451422e-13,
+              -4.0074605396254655e-12
+            ],
+            [
+              5.49643606318059e-13,
+              2.370926551468382e-12
+            ]
+          ],
+          [
+            [
+              -4.1234119801238447e-13,
+              -4.083048600038576e-12
+            ],
+            [
+              -8.511833790496933e-13,
+              4.0074862401403324e-12
+            ],
+            [
+              0.9399900617692453,
+              -1.2203232012474615e-17
+            ],
+            [
+              3.564723854912571e-14,
+              8.54175819451579e-15
+            ]
+          ],
+          [
+            [
+              2.995705388668477e-13,
+              2.433087973514902e-12
+            ],
+            [
+              5.494501406047743e-13,
+              -2.3711882541558975e-12
+            ],
+            [
+              3.563366417778402e-14,
+              -8.551426871235246e-15
+            ],
+            [
+              0.9460636512638285,
+              3.181311304326627e-19
+            ]
+          ]
+        ],
+        "translation_j_residuals": [
+          1.5060101355894404e-12,
+          1.0652983021434315e-12
+        ],
+        "translation_metric_gram": [
+          [
+            [
+              27194.994051640242,
+              0.0
+            ],
+            [
+              23066.042938759245,
+              3.77574345741386e-14
+            ]
+          ],
+          [
+            [
+              23066.042938759245,
+              -3.77574345741386e-14
+            ],
+            [
+              46528.64413411816,
+              0.0
+            ]
+          ]
+        ],
+        "translation_metric_eigenvalues": [
+          11852.024147086266,
+          61871.61403867214
+        ],
+        "numerical_first_plane_metric_gram": [
+          [
+            [
+              0.9328008454333906,
+              0.0
+            ],
+            [
+              0.09734892095160591,
+              0.07879598567241178
+            ]
+          ],
+          [
+            [
+              0.09734892095160591,
+              -0.07879598567241178
+            ],
+            [
+              0.932810038824987,
+              0.0
+            ]
+          ]
+        ],
+        "numerical_first_plane_metric_eigenvalues": [
+          0.8075631977000086,
+          1.058047686558369
+        ],
+        "translation_plane_principal_cosines": [
+          1.0,
+          0.9999999999999988
+        ],
+        "third_mode": {
+          "parity_even_fraction": 1.000000000000001,
+          "parity_odd_fraction": 5.022105525452782e-25,
+          "spatial_frequency_top10": [
+            {
+              "kx": 1,
+              "ky": 0,
+              "energy_fraction": 0.21569780376739758
+            },
+            {
+              "kx": -1,
+              "ky": 0,
+              "energy_fraction": 0.21569780376739756
+            },
+            {
+              "kx": 1,
+              "ky": 2,
+              "energy_fraction": 0.07187876025210732
+            },
+            {
+              "kx": -1,
+              "ky": -2,
+              "energy_fraction": 0.07187876025210732
+            },
+            {
+              "kx": -1,
+              "ky": 2,
+              "energy_fraction": 0.021216292158998427
+            },
+            {
+              "kx": 1,
+              "ky": -2,
+              "energy_fraction": 0.021216292158998427
+            },
+            {
+              "kx": 3,
+              "ky": 2,
+              "energy_fraction": 0.02053468528141127
+            },
+            {
+              "kx": -3,
+              "ky": -2,
+              "energy_fraction": 0.02053468528141127
+            },
+            {
+              "kx": -2,
+              "ky": 0,
+              "energy_fraction": 0.01698870473545996
+            },
+            {
+              "kx": 2,
+              "ky": 0,
+              "energy_fraction": 0.016988704735459957
+            }
+          ],
+          "rate": [
+            0.0015653075079284928,
+            2.882776091014563e-17
+          ]
+        },
+        "three_vector_ritz_upper_bound": 0.0015653075079304554,
+        "three_vector_ritz_values": [
+          -4.239152716583023e-14,
+          2.4720816942474536e-14,
+          0.0015653075079304554
+        ],
+        "three_vector_basis": "two Fourier translation derivatives plus real third eigs mode",
+        "comparison_0015": {
+          "threshold": 0.0015,
+          "third_rate_real": 0.0015653075079284928,
+          "rising_or_falling_vs_threshold": "above"
+        }
+      }
+    }
+  ],
+  "limits": [
+    "No dense WIDER N>21 block was formed.",
+    "N33/N39/N45 generalized rates are finite-grid diagnostics and do not establish calibration or stability.",
+    "Centered Fourier-padding cosines compare mode shapes and are not continuum convergence tests.",
+    "The N99 M48 96-node filter gap is a different finite model and is not inferred here."
+  ],
+  "mode_tracking": [
+    {
+      "from_n": 33,
+      "to_n": 39,
+      "absolute_centered_fourier_padded_cosine": 0.9953604768217544
+    },
+    {
+      "from_n": 39,
+      "to_n": 45,
+      "absolute_centered_fourier_padded_cosine": 0.9959050623383673
+    }
+  ],
+  "mode_tracking_to_n33": [
+    {
+      "n": 33,
+      "absolute_centered_fourier_padded_cosine": 1.0000000000000024
+    },
+    {
+      "n": 39,
+      "absolute_centered_fourier_padded_cosine": 0.9953604768217544
+    },
+    {
+      "n": 45,
+      "absolute_centered_fourier_padded_cosine": 0.9905114862311277
+    }
+  ],
+  "response_resampling_sensitivity": {
+    "33": {
+      "grid": 33,
+      "field_and_mode_fixed": true,
+      "spatial_response_nodes": 231,
+      "spatial_response_sampling": "same 7N samples in both checks",
+      "angular_sensitivity": "scheduled diagonal order versus scheduled plus 50 angular nodes",
+      "scan_third_rate": 0.0015102728358586948,
+      "scheduled": {
+        "angular_order": 297,
+        "angular_nodes": 297,
+        "rate": [
+          0.0015102728358612554,
+          0.0
+        ],
+        "eigen_residual": 1.868657352061574e-15
+      },
+      "scheduled_plus_50": {
+        "angular_order": 347,
+        "angular_nodes": 347,
+        "rate": [
+          0.00151027283586115,
+          0.0
+        ],
+        "eigen_residual": 2.6945911165173397e-15
+      },
+      "scheduled_minus_scan_rate": 2.5606686909762644e-15,
+      "angular_rate_change": -1.0538445116559103e-16,
+      "rate_change_acceptance": 1e-10,
+      "eigen_residual_acceptance": 1e-09,
+      "resampling_method": "scipy.signal.resample in both spatial axes",
+      "field_drift_excluded": true
+    },
+    "39": {
+      "grid": 39,
+      "field_and_mode_fixed": true,
+      "spatial_response_nodes": 273,
+      "spatial_response_sampling": "same 7N samples in both checks",
+      "angular_sensitivity": "scheduled diagonal order versus scheduled plus 50 angular nodes",
+      "scan_third_rate": 0.0017823747544274404,
+      "scheduled": {
+        "angular_order": 352,
+        "angular_nodes": 352,
+        "rate": [
+          0.0017823747544275985,
+          0.0
+        ],
+        "eigen_residual": 3.8825380338403135e-15
+      },
+      "scheduled_plus_50": {
+        "angular_order": 402,
+        "angular_nodes": 402,
+        "rate": [
+          0.001782374754427582,
+          0.0
+        ],
+        "eigen_residual": 3.943141007381258e-15
+      },
+      "scheduled_minus_scan_rate": 1.5807667674838655e-16,
+      "angular_rate_change": -1.6479873021779667e-17,
+      "rate_change_acceptance": 1e-10,
+      "eigen_residual_acceptance": 1e-09,
+      "resampling_method": "scipy.signal.resample in both spatial axes",
+      "field_drift_excluded": true
+    },
+    "45": {
+      "grid": 45,
+      "field_and_mode_fixed": true,
+      "spatial_response_nodes": 315,
+      "spatial_response_sampling": "same 7N samples in both checks",
+      "angular_sensitivity": "scheduled diagonal order versus scheduled plus 50 angular nodes",
+      "scan_third_rate": 0.0015653075079284928,
+      "scheduled": {
+        "angular_order": 407,
+        "angular_nodes": 407,
+        "rate": [
+          0.001565307507930243,
+          0.0
+        ],
+        "eigen_residual": 2.632482020373493e-15
+      },
+      "scheduled_plus_50": {
+        "angular_order": 457,
+        "angular_nodes": 457,
+        "rate": [
+          0.0015653075079303238,
+          0.0
+        ],
+        "eigen_residual": 2.775760732006387e-15
+      },
+      "scheduled_minus_scan_rate": 1.7501191468261013e-15,
+      "angular_rate_change": 8.088148206741863e-17,
+      "rate_change_acceptance": 1e-10,
+      "eigen_residual_acceptance": 1e-09,
+      "resampling_method": "scipy.signal.resample in both spatial axes",
+      "field_drift_excluded": true
+    }
+  },
+  "third_rate_trend": [
+    {
+      "n": 33,
+      "third_rate": 0.0015102728358586948,
+      "relative_to_0.0015": 1.0272835858694731e-05
+    },
+    {
+      "n": 39,
+      "third_rate": 0.0017823747544274404,
+      "relative_to_0.0015": 0.0002823747544274404
+    },
+    {
+      "n": 45,
+      "third_rate": 0.0015653075079284928,
+      "relative_to_0.0015": 6.53075079284928e-05
+    }
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:PYTHONPATH='tools'; python tools/bressloff_gap_extension.py --source-root Figure38-115 --work Figure38-122/gap_extension --out reports/bressloff-gap-extension.json"
+}
