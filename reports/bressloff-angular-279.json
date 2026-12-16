@@ -1,0 +1,241 @@
+{
+  "format": "bressloff-angular-279-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "fixed N279 angular refinement",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "status": "converged_to_tolerance",
+  "n": 279,
+  "m": 120,
+  "source_m": 96,
+  "p": 837,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "aperture_nodes": 2617,
+  "input": {
+    "file": "m96-279.npy",
+    "sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+    "shape": [
+      279,
+      279,
+      96
+    ]
+  },
+  "initial_drift": {
+    "rms": 1.494643484522838e-07,
+    "max": 1.4666975989285902e-06,
+    "finite": true
+  },
+  "accepted_steps": 17,
+  "rows": [
+    {
+      "iteration": 1,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 7.494147744579686e-08,
+      "max": 7.34752652775672e-07,
+      "finite": true,
+      "drift_from_initial_max": 7.425555885731683e-07
+    },
+    {
+      "iteration": 2,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 1.74047108392276e-10,
+      "max": 1.6243793532488837e-09,
+      "finite": true,
+      "drift_from_initial_max": 1.4897343400543939e-06
+    },
+    {
+      "iteration": 3,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 2.6802973641622172e-11,
+      "max": 2.5604185438510285e-10,
+      "finite": true,
+      "drift_from_initial_max": 1.4887514986350325e-06
+    },
+    {
+      "iteration": 4,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 4.2530647620871266e-12,
+      "max": 5.220547258377728e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4885581373635937e-06
+    },
+    {
+      "iteration": 5,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 3.942299323678313e-12,
+      "max": 4.447534007745446e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4885551284371523e-06
+    },
+    {
+      "iteration": 6,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 3.228916790072031e-12,
+      "max": 2.953018385376538e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4885672583453413e-06
+    },
+    {
+      "iteration": 7,
+      "accepted": true,
+      "damping": 0.5,
+      "rms": 3.187625095759884e-12,
+      "max": 2.9155955427739855e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4885679094356341e-06
+    },
+    {
+      "iteration": 8,
+      "accepted": true,
+      "damping": 0.5,
+      "rms": 3.1564255815919065e-12,
+      "max": 2.8532981533047064e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4885685651888636e-06
+    },
+    {
+      "iteration": 9,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 2.863347921395217e-12,
+      "max": 1.802463733824311e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4885863139912914e-06
+    },
+    {
+      "iteration": 10,
+      "accepted": true,
+      "damping": 0.5,
+      "rms": 2.7713565637963302e-12,
+      "max": 1.6914969425130266e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.4885875964654183e-06
+    },
+    {
+      "iteration": 11,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 1.651447017809778e-12,
+      "max": 1.791414239171729e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.488639925328883e-06
+    },
+    {
+      "iteration": 12,
+      "accepted": true,
+      "damping": 0.5,
+      "rms": 1.5433223242616713e-12,
+      "max": 1.7300938459641202e-11,
+      "finite": true,
+      "drift_from_initial_max": 1.488640373192851e-06
+    },
+    {
+      "iteration": 13,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 4.707323132058396e-13,
+      "max": 8.574613241663087e-12,
+      "finite": true,
+      "drift_from_initial_max": 1.488682864536628e-06
+    },
+    {
+      "iteration": 14,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 4.156702978173561e-13,
+      "max": 3.92602617083071e-12,
+      "finite": true,
+      "drift_from_initial_max": 1.4886866631647067e-06
+    },
+    {
+      "iteration": 15,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 2.419785372125151e-13,
+      "max": 3.0540014961388806e-12,
+      "finite": true,
+      "drift_from_initial_max": 1.488687232986674e-06
+    },
+    {
+      "iteration": 16,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 1.3047457065539056e-13,
+      "max": 1.2888579092873442e-12,
+      "finite": true,
+      "drift_from_initial_max": 1.488687207618078e-06
+    },
+    {
+      "iteration": 17,
+      "accepted": true,
+      "damping": 1.0,
+      "rms": 9.137092665616596e-14,
+      "max": 9.303946502114968e-13,
+      "finite": true,
+      "drift_from_initial_max": 1.4886870478569847e-06
+    }
+  ],
+  "fresh_map_validation": {
+    "rms": 9.137092665616596e-14,
+    "max": 9.303946502114968e-13,
+    "finite": true
+  },
+  "output_sha256": "23a44c057ff98cf63cbb6a6cb7c356afac8662cac198976f68b2a8801a9f9125",
+  "output_written": true,
+  "history_memory": 6,
+  "iteration_budget": 65,
+  "unresolved_limits": [
+    "This finite fixed-Q stationary diagnostic leaves continuum stability open."
+  ],
+  "next_discriminating_step": "Compare the paired M120 rates at N243 and N279.",
+  "comparison": {
+    "file": "m120-243.npy",
+    "sha256": "f06a1b794f5d4e476cc8e4a9b6c0927eff4bc40054a9ca1d5f6c7ebb6f2066e7",
+    "shape": [
+      243,
+      243,
+      120
+    ]
+  },
+  "reproducible_cli": "python tools/bressloff_angular_279.py --input Figure38-115/m96-279.npy --comparison Figure38-118/angular_120/m120-243.npy --work Figure38-119/angular_279 --out Figure38-119/angular_279/m120-279.npy --report Figure38-119/angular_279/result.json",
+  "angular_checks": {
+    "retained_fourier_coefficient_max": 1.734723475976807e-16,
+    "nyquist_half_max_error": 1.3371021824999645e-17,
+    "inversion_even_proxy_max": 1.6228511590110628e-13,
+    "finite": true
+  },
+  "solution_inversion_even_proxy_max": 0.0,
+  "drift_against_m96_finer_denominator": {
+    "rms": 1.5489291926870186e-07,
+    "max": 1.4886870478569847e-06,
+    "finite": true,
+    "relative_l2_to_m120": 3.488011241692274e-07,
+    "denominator": "M120 field RMS"
+  },
+  "five_n_check": {
+    "spatial_factor": 5,
+    "fresh_map_validation": {
+      "rms": 9.13736321949185e-14,
+      "max": 9.449732663036059e-13,
+      "finite": true
+    }
+  },
+  "spatially_interpolated_m120_n243": {
+    "rms": 0.00010966092424368182,
+    "max": 0.008102158534681991,
+    "finite": true,
+    "relative_l2_finer_denominator": 0.0002469438489133156,
+    "denominator": "N279 M120 field RMS"
+  }
+}

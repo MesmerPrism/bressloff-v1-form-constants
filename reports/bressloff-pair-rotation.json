@@ -1,0 +1,779 @@
+{
+  "format": "bressloff-pair-rotation-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "implementation_status": "bounded N45 M48 fixed-gain continuation with 5N eigenspectra and 7N independent acceptance",
+  "public_claim_level": "finite-grid rotation diagnostic; no crossing or unsampled-interval claim",
+  "retained_grid": 45,
+  "orientations": 48,
+  "bias": 0.01,
+  "start": {
+    "gain": 0.16593051289743665,
+    "field": {
+      "path": "Figure38-119/branch_crossing/midpoint-switched.npy",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "sha256": "fba49b9d0c7f6fd8bb506e5a9bdea3b840e65a639bae94a12e4b169381fe3e35"
+    },
+    "midpoint_5n_recomputed_rate_match": true,
+    "midpoint_5n_spectrum": {
+      "response_grid": 225,
+      "returned_modes": [
+        {
+          "rank_by_real_part": 1,
+          "rate": 0.004974669874471075,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 2.9782249628255107e-24,
+          "slope_metric_residual": 8.629173829855339e-16,
+          "unprojected_jacobian_residual_l2": 9.395352586672206e-16
+        },
+        {
+          "rank_by_real_part": 2,
+          "rate": 0.0029584497542432114,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 2.5802826006263434e-22,
+          "slope_metric_residual": 9.968666269959885e-16,
+          "unprojected_jacobian_residual_l2": 1.077080902849402e-15
+        },
+        {
+          "rank_by_real_part": 3,
+          "rate": 1.9024575348487327e-14,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 1.00000000000001,
+          "slope_metric_residual": 8.830572668197826e-16,
+          "unprojected_jacobian_residual_l2": 9.585807630521653e-16
+        },
+        {
+          "rank_by_real_part": 4,
+          "rate": -2.7337777961405485e-15,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 1.0000000000000029,
+          "slope_metric_residual": 7.647429221927305e-16,
+          "unprojected_jacobian_residual_l2": 8.36570077828148e-16
+        },
+        {
+          "rank_by_real_part": 5,
+          "rate": -0.001306954495005489,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 7.967143020234896e-22,
+          "slope_metric_residual": 9.07086561928461e-16,
+          "unprojected_jacobian_residual_l2": 9.843316806441843e-16
+        },
+        {
+          "rank_by_real_part": 6,
+          "rate": -0.0013290617285555066,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 5.059061187495975e-22,
+          "slope_metric_residual": 8.935820996360003e-16,
+          "unprojected_jacobian_residual_l2": 9.693897862623715e-16
+        },
+        {
+          "rank_by_real_part": 7,
+          "rate": -0.003026270047286038,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 9.309162307296279e-23,
+          "slope_metric_residual": 8.911928757327028e-16,
+          "unprojected_jacobian_residual_l2": 9.680668780459532e-16
+        },
+        {
+          "rank_by_real_part": 8,
+          "rate": -0.004208255194274102,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 5.506498408525409e-23,
+          "slope_metric_residual": 1.0170967054866825e-15,
+          "unprojected_jacobian_residual_l2": 1.0991108745212282e-15
+        }
+      ],
+      "closest_to_zero_nontranslation": {
+        "rank_by_real_part": 5,
+        "rate": -0.001306954495005489,
+        "imaginary_part": 0.0,
+        "translation_subspace_overlap_squared": 7.967143020234896e-22,
+        "slope_metric_residual": 9.07086561928461e-16,
+        "unprojected_jacobian_residual_l2": 9.843316806441843e-16
+      },
+      "nontranslation_threshold_squared": 1e-08,
+      "translation_basis_treated_as_subspace": true
+    }
+  },
+  "target_excesses": [
+    0.0007,
+    0.0014,
+    0.0028,
+    0.005
+  ],
+  "states": [
+    {
+      "label": "excess_0.0007",
+      "excess": 0.0007,
+      "gain": 0.16663051289743666,
+      "field": {
+        "path": "field-excess-0.0007.npy",
+        "shape": [
+          45,
+          45,
+          48
+        ],
+        "sha256": "4ddc2d566207513fa5783774a3a2e33621e782db6778a628265b3e4f57c5b936"
+      },
+      "correction": {
+        "status": "converged",
+        "iterations": 5,
+        "residual_history": [
+          0.0005393282003418598,
+          2.090356606976318e-05,
+          3.1204867237399903e-06,
+          4.431035538488004e-10,
+          3.1363800445660672e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": {
+          "residual_3n_informational": 1.8092579490147642e-08,
+          "residual_5n_corrector": 3.1363800445660672e-15,
+          "residual_7n_independent": 3.547162563677375e-14,
+          "independent_residual_3n": 1.80925798787257e-08,
+          "translation_gauge_residual": 3.8169972757062624e-16
+        }
+      },
+      "spectrum_5n": {
+        "response_grid": 225,
+        "returned_modes": [
+          {
+            "rank_by_real_part": 1,
+            "rate": 0.0049559816211254114,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.4440243636365429e-24,
+            "slope_metric_residual": 8.645872963762417e-16,
+            "unprojected_jacobian_residual_l2": 9.406104514837385e-16
+          },
+          {
+            "rank_by_real_part": 2,
+            "rate": 0.0029432282129787574,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 3.0137611930582155e-22,
+            "slope_metric_residual": 1.0294976297404883e-15,
+            "unprojected_jacobian_residual_l2": 1.1130342985916552e-15
+          },
+          {
+            "rank_by_real_part": 3,
+            "rate": 1.949540355457812e-14,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 0.9999999999999951,
+            "slope_metric_residual": 9.03679859063274e-16,
+            "unprojected_jacobian_residual_l2": 9.85112953125021e-16
+          },
+          {
+            "rank_by_real_part": 4,
+            "rate": -1.8849868081416355e-15,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 0.9999999999999996,
+            "slope_metric_residual": 8.106176674573054e-16,
+            "unprojected_jacobian_residual_l2": 8.84988260443792e-16
+          },
+          {
+            "rank_by_real_part": 5,
+            "rate": -0.001307695931715295,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 5.708056496491302e-22,
+            "slope_metric_residual": 8.986738921055023e-16,
+            "unprojected_jacobian_residual_l2": 9.754194300061426e-16
+          },
+          {
+            "rank_by_real_part": 6,
+            "rate": -0.0013296442456174789,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.1136162119714882e-21,
+            "slope_metric_residual": 9.125895837013886e-16,
+            "unprojected_jacobian_residual_l2": 9.918940818543951e-16
+          },
+          {
+            "rank_by_real_part": 7,
+            "rate": -0.0030213404467918136,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.0511827483037416e-22,
+            "slope_metric_residual": 9.069895263706346e-16,
+            "unprojected_jacobian_residual_l2": 9.851103423255283e-16
+          },
+          {
+            "rank_by_real_part": 8,
+            "rate": -0.004194590141391138,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 6.379761674161029e-23,
+            "slope_metric_residual": 1.0439995560337226e-15,
+            "unprojected_jacobian_residual_l2": 1.1308008511210638e-15
+          }
+        ],
+        "closest_to_zero_nontranslation": {
+          "rank_by_real_part": 5,
+          "rate": -0.001307695931715295,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 5.708056496491302e-22,
+          "slope_metric_residual": 8.986738921055023e-16,
+          "unprojected_jacobian_residual_l2": 9.754194300061426e-16
+        },
+        "nontranslation_threshold_squared": 1e-08,
+        "translation_basis_treated_as_subspace": true
+      },
+      "comparison": {
+        "tracked_ranks": [
+          5,
+          6
+        ],
+        "incremental_absolute_euclidean_cosines": [
+          [
+            0.9718068613157087,
+            0.23207137771937808
+          ],
+          [
+            0.23914480132077534,
+            0.9718652952144892
+          ]
+        ],
+        "midpoint_absolute_euclidean_cosines": [
+          [
+            0.9718068613157087,
+            0.23207137771937808
+          ],
+          [
+            0.23914480132077534,
+            0.9718652952144892
+          ]
+        ],
+        "subspace_principal_angles": {
+          "dimension": 2,
+          "cosines": [
+            0.9999952629450244,
+            0.9999820713052766
+          ],
+          "angles_radians": [
+            0.0030780054306531316,
+            0.005988112940929253
+          ]
+        },
+        "rates": [
+          -0.001307695931715295,
+          -0.0013296442456174789
+        ],
+        "absolute_rate_gap": 2.194831390218391e-05,
+        "rate_order": "rank_5_above_rank_6",
+        "zero_rate_check": "no_zero_rate_evidence"
+      }
+    },
+    {
+      "label": "excess_0.0014",
+      "excess": 0.0014,
+      "gain": 0.16733051289743667,
+      "field": {
+        "path": "field-excess-0.0014.npy",
+        "shape": [
+          45,
+          45,
+          48
+        ],
+        "sha256": "86c616e97002539bfae7239b073afd0b0aa6aba44a3df24fb4a24787f2c2662c"
+      },
+      "correction": {
+        "status": "converged",
+        "iterations": 5,
+        "residual_history": [
+          0.0005401024059827897,
+          2.0986595286376364e-05,
+          3.160426581050313e-06,
+          4.525910202168859e-10,
+          2.8171909249863347e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": {
+          "residual_3n_informational": 1.8292429904143148e-08,
+          "residual_5n_corrector": 2.8171909249863347e-15,
+          "residual_7n_independent": 3.8413716652030416e-14,
+          "independent_residual_3n": 1.8292430237210056e-08,
+          "translation_gauge_residual": 2.65539323250066e-16
+        }
+      },
+      "spectrum_5n": {
+        "response_grid": 225,
+        "returned_modes": [
+          {
+            "rank_by_real_part": 1,
+            "rate": 0.0049374292711388615,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 3.7154686390178233e-25,
+            "slope_metric_residual": 8.337957553310675e-16,
+            "unprojected_jacobian_residual_l2": 9.071241627259843e-16
+          },
+          {
+            "rank_by_real_part": 2,
+            "rate": 0.0029281579767001685,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 3.509510903342843e-22,
+            "slope_metric_residual": 9.964797969780654e-16,
+            "unprojected_jacobian_residual_l2": 1.0763093061008614e-15
+          },
+          {
+            "rank_by_real_part": 3,
+            "rate": 2.0332929004115172e-14,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.000000000000016,
+            "slope_metric_residual": 8.970968841852926e-16,
+            "unprojected_jacobian_residual_l2": 9.780470065188467e-16
+          },
+          {
+            "rank_by_real_part": 4,
+            "rate": -2.9806542301040747e-16,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 0.9999999999999857,
+            "slope_metric_residual": 7.403558937421512e-16,
+            "unprojected_jacobian_residual_l2": 8.120839756776624e-16
+          },
+          {
+            "rank_by_real_part": 5,
+            "rate": -0.001306224128345851,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 5.042950604261449e-22,
+            "slope_metric_residual": 9.409375891096085e-16,
+            "unprojected_jacobian_residual_l2": 1.0256716693866197e-15
+          },
+          {
+            "rank_by_real_part": 6,
+            "rate": -0.001332448320698728,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.747753373702623e-21,
+            "slope_metric_residual": 8.541446530257367e-16,
+            "unprojected_jacobian_residual_l2": 9.277098686057501e-16
+          },
+          {
+            "rank_by_real_part": 7,
+            "rate": -0.0030164526632022125,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.1960435930523206e-22,
+            "slope_metric_residual": 8.748206757572785e-16,
+            "unprojected_jacobian_residual_l2": 9.501088088650812e-16
+          },
+          {
+            "rank_by_real_part": 8,
+            "rate": -0.004181051077843008,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 7.369081531297537e-23,
+            "slope_metric_residual": 9.836837337239435e-16,
+            "unprojected_jacobian_residual_l2": 1.0657215210551208e-15
+          }
+        ],
+        "closest_to_zero_nontranslation": {
+          "rank_by_real_part": 5,
+          "rate": -0.001306224128345851,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 5.042950604261449e-22,
+          "slope_metric_residual": 9.409375891096085e-16,
+          "unprojected_jacobian_residual_l2": 1.0256716693866197e-15
+        },
+        "nontranslation_threshold_squared": 1e-08,
+        "translation_basis_treated_as_subspace": true
+      },
+      "comparison": {
+        "tracked_ranks": [
+          5,
+          6
+        ],
+        "incremental_absolute_euclidean_cosines": [
+          [
+            0.9810155347861587,
+            0.19057615750580742
+          ],
+          [
+            0.19755110225503814,
+            0.9809387798498085
+          ]
+        ],
+        "midpoint_absolute_euclidean_cosines": [
+          [
+            0.9076367662367266,
+            0.41662272628200264
+          ],
+          [
+            0.422807214318738,
+            0.9075730294811524
+          ]
+        ],
+        "subspace_principal_angles": {
+          "dimension": 2,
+          "cosines": [
+            0.9999810844100975,
+            0.9999284685706537
+          ],
+          "angles_radians": [
+            0.006150715330119197,
+            0.011960960007751435
+          ]
+        },
+        "rates": [
+          -0.001306224128345851,
+          -0.001332448320698728
+        ],
+        "absolute_rate_gap": 2.6224192352876938e-05,
+        "rate_order": "rank_5_above_rank_6",
+        "zero_rate_check": "no_zero_rate_evidence"
+      }
+    },
+    {
+      "label": "excess_0.0028",
+      "excess": 0.0028,
+      "gain": 0.16873051289743665,
+      "field": {
+        "path": "field-excess-0.0028.npy",
+        "shape": [
+          45,
+          45,
+          48
+        ],
+        "sha256": "715b425ae64ad15fad04e3e346d04cb6245e47d671575bba2ec2a52c6191ea37"
+      },
+      "correction": {
+        "status": "converged",
+        "iterations": 8,
+        "residual_history": [
+          0.0010817472056039446,
+          0.0029977982154824057,
+          0.0006645239495272071,
+          0.0004267483688249474,
+          2.3808456859897298e-05,
+          5.19505092388961e-07,
+          3.3947067379358487e-11,
+          3.1363800445660672e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": {
+          "residual_3n_informational": 1.800912807770061e-08,
+          "residual_5n_corrector": 3.1363800445660672e-15,
+          "residual_7n_independent": 4.50195436485501e-14,
+          "independent_residual_3n": 1.800912818872291e-08,
+          "translation_gauge_residual": 5.074574387000513e-16
+        }
+      },
+      "spectrum_5n": {
+        "response_grid": 225,
+        "returned_modes": [
+          {
+            "rank_by_real_part": 1,
+            "rate": 0.004900722403712333,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.2167060688587029e-24,
+            "slope_metric_residual": 8.303583857686856e-16,
+            "unprojected_jacobian_residual_l2": 9.052781806285596e-16
+          },
+          {
+            "rank_by_real_part": 2,
+            "rate": 0.0028984646064691847,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 4.722792214405966e-22,
+            "slope_metric_residual": 9.866228637205665e-16,
+            "unprojected_jacobian_residual_l2": 1.068381580588642e-15
+          },
+          {
+            "rank_by_real_part": 3,
+            "rate": 2.371831891835005e-14,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 0.9999999999999998,
+            "slope_metric_residual": 7.77263437155485e-16,
+            "unprojected_jacobian_residual_l2": 8.537383792213955e-16
+          },
+          {
+            "rank_by_real_part": 4,
+            "rate": 5.349973586746372e-15,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 0.9999999999999849,
+            "slope_metric_residual": 8.581652958029584e-16,
+            "unprojected_jacobian_residual_l2": 9.356162473101929e-16
+          },
+          {
+            "rank_by_real_part": 5,
+            "rate": -0.001300037451076337,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.2074625475858413e-21,
+            "slope_metric_residual": 9.0914082774043e-16,
+            "unprojected_jacobian_residual_l2": 9.865861866637404e-16
+          },
+          {
+            "rank_by_real_part": 6,
+            "rate": -0.0013413287198826209,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 2.7428022769330603e-21,
+            "slope_metric_residual": 8.378153274082825e-16,
+            "unprojected_jacobian_residual_l2": 9.135861098563907e-16
+          },
+          {
+            "rank_by_real_part": 7,
+            "rate": -0.0030067998416294893,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.5831574445138287e-22,
+            "slope_metric_residual": 8.560457629750171e-16,
+            "unprojected_jacobian_residual_l2": 9.340613099228681e-16
+          },
+          {
+            "rank_by_real_part": 8,
+            "rate": -0.004154347498760832,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 9.702685564378068e-23,
+            "slope_metric_residual": 9.847760506305986e-16,
+            "unprojected_jacobian_residual_l2": 1.0685074372622099e-15
+          }
+        ],
+        "closest_to_zero_nontranslation": {
+          "rank_by_real_part": 5,
+          "rate": -0.001300037451076337,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 1.2074625475858413e-21,
+          "slope_metric_residual": 9.0914082774043e-16,
+          "unprojected_jacobian_residual_l2": 9.865861866637404e-16
+        },
+        "nontranslation_threshold_squared": 1e-08,
+        "translation_basis_treated_as_subspace": true
+      },
+      "comparison": {
+        "tracked_ranks": [
+          5,
+          6
+        ],
+        "incremental_absolute_euclidean_cosines": [
+          [
+            0.9794767514892468,
+            0.1989266137317124
+          ],
+          [
+            0.2045082719214797,
+            0.9793185862207597
+          ]
+        ],
+        "midpoint_absolute_euclidean_cosines": [
+          [
+            0.8044706226156091,
+            0.5918184545194264
+          ],
+          [
+            0.5963711294720885,
+            0.803867186054929
+          ]
+        ],
+        "subspace_principal_angles": {
+          "dimension": 2,
+          "cosines": [
+            0.9999245988612848,
+            0.9997153949235892
+          ],
+          "angles_radians": [
+            0.012280235037613935,
+            0.023858691390926754
+          ]
+        },
+        "rates": [
+          -0.001300037451076337,
+          -0.0013413287198826209
+        ],
+        "absolute_rate_gap": 4.129126880628381e-05,
+        "rate_order": "rank_5_above_rank_6",
+        "zero_rate_check": "no_zero_rate_evidence"
+      }
+    },
+    {
+      "label": "excess_0.0050",
+      "excess": 0.005,
+      "gain": 0.17093051289743666,
+      "field": {
+        "path": "field-excess-0.0050.npy",
+        "shape": [
+          45,
+          45,
+          48
+        ],
+        "sha256": "b070617a9adba9b7db78d2a996ee552a72ed5693cb19a9d145d0def1ea7a3cfa"
+      },
+      "correction": {
+        "status": "converged",
+        "iterations": 7,
+        "residual_history": [
+          0.0017047078851490927,
+          0.0003512010487853878,
+          0.000353959026847539,
+          1.2824209043638124e-05,
+          2.2354507633881582e-07,
+          6.0271232449338186e-12,
+          3.6637359812630166e-15
+        ],
+        "gmres_codes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": {
+          "residual_3n_informational": 1.8872114371237814e-08,
+          "residual_5n_corrector": 3.6637359812630166e-15,
+          "residual_7n_independent": 5.523359547510154e-14,
+          "independent_residual_3n": 1.8872114315726662e-08,
+          "translation_gauge_residual": 8.625099332665309e-16
+        }
+      },
+      "spectrum_5n": {
+        "response_grid": 225,
+        "returned_modes": [
+          {
+            "rank_by_real_part": 1,
+            "rate": 0.004844074189999009,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.9002900824666127e-23,
+            "slope_metric_residual": 8.501133079817942e-16,
+            "unprojected_jacobian_residual_l2": 9.310111689741587e-16
+          },
+          {
+            "rank_by_real_part": 2,
+            "rate": 0.002852980924804592,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 7.3555587677289075e-22,
+            "slope_metric_residual": 9.68991103167478e-16,
+            "unprojected_jacobian_residual_l2": 1.0537924108913977e-15
+          },
+          {
+            "rank_by_real_part": 3,
+            "rate": 3.712158284108492e-14,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 0.9999999999999833,
+            "slope_metric_residual": 8.192916414603091e-16,
+            "unprojected_jacobian_residual_l2": 8.903419457899364e-16
+          },
+          {
+            "rank_by_real_part": 4,
+            "rate": 1.6345365571138523e-14,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.0000000000000022,
+            "slope_metric_residual": 7.457905075153134e-16,
+            "unprojected_jacobian_residual_l2": 8.203757490649828e-16
+          },
+          {
+            "rank_by_real_part": 5,
+            "rate": -0.0012882258212217064,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 3.1179966231026356e-21,
+            "slope_metric_residual": 8.09709996406797e-16,
+            "unprojected_jacobian_residual_l2": 8.868787598723946e-16
+          },
+          {
+            "rank_by_real_part": 6,
+            "rate": -0.0013574650635327595,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 4.048670400533944e-21,
+            "slope_metric_residual": 8.207786814383414e-16,
+            "unprojected_jacobian_residual_l2": 8.970187409692264e-16
+          },
+          {
+            "rank_by_real_part": 7,
+            "rate": -0.0029919501625672498,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 2.5615739539495987e-22,
+            "slope_metric_residual": 9.293769005217697e-16,
+            "unprojected_jacobian_residual_l2": 1.0100627997841856e-15
+          },
+          {
+            "rank_by_real_part": 8,
+            "rate": -0.004113380320581431,
+            "imaginary_part": 0.0,
+            "translation_subspace_overlap_squared": 1.4672138228491994e-22,
+            "slope_metric_residual": 9.372247235884517e-16,
+            "unprojected_jacobian_residual_l2": 1.0235280684055059e-15
+          }
+        ],
+        "closest_to_zero_nontranslation": {
+          "rank_by_real_part": 5,
+          "rate": -0.0012882258212217064,
+          "imaginary_part": 0.0,
+          "translation_subspace_overlap_squared": 3.1179966231026356e-21,
+          "slope_metric_residual": 8.09709996406797e-16,
+          "unprojected_jacobian_residual_l2": 8.868787598723946e-16
+        },
+        "nontranslation_threshold_squared": 1e-08,
+        "translation_basis_treated_as_subspace": true
+      },
+      "comparison": {
+        "tracked_ranks": [
+          5,
+          6
+        ],
+        "incremental_absolute_euclidean_cosines": [
+          [
+            0.9935462841753875,
+            0.1103192095138141
+          ],
+          [
+            0.11430175850784208,
+            0.9935797213814684
+          ]
+        ],
+        "midpoint_absolute_euclidean_cosines": [
+          [
+            0.7325429690564103,
+            0.6787892684228661
+          ],
+          [
+            0.6820047240667219,
+            0.7315837626981987
+          ]
+        ],
+        "subspace_principal_angles": {
+          "dimension": 2,
+          "cosines": [
+            0.9997608790142546,
+            0.9991005352713532
+          ],
+          "angles_radians": [
+            0.0218691799645423,
+            0.0424169683137467
+          ]
+        },
+        "rates": [
+          -0.0012882258212217064,
+          -0.0013574650635327595
+        ],
+        "absolute_rate_gap": 6.923924231105319e-05,
+        "rate_order": "rank_5_above_rank_6",
+        "zero_rate_check": "no_zero_rate_evidence"
+      }
+    }
+  ],
+  "zero_rate_assessment": "The sampled rank-5/rank-6 rates remain finite-grid quantities; report zero_rate_check per point. No zero-rate event is inferred unless a sampled rate is within the stated tolerance.",
+  "limits": [
+    "Only midpoint and four forward gains are sampled; no claim is made across unsampled intervals.",
+    "5N is the spectrum grid; 5N corrector and independent 7N residuals are acceptance checks.",
+    "Individual rank labels can exchange under overlap tracking; the two-dimensional span angles are the invariant rotation diagnostic.",
+    "No 3N solve is performed by this continuation."
+  ],
+  "source_provenance": {
+    "branch_report": "reports/bressloff-branch-crossing.json",
+    "midpoint_source": "Figure38-119/branch_crossing/midpoint-switched.npy",
+    "branch_report_sha256_lf": "87a35634c837ff774a18ab674a91ff02ef231abab3144a932978e912e8676059"
+  },
+  "reproducible_cli": "python tools/bressloff_pair_rotation.py --midpoint Figure38-119/branch_crossing/midpoint-switched.npy --branch-report reports/bressloff-branch-crossing.json --out replay/pair-rotation.json --work-dir replay/pair_rotation --status replay/pair_rotation/status.txt --pause-marker Figure38-119/PAUSE"
+}

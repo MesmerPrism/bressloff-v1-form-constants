@@ -1,0 +1,160 @@
+{
+  "format": "bressloff-angular-modes-279-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "M=120 N=279 weak Bloch rate refinement",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "status": "converged",
+  "input": {
+    "file": "m120-279.npy",
+    "sha256": "23a44c057ff98cf63cbb6a6cb7c356afac8662cac198976f68b2a8801a9f9125",
+    "field_result": "result.json",
+    "field_output_sha256": "23a44c057ff98cf63cbb6a6cb7c356afac8662cac198976f68b2a8801a9f9125",
+    "shape": [
+      279,
+      279,
+      120
+    ],
+    "dtype": "float64"
+  },
+  "n": 279,
+  "m": 120,
+  "p": 837,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "aperture_nodes": 2617,
+  "tol": 2e-12,
+  "ncv": 12,
+  "maxiter": 1000,
+  "timeout_seconds": 3900.0,
+  "operator": "real centered Fourier Toeplitz sectors.Field.symbol/multiply; 2I+J",
+  "independent_check": "streamed physical Jacobian with spatial axes (0,1); retained slope metric",
+  "inversion_defect": 0.0,
+  "slope_fft_imaginary_defect": 2.821215736209972e-17,
+  "warm_start": {
+    "file": "tight-279.npy",
+    "sha256": "bdef38ad11891bb7877854c19addb73d0fca7db00d6dd7d39a3eb799ec8e2316",
+    "method": "scipy.signal.resample axis=2, normalized"
+  },
+  "first": {
+    "format": "bressloff-angular-modes-279-first-v1",
+    "status": "converged",
+    "output_written": true,
+    "n": 279,
+    "m": 120,
+    "eigenpair": {
+      "eigenvalue_two_I_plus_J": [
+        1.9999996120878845,
+        0.0
+      ],
+      "shifted_rate": -3.879121155403453e-07,
+      "eigen_residual": 3.479997971438168e-12,
+      "vector_norm": 1.0000000000000002,
+      "independent_check": {
+        "physical_residual": 3.479996524405867e-12,
+        "metric_residual": 3.3221929411347783e-12,
+        "metric_quotient": [
+          -3.8791210900862725e-07,
+          1.547101095688569e-18
+        ]
+      },
+      "vector_sha256": "75b8eee49100352b8627455cc37086dccb32a165ef4e6afb787869e52254ca0b"
+    },
+    "input_sha256": "23a44c057ff98cf63cbb6a6cb7c356afac8662cac198976f68b2a8801a9f9125",
+    "comparison_to_m96": {
+      "relative": 1.183170568778753e-06,
+      "relative_interval": [
+        0.0,
+        1.0488205885038954e-05
+      ],
+      "classification": "below"
+    }
+  },
+  "neighbor": {
+    "format": "bressloff-angular-modes-279-neighbor-v1",
+    "status": "converged",
+    "output_written": true,
+    "n": 279,
+    "m": 120,
+    "eigenpair": {
+      "eigenvalue_two_I_plus_J": [
+        1.9999978699801546,
+        0.0
+      ],
+      "shifted_rate": -2.1300198453921837e-06,
+      "projected_residual": 2.841559726144335e-12,
+      "original_full_unprojected_residual": 2.842826901427888e-12,
+      "d_weighted_orthogonality": 1.3554943440200242e-16,
+      "saved_mode_d_norm": 0.9360832370305201,
+      "neighbor_mode_d_norm": 0.936202977385515,
+      "vector_norm": 1.0,
+      "independent_check": {
+        "physical_residual": 2.842829176387433e-12,
+        "metric_residual": 2.6984186544762545e-12,
+        "metric_quotient": [
+          -2.1300198429213827e-06,
+          -4.448297224298251e-18
+        ]
+      },
+      "vector_sha256": "b52e205af30fbb62fbd407e3ee8b4c2467ca26392110b6c323064df94d752d1d"
+    },
+    "input_sha256": "23a44c057ff98cf63cbb6a6cb7c356afac8662cac198976f68b2a8801a9f9125",
+    "warm_start_sha256": "1734ea34ff3dd8a1c86ca510361268455cc250fce802a01fee61e598b35adbc0",
+    "comparison_to_m96": {
+      "relative": 1.0247315165325019e-07,
+      "relative_interval": [
+        0.0,
+        2.6037215784434953e-06
+      ],
+      "classification": "below"
+    }
+  },
+  "eigenpair": {
+    "eigenvalue_two_I_plus_J": [
+      1.9999996120878845,
+      0.0
+    ],
+    "shifted_rate": -3.879121155403453e-07,
+    "eigen_residual": 3.479997971438168e-12,
+    "vector_norm": 1.0000000000000002,
+    "independent_check": {
+      "physical_residual": 3.479996524405867e-12,
+      "metric_residual": 3.3221929411347783e-12,
+      "metric_quotient": [
+        -3.8791210900862725e-07,
+        1.547101095688569e-18
+      ]
+    },
+    "vector_sha256": "75b8eee49100352b8627455cc37086dccb32a165ef4e6afb787869e52254ca0b"
+  },
+  "output_written": true,
+  "comparison_to_m96": {
+    "relative": 1.183170568778753e-06,
+    "relative_interval": [
+      0.0,
+      1.0488205885038954e-05
+    ],
+    "classification": "below"
+  },
+  "neighbor_status": "converged",
+  "neighbor_output_written": true,
+  "evidence": [
+    "Field sidecar output_sha256 and array validity were checked before construction.",
+    "M=120 real centered vector and M=120 physical Jacobian were checked independently."
+  ],
+  "unresolved_limits": [
+    "The calculation targets two modes on one sampled field and leaves spectral ordering open.",
+    "The 0.1% comparison is unresolved unless the residual interval classification is above or below.",
+    "No continuum, stability, calibration, or historical-state claim follows."
+  ],
+  "next_discriminating_step": "Test angular sensitivity on a wider retained spatial band.",
+  "reproducible_cli": "python tools/bressloff_angular_modes_279.py --field Figure38-119/angular_279/m120-279.npy --field-result Figure38-119/angular_279/result.json --warm Figure38-116/angular_polish/tight-279.npy --out-dir Figure38-119/angular_modes_279 --report replay/angular-modes-279.json --old-report reports/bressloff-angular-polish.json --neighbor-warm Figure38-117/neighbor_budget/neighbor-279-tight.npy --neighbor-report reports/bressloff-neighbor-budget.json --max-seconds 3900"
+}

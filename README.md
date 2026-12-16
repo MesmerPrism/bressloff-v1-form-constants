@@ -1,6 +1,10 @@
 # Bressloff V1 Form Constants Lab
 
-The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_118.md) test the
+The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_119.md) compare
+two slow rates across spatial and angular refinements, test possible
+branch connections and examine the remaining stability problem.
+
+The [1.18 results](docs/BRESSLOFF_FIGURE38_118.md) test the
 closest branch approach and separate changes in spatial resolution from
 changes in the number of orientation channels.
 

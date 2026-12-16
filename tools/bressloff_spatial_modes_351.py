@@ -156,11 +156,12 @@ def run_first(field_path, warm_path, output_path, report_path, max_seconds=MAX_S
     return report
 
 
-def run_neighbor(field_path, saved_path, warm_path, output_path, report_path, max_seconds=MAX_SECONDS):
+def run_neighbor(field_path, saved_path, warm_path, output_path, report_path, max_seconds=MAX_SECONDS,
+                 *, first_report_path=None):
     field_path, saved_path, warm_path, output_path, report_path = map(Path, (field_path, saved_path, warm_path, output_path, report_path))
     field, warm = validate_field(field_path), validate_warm(warm_path, "neighbor")
     saved = np.load(saved_path, allow_pickle=False)
-    prior = _read(saved_path.parent / "first-351.json")
+    prior = _read(saved_path.parent / "first-351.json" if first_report_path is None else first_report_path)
     if saved.shape != (N, N, M) or saved.dtype != np.float64 or not np.isfinite(saved).all(): raise ValueError("first mode is invalid")
     if prior.get("status") != "converged" or prior.get("eigenpair", {}).get("vector_sha256") != sha256(saved_path): raise ValueError("first mode is not verified")
     op = _operator(field, max_seconds); saved = saved / np.linalg.norm(saved); flat = saved.ravel(); d_saved = op.multiply(saved).ravel(); denom = float(np.vdot(d_saved, flat).real)

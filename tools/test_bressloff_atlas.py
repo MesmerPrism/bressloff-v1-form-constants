@@ -270,10 +270,128 @@ class AtlasTest(unittest.TestCase):
         self.assertTrue(all(a["rms"]>b["rms"] for a,b in zip(
             [m120["initial_drift"]]+m120["rows"],m120["rows"])))
 
+    def test_119_low_gain_and_control(self):
+        d = load("branch-angular")
+        self.assertEqual(len(d["rows"]),18)
+        self.assertTrue(d["all_six_resolutions_disjoint"])
+        seeds = {row["gain"]:row for row in load("branch-minimum")["refinement"]["rows"]}
+        control = d["fixed_parameters"]["rows"]
+        self.assertEqual(len(control),3)
+        for row in d["rows"]+control:
+            self.assertTrue(all(row["guards"].values()))
+            self.assertTrue(.42816 < row["distance"]["lower"] <= row["distance"]["upper"] < .42817)
+            for side in ("positive","switched"):
+                self.assertEqual(row["seed_hashes"][side],seeds[row["gain"]]["n"+str(row["n"])]["fields"][side])
+                self.assertLess(row[side]["independent_residual_5n"],1.e-12)
+                self.assertEqual(row["fields"][side]["shape"],[row["n"],row["n"],row["m"]])
+        for row in control:
+            ref, = (r for r in d["rows"] if (r["n"],r["m"],r["gain"])==(45,48,row["gain"]))
+            self.assertEqual(row["fixed_q"],ref["critical_q"])
+            self.assertAlmostEqual(row["corrector_mu_check"],ref["mu"],places=14)
+            self.assertLess(abs(row["switched"]["product_phase"]-ref["switched"]["product_phase"]),1.e-10)
+
+    def test_119_shift_cover(self):
+        import bressloff_shift_count as c
+        d = load("shift-count")
+        self.assertEqual(d["dimension_limit"],4480)
+        self.assertTrue(d["joint_proof"]["exact"])
+        self.assertEqual(d["dimension_limit"],d["witness_dimension"])
+        for check in d["triangle_checks"]:
+            self.assertEqual(check["upper"],4480)
+            self.assertEqual(sum(check["strict_counts"]),4480)
+        self.assertEqual(d["triangle_checks"][1]["q_fraction"],list(load("cross-budget")["q"].as_integer_ratio()))
+        p,q,n = d["common_witness_shift_over_denominator"]
+        self.assertEqual(sum(c.joint_count((p,q),n).values()),4480)
+
+    def test_119_higher_gain_spectra(self):
+        d = load("branch-crossing")
+        mid = d["midpoint"]["correction"]
+        self.assertTrue(mid["accepted"])
+        self.assertTrue(.64150 < mid["d6_distance_bounds"]["lower"] <= mid["d6_distance_bounds"]["upper"] < .64151)
+        self.assertTrue(d["rank_tracking"]["rank_5_or_6_switch_detected"])
+        for row in d["states"]:
+            spec = row["spectrum"]
+            self.assertEqual(sorted(spec["tracked_mode_assignment"]),list(range(8)))
+            for cosines in spec["mode_overlap_to_first_endpoint_5n_euclidean_cosine"]:
+                self.assertTrue(all(0 <= v <= 1.+1.e-12 for v in cosines))
+            entries = spec["spectrum_5n"]["returned_modes"]
+            self.assertEqual(sum(e["translation_subspace_overlap_squared"]>.99 for e in entries),2)
+            self.assertEqual(sum(e["rate"]>1e-6 for e in entries),2)
+            self.assertLess(max(e["slope_metric_residual"] for e in entries),1.e-10)
+
+    def test_119_pair_rotation(self):
+        import hashlib
+        pair, mid = load("pair-rotation"), load("branch-crossing")
+        for study in (pair,mid):
+            p = study["source_provenance"]
+            from pathlib import Path
+            src = Path(__file__).resolve().parents[1] / p["branch_report"]
+            self.assertEqual(p["branch_report_sha256_lf"],
+                             hashlib.sha256(src.read_bytes().replace(b"\r\n",b"\n")).hexdigest())
+        self.assertEqual(pair["start"]["field"]["sha256"],mid["midpoint"]["correction"]["switched_field"]["sha256"])
+        self.assertTrue(pair["start"]["midpoint_5n_recomputed_rate_match"])
+        self.assertEqual(len(pair["states"]),4)
+        for row in pair["states"]:
+            checks = row["correction"]["checks"]
+            self.assertLess(checks["residual_5n_corrector"],1.5e-12)
+            self.assertLess(checks["residual_7n_independent"],1.5e-12)
+            fit = row["comparison"]
+            self.assertLess(max(fit["rates"]),-.001)
+            self.assertGreater(fit["absolute_rate_gap"],2e-5)
+            self.assertLess(max(fit["subspace_principal_angles"]["angles_radians"]),.0425)
+            self.assertEqual(fit["zero_rate_check"],"no_zero_rate_evidence")
+
+    def test_119_snapshot_contents(self):
+        import bressloff_release as release
+        import posixpath
+        self.assertEqual(release.NAME, "Bressloff-reproduction-1.19")
+        archive = sources()
+        for path in release.required_119_files():
+            self.assertIn(path, archive)
+            self.assertNotRegex(archive[path],rb"(?i)(?:[A-Z]:[\\/](?:Users|Work)|/Users/\w|/home/\w)")
+        overview = archive["docs/BRESSLOFF_FIGURE38_119.md"].decode()
+        for name in release.NEW_119_STUDIES:
+            data = load(name)
+            self.assertEqual(data["model_family"],"bressloff_orientation_hypercolumn")
+            self.assertEqual(data["source_key"],"bressloff-2001")
+            self.assertIs(data["calibration_claim_allowed"],False)
+            for key in ("public_claim_level","rights_status","implementation_status","reproducible_cli"):
+                self.assertTrue(data[key])
+            self.assertNotRegex(data["implementation_status"],r"pending|placeholder|running")
+            self.assertIn("BRESSLOFF_"+name.replace("-","_").upper()+".md",overview)
+        for link in re.findall(r"\]\(([^)]+)\)",overview):
+            if not link.startswith(("https://","#")):
+                self.assertIn(posixpath.normpath("docs/"+link.split("#")[0]),archive)
+
+    def test_119_crossed_rates_and_fields(self):
+        import bressloff_cross_budget as b
+        r = load("cross-budget")
+        self.assertEqual(r,b.assemble(r["rows"]))
+        self.assertIs(r["stability_claim_allowed"],False)
+        self.assertEqual(r["benchmark"],.001)
+        self.assertEqual(len(r["rows"]),12)
+        self.assertEqual(r["comparisons"]["angular_243"],load("refinement-budget")["comparisons"]["angular"])
+        for f,prior in [("angular-279","angular-120"),("spatial-387","spatial-351")]:
+            field = load(f)
+            self.assertLessEqual(field["fresh_map_validation"]["max"],1.e-12)
+            if f.startswith("angular"):
+                self.assertEqual(field["aperture_nodes"],2617)
+                self.assertEqual(field["comparison"]["sha256"],load(prior)["output_sha256"])
+                self.assertEqual(field["input"]["sha256"],r["rows"]["279-96-first"]["field_sha256"])
+                fine = field["five_n_check"]["fresh_map_validation"]
+            else:
+                self.assertEqual(field["input_sha256"],load(prior)["output_sha256"])
+                fine = field["fine_residual_diagnostic"]
+            self.assertLessEqual(fine["max"],1.e-12)
+        for mode in b.MODES:
+            for label in ("387-96","279-120"):
+                row = r["rows"][label+"-"+mode]
+                self.assertLess(row["rate"]+row["radius"],0.)
+                self.assertLessEqual(row["residual"],row["radius"])
+
     def test_118_snapshot_contents(self):
         import bressloff_release as release
         import posixpath
-        self.assertEqual(release.NAME, "Bressloff-reproduction-1.18")
         archive = sources()
         for path in release.required_118_files():
             self.assertIn(path, archive)

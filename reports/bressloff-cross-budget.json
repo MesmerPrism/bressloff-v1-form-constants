@@ -1,0 +1,473 @@
+{
+  "format": "bressloff-cross-budget-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "paired spatial and angular rate comparisons",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "benchmark": 0.001,
+  "rows": {
+    "279-96-neighbor": {
+      "n": 279,
+      "m": 96,
+      "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+      "vector_sha256": "1734ea34ff3dd8a1c86ca510361268455cc250fce802a01fee61e598b35adbc0",
+      "vector": "Figure38-117/neighbor_budget/neighbor-279-tight.npy",
+      "rate": -2.1300200636620303e-06,
+      "residual": 2.6292831069120683e-12,
+      "field": "Figure38-115/m96-279.npy",
+      "transfer": {
+        "n": 279,
+        "m": 96,
+        "aperture_nodes": 2617,
+        "min_strip_width": 0.019200000000000002,
+        "max_imaginary_bound": 1.3999101582540048,
+        "max_field_l1": 2.156302989481462,
+        "slope_floor": 0.05118504751266542,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9362029773321897,
+        "alias_10n": 6.570129201602108e-16,
+        "slope_operator_difference_3n_10n": 4.214625817710582e-10,
+        "slope_vector_difference_3n_10n": 3.5502596071750433e-13,
+        "aperture_operator_bound": 8.410154948154123e-09,
+        "aperture_vector_bound": 9.474946108610138e-13,
+        "connectivity_norm_bound": 1.2,
+        "integration_radius_only": 1.4138955207285406e-12,
+        "original_metric_residual": 2.6292831069120683e-12,
+        "transferred_radius": 4.043178649290411e-12
+      },
+      "radius": 4.043178649290411e-12
+    },
+    "279-120-first": {
+      "n": 279,
+      "m": 120,
+      "field_sha256": "23a44c057ff98cf63cbb6a6cb7c356afac8662cac198976f68b2a8801a9f9125",
+      "vector_sha256": "75b8eee49100352b8627455cc37086dccb32a165ef4e6afb787869e52254ca0b",
+      "vector": "Figure38-119/angular_modes_279/first-279.npy",
+      "rate": -3.879121155403453e-07,
+      "residual": 3.3221929411347783e-12,
+      "field": "Figure38-119/angular_279/m120-279.npy",
+      "transfer": {
+        "n": 279,
+        "m": 120,
+        "aperture_nodes": 2617,
+        "min_strip_width": 0.019200000000000002,
+        "max_imaginary_bound": 1.3999101386368202,
+        "max_field_l1": 2.1567513734875354,
+        "slope_floor": 0.0511403554298844,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9360832370305192,
+        "alias_10n": 6.585513924053941e-16,
+        "slope_operator_difference_3n_10n": 4.207347534094194e-10,
+        "slope_vector_difference_3n_10n": 7.527955314697917e-13,
+        "aperture_operator_bound": 8.410154948154123e-09,
+        "aperture_vector_bound": 2.076278172798102e-12,
+        "connectivity_norm_bound": 1.1999999999999997,
+        "integration_radius_only": 3.066457733510468e-12,
+        "original_metric_residual": 3.3221929411347783e-12,
+        "transferred_radius": 6.388650701977168e-12
+      },
+      "radius": 6.388650701977168e-12
+    },
+    "279-120-neighbor": {
+      "n": 279,
+      "m": 120,
+      "field_sha256": "23a44c057ff98cf63cbb6a6cb7c356afac8662cac198976f68b2a8801a9f9125",
+      "vector_sha256": "b52e205af30fbb62fbd407e3ee8b4c2467ca26392110b6c323064df94d752d1d",
+      "vector": "Figure38-119/angular_modes_279/neighbor-279.npy",
+      "rate": -2.1300198453921837e-06,
+      "residual": 2.6984186544762545e-12,
+      "field": "Figure38-119/angular_279/m120-279.npy",
+      "transfer": {
+        "n": 279,
+        "m": 120,
+        "aperture_nodes": 2617,
+        "min_strip_width": 0.019200000000000002,
+        "max_imaginary_bound": 1.3999101386368202,
+        "max_field_l1": 2.1567513734875354,
+        "slope_floor": 0.0511403554298844,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9362029773855233,
+        "alias_10n": 6.585513924053941e-16,
+        "slope_operator_difference_3n_10n": 4.207347534094194e-10,
+        "slope_vector_difference_3n_10n": 3.550256196919485e-13,
+        "aperture_operator_bound": 8.410154948154123e-09,
+        "aperture_vector_bound": 9.474946421638282e-13,
+        "connectivity_norm_bound": 1.1999999999999997,
+        "integration_radius_only": 1.4138970312130058e-12,
+        "original_metric_residual": 2.6984186544762545e-12,
+        "transferred_radius": 4.1123157078893465e-12
+      },
+      "radius": 4.1123157078893465e-12
+    },
+    "387-96-first": {
+      "n": 387,
+      "m": 96,
+      "field_sha256": "ec2df3a6572a7ff1e6ffbc1ae3412fd5d7f2ae358d08579cee8605b9ab1f3a23",
+      "vector_sha256": "80c1021ea9aab75000db327e694c69d35aa7dcf11b535e0a181ec6e07f7ffab4",
+      "vector": "Figure38-119/spatial_modes_387/first-387.npy",
+      "rate": -3.86901081617097e-07,
+      "residual": 3.577157935757357e-12,
+      "field": "Figure38-119/spatial_387/m96-387.npy",
+      "transfer": {
+        "n": 387,
+        "m": 96,
+        "aperture_nodes": 3654,
+        "min_strip_width": 0.0146,
+        "max_imaginary_bound": 1.3997727009598357,
+        "max_field_l1": 2.192586266348809,
+        "slope_floor": 0.047688793920474155,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9362481781740909,
+        "alias_10n": 9.123054303599955e-17,
+        "slope_operator_difference_3n_10n": 1.2828135953781098e-10,
+        "slope_vector_difference_3n_10n": 1.7602422443003505e-13,
+        "aperture_operator_bound": 8.875356148841355e-09,
+        "aperture_vector_bound": 1.5109870788554169e-12,
+        "connectivity_norm_bound": 1.2,
+        "integration_radius_only": 1.7718871987410893e-12,
+        "original_metric_residual": 3.577157935757357e-12,
+        "transferred_radius": 5.3490451441208955e-12
+      },
+      "radius": 5.3490451441208955e-12
+    },
+    "387-96-neighbor": {
+      "n": 387,
+      "m": 96,
+      "field_sha256": "ec2df3a6572a7ff1e6ffbc1ae3412fd5d7f2ae358d08579cee8605b9ab1f3a23",
+      "vector_sha256": "f0ef1f68a80b82afd377e715e69ba03385883f18e3084a77f0e8117477df8887",
+      "vector": "Figure38-119/spatial_modes_387/neighbor-387.npy",
+      "rate": -2.122841184615254e-06,
+      "residual": 1.2113208176456973e-12,
+      "field": "Figure38-119/spatial_387/m96-387.npy",
+      "transfer": {
+        "n": 387,
+        "m": 96,
+        "aperture_nodes": 3654,
+        "min_strip_width": 0.0146,
+        "max_imaginary_bound": 1.3997727009598357,
+        "max_field_l1": 2.192586266348809,
+        "slope_floor": 0.047688793920474155,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9364129731578715,
+        "alias_10n": 9.123054303599955e-17,
+        "slope_operator_difference_3n_10n": 1.2828135953781098e-10,
+        "slope_vector_difference_3n_10n": 7.869748832653162e-14,
+        "aperture_operator_bound": 8.875356148841355e-09,
+        "aperture_vector_bound": 6.88953172040645e-13,
+        "connectivity_norm_bound": 1.2,
+        "integration_radius_only": 8.059746598824141e-13,
+        "original_metric_residual": 1.2113208176456973e-12,
+        "transferred_radius": 2.0172954807865288e-12
+      },
+      "radius": 2.0172954807865288e-12
+    },
+    "243-96-first": {
+      "n": 243,
+      "m": 96,
+      "rate": -3.8847411731879333e-07,
+      "residual": 1.9139854145256473e-13,
+      "radius": 4.040517709596343e-12,
+      "field_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+      "vector_sha256": "fc13eb940003ea68b6364042a77f7db3f9f1c32d206c3be29048d6b3f5fc2d53"
+    },
+    "243-96-neighbor": {
+      "n": 243,
+      "m": 96,
+      "rate": -2.133955872674065e-06,
+      "residual": 2.129502866989387e-12,
+      "radius": 3.923639037563606e-12,
+      "field_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+      "vector_sha256": "5a87f3adc1a09a1a2b14072438cc1e81bbef342b0598cb7c8bf54e98eb364c32"
+    },
+    "243-120-first": {
+      "n": 243,
+      "m": 120,
+      "rate": -3.8847363548200065e-07,
+      "residual": 2.700588555014029e-12,
+      "radius": 6.51849955435113e-12,
+      "field_sha256": "f06a1b794f5d4e476cc8e4a9b6c0927eff4bc40054a9ca1d5f6c7ebb6f2066e7",
+      "vector_sha256": "be58362617ab4a6d46dd364bb74781af574651e04c07524d5077681660cb2c65"
+    },
+    "243-120-neighbor": {
+      "n": 243,
+      "m": 120,
+      "rate": -2.133955654626263e-06,
+      "residual": 2.2388187115503167e-12,
+      "radius": 4.0329568703871785e-12,
+      "field_sha256": "f06a1b794f5d4e476cc8e4a9b6c0927eff4bc40054a9ca1d5f6c7ebb6f2066e7",
+      "vector_sha256": "6a059d7689dd76ebe84d8fe443bc44347e412e0f63b92b126d0e1665f3f8bd8c"
+    },
+    "351-96-first": {
+      "n": 351,
+      "m": 96,
+      "rate": -3.8716025430041157e-07,
+      "residual": 3.1448347927662264e-12,
+      "radius": 5.3206171488571175e-12,
+      "field_sha256": "8896c1f880241fce40660ef619a7ef0d3a30a6344cccb8c1f83b421e3100de91",
+      "vector_sha256": "4d42e8e4ab17825677ff43dedbb24ef16ddf6a537337ebf7b712d9d843422d67"
+    },
+    "351-96-neighbor": {
+      "n": 351,
+      "m": 96,
+      "rate": -2.124697243255369e-06,
+      "residual": 3.2091870144083572e-12,
+      "radius": 4.199061287730567e-12,
+      "field_sha256": "8896c1f880241fce40660ef619a7ef0d3a30a6344cccb8c1f83b421e3100de91",
+      "vector_sha256": "1bfeaabda9cf2a2a37e6c36a83aaa13b6d65092448a7d24c2cc7bcfe6426de23"
+    },
+    "279-96-first": {
+      "n": 279,
+      "m": 96,
+      "rate": -3.879125745065437e-07,
+      "residual": 2.873081497297861e-13,
+      "radius": 3.383397437029598e-12,
+      "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+      "vector_sha256": "bdef38ad11891bb7877854c19addb73d0fca7db00d6dd7d39a3eb799ec8e2316"
+    }
+  },
+  "comparisons": {
+    "angular_243": {
+      "first": {
+        "axis": "angle",
+        "sampled": {
+          "relative": 1.2403333165440596e-06,
+          "relative_interval": [
+            0.0,
+            8.684881122649044e-06
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 1.2403333165440596e-06,
+          "relative_interval": [
+            0.0,
+            2.842159239216558e-05
+          ],
+          "classification": "below"
+        }
+      },
+      "neighbor": {
+        "axis": "angle",
+        "sampled": {
+          "relative": 1.0218009993022524e-07,
+          "relative_interval": [
+            0.0,
+            2.1492359423602815e-06
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 1.0218009993022524e-07,
+          "relative_interval": [
+            0.0,
+            3.830753999751941e-06
+          ],
+          "classification": "below"
+        }
+      }
+    },
+    "angular_279": {
+      "first": {
+        "axis": "angle",
+        "sampled": {
+          "relative": 1.183170568778753e-06,
+          "relative_interval": [
+            0.0,
+            1.0488205885038954e-05
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 1.183170568778753e-06,
+          "relative_interval": [
+            0.0,
+            2.637500203831088e-05
+          ],
+          "classification": "below"
+        }
+      },
+      "neighbor": {
+        "axis": "angle",
+        "sampled": {
+          "relative": 1.0247315165325019e-07,
+          "relative_interval": [
+            0.0,
+            2.6037215784434953e-06
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 1.0247315165325019e-07,
+          "relative_interval": [
+            0.0,
+            3.93131565827754e-06
+          ],
+          "classification": "below"
+        }
+      }
+    },
+    "spatial_m96": {
+      "first": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.0014476014678409302,
+          "relative_interval": [
+            0.0014463663383929397,
+            0.001448836599118524
+          ],
+          "classification": "above"
+        },
+        "integrated": {
+          "relative": 0.0014476014678409302,
+          "relative_interval": [
+            0.0014284508946140332,
+            0.0014667523751357063
+          ],
+          "classification": "above"
+        }
+      },
+      "neighbor": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.0018477802529558664,
+          "relative_interval": [
+            0.0018455438240543888,
+            0.0018500166873786177
+          ],
+          "classification": "above"
+        },
+        "integrated": {
+          "relative": 0.0018477802529558664,
+          "relative_interval": [
+            0.0018440364978655312,
+            0.0018515240222589308
+          ],
+          "classification": "above"
+        }
+      }
+    },
+    "spatial_m120": {
+      "first": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.0014475442224152907,
+          "relative_interval": [
+            0.0014320058088049235,
+            0.0014630829021789853
+          ],
+          "classification": "above"
+        },
+        "integrated": {
+          "relative": 0.0014475442224152907,
+          "relative_interval": [
+            0.001414247542903504,
+            0.001480841998692813
+          ],
+          "classification": "above"
+        }
+      },
+      "neighbor": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.0018477805465490545,
+          "relative_interval": [
+            0.0018454602784064081,
+            0.0018501008205705782
+          ],
+          "classification": "above"
+        },
+        "integrated": {
+          "relative": 0.0018477805465490545,
+          "relative_interval": [
+            0.0018439529505233194,
+            0.0018516081573542891
+          ],
+          "classification": "above"
+        }
+      }
+    },
+    "spatial_387": {
+      "first": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.0006698680764377916,
+          "relative_interval": [
+            0.0006524881126665643,
+            0.0006872483615906489
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 0.0006698680764377916,
+          "relative_interval": [
+            0.0006422819610318242,
+            0.0006974549546300304
+          ],
+          "classification": "below"
+        }
+      },
+      "neighbor": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.0008743276009370715,
+          "relative_interval": [
+            0.0008722447487518395,
+            0.00087641045549931
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 0.0008743276009370715,
+          "relative_interval": [
+            0.0008713984535841071,
+            0.0008772567538570668
+          ],
+          "classification": "below"
+        }
+      }
+    }
+  },
+  "interactions": {
+    "first": {
+      "signed": -2.2870594307278225e-14,
+      "interval": [
+        -2.035393599726152e-11,
+        2.0308194808646962e-11
+      ],
+      "includes_zero": true,
+      "relative_abs_interval": [
+        0.0,
+        5.247134699574075e-05
+      ]
+    },
+    "neighbor": {
+      "signed": 2.220446049250313e-16,
+      "interval": [
+        -1.6111868220525617e-11,
+        1.6112312309735467e-11
+      ],
+      "includes_zero": true,
+      "relative_abs_interval": [
+        0.0,
+        7.564409999199275e-06
+      ]
+    }
+  },
+  "limits": [
+    "Fixed finite bands and one shift. Each field is solved separately.",
+    "Integration covers the spatial slope and aperture at finite angular resolution.",
+    "Intervals exclude equilibrium error, truncation and rounding.",
+    "Nearby eigenvalues need not be consecutive or on the same branch."
+  ],
+  "reproducible_cli": "python tools/bressloff_cross_budget.py --root . --out replay/cross-budget.json"
+}

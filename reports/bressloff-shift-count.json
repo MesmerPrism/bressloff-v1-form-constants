@@ -1,0 +1,95 @@
+{
+  "format": "bressloff-shift-count-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "exact rational cell-cover translated disk count",
+  "public_claim_level": "conditional analytic rank bound per shift",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "q_lower": 1.0036,
+  "q_exact_fraction": [
+    2509,
+    2500
+  ],
+  "radii": [
+    20,
+    29
+  ],
+  "dyadic_max_depth": 16,
+  "fundamental_shift_domain": "closed cells covering [0,1]^2; identified opposite edges",
+  "boundary_convention": "closed disk and closed cells, so equality is included",
+  "m_divisible_by_three": [
+    48,
+    96
+  ],
+  "joint_proof": {
+    "joint_upper": 4480,
+    "witness_total": 4480,
+    "witness_counts": {
+      "20": 1443,
+      "29": 3037
+    },
+    "witness_shift_over_denominator": [
+      119297,
+      99859,
+      131072
+    ],
+    "max_depth": 16,
+    "visited_cells": 788,
+    "unresolved_cells_at_depth": 7,
+    "unresolved_closed_upper": 4480,
+    "exact": true,
+    "max_queue": 29
+  },
+  "triangle_checks": [
+    {
+      "q_fraction": [
+        2509,
+        2500
+      ],
+      "upper": 4480,
+      "strict_counts": [
+        1443,
+        3037
+      ],
+      "witness_shift_over_denominator": [
+        19,
+        109,
+        128
+      ],
+      "cells": 5993
+    },
+    {
+      "q_fraction": [
+        2259910250310927,
+        2251799813685248
+      ],
+      "upper": 4480,
+      "strict_counts": [
+        1443,
+        3037
+      ],
+      "witness_shift_over_denominator": [
+        19,
+        109,
+        128
+      ],
+      "cells": 5961
+    }
+  ],
+  "dimension_limit": 4480,
+  "witness_dimension": 4480,
+  "common_witness_shift_over_denominator": [
+    119297,
+    99859,
+    131072
+  ],
+  "method": "Dyadic branch-and-bound starts at [0,1]^2. For each disk, only points straddling a cell boundary are passed to children; exact minima and corner maxima classify always-inside, straddling, and outside points. Closed-disk counts bound each joint cell and strict center counts provide the common-shift incumbent.",
+  "limits": [
+    "Unless exact=true, joint_upper is a depth-limited cell-cover bracket rather than an exact maximum.",
+    "The witness is one common rational shift and uses strict disk interiors.",
+    "This counts available spatial directions; it does not decide any coupled Schur complement sign.",
+    "The angular rank-reduction hypotheses and ideal-continuum interpretation remain conditional."
+  ],
+  "reproducible_cli": "python tools/bressloff_shift_count.py --max-depth 16 --m 48 96 --out Figure38-119/shift_count/report.json"
+}
