@@ -1,0 +1,996 @@
+{
+  "format": "bressloff-schur-action-v3",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "actual WIDER triangular finite-band slope-congruent Schur action with independent dense N3 audit",
+  "public_claim_level": "small finite-grid operator diagnostic; no stability claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "input": {
+    "path": "Figure38-115/m96-243.npy",
+    "sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+    "shape": [
+      243,
+      243,
+      96
+    ],
+    "verified_nonzero": true
+  },
+  "correction": {
+    "method": "bressloff_angular_correct preconditioned Type-II components with inversion periodization",
+    "grid_n": 15,
+    "corrected_nonzero": true,
+    "converged_3n_max_below_1e-12": true,
+    "residual_rows": [
+      {
+        "iteration": 0,
+        "phase": "pre",
+        "max": 0.004139390652497299,
+        "rms": 0.0006244720442035035,
+        "finite": true,
+        "accepted": true,
+        "history": 0,
+        "regularizer": 0.0
+      },
+      {
+        "iteration": 1,
+        "phase": "pre",
+        "max": 0.0020003189961251833,
+        "rms": 0.00031620180621907273,
+        "finite": true,
+        "accepted": true,
+        "history": 1,
+        "regularizer": 5.883464349324993e-14
+      },
+      {
+        "iteration": 2,
+        "phase": "pre",
+        "max": 0.000994653983235505,
+        "rms": 0.00014687280110279745,
+        "finite": true,
+        "accepted": true,
+        "history": 2,
+        "regularizer": 5.883464349324993e-14
+      },
+      {
+        "iteration": 3,
+        "phase": "pre",
+        "max": 0.0002653193152809541,
+        "rms": 4.710102474110909e-05,
+        "finite": true,
+        "accepted": true,
+        "history": 3,
+        "regularizer": 5.883464349324993e-14
+      },
+      {
+        "iteration": 4,
+        "phase": "pre",
+        "max": 8.462069704562314e-05,
+        "rms": 1.791679719470056e-05,
+        "finite": true,
+        "accepted": true,
+        "history": 4,
+        "regularizer": 5.883464349324993e-14
+      },
+      {
+        "iteration": 5,
+        "phase": "pre",
+        "max": 6.370211798606418e-05,
+        "rms": 1.1655618090318752e-05,
+        "finite": true,
+        "accepted": true,
+        "history": 5,
+        "regularizer": 5.883464349324993e-14
+      },
+      {
+        "iteration": 6,
+        "phase": "pre",
+        "max": 4.0110677550636575e-05,
+        "rms": 8.49602201580629e-06,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 5.883464349324993e-14
+      },
+      {
+        "iteration": 7,
+        "phase": "pre",
+        "max": 3.089744899853475e-05,
+        "rms": 7.128578859993188e-06,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.1472837390473819e-14
+      },
+      {
+        "iteration": 8,
+        "phase": "pre",
+        "max": 2.5984167866588415e-05,
+        "rms": 5.99659567569535e-06,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.78233879853286e-15
+      },
+      {
+        "iteration": 9,
+        "phase": "pre",
+        "max": 2.531852847920124e-05,
+        "rms": 5.1702265231050844e-06,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.6000924472947854e-16
+      },
+      {
+        "iteration": 10,
+        "phase": "pre",
+        "max": 2.329739115652929e-05,
+        "rms": 4.500209237584638e-06,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 6.936948006235865e-17
+      },
+      {
+        "iteration": 11,
+        "phase": "pre",
+        "max": 1.94348182960824e-05,
+        "rms": 3.5178192297893527e-06,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.5695968347696087e-17
+      },
+      {
+        "iteration": 12,
+        "phase": "pre",
+        "max": 1.3484791474949187e-05,
+        "rms": 2.691759551968384e-06,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 6.875053644427431e-18
+      },
+      {
+        "iteration": 13,
+        "phase": "pre",
+        "max": 1.000475653323285e-05,
+        "rms": 2.1745335434433907e-06,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.899548426695413e-18
+      },
+      {
+        "iteration": 14,
+        "phase": "pre",
+        "max": 5.5496018788459e-06,
+        "rms": 1.5944802739541647e-06,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.5702130323565485e-18
+      },
+      {
+        "iteration": 15,
+        "phase": "pre",
+        "max": 4.88463380510229e-06,
+        "rms": 1.2784164814627977e-06,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.5702130323565485e-18
+      },
+      {
+        "iteration": 16,
+        "phase": "pre",
+        "max": 4.083022329515185e-06,
+        "rms": 9.598389578224091e-07,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.5702130323565485e-18
+      },
+      {
+        "iteration": 17,
+        "phase": "pre",
+        "max": 2.8928321975651983e-06,
+        "rms": 7.014928324506402e-07,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.0190427338019499e-18
+      },
+      {
+        "iteration": 18,
+        "phase": "pre",
+        "max": 2.1882513897217293e-06,
+        "rms": 4.919243234970464e-07,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 7.86916134860162e-19
+      },
+      {
+        "iteration": 19,
+        "phase": "pre",
+        "max": 1.6461777476543815e-06,
+        "rms": 4.1875695525138524e-07,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 6.605722738276937e-19
+      },
+      {
+        "iteration": 20,
+        "phase": "pre",
+        "max": 1.0728901581047445e-06,
+        "rms": 2.900504044760477e-07,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.116573585709058e-19
+      },
+      {
+        "iteration": 21,
+        "phase": "pre",
+        "max": 1.1062236154324445e-06,
+        "rms": 2.4053766561998694e-07,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.6474916348067817e-19
+      },
+      {
+        "iteration": 22,
+        "phase": "pre",
+        "max": 6.90518222934422e-07,
+        "rms": 1.6538382926104783e-07,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.583324303510344e-19
+      },
+      {
+        "iteration": 23,
+        "phase": "pre",
+        "max": 5.314252224386529e-07,
+        "rms": 1.454228599007863e-07,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 6.083831524341333e-20
+      },
+      {
+        "iteration": 24,
+        "phase": "pre",
+        "max": 3.984145691103558e-07,
+        "rms": 1.241879757424267e-07,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.223306155867997e-20
+      },
+      {
+        "iteration": 25,
+        "phase": "pre",
+        "max": 3.627980299791833e-07,
+        "rms": 1.0367314488349675e-07,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.223306155867997e-20
+      },
+      {
+        "iteration": 26,
+        "phase": "pre",
+        "max": 3.386385211273657e-07,
+        "rms": 8.504973282016247e-08,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 8.014296621029682e-21
+      },
+      {
+        "iteration": 27,
+        "phase": "pre",
+        "max": 2.2468052351953816e-07,
+        "rms": 6.270889401338518e-08,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 8.014296621029682e-21
+      },
+      {
+        "iteration": 28,
+        "phase": "pre",
+        "max": 1.9823695673881758e-07,
+        "rms": 5.124690644922147e-08,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.6888890155171757e-21
+      },
+      {
+        "iteration": 29,
+        "phase": "pre",
+        "max": 1.7402246965669832e-07,
+        "rms": 3.73250587783727e-08,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.2766308167492142e-21
+      },
+      {
+        "iteration": 30,
+        "phase": "pre",
+        "max": 1.0856703486217256e-07,
+        "rms": 2.701808867009129e-08,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.2766308167492142e-21
+      },
+      {
+        "iteration": 31,
+        "phase": "pre",
+        "max": 6.636192773079586e-08,
+        "rms": 1.760420904910433e-08,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 9.359135418694478e-22
+      },
+      {
+        "iteration": 32,
+        "phase": "pre",
+        "max": 7.188335970909066e-08,
+        "rms": 1.5304342802895985e-08,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 9.359135418694478e-22
+      },
+      {
+        "iteration": 33,
+        "phase": "pre",
+        "max": 6.980090394570482e-08,
+        "rms": 1.2569261088650229e-08,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.7628825440467323e-22
+      },
+      {
+        "iteration": 34,
+        "phase": "pre",
+        "max": 6.208304831334388e-08,
+        "rms": 1.0428627982452016e-08,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.7628825440467323e-22
+      },
+      {
+        "iteration": 35,
+        "phase": "pre",
+        "max": 4.7146752946147785e-08,
+        "rms": 8.723912475268077e-09,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.5588122227169375e-22
+      },
+      {
+        "iteration": 36,
+        "phase": "pre",
+        "max": 3.2831995677717885e-08,
+        "rms": 7.198761129468297e-09,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.5588122227169375e-22
+      },
+      {
+        "iteration": 37,
+        "phase": "pre",
+        "max": 2.2167841479125983e-08,
+        "rms": 5.897310694185006e-09,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.6875441852908186e-23
+      },
+      {
+        "iteration": 38,
+        "phase": "pre",
+        "max": 1.910807517768731e-08,
+        "rms": 4.979886153236756e-09,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.6875441852908186e-23
+      },
+      {
+        "iteration": 39,
+        "phase": "pre",
+        "max": 1.4143298324165166e-08,
+        "rms": 4.145767813114391e-09,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.4776271692143254e-23
+      },
+      {
+        "iteration": 40,
+        "phase": "pre",
+        "max": 1.1719151871147915e-08,
+        "rms": 3.4829594783856573e-09,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.127377627565325e-23
+      },
+      {
+        "iteration": 41,
+        "phase": "pre",
+        "max": 1.1346818776236667e-08,
+        "rms": 2.9424950984431462e-09,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 6.44250029047705e-24
+      },
+      {
+        "iteration": 42,
+        "phase": "pre",
+        "max": 6.7231835654268934e-09,
+        "rms": 2.2627009422399316e-09,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 5.336832893558046e-24
+      },
+      {
+        "iteration": 43,
+        "phase": "pre",
+        "max": 5.486966297985063e-09,
+        "rms": 1.932548327864516e-09,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.3317127392249652e-24
+      },
+      {
+        "iteration": 44,
+        "phase": "pre",
+        "max": 5.989727824839974e-09,
+        "rms": 1.5358447365115407e-09,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.316835415471285e-24
+      },
+      {
+        "iteration": 45,
+        "phase": "pre",
+        "max": 5.9535132379551214e-09,
+        "rms": 1.294814409137618e-09,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.012816531219404e-24
+      },
+      {
+        "iteration": 46,
+        "phase": "pre",
+        "max": 5.229086219582513e-09,
+        "rms": 9.414087077712958e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.012816531219404e-24
+      },
+      {
+        "iteration": 47,
+        "phase": "pre",
+        "max": 4.8794300822052605e-09,
+        "rms": 7.855744685701898e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.012816531219404e-24
+      },
+      {
+        "iteration": 48,
+        "phase": "pre",
+        "max": 4.107928164298613e-09,
+        "rms": 6.543204687611095e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 3.7808245553770615e-25
+      },
+      {
+        "iteration": 49,
+        "phase": "pre",
+        "max": 3.1858799487416434e-09,
+        "rms": 6.004508881696862e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 3.7808245553770615e-25
+      },
+      {
+        "iteration": 50,
+        "phase": "pre",
+        "max": 2.0790389410052512e-09,
+        "rms": 5.178943754335315e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.9391390795898564e-25
+      },
+      {
+        "iteration": 51,
+        "phase": "pre",
+        "max": 2.0440934500598473e-09,
+        "rms": 4.493503956517467e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.9391390795898564e-25
+      },
+      {
+        "iteration": 52,
+        "phase": "pre",
+        "max": 1.884192579737487e-09,
+        "rms": 3.788775631595215e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 7.395106648345296e-26
+      },
+      {
+        "iteration": 53,
+        "phase": "pre",
+        "max": 1.5487636173538988e-09,
+        "rms": 3.049848255763712e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 7.151203591664404e-26
+      },
+      {
+        "iteration": 54,
+        "phase": "pre",
+        "max": 1.1335649086063881e-09,
+        "rms": 2.2987363205292587e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 3.0993309629649506e-26
+      },
+      {
+        "iteration": 55,
+        "phase": "pre",
+        "max": 8.107993165751282e-10,
+        "rms": 1.9767039126620608e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 3.0993309629649506e-26
+      },
+      {
+        "iteration": 56,
+        "phase": "pre",
+        "max": 5.124686786039945e-10,
+        "rms": 1.6110379752207034e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.6228304042199518e-26
+      },
+      {
+        "iteration": 57,
+        "phase": "pre",
+        "max": 5.50188589132361e-10,
+        "rms": 1.3794428060020466e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.6228304042199518e-26
+      },
+      {
+        "iteration": 58,
+        "phase": "pre",
+        "max": 5.683473136564032e-10,
+        "rms": 1.1509517158333161e-10,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.1502385301540432e-26
+      },
+      {
+        "iteration": 59,
+        "phase": "pre",
+        "max": 5.241334033456724e-10,
+        "rms": 8.756177872489294e-11,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.0905453467876643e-26
+      },
+      {
+        "iteration": 60,
+        "phase": "pre",
+        "max": 4.2150538615004507e-10,
+        "rms": 7.350070919400903e-11,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 3.909519038123171e-27
+      },
+      {
+        "iteration": 61,
+        "phase": "pre",
+        "max": 2.477524851940416e-10,
+        "rms": 5.4212786991153296e-11,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.9845375642265437e-27
+      },
+      {
+        "iteration": 62,
+        "phase": "pre",
+        "max": 1.445850106307489e-10,
+        "rms": 4.2659047140659204e-11,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.9830622832427724e-27
+      },
+      {
+        "iteration": 63,
+        "phase": "pre",
+        "max": 1.3873607818126743e-10,
+        "rms": 3.680735842096992e-11,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.9830622832427724e-27
+      },
+      {
+        "iteration": 64,
+        "phase": "pre",
+        "max": 1.4688678051655302e-10,
+        "rms": 2.999146604708261e-11,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.9830622832427724e-27
+      },
+      {
+        "iteration": 65,
+        "phase": "pre",
+        "max": 1.4092793598763365e-10,
+        "rms": 2.5249137166022335e-11,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 7.289408472483353e-28
+      },
+      {
+        "iteration": 66,
+        "phase": "pre",
+        "max": 1.1005069078251495e-10,
+        "rms": 1.9206284760075473e-11,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 6.496420726703737e-28
+      },
+      {
+        "iteration": 67,
+        "phase": "pre",
+        "max": 6.879735670040077e-11,
+        "rms": 1.4446468122576797e-11,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 2.9971986378751368e-28
+      },
+      {
+        "iteration": 68,
+        "phase": "pre",
+        "max": 5.395928148743678e-11,
+        "rms": 1.267035019469365e-11,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.4427711989984882e-28
+      },
+      {
+        "iteration": 69,
+        "phase": "pre",
+        "max": 4.555483767987312e-11,
+        "rms": 1.0863159857568616e-11,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.1533483255420372e-28
+      },
+      {
+        "iteration": 70,
+        "phase": "pre",
+        "max": 5.123040880405938e-11,
+        "rms": 9.709313908516255e-12,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 5.933212630244429e-29
+      },
+      {
+        "iteration": 71,
+        "phase": "pre",
+        "max": 4.815009502223688e-11,
+        "rms": 8.258739282908243e-12,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 5.693241800893788e-29
+      },
+      {
+        "iteration": 72,
+        "phase": "pre",
+        "max": 3.694528016850995e-11,
+        "rms": 5.737649280593371e-12,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 5.693241800893788e-29
+      },
+      {
+        "iteration": 73,
+        "phase": "pre",
+        "max": 2.8594127066128294e-11,
+        "rms": 4.9600708618248316e-12,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.1675231818167879e-29
+      },
+      {
+        "iteration": 74,
+        "phase": "pre",
+        "max": 1.981731445610535e-11,
+        "rms": 4.235232491017274e-12,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.1675231818167879e-29
+      },
+      {
+        "iteration": 75,
+        "phase": "pre",
+        "max": 1.545075178910338e-11,
+        "rms": 3.649849625048618e-12,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.1675231818167879e-29
+      },
+      {
+        "iteration": 76,
+        "phase": "pre",
+        "max": 1.5454026947026023e-11,
+        "rms": 3.1373757864723037e-12,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.1675231818167879e-29
+      },
+      {
+        "iteration": 77,
+        "phase": "pre",
+        "max": 1.3761269901380047e-11,
+        "rms": 2.6250040868361005e-12,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.1675231818167879e-29
+      },
+      {
+        "iteration": 78,
+        "phase": "pre",
+        "max": 1.0393852445389484e-11,
+        "rms": 2.1246930336148716e-12,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 3.601602388338117e-30
+      },
+      {
+        "iteration": 79,
+        "phase": "pre",
+        "max": 7.045364291968781e-12,
+        "rms": 1.4431954639655542e-12,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.676225379050802e-30
+      },
+      {
+        "iteration": 80,
+        "phase": "pre",
+        "max": 4.636291350834654e-12,
+        "rms": 1.0037230499893509e-12,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 1.4796129131009557e-30
+      },
+      {
+        "iteration": 81,
+        "phase": "pre",
+        "max": 3.672784298913712e-12,
+        "rms": 8.879227195309479e-13,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 8.744716392948578e-31
+      },
+      {
+        "iteration": 82,
+        "phase": "pre",
+        "max": 3.245459456735489e-12,
+        "rms": 7.388579232096821e-13,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 8.744716392948578e-31
+      },
+      {
+        "iteration": 83,
+        "phase": "pre",
+        "max": 3.4051095276765864e-12,
+        "rms": 6.37808093297613e-13,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 7.2434655551691e-31
+      },
+      {
+        "iteration": 84,
+        "phase": "pre",
+        "max": 2.8366753390685062e-12,
+        "rms": 4.93584523204642e-13,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 5.591445552101282e-31
+      },
+      {
+        "iteration": 85,
+        "phase": "pre",
+        "max": 2.2639667918156192e-12,
+        "rms": 3.653308728363459e-13,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 3.565307047389749e-31
+      },
+      {
+        "iteration": 86,
+        "phase": "pre",
+        "max": 1.8509083155038297e-12,
+        "rms": 3.0368265867761293e-13,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 4.360133000822712e-32
+      },
+      {
+        "iteration": 87,
+        "phase": "pre",
+        "max": 1.459776743928387e-12,
+        "rms": 2.719421174719587e-13,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 4.360133000822712e-32
+      },
+      {
+        "iteration": 88,
+        "phase": "pre",
+        "max": 1.1037837310823306e-12,
+        "rms": 2.5112051026318537e-13,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 4.360133000822712e-32
+      },
+      {
+        "iteration": 89,
+        "phase": "pre",
+        "max": 1.0463296895579788e-12,
+        "rms": 2.1828241997567494e-13,
+        "finite": true,
+        "accepted": true,
+        "history": 6,
+        "regularizer": 4.360133000822712e-32
+      },
+      {
+        "iteration": 90,
+        "phase": "pre",
+        "max": 9.305889392408062e-13,
+        "rms": 1.729592400011341e-13,
+        "finite": true
+      }
+    ],
+    "corrected_field": "Figure38-120/schur_action/corrected-n15.npy",
+    "corrected_field_sha256": "8bcb997b15420ad3a78699d17bec967849b8956786ed2b4be23eb9bece234fb8",
+    "final_3n_residual": {
+      "max": 9.305889392408062e-13,
+      "rms": 1.729592400011341e-13,
+      "finite": true
+    },
+    "final_5n_residual_same_n_band": {
+      "max": 2.0557631430495604e-09,
+      "rms": 2.7445138257737905e-10,
+      "finite": true
+    }
+  },
+  "operator": {
+    "spatial_n": 15,
+    "orientations": 96,
+    "response_grid": "3N compressed slope",
+    "q": 1.0036017573926368,
+    "mu": 0.9953930048807454,
+    "bias": 0.01,
+    "shift": [
+      0.009003755154396532,
+      0.004017676080134898
+    ],
+    "aperture_nodes": 134,
+    "diagonal": "bressloff_angular_rate.make_diagonal with schedule(Q,N)['nodes']",
+    "local": "bressloff_angular_rate.physical_local"
+  },
+  "congruence": "H=S-MU*S*D*S=-S*J on physical perturbations. The retained physical space is not identified with E in C=S^-1-MU*D; they differ by slope congruence, so no positivity is borrowed between them.",
+  "checks": {
+    "matrix_free_vs_independent_dense_N3": 1.8052590387267575e-13,
+    "dense_slope_reference_error": 2.8340804535217123e-16,
+    "dense_connectivity_reference_error": 4.604651032115721e-16,
+    "dense_schur_hermitian_defect": 5.018287408581708e-16,
+    "dense_schur_min_eigenvalue": -0.0018692055837374844,
+    "cg_iterations": 18,
+    "cg_residual": 4.569556080170096e-11,
+    "random_directional_form": 0.11307315101995219,
+    "zero_shift_rebuilt_full_translation_residuals": [
+      1.2088606941221211e-08,
+      1.943119479198212e-08
+    ],
+    "zero_shift_rebuilt_retain_H_translation_residuals": [
+      1.189317850232826e-08,
+      1.9153785130494526e-08
+    ],
+    "zero_shift_rebuilt_schur_translation_residuals": [
+      1.18924613915844e-08,
+      1.9160477336867108e-08
+    ]
+  },
+  "inverse_distinction": {
+    "compressed_slope_inverse": "not formed; complementary solve is projected H inverse in physical variables",
+    "projected_inverse_slope": "not substituted; S^-1 and P_H S^-1 P_H are different operations"
+  },
+  "continuum_vs_discretization": "All values are finite N=15/M=96 with a separate N=3 dense audit and 5N defect. No continuum inference follows.",
+  "limits": [
+    "N3 dense reference is an audit, not a stability bound.",
+    "The corrected N15 field is obtained from a generated N243 M96 input by periodic resampling and bounded correction.",
+    "No calibration, Floquet, or full-spectrum stability claim is allowed."
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:PYTHONPATH='tools'; python tools/bressloff_schur_action.py --input Figure38-115/m96-243.npy --work Figure38-120/schur_action --out reports/bressloff-schur-action.json --n 15"
+}

@@ -341,10 +341,142 @@ class AtlasTest(unittest.TestCase):
             self.assertLess(max(fit["subspace_principal_angles"]["angles_radians"]),.0425)
             self.assertEqual(fit["zero_rate_check"],"no_zero_rate_evidence")
 
+    def test_120_snapshot_contents(self):
+        import bressloff_release as release
+        import posixpath
+        self.assertEqual(release.NAME, "Bressloff-reproduction-1.20")
+        archive = sources()
+        for path in release.required_120_files():
+            self.assertIn(path, archive)
+            self.assertNotRegex(archive[path],rb"(?i)(?:[A-Z]:[\\/](?:Users|Work)|/Users/\w|/home/\w)")
+        overview = archive["docs/BRESSLOFF_FIGURE38_120.md"].decode()
+        for name in release.NEW_120_STUDIES:
+            row = load(name)
+            self.assertEqual(row["model_family"],"bressloff_orientation_hypercolumn")
+            self.assertEqual(row["source_key"],"bressloff-2001")
+            for key in ("calibration_claim_allowed","stability_claim_allowed"):
+                self.assertIs(row[key],False)
+            for key in ("public_claim_level","rights_status","implementation_status","reproducible_cli"):
+                self.assertTrue(row[key])
+            self.assertNotRegex(row["implementation_status"],r"pending|placeholder|running|preparation")
+            self.assertIn("BRESSLOFF_"+name.replace("-","_").upper()+".md",overview)
+        for href in re.findall(r"\]\(([^)]+)\)",overview):
+            if not href.startswith(("https://","#")):
+                self.assertIn(posixpath.normpath("docs/"+href.split("#")[0]),archive)
+
+    def test_120_rate_provenance(self):
+        import bressloff_spatial_step as step
+        modes = load("spatial-modes-423")
+        self.assertFalse(modes["cross_budget"]["integration_included"])
+        for key in step.MODES:
+            self.assertIn("--max-seconds 7200",modes[key]["reproducible_cli"])
+        doc = load("spatial-step")
+        self.assertEqual(doc["benchmark"],.001)
+        self.assertEqual(len(doc["rows"]),6)
+        self.assertEqual(len(doc["changes"]),4)
+        predictions = step.frozen_predictions()
+        for mode in step.MODES:
+            self.assertEqual(doc["forecast"][mode],
+                             step.score(predictions[mode],doc["rows"][f"423-{mode}"]))
+            for n in step.GRIDS:
+                key = f"{n}-{mode}"
+                row = doc["rows"][key]
+                item, _ = step.input_for(n,mode)
+                for col in ("rate","n","m","residual","field_sha256","vector_sha256"):
+                    self.assertEqual(row[col],item[col])
+                if n == 351:
+                    continue
+                entry = doc["changes"][key]
+                self.assertEqual(entry["comparison"],step.compare(doc["rows"][f"{n-36}-{mode}"],row))
+                v = entry["motion"]
+                self.assertAlmostEqual(2.-2.*v["absolute_cosine"], v["squared_change"],places=10)
+                self.assertAlmostEqual(v["shell_norm"]**2+v["retained_change_norm"]**2,
+                                       v["squared_change"],places=13)
+
+    def test_120_branch_seed_checks(self):
+        study = load("branch-zero")
+        self.assertTrue(study["archived_comparison"]["all_brackets_consistent"])
+        self.assertEqual(len(study["input_seed_descriptors"]),6)
+        candidate = study["candidate_zero"]
+        self.assertLess(candidate["left_slope"],0.)
+        self.assertGreater(candidate["right_slope"],0.)
+        result = study["quadratic_refinement"]
+        self.assertTrue(all(result["orbit_gap"]["upper"] < r["orbit_gap"]["lower"]
+                            for r in study["continuation_rows"]))
+        for r in study["continuation_rows"] + [result]:
+            self.assertGreater(r["orbit_gap"]["lower"],.42)
+            for side in ("positive","switched"):
+                for factor in (5,7):
+                    self.assertLess(r[side][f"independent_residual_{factor}n"],1.e-12)
+        self.assertFalse(study["crossing_assessment"]["nontranslation_eigenvalue_zero_verified"])
+
+    def test_120_matched_odd_modes(self):
+        a = load("odd-onset")["rows"]
+        b = load("positive-odd")["states"]
+        self.assertEqual(len(a),9)
+        self.assertEqual(len(b),4)
+        for row in a:
+            self.assertGreater(row["x"],row["y"])
+            self.assertLess(max(row["full_unprojected_unshifted_residuals"]),1.e-9)
+            self.assertLess(max(row["translation_nulls"]),1.e-10)
+            self.assertLess(row["rates"][0],0.)
+        for row in b:
+            s = row["spectrum"]
+            self.assertEqual(s["translation_basis_rank"],2)
+            self.assertLess(max(s["translation_null_jacobian_residual_l2"]),1.e-10)
+            self.assertLess(s["closest_to_zero_nontranslation"]["rate"],0.)
+        self.assertEqual(a[-1]["gain"],b[0]["gain"])
+        control = b[0]["spectrum"]["closest_to_zero_nontranslation"]["rate"]
+        self.assertAlmostEqual(a[-1]["rates"][0],control,delta=1.e-10)
+
+    def test_120_coupled_spectra(self):
+        from bressloff_angular_rate import SHIFT
+        from bressloff_continuum import schedule
+        reference = load("schur-reference")
+        for row in reference["rows"]:
+            for key in ("zero","weak"):
+                counts = row[key+"_shift_inertia"]
+                for sign in ("positive","negative","near_zero"):
+                    self.assertEqual(counts["full"][sign],counts["high"][sign]+counts["schur"][sign])
+                self.assertLess(row[f"active_schur_crosscheck_{key}_relative"],3e-8)
+        for name,n in (("schur-spectrum",15),("schur-refinement",21)):
+            doc = load(name)
+            if n==15:
+                self.assertEqual(doc["initial_sha256"],load("schur-action")["correction"]["corrected_field_sha256"])
+            else:
+                self.assertEqual(doc["initial_sha256"],load("cross-budget")["rows"]["243-96-first"]["field_sha256"])
+                history = doc["correction"]["residual_rows"]
+                self.assertGreater(doc["correction_steps"],0)
+                self.assertEqual(len(history),1+doc["correction_steps"])
+                self.assertEqual(history[-1]["max"],doc["stationary_max_and_rms"]["5"]["max"])
+                for i,(before,after) in enumerate(zip(history,history[1:])):
+                    self.assertEqual(before["iteration"],i)
+                    self.assertTrue(before["accepted"])
+                    self.assertLess(after["rms"],before["rms"])
+            for factor in ("5","7"):
+                self.assertLess(doc["stationary_max_and_rms"][factor]["max"],1.e-12)
+            for label, shift in (("zero",[0.,0.]), ("weak",list(SHIFT))):
+                sector = doc["sectors"][label]
+                self.assertEqual(sector["shift"],shift)
+                self.assertEqual(sector["nodes"],schedule(doc["q"],n)["nodes"])
+                self.assertEqual((sector["n"],sector["m"],sector["p"]),(n,96,5*n))
+                self.assertLess(sector["physical_relative_error"],1e-11)
+                self.assertGreater(sector["complementary_block"]["coercivity"],0.)
+                values = sector["eigenvalues"]
+                self.assertEqual(len(values),2*n*n)
+                self.assertEqual(values,sorted(values))
+                radius = sector["estimated_error"]
+                self.assertEqual(sector["positive"],sum(v>radius for v in values))
+                self.assertEqual(sector["negative"],sum(v< -radius for v in values))
+                self.assertEqual(sector["unresolved"],sum(abs(v)<=radius for v in values))
+                self.assertEqual(sector["negative"],0)
+                self.assertEqual(sector["unresolved"],2 if label=="zero" else 0)
+                if label=="zero":
+                    self.assertGreater(min(sector["translation_overlap_squared_first_four"][:2]),.99999)
+
     def test_119_snapshot_contents(self):
         import bressloff_release as release
         import posixpath
-        self.assertEqual(release.NAME, "Bressloff-reproduction-1.19")
         archive = sources()
         for path in release.required_119_files():
             self.assertIn(path, archive)

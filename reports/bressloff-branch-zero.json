@@ -1,0 +1,1152 @@
+{
+  "format": "bressloff-branch-zero-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "implementation_status": "bounded matched-parameter continuation with tracked-report seed hashes, D6/translation quotient, quadratic narrow-minimum refinement, and midpoint seed trial",
+  "public_claim_level": "finite-grid candidate zero diagnostic; no intervening connection claim",
+  "grid": {
+    "spatial": 45,
+    "orientations": 72,
+    "gains": [
+      0.0103,
+      0.01031,
+      0.01032,
+      0.01033,
+      0.01034
+    ]
+  },
+  "input_family": "generated Figure38-119 branch_angular N45 M72 positive and switched fields",
+  "validated_seed_report": "reports/bressloff-branch-angular.json",
+  "input_seed_hashes_verified": true,
+  "input_seed_descriptors": {
+    "0.01030-positive": {
+      "path": "positive-gain_0_01030-n45-m72.npy",
+      "sha256": "8ca1910ab567164820bbfdeb5b37ab7b81dcb2c90d9fd57257905f41abe3c5bb",
+      "shape": [
+        45,
+        45,
+        72
+      ]
+    },
+    "0.01030-switched": {
+      "path": "switched-gain_0_01030-n45-m72.npy",
+      "sha256": "fdec1b90d4f5511d7ef3494bcbe5b915f0e496a951f3947ac6e7a79ee1595a78",
+      "shape": [
+        45,
+        45,
+        72
+      ]
+    },
+    "0.01032-positive": {
+      "path": "positive-gain_0_01032-n45-m72.npy",
+      "sha256": "a98fb159a22591288b98139cf540cd4364cc6975355ea4273308c42bb25517c7",
+      "shape": [
+        45,
+        45,
+        72
+      ]
+    },
+    "0.01032-switched": {
+      "path": "switched-gain_0_01032-n45-m72.npy",
+      "sha256": "1678ded4b88a53b60676e31d940c7535ef3857f99057fa0b0eb9e74989baf66e",
+      "shape": [
+        45,
+        45,
+        72
+      ]
+    },
+    "0.01034-positive": {
+      "path": "positive-gain_0_01034-n45-m72.npy",
+      "sha256": "b59bbfa110d30c0a246963384f22f31cfaf588a4e7073640279241e0c6c90f48",
+      "shape": [
+        45,
+        45,
+        72
+      ]
+    },
+    "0.01034-switched": {
+      "path": "switched-gain_0_01034-n45-m72.npy",
+      "sha256": "986ca2e07393ab58b2bf05f5807a3b988802e45c1e8defe2b6b9f7d7325166fe",
+      "shape": [
+        45,
+        45,
+        72
+      ]
+    }
+  },
+  "continuation_rows": [
+    {
+      "gain": 0.0103,
+      "seed_gain": 0.0103,
+      "positive": {
+        "amplitude_magnitudes": [
+          0.07210747477630701,
+          0.036670901763183925,
+          0.0366709017631865
+        ],
+        "invariant_phase": 1.2806136153908918e-16,
+        "rms": 0.12716736492376227,
+        "residual_3n": 2.248201624865942e-15,
+        "independent_residual_3n": 2.248201624865942e-15,
+        "residual_5n": 2.220446049250313e-15,
+        "independent_residual_5n": 2.220446049250313e-15,
+        "residual_7n": 2.248201624865942e-15,
+        "independent_residual_7n": 2.220446049250313e-15,
+        "minimum_amplitude": 0.036670901763183925
+      },
+      "switched": {
+        "amplitude_magnitudes": [
+          0.07511951951305967,
+          0.0314852569956678,
+          0.03148525699566744
+        ],
+        "invariant_phase": -1.6116860900434564,
+        "rms": 0.12458401698427393,
+        "residual_3n": 2.7755575615628914e-16,
+        "independent_residual_3n": 3.608224830031759e-16,
+        "residual_5n": 3.0531133177191805e-16,
+        "independent_residual_5n": 3.608224830031759e-16,
+        "residual_7n": 3.0531133177191805e-16,
+        "independent_residual_7n": 3.608224830031759e-16,
+        "minimum_amplitude": 0.03148525699566744
+      },
+      "phase_gap": -1.6116860900434566,
+      "orbit_gap": {
+        "lower": 0.42816660999072437,
+        "upper": 0.4281666100065538,
+        "correlations": [
+          {
+            "turn": 0,
+            "handed": 1,
+            "lower": 0.014364021019989378,
+            "upper": 0.014364021020098983,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": 1,
+            "lower": 0.010804153717218434,
+            "upper": 0.010804153717352898,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": 1,
+            "lower": 0.010804153717227663,
+            "upper": 0.010804153717316831,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": 1,
+            "lower": 0.01436402101998938,
+            "upper": 0.014364021020098984,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": 1,
+            "lower": 0.010804153717218434,
+            "upper": 0.010804153717352898,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": 1,
+            "lower": 0.010804153717227663,
+            "upper": 0.010804153717316831,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 0,
+            "handed": -1,
+            "lower": 0.014364021019989345,
+            "upper": 0.01436402102009895,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": -1,
+            "lower": 0.010804153717218285,
+            "upper": 0.010804153717352749,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": -1,
+            "lower": 0.01080415371722765,
+            "upper": 0.010804153717316817,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": -1,
+            "lower": 0.014364021019989346,
+            "upper": 0.014364021020098951,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": -1,
+            "lower": 0.010804153717218285,
+            "upper": 0.010804153717352749,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": -1,
+            "lower": 0.01080415371722765,
+            "upper": 0.010804153717316817,
+            "survivors": 4,
+            "level": 13
+          }
+        ]
+      },
+      "fields": {
+        "positive": {
+          "path": "positive-0.01030.npy",
+          "sha256": "8ca1910ab567164820bbfdeb5b37ab7b81dcb2c90d9fd57257905f41abe3c5bb",
+          "shape": [
+            45,
+            45,
+            72
+          ]
+        },
+        "switched": {
+          "path": "switched-0.01030.npy",
+          "sha256": "fdec1b90d4f5511d7ef3494bcbe5b915f0e496a951f3947ac6e7a79ee1595a78",
+          "shape": [
+            45,
+            45,
+            72
+          ]
+        }
+      }
+    },
+    {
+      "gain": 0.01031,
+      "seed_gain": 0.0103,
+      "positive": {
+        "amplitude_magnitudes": [
+          0.07214450248168343,
+          0.03669017105800905,
+          0.036690171058010444
+        ],
+        "invariant_phase": 5.765228831337005e-17,
+        "rms": 0.1272350098194868,
+        "residual_3n": 1.6930901125533637e-15,
+        "independent_residual_3n": 1.6375789613221059e-15,
+        "residual_5n": 1.6653345369377348e-15,
+        "independent_residual_5n": 1.6375789613221059e-15,
+        "residual_7n": 1.6653345369377348e-15,
+        "independent_residual_7n": 1.6375789613221059e-15,
+        "minimum_amplitude": 0.03669017105800905
+      },
+      "switched": {
+        "amplitude_magnitudes": [
+          0.07515786911775976,
+          0.031501298366522955,
+          0.031501298366523045
+        ],
+        "invariant_phase": -1.6116228826264658,
+        "rms": 0.12464863664574578,
+        "residual_3n": 1.5543122344752192e-15,
+        "independent_residual_3n": 1.4988010832439613e-15,
+        "residual_5n": 1.5543122344752192e-15,
+        "independent_residual_5n": 1.4710455076283324e-15,
+        "residual_7n": 1.4988010832439613e-15,
+        "independent_residual_7n": 1.4988010832439613e-15,
+        "minimum_amplitude": 0.031501298366522955
+      },
+      "phase_gap": -1.6116228826264658,
+      "orbit_gap": {
+        "lower": 0.42816653289366985,
+        "upper": 0.4281665329094998,
+        "correlations": [
+          {
+            "turn": 0,
+            "handed": 1,
+            "lower": 0.014379101294142844,
+            "upper": 0.014379101294252569,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": 1,
+            "lower": 0.010815354938701336,
+            "upper": 0.010815354938835944,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": 1,
+            "lower": 0.01081535493872037,
+            "upper": 0.010815354938809632,
+            "survivors": 2,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": 1,
+            "lower": 0.014379101294142844,
+            "upper": 0.014379101294252569,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": 1,
+            "lower": 0.010815354938701338,
+            "upper": 0.010815354938835946,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": 1,
+            "lower": 0.01081535493872037,
+            "upper": 0.010815354938809632,
+            "survivors": 2,
+            "level": 13
+          },
+          {
+            "turn": 0,
+            "handed": -1,
+            "lower": 0.014379101294142877,
+            "upper": 0.014379101294252601,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": -1,
+            "lower": 0.010815354938701291,
+            "upper": 0.010815354938835899,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": -1,
+            "lower": 0.010815354938720436,
+            "upper": 0.010815354938809698,
+            "survivors": 2,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": -1,
+            "lower": 0.014379101294142873,
+            "upper": 0.014379101294252598,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": -1,
+            "lower": 0.010815354938701293,
+            "upper": 0.0108153549388359,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": -1,
+            "lower": 0.010815354938720436,
+            "upper": 0.010815354938809698,
+            "survivors": 2,
+            "level": 13
+          }
+        ]
+      },
+      "fields": {
+        "positive": {
+          "path": "positive-0.01031.npy",
+          "sha256": "04da0b89ef753984ce195e441ed034c94d1f20df5ef1e91af989f3721a0f0d89",
+          "shape": [
+            45,
+            45,
+            72
+          ]
+        },
+        "switched": {
+          "path": "switched-0.01031.npy",
+          "sha256": "763ca30c51a9192c0ced7a2d0292c6e1134ab014962f04c102a798b431ad547c",
+          "shape": [
+            45,
+            45,
+            72
+          ]
+        }
+      }
+    },
+    {
+      "gain": 0.01032,
+      "seed_gain": 0.01032,
+      "positive": {
+        "amplitude_magnitudes": [
+          0.07218151223985146,
+          0.03670943270806203,
+          0.03670943270806234
+        ],
+        "invariant_phase": 1.9373680112819847e-16,
+        "rms": 0.1273026263543547,
+        "residual_3n": 2.1649348980190553e-15,
+        "independent_residual_3n": 2.1649348980190553e-15,
+        "residual_5n": 2.192690473634684e-15,
+        "independent_residual_5n": 2.1649348980190553e-15,
+        "residual_7n": 2.1649348980190553e-15,
+        "independent_residual_7n": 2.1371793224034263e-15,
+        "minimum_amplitude": 0.03670943270806203
+      },
+      "switched": {
+        "amplitude_magnitudes": [
+          0.07519620090800251,
+          0.03151733313401054,
+          0.0315173331340098
+        ],
+        "invariant_phase": -1.6115598336225598,
+        "rms": 0.12471322831721453,
+        "residual_3n": 3.885780586188048e-16,
+        "independent_residual_3n": 4.163336342344337e-16,
+        "residual_5n": 4.163336342344337e-16,
+        "independent_residual_5n": 3.885780586188048e-16,
+        "residual_7n": 4.163336342344337e-16,
+        "independent_residual_7n": 3.885780586188048e-16,
+        "minimum_amplitude": 0.0315173331340098
+      },
+      "phase_gap": -1.61155983362256,
+      "orbit_gap": {
+        "lower": 0.4281665004572204,
+        "upper": 0.42816650047305077,
+        "correlations": [
+          {
+            "turn": 0,
+            "handed": 1,
+            "lower": 0.01439418273294875,
+            "upper": 0.014394182733058595,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": 1,
+            "lower": 0.010826556945088946,
+            "upper": 0.010826556945223696,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": 1,
+            "lower": 0.010826556945096976,
+            "upper": 0.010826556945186331,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": 1,
+            "lower": 0.014394182732948749,
+            "upper": 0.014394182733058593,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": 1,
+            "lower": 0.010826556945088946,
+            "upper": 0.010826556945223696,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": 1,
+            "lower": 0.010826556945096976,
+            "upper": 0.010826556945186331,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 0,
+            "handed": -1,
+            "lower": 0.014394182732948783,
+            "upper": 0.014394182733058628,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": -1,
+            "lower": 0.010826556945088843,
+            "upper": 0.010826556945223593,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": -1,
+            "lower": 0.010826556945097056,
+            "upper": 0.010826556945186411,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": -1,
+            "lower": 0.014394182732948782,
+            "upper": 0.014394182733058626,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": -1,
+            "lower": 0.010826556945088843,
+            "upper": 0.010826556945223593,
+            "survivors": 5,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": -1,
+            "lower": 0.010826556945097056,
+            "upper": 0.010826556945186411,
+            "survivors": 3,
+            "level": 13
+          }
+        ]
+      },
+      "fields": {
+        "positive": {
+          "path": "positive-0.01032.npy",
+          "sha256": "a98fb159a22591288b98139cf540cd4364cc6975355ea4273308c42bb25517c7",
+          "shape": [
+            45,
+            45,
+            72
+          ]
+        },
+        "switched": {
+          "path": "switched-0.01032.npy",
+          "sha256": "1678ded4b88a53b60676e31d940c7535ef3857f99057fa0b0eb9e74989baf66e",
+          "shape": [
+            45,
+            45,
+            72
+          ]
+        }
+      }
+    },
+    {
+      "gain": 0.01033,
+      "seed_gain": 0.01034,
+      "positive": {
+        "amplitude_magnitudes": [
+          0.07221850407676399,
+          0.03672868672206907,
+          0.0367286867220691
+        ],
+        "invariant_phase": 3.297760997083483e-18,
+        "rms": 0.12737021456621717,
+        "residual_3n": 2.1649348980190553e-15,
+        "independent_residual_3n": 1.9984014443252818e-15,
+        "residual_5n": 2.1649348980190553e-15,
+        "independent_residual_5n": 1.9984014443252818e-15,
+        "residual_7n": 2.1371793224034263e-15,
+        "independent_residual_7n": 2.0261570199409107e-15,
+        "minimum_amplitude": 0.03672868672206907
+      },
+      "switched": {
+        "amplitude_magnitudes": [
+          0.07523451490941077,
+          0.031533361307644905,
+          0.031533361307644
+        ],
+        "invariant_phase": -1.6114969424703558,
+        "rms": 0.12477779203878898,
+        "residual_3n": 1.582067810090848e-15,
+        "independent_residual_3n": 1.4988010832439613e-15,
+        "residual_5n": 1.609823385706477e-15,
+        "independent_residual_5n": 1.5265566588595902e-15,
+        "residual_7n": 1.5543122344752192e-15,
+        "independent_residual_7n": 1.5265566588595902e-15,
+        "minimum_amplitude": 0.031533361307644
+      },
+      "phase_gap": -1.6114969424703558,
+      "orbit_gap": {
+        "lower": 0.4281665125134793,
+        "upper": 0.4281665125293101,
+        "correlations": [
+          {
+            "turn": 0,
+            "handed": 1,
+            "lower": 0.014409265335406016,
+            "upper": 0.01440926533551598,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": 1,
+            "lower": 0.010837759735725124,
+            "upper": 0.010837759735854748,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": 1,
+            "lower": 0.010837759735694966,
+            "upper": 0.010837759735784415,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": 1,
+            "lower": 0.014409265335406015,
+            "upper": 0.014409265335515979,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": 1,
+            "lower": 0.010837759735725124,
+            "upper": 0.010837759735854746,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": 1,
+            "lower": 0.010837759735694966,
+            "upper": 0.010837759735784415,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 0,
+            "handed": -1,
+            "lower": 0.014409265335406048,
+            "upper": 0.014409265335516012,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": -1,
+            "lower": 0.010837759735724978,
+            "upper": 0.010837759735854696,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": -1,
+            "lower": 0.010837759735694993,
+            "upper": 0.010837759735784443,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": -1,
+            "lower": 0.014409265335406048,
+            "upper": 0.014409265335516012,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": -1,
+            "lower": 0.010837759735724978,
+            "upper": 0.010837759735854697,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": -1,
+            "lower": 0.010837759735694992,
+            "upper": 0.010837759735784441,
+            "survivors": 4,
+            "level": 13
+          }
+        ]
+      },
+      "fields": {
+        "positive": {
+          "path": "positive-0.01033.npy",
+          "sha256": "ee6e70783fc9cd1d4934c1f01d791721e8a9f43f261b2b39c084b0e956890a9d",
+          "shape": [
+            45,
+            45,
+            72
+          ]
+        },
+        "switched": {
+          "path": "switched-0.01033.npy",
+          "sha256": "4b532a373cbc0230e3b5000e10e1988139c2023b5907a735df5623d1151005c2",
+          "shape": [
+            45,
+            45,
+            72
+          ]
+        }
+      }
+    },
+    {
+      "gain": 0.01034,
+      "seed_gain": 0.01034,
+      "positive": {
+        "amplitude_magnitudes": [
+          0.07225547801815871,
+          0.03674793310870047,
+          0.03674793310870036
+        ],
+        "invariant_phase": 1.2799466805849615e-16,
+        "rms": 0.12743777449259966,
+        "residual_3n": 3.552713678800501e-15,
+        "independent_residual_3n": 3.497202527569243e-15,
+        "residual_5n": 3.58046925441613e-15,
+        "independent_residual_5n": 3.497202527569243e-15,
+        "residual_7n": 3.524958103184872e-15,
+        "independent_residual_7n": 3.524958103184872e-15,
+        "minimum_amplitude": 0.03674793310870036
+      },
+      "switched": {
+        "amplitude_magnitudes": [
+          0.07527281114739647,
+          0.03154938289689685,
+          0.031549382896896454
+        ],
+        "invariant_phase": -1.6114342086160907,
+        "rms": 0.12484232785026933,
+        "residual_3n": 3.3306690738754696e-16,
+        "independent_residual_3n": 4.163336342344337e-16,
+        "residual_5n": 3.608224830031759e-16,
+        "independent_residual_5n": 4.163336342344337e-16,
+        "residual_7n": 3.3306690738754696e-16,
+        "independent_residual_7n": 4.163336342344337e-16,
+        "minimum_amplitude": 0.031549382896896454
+      },
+      "phase_gap": -1.6114342086160909,
+      "orbit_gap": {
+        "lower": 0.4281665688855998,
+        "upper": 0.4281665688966816,
+        "correlations": [
+          {
+            "turn": 0,
+            "handed": 1,
+            "lower": 0.014424349100564058,
+            "upper": 0.014424349100641175,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": 1,
+            "lower": 0.010848963309934076,
+            "upper": 0.010848963310058206,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": 1,
+            "lower": 0.010848963309896846,
+            "upper": 0.010848963309986385,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": 1,
+            "lower": 0.014424349100564058,
+            "upper": 0.014424349100641177,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": 1,
+            "lower": 0.010848963309934075,
+            "upper": 0.010848963310058206,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": 1,
+            "lower": 0.010848963309896846,
+            "upper": 0.010848963309986385,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 0,
+            "handed": -1,
+            "lower": 0.014424349100564119,
+            "upper": 0.014424349100641144,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": -1,
+            "lower": 0.01084896330993404,
+            "upper": 0.010848963310058076,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": -1,
+            "lower": 0.010848963309897002,
+            "upper": 0.010848963309986541,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": -1,
+            "lower": 0.014424349100564119,
+            "upper": 0.014424349100641146,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": -1,
+            "lower": 0.010848963309934042,
+            "upper": 0.010848963310058076,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": -1,
+            "lower": 0.010848963309897002,
+            "upper": 0.010848963309986541,
+            "survivors": 4,
+            "level": 13
+          }
+        ]
+      },
+      "fields": {
+        "positive": {
+          "path": "positive-0.01034.npy",
+          "sha256": "b59bbfa110d30c0a246963384f22f31cfaf588a4e7073640279241e0c6c90f48",
+          "shape": [
+            45,
+            45,
+            72
+          ]
+        },
+        "switched": {
+          "path": "switched-0.01034.npy",
+          "sha256": "986ca2e07393ab58b2bf05f5807a3b988802e45c1e8defe2b6b9f7d7325166fe",
+          "shape": [
+            45,
+            45,
+            72
+          ]
+        }
+      }
+    }
+  ],
+  "archived_comparison": {
+    "source": "reports/bressloff-branch-angular.json",
+    "comparison_rule": "new and archived D6/translation quotient intervals must overlap; endpoint equality is not required",
+    "tolerance": 1e-12,
+    "matching_rows": [
+      {
+        "gain": 0.0103,
+        "new_lower": 0.42816660999072437,
+        "new_upper": 0.4281666100065538,
+        "archived_lower": 0.4281665949295994,
+        "archived_upper": 0.42816661060959266,
+        "lower_abs_difference": 1.506112495830436e-08,
+        "upper_abs_difference": 6.030388410849241e-10,
+        "overlap_margin": 6.188682899477271e-10,
+        "brackets_consistent": true
+      },
+      {
+        "gain": 0.01032,
+        "new_lower": 0.4281665004572204,
+        "new_upper": 0.42816650047305077,
+        "archived_lower": 0.4281664854044689,
+        "archived_upper": 0.42816650108536725,
+        "lower_abs_difference": 1.5052751489719185e-08,
+        "upper_abs_difference": 6.123164753013555e-10,
+        "overlap_margin": 6.281468678537294e-10,
+        "brackets_consistent": true
+      },
+      {
+        "gain": 0.01034,
+        "new_lower": 0.4281665688855998,
+        "new_upper": 0.4281665688966816,
+        "archived_lower": 0.4281665538524919,
+        "archived_upper": 0.42816656953429083,
+        "lower_abs_difference": 1.5033107869655282e-08,
+        "upper_abs_difference": 6.376092431814584e-10,
+        "overlap_margin": 6.486910453240569e-10,
+        "brackets_consistent": true
+      }
+    ],
+    "all_brackets_consistent": true
+  },
+  "candidate_zero": {
+    "gain": 0.01032,
+    "left_slope": -0.0032436449026730587,
+    "right_slope": 0.0012056259324209682,
+    "curvature": 444.92708350944173,
+    "value": 0.42816650047305077,
+    "bracket": [
+      0.01031,
+      0.01033
+    ],
+    "bracketed": true,
+    "status": "bracketed_minimum",
+    "quadratic_coefficients": [
+      222.46354117686897,
+      -4.592666499370013,
+      0.4518699176987136
+    ],
+    "quadratic_vertex": 0.010322290284228253,
+    "quadratic_value": 0.42816649930613976
+  },
+  "quadratic_refinement": {
+    "gain": 0.010322290284228253,
+    "seed_gain": 0.01032,
+    "positive": {
+      "amplitude_magnitudes": [
+        0.07218998600320173,
+        0.03671384309836988,
+        0.036713843098369094
+      ],
+      "invariant_phase": 9.972067549900036e-17,
+      "rms": 0.12731810847511263,
+      "residual_3n": 3.497202527569243e-15,
+      "independent_residual_3n": 3.469446951953614e-15,
+      "residual_5n": 3.552713678800501e-15,
+      "independent_residual_5n": 3.4555691641457997e-15,
+      "residual_7n": 3.524958103184872e-15,
+      "independent_residual_7n": 3.469446951953614e-15,
+      "minimum_amplitude": 0.036713843098369094
+    },
+    "switched": {
+      "amplitude_magnitudes": [
+        0.07520497747291895,
+        0.03152100462314834,
+        0.03152100462314737
+      ],
+      "invariant_phase": -1.6115454158450986,
+      "rms": 0.12472801771070911,
+      "residual_3n": 3.0531133177191805e-16,
+      "independent_residual_3n": 3.608224830031759e-16,
+      "residual_5n": 3.0531133177191805e-16,
+      "independent_residual_5n": 4.718447854656915e-16,
+      "residual_7n": 3.3306690738754696e-16,
+      "independent_residual_7n": 3.885780586188048e-16,
+      "minimum_amplitude": 0.03152100462314737
+    },
+    "orbit_gap": {
+      "lower": 0.42816649929665074,
+      "upper": 0.42816649931248096,
+      "correlations": [
+        {
+          "turn": 0,
+          "handed": 1,
+          "lower": 0.014397636974900705,
+          "upper": 0.014397636975010576,
+          "survivors": 3,
+          "level": 13
+        },
+        {
+          "turn": 1,
+          "handed": 1,
+          "lower": 0.010829122633325727,
+          "upper": 0.010829122633460508,
+          "survivors": 4,
+          "level": 13
+        },
+        {
+          "turn": 2,
+          "handed": 1,
+          "lower": 0.010829122633349104,
+          "upper": 0.01082912263341898,
+          "survivors": 4,
+          "level": 13
+        },
+        {
+          "turn": 3,
+          "handed": 1,
+          "lower": 0.014397636974900705,
+          "upper": 0.014397636975010576,
+          "survivors": 3,
+          "level": 13
+        },
+        {
+          "turn": 4,
+          "handed": 1,
+          "lower": 0.010829122633325725,
+          "upper": 0.010829122633460506,
+          "survivors": 4,
+          "level": 13
+        },
+        {
+          "turn": 5,
+          "handed": 1,
+          "lower": 0.010829122633349104,
+          "upper": 0.01082912263341898,
+          "survivors": 4,
+          "level": 13
+        },
+        {
+          "turn": 0,
+          "handed": -1,
+          "lower": 0.014397636974900737,
+          "upper": 0.014397636975010607,
+          "survivors": 3,
+          "level": 13
+        },
+        {
+          "turn": 1,
+          "handed": -1,
+          "lower": 0.010829122633325519,
+          "upper": 0.0108291226334603,
+          "survivors": 4,
+          "level": 13
+        },
+        {
+          "turn": 2,
+          "handed": -1,
+          "lower": 0.010829122633349213,
+          "upper": 0.010829122633419163,
+          "survivors": 4,
+          "level": 13
+        },
+        {
+          "turn": 3,
+          "handed": -1,
+          "lower": 0.014397636974900737,
+          "upper": 0.014397636975010607,
+          "survivors": 3,
+          "level": 13
+        },
+        {
+          "turn": 4,
+          "handed": -1,
+          "lower": 0.010829122633325519,
+          "upper": 0.0108291226334603,
+          "survivors": 4,
+          "level": 13
+        },
+        {
+          "turn": 5,
+          "handed": -1,
+          "lower": 0.010829122633349213,
+          "upper": 0.010829122633419163,
+          "survivors": 4,
+          "level": 13
+        }
+      ]
+    },
+    "gap_tolerance_max": 1.583078113043257e-11,
+    "center_upper_minus_quadratic_upper": 1.1605698069239168e-09,
+    "fields": {
+      "positive": {
+        "path": "positive-quadratic-min.npy",
+        "sha256": "708c00ece118cbbdd7049f6f2e22bdf3715fa4761ee26d4aa496dbe44efad503",
+        "shape": [
+          45,
+          45,
+          72
+        ]
+      },
+      "switched": {
+        "path": "switched-quadratic-min.npy",
+        "sha256": "fe92267b69ce174f4256d77efb95ccef013fd2f198c354867a6d0d1f696dc70b",
+        "shape": [
+          45,
+          45,
+          72
+        ]
+      }
+    }
+  },
+  "narrow_bound_comparison": {
+    "comparison_scope": "new narrow optimized upper estimates",
+    "center_interval": [
+      0.4281665004572204,
+      0.42816650047305077
+    ],
+    "quadratic_interval": [
+      0.42816649929665074,
+      0.42816649931248096
+    ],
+    "narrow_bounds_disjoint": true,
+    "separation": 1.1447394143715428e-09,
+    "interpretation": "disjoint narrow intervals are separate from archived coarse-interval agreement"
+  },
+  "branch_switch": {
+    "gain": 0.01032,
+    "status": "inconclusive_failure",
+    "iterations": 12,
+    "field_retained": false,
+    "checks": {
+      "amplitude_magnitudes": [
+        0.001081085149284005,
+        0.06402156861192997,
+        0.06402156861193256
+      ],
+      "invariant_phase": 7.582599154210524e-05,
+      "rms": 0.1301586266450731,
+      "residual_3n": 1.7204095745237957e-08,
+      "independent_residual_3n": 1.720409573136017e-08,
+      "residual_5n": 1.720409571748238e-08,
+      "independent_residual_5n": 1.7204095745237957e-08,
+      "residual_7n": 1.7204095703604594e-08,
+      "independent_residual_7n": 1.720409571748238e-08,
+      "minimum_amplitude": 0.001081085149284005
+    },
+    "translation_gauge_residual": 3.2082436750638377e-14,
+    "interpretation": "midpoint seed trial only; no Jacobian-zero or branch-connection claim"
+  },
+  "translation_policy": "the same 12-symmetry D6 actions and translation quotient as branch-angular/orbit-bounds are used; no translation null is called a crossing",
+  "crossing_assessment": {
+    "genuine_crossing": false,
+    "rank_label_only": false,
+    "nontranslation_eigenvalue_zero_verified": false,
+    "reason": "the only zero test is opposite one-sided slopes of the optimized upper estimate; this is not a Jacobian eigenvalue test"
+  },
+  "limits": [
+    "Interleaved gains are restarted from the nearest verified M72 seed, not a full pseudo-arclength continuation.",
+    "The new central and quadratic narrow bounds are disjoint, while agreement with older coarser estimates is reported separately by interval overlap.",
+    "The quadratic vertex is a local estimate with the reported bracket tolerance; the midpoint switch is a seed trial only.",
+    "Unsampled gains may do better; these samples do not establish a continuous or global minimum.",
+    "No completeness, stability, or global connection claim follows.",
+    "No rank-5/6 high-gain spectrum was computed."
+  ],
+  "reproducible_cli": "python tools/bressloff_branch_zero.py --input-dir Figure38-119/branch_angular --validated-report reports/bressloff-branch-angular.json --out reports/bressloff-branch-zero.json --work-dir Figure38-120/branch_zero/fresh --status Figure38-120/branch_zero/status.txt --pause-marker Figure38-120/PAUSE"
+}

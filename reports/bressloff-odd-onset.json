@@ -1,0 +1,586 @@
+{
+  "format": "bressloff-odd-onset-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded independent N25 positive unequal arm and alpha4 control spectral diagnostic",
+  "public_claim_level": "finite-grid sampled branch diagnostic; no onset, calibration, or stability claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "kernel": "finite",
+  "bias": 0.01,
+  "orientations": 48,
+  "grid": "N25 M48",
+  "input_descriptor": "fresh cn.near(temp,19), bressloff_connection.through, positive_extension continuation, periodic inversion",
+  "symmetric_junction_excess": 0.0007097291020370859,
+  "targets_x": [
+    0.013,
+    0.014,
+    0.016,
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+  ],
+  "control": {
+    "path": "positive-match-alpha-4.npy",
+    "report": "reports/bressloff-positive-match.json",
+    "sha256": "e3132332101b29415b8a87789364aec7ac89ec1b0f9a71b67cbd0561b38ec03d",
+    "shape": [
+      25,
+      25,
+      48
+    ]
+  },
+  "rows": [
+    {
+      "gain": 0.0007193404319843489,
+      "x": 0.012999999999999871,
+      "y": 0.012722180804062195,
+      "z": 0.012722180798894983,
+      "unequal_x_gt_y": true,
+      "product_magnitude": 2.104100496491614e-06,
+      "product_phase": 1.1341114630052476e-16,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 6.938893903907228e-17
+        }
+      },
+      "translation_rank": 2,
+      "translation_singular_values": [
+        5.418651435122307,
+        3.150723057002218
+      ],
+      "translation_nulls": [
+        1.0678006934760041e-14,
+        8.148210007344548e-15
+      ],
+      "translation_norms": [
+        4.4563262479982,
+        4.4079468609184405
+      ],
+      "max_eigenvalue_imaginary_part": 0.0,
+      "rates": [
+        -4.033483984589026e-05,
+        -0.007380762536073782,
+        -0.007393107419465528
+      ],
+      "full_unprojected_unshifted_residuals": [
+        5.302904697913512e-15,
+        6.276212723052424e-12,
+        8.972650205696995e-12
+      ],
+      "projected_shifted_residuals": [
+        5.339634021071657e-15,
+        6.297467700467563e-12,
+        9.00305315329015e-12
+      ],
+      "mode_overlap_previous_checked": false,
+      "mode_overlap_previous": null,
+      "periodic_inversion_parity_residual": 0.0,
+      "label": "arm_x_0.013000",
+      "input": "arm-x-0.013000.npy",
+      "source_kind": "generated_n25",
+      "field_hash": "0f29d3a2f4af050de6c29b21c430b9f7e9fc4926ac83941c57c6b6d8312883c0",
+      "field_shape": [
+        25,
+        25,
+        48
+      ]
+    },
+    {
+      "gain": 0.0007591391878635375,
+      "x": 0.014000000000000328,
+      "y": 0.012732113047703856,
+      "z": 0.01273211304687589,
+      "unequal_x_gt_y": true,
+      "product_magnitude": 2.2694938370856194e-06,
+      "product_phase": 1.9010451699563628e-16,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 9.71445146547012e-17
+        },
+        "5": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 9.71445146547012e-17
+        }
+      },
+      "translation_rank": 2,
+      "translation_singular_values": [
+        5.501125134764579,
+        3.2702871059209673
+      ],
+      "translation_nulls": [
+        1.098606330779155e-14,
+        8.067357640706346e-15
+      ],
+      "translation_norms": [
+        4.636329540276441,
+        4.4115307884510555
+      ],
+      "max_eigenvalue_imaginary_part": 0.0,
+      "rates": [
+        -4.270039082010513e-05,
+        -0.007357715617357652,
+        -0.007419012615802245
+      ],
+      "full_unprojected_unshifted_residuals": [
+        4.457968782411765e-15,
+        1.5616172224324332e-14,
+        9.209714209504479e-14
+      ],
+      "projected_shifted_residuals": [
+        4.510796759986578e-15,
+        1.564687263810065e-14,
+        9.209491050510981e-14
+      ],
+      "mode_overlap_previous_checked": true,
+      "mode_overlap_previous": 0.999423366223296,
+      "periodic_inversion_parity_residual": 0.0,
+      "label": "arm_x_0.014000",
+      "input": "arm-x-0.014000.npy",
+      "source_kind": "generated_n25",
+      "field_hash": "3b4524881a006572eeb3196919d3b110327a542a16056cc2a93948869ae53830",
+      "field_shape": [
+        25,
+        25,
+        48
+      ]
+    },
+    {
+      "gain": 0.000857426277458305,
+      "x": 0.0160000000000006,
+      "y": 0.01289227221703969,
+      "z": 0.012892272217331052,
+      "unequal_x_gt_y": true,
+      "product_magnitude": 2.659370926752257e-06,
+      "product_phase": 2.857325131508368e-16,
+      "residuals": {
+        "3": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 9.71445146547012e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 9.71445146547012e-17
+        }
+      },
+      "translation_rank": 2,
+      "translation_singular_values": [
+        5.743613484487488,
+        3.509425521320246
+      ],
+      "translation_nulls": [
+        1.1402425900755925e-14,
+        8.241015982126565e-15
+      ],
+      "translation_norms": [
+        5.034546577579426,
+        4.467494164189101
+      ],
+      "max_eigenvalue_imaginary_part": 0.0,
+      "rates": [
+        -4.867835478816751e-05,
+        -0.007313621253616898,
+        -0.007476997180963396
+      ],
+      "full_unprojected_unshifted_residuals": [
+        3.0019125576242395e-15,
+        1.0803359280606575e-14,
+        1.4709544106732945e-13
+      ],
+      "projected_shifted_residuals": [
+        3.1864192679853194e-15,
+        1.078461067995519e-14,
+        1.4710419529981216e-13
+      ],
+      "mode_overlap_previous_checked": true,
+      "mode_overlap_previous": 0.9985472912307854,
+      "periodic_inversion_parity_residual": 0.0,
+      "label": "arm_x_0.016000",
+      "input": "arm-x-0.016000.npy",
+      "source_kind": "generated_n25",
+      "field_hash": "62934cc8f6f4ce8db292de2f208345bb1f75f902459d9f709b4468d136c4d1c7",
+      "field_shape": [
+        25,
+        25,
+        48
+      ]
+    },
+    {
+      "gain": 0.0011188280558530762,
+      "x": 0.020000000000000535,
+      "y": 0.013625460022498266,
+      "z": 0.013625460022608834,
+      "unequal_x_gt_y": true,
+      "product_magnitude": 3.7130632165241987e-06,
+      "product_phase": 1.123246890268258e-16,
+      "residuals": {
+        "3": {
+          "stationary": 9.71445146547012e-17,
+          "independent": 9.71445146547012e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 1.249000902703301e-16
+        }
+      },
+      "translation_rank": 2,
+      "translation_singular_values": [
+        6.451266935786357,
+        3.983175095657925
+      ],
+      "translation_nulls": [
+        1.4419302967637325e-14,
+        9.359673109705024e-15
+      ],
+      "translation_norms": [
+        5.930726808293433,
+        4.72345302134248
+      ],
+      "max_eigenvalue_imaginary_part": 0.0,
+      "rates": [
+        -6.568166216713855e-05,
+        -0.007229517346516001,
+        -0.007615477116408087
+      ],
+      "full_unprojected_unshifted_residuals": [
+        4.586568698967252e-15,
+        7.162322684161839e-15,
+        9.09145950430962e-13
+      ],
+      "projected_shifted_residuals": [
+        4.579281968707714e-15,
+        7.187236282052194e-15,
+        9.091501788999365e-13
+      ],
+      "mode_overlap_previous_checked": true,
+      "mode_overlap_previous": 0.9975440747031586,
+      "periodic_inversion_parity_residual": 0.0,
+      "label": "arm_x_0.020000",
+      "input": "arm-x-0.020000.npy",
+      "source_kind": "generated_n25",
+      "field_hash": "040428917312fa3851b72e1756a2181d93483f77bcf4bb533be68b443acb18ba",
+      "field_shape": [
+        25,
+        25,
+        48
+      ]
+    },
+    {
+      "gain": 0.0015511734475072948,
+      "x": 0.02500000000000067,
+      "y": 0.015047436767863636,
+      "z": 0.015047436767876378,
+      "unequal_x_gt_y": true,
+      "product_magnitude": 5.660633832076306e-06,
+      "product_phase": 2.3986865906759415e-16,
+      "residuals": {
+        "3": {
+          "stationary": 9.020562075079397e-17,
+          "independent": 9.71445146547012e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 1.1102230246251565e-16
+        }
+      },
+      "translation_rank": 2,
+      "translation_singular_values": [
+        7.57333775499617,
+        4.592149397722654
+      ],
+      "translation_nulls": [
+        1.5672575055024296e-14,
+        1.0586198665703184e-14
+      ],
+      "translation_norms": [
+        7.154093739274641,
+        5.221323932866678
+      ],
+      "max_eigenvalue_imaginary_part": 0.0,
+      "rates": [
+        -9.834057410618158e-05,
+        -0.007127824509513658,
+        -0.007830559997436204
+      ],
+      "full_unprojected_unshifted_residuals": [
+        2.00376047679715e-15,
+        4.358979573126529e-15,
+        1.6805021929507812e-12
+      ],
+      "projected_shifted_residuals": [
+        2.0460415500407203e-15,
+        4.456944252498242e-15,
+        1.680496777963042e-12
+      ],
+      "mode_overlap_previous_checked": true,
+      "mode_overlap_previous": 0.9987640469356165,
+      "periodic_inversion_parity_residual": 0.0,
+      "label": "arm_x_0.025000",
+      "input": "arm-x-0.025000.npy",
+      "source_kind": "generated_n25",
+      "field_hash": "44f8977d068613aba4828bdc5974e5c30fbdab474efb907d00a8deda929e61cd",
+      "field_shape": [
+        25,
+        25,
+        48
+      ]
+    },
+    {
+      "gain": 0.0020891434376774814,
+      "x": 0.03000000000000015,
+      "y": 0.01681652820035133,
+      "z": 0.016816528200363175,
+      "unequal_x_gt_y": true,
+      "product_magnitude": 8.483868621402365e-06,
+      "product_phase": 1.675295831207734e-16,
+      "residuals": {
+        "3": {
+          "stationary": 1.0408340855860843e-16,
+          "independent": 1.249000902703301e-16
+        },
+        "5": {
+          "stationary": 1.1796119636642288e-16,
+          "independent": 1.249000902703301e-16
+        }
+      },
+      "translation_rank": 2,
+      "translation_singular_values": [
+        8.824433034820698,
+        5.242460037501876
+      ],
+      "translation_nulls": [
+        1.8385806120391217e-14,
+        1.2277780890854424e-14
+      ],
+      "translation_norms": [
+        8.437987924687995,
+        5.844173629663877
+      ],
+      "max_eigenvalue_imaginary_part": 0.0,
+      "rates": [
+        -0.00014816270972906054,
+        -0.007031148485916461,
+        -0.008090193724114458
+      ],
+      "full_unprojected_unshifted_residuals": [
+        7.54334489794844e-15,
+        4.163611745592187e-15,
+        1.7556368183962672e-12
+      ],
+      "projected_shifted_residuals": [
+        7.675080425223345e-15,
+        4.177991707579738e-15,
+        1.7556293270504142e-12
+      ],
+      "mode_overlap_previous_checked": true,
+      "mode_overlap_previous": 0.999511002861599,
+      "periodic_inversion_parity_residual": 0.0,
+      "label": "arm_x_0.030000",
+      "input": "arm-x-0.030000.npy",
+      "source_kind": "generated_n25",
+      "field_hash": "400bd4193ab84f5a65a934ca046f9994148633ba39b7890db2bb6fe7c50245fc",
+      "field_shape": [
+        25,
+        25,
+        48
+      ]
+    },
+    {
+      "gain": 0.0027259364569147205,
+      "x": 0.03500000000000008,
+      "y": 0.018809109445211636,
+      "z": 0.01880910944521678,
+      "unequal_x_gt_y": true,
+      "product_magnitude": 1.238239093427165e-05,
+      "product_phase": -7.368005443224435e-18,
+      "residuals": {
+        "3": {
+          "stationary": 1.3877787807814457e-16,
+          "independent": 1.3877787807814457e-16
+        },
+        "5": {
+          "stationary": 1.1102230246251565e-16,
+          "independent": 1.3877787807814457e-16
+        }
+      },
+      "translation_rank": 2,
+      "translation_singular_values": [
+        10.144124104501557,
+        5.936388073711223
+      ],
+      "translation_nulls": [
+        2.094552462894862e-14,
+        1.4338774143244044e-14
+      ],
+      "translation_norms": [
+        9.758438456357506,
+        6.551094267579527
+      ],
+      "max_eigenvalue_imaginary_part": 0.0,
+      "rates": [
+        -0.0002212905563430123,
+        -0.0069440739585318045,
+        -0.008380392222509636
+      ],
+      "full_unprojected_unshifted_residuals": [
+        1.7221633086968562e-15,
+        1.5853670120239147e-15,
+        4.618612957590922e-12
+      ],
+      "projected_shifted_residuals": [
+        1.8628427195215433e-15,
+        1.7420556258851157e-15,
+        4.618616600686729e-12
+      ],
+      "mode_overlap_previous_checked": true,
+      "mode_overlap_previous": 0.9997137017713595,
+      "periodic_inversion_parity_residual": 0.0,
+      "label": "arm_x_0.035000",
+      "input": "arm-x-0.035000.npy",
+      "source_kind": "generated_n25",
+      "field_hash": "34b8694b136852c907778d06fc0d6fddb917c88a0f8429c268e5e1f2a6a9a611",
+      "field_shape": [
+        25,
+        25,
+        48
+      ]
+    },
+    {
+      "gain": 0.0034574496169749503,
+      "x": 0.03999999999999974,
+      "y": 0.02095688654434917,
+      "z": 0.020956886544358268,
+      "unequal_x_gt_y": true,
+      "product_magnitude": 1.7567643745316442e-05,
+      "product_phase": 9.421167785299351e-17,
+      "residuals": {
+        "3": {
+          "stationary": 2.7755575615628914e-16,
+          "independent": 2.498001805406602e-16
+        },
+        "5": {
+          "stationary": 2.7755575615628914e-16,
+          "independent": 2.498001805406602e-16
+        }
+      },
+      "translation_rank": 2,
+      "translation_singular_values": [
+        11.508072616135923,
+        6.6695410357405835
+      ],
+      "translation_nulls": [
+        2.6870468638190247e-14,
+        1.9175066667980892e-14
+      ],
+      "translation_norms": [
+        11.105435286251463,
+        7.320370213900794
+      ],
+      "max_eigenvalue_imaginary_part": 0.0,
+      "rates": [
+        -0.0003246936833005698,
+        -0.006871878703615497,
+        -0.00869346935633497
+      ],
+      "full_unprojected_unshifted_residuals": [
+        3.0816012786571635e-15,
+        2.721534763064878e-15,
+        3.234519271616818e-12
+      ],
+      "projected_shifted_residuals": [
+        3.242306859467759e-15,
+        2.711757132428057e-15,
+        3.234514370794766e-12
+      ],
+      "mode_overlap_previous_checked": true,
+      "mode_overlap_previous": 0.9997828460209198,
+      "periodic_inversion_parity_residual": 0.0,
+      "label": "arm_x_0.040000",
+      "input": "arm-x-0.040000.npy",
+      "source_kind": "generated_n25",
+      "field_hash": "a052577b04f487c5a7d5c69f617bef7f8d3596b095ce1705f784616a2cb840a6",
+      "field_shape": [
+        25,
+        25,
+        48
+      ]
+    },
+    {
+      "gain": 0.003703196929453915,
+      "x": 0.0415511627247954,
+      "y": 0.021647945513889075,
+      "z": 0.021647945513894942,
+      "unequal_x_gt_y": true,
+      "product_magnitude": 1.947226868544746e-05,
+      "product_phase": 2.052475907590019e-17,
+      "residuals": {
+        "3": {
+          "stationary": 1.0466627564653663e-13,
+          "independent": 1.0466627564653663e-13
+        },
+        "5": {
+          "stationary": 1.0466627564653663e-13,
+          "independent": 1.0466627564653663e-13
+        }
+      },
+      "translation_rank": 2,
+      "translation_singular_values": [
+        11.938382456737374,
+        6.904231590814558
+      ],
+      "translation_nulls": [
+        5.537291267690628e-12,
+        2.0657978718337715e-12
+      ],
+      "translation_norms": [
+        11.527966492125516,
+        7.56963526858248
+      ],
+      "max_eigenvalue_imaginary_part": 0.0,
+      "rates": [
+        -0.0003640574798580154,
+        -0.006853263406495724,
+        -0.008793483800155322
+      ],
+      "full_unprojected_unshifted_residuals": [
+        9.420807783927809e-14,
+        1.0943585373191089e-14,
+        3.581540455032072e-13
+      ],
+      "projected_shifted_residuals": [
+        2.901237526674735e-15,
+        1.0202893455739334e-14,
+        3.5305739322438223e-13
+      ],
+      "mode_overlap_previous_checked": true,
+      "mode_overlap_previous": 0.9999813088765128,
+      "periodic_inversion_parity_residual": 0.0,
+      "label": "alpha4_control",
+      "input": "positive-match-alpha-4.npy",
+      "source_kind": "external_alpha4_control",
+      "field_hash": "e3132332101b29415b8a87789364aec7ac89ec1b0f9a71b67cbd0561b38ec03d",
+      "field_shape": [
+        25,
+        25,
+        48
+      ]
+    }
+  ],
+  "brackets": [],
+  "limits": [
+    "Eight X samples and one alpha4 control do not establish a continuous arm or exact onset.",
+    "The projected eigensolve is not a completeness proof; full unprojected unshifted residuals are reported and guarded below 1e-9.",
+    "3N and 5N residuals are finite-grid controls; The eight new samples use N25 only.",
+    "The inversion center is the periodic grid origin."
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; python tools/bressloff_odd_onset.py --control Figure38-117/positive_match/positive-match-alpha-4.npy --work-dir Figure38-120/odd_onset --status Figure38-120/odd_onset/status.txt --out reports/bressloff-odd-onset.json --pause-marker Figure38-120/PAUSE"
+}

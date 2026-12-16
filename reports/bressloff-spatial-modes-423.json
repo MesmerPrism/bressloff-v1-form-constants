@@ -1,0 +1,215 @@
+{
+  "format": "bressloff-spatial-modes-423-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "assembled verified N423 spatial modes",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "status": "assembled",
+  "n": 423,
+  "m": 96,
+  "p": 1269,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "aperture_nodes": 4002,
+  "response_grid": "3N",
+  "field_provenance_grid": "5N",
+  "first": {
+    "format": "bressloff-spatial-modes-423-v1",
+    "model_family": "bressloff_orientation_hypercolumn",
+    "source_key": "bressloff-2001",
+    "implementation_status": "N423 M96 first spatial mode refinement",
+    "public_claim_level": "conditional numerical diagnostic",
+    "rights_status": "generated summary metrics only",
+    "calibration_claim_allowed": false,
+    "stability_claim_allowed": false,
+    "status": "converged",
+    "input": {
+      "file": "m96-423.npy",
+      "sha256": "d56e9810cf6cea5538de27798be7059cac5f7eaf6725975fd1da39581bbc569a",
+      "shape": [
+        423,
+        423,
+        96
+      ],
+      "dtype": "float64"
+    },
+    "warm_start": {
+      "file": "first-387.npy",
+      "sha256": "80c1021ea9aab75000db327e694c69d35aa7dcf11b535e0a181ec6e07f7ffab4",
+      "shape": [
+        387,
+        387,
+        96
+      ],
+      "source_n": 387
+    },
+    "n": 423,
+    "m": 96,
+    "p": 1269,
+    "q": 1.0036017573926368,
+    "mu": 0.9953930048807454,
+    "bias": 0.01,
+    "shift": [
+      0.009003755154396532,
+      0.004017676080134898
+    ],
+    "aperture_nodes": 4002,
+    "response_grid": "3N",
+    "field_provenance_grid": "5N",
+    "operator": "reused bressloff_spatial_modes_351 Krylov/deflation core; N423 schedule",
+    "centered_zero_padding": true,
+    "target_residual": 1e-11,
+    "eigenpair": {
+      "eigenvalue_two_I_plus_J": [
+        1.9999996133069418,
+        0.0
+      ],
+      "shifted_rate": -3.866930582407946e-07,
+      "eigen_residual": 3.5101432797796896e-12,
+      "vector_norm": 1.0,
+      "warm_overlap": 0.9999106452868003,
+      "independent_check": {
+        "physical_residual": 3.5101350681678474e-12,
+        "metric_residual": 3.4356845130856054e-12,
+        "metric_quotient": [
+          -3.8669307357193767e-07,
+          -3.4002109944168185e-17
+        ]
+      },
+      "vector_sha256": "ef5485fa1f54d3375decefd7c472ce1334392c243aeab4d1517b05251e5d35ae"
+    },
+    "output_written": true,
+    "evidence": [
+      "The adjacent N423 field sidecar, output SHA, and independent 3N/5N checks are required.",
+      "The isolated N351 Krylov core is configured with c.schedule(Q,423).",
+      "Independent physical and response-slope-metric residuals are required before output."
+    ],
+    "unresolved_limits": [
+      "This resolves targeted warm-start modes, not the full spectrum.",
+      "No stability, continuum, or calibration claim follows."
+    ],
+    "reproducible_cli": "python tools/bressloff_spatial_modes_423.py --first --input Figure38-120/spatial_423/m96-423.npy --warm Figure38-119/spatial_modes_387/first-387.npy --out Figure38-120/spatial_modes_423/first-423.npy --report Figure38-120/spatial_modes_423/first-423.json --max-seconds 7200"
+  },
+  "neighbor": {
+    "format": "bressloff-spatial-modes-423-v1",
+    "model_family": "bressloff_orientation_hypercolumn",
+    "source_key": "bressloff-2001",
+    "implementation_status": "N423 M96 deflated neighbor spatial mode refinement",
+    "public_claim_level": "conditional numerical diagnostic",
+    "rights_status": "generated summary metrics only",
+    "calibration_claim_allowed": false,
+    "stability_claim_allowed": false,
+    "status": "converged",
+    "input": {
+      "file": "m96-423.npy",
+      "sha256": "d56e9810cf6cea5538de27798be7059cac5f7eaf6725975fd1da39581bbc569a",
+      "shape": [
+        423,
+        423,
+        96
+      ],
+      "dtype": "float64"
+    },
+    "warm_start": {
+      "file": "neighbor-387.npy",
+      "sha256": "f0ef1f68a80b82afd377e715e69ba03385883f18e3084a77f0e8117477df8887",
+      "shape": [
+        387,
+        387,
+        96
+      ],
+      "source_n": 387
+    },
+    "n": 423,
+    "m": 96,
+    "p": 1269,
+    "q": 1.0036017573926368,
+    "mu": 0.9953930048807454,
+    "bias": 0.01,
+    "shift": [
+      0.009003755154396532,
+      0.004017676080134898
+    ],
+    "aperture_nodes": 4002,
+    "response_grid": "3N",
+    "field_provenance_grid": "5N",
+    "operator": "reused bressloff_spatial_modes_351 Krylov/deflation core; N423 schedule",
+    "centered_zero_padding": true,
+    "target_residual": 1e-11,
+    "eigenpair": {
+      "eigenvalue_two_I_plus_J": [
+        1.9999978786609054,
+        0.0
+      ],
+      "shifted_rate": -2.121339094607322e-06,
+      "projected_residual": 2.713204970040122e-12,
+      "deflation_residual": 2.713204970040122e-12,
+      "original_full_unprojected_residual": 2.7132054631108976e-12,
+      "original_physical_residual": 2.7132054631108976e-12,
+      "d_weighted_orthogonality": 2.744039641241855e-16,
+      "saved_mode_d_norm": 0.9362821784601558,
+      "warm_overlap": 0.9999055064678499,
+      "independent_check": {
+        "physical_residual": 2.7132032511291153e-12,
+        "metric_residual": 2.6412203971825717e-12,
+        "metric_quotient": [
+          -2.121339085476552e-06,
+          -5.087955466676308e-17
+        ]
+      },
+      "vector_sha256": "957e41d137ea4dd7f28685087e314903d07d0a017621283088d3465387ac0412"
+    },
+    "output_written": true,
+    "evidence": [
+      "The adjacent N423 field sidecar, output SHA, and independent 3N/5N checks are required.",
+      "The isolated N351 Krylov core is configured with c.schedule(Q,423).",
+      "Independent physical and response-slope-metric residuals are required before output."
+    ],
+    "unresolved_limits": [
+      "This resolves targeted warm-start modes, not the full spectrum.",
+      "No stability, continuum, or calibration claim follows."
+    ],
+    "saved_mode": {
+      "file": "first-423.npy",
+      "sha256": "ef5485fa1f54d3375decefd7c472ce1334392c243aeab4d1517b05251e5d35ae"
+    },
+    "deflation_metric": "D = retained 3N response slope; real D-inner product",
+    "reproducible_cli": "python tools/bressloff_spatial_modes_423.py --neighbor --input Figure38-120/spatial_423/m96-423.npy --saved Figure38-120/spatial_modes_423/first-423.npy --warm Figure38-119/spatial_modes_387/neighbor-387.npy --out Figure38-120/spatial_modes_423/neighbor-423.npy --report Figure38-120/spatial_modes_423/neighbor-423.json --max-seconds 7200"
+  },
+  "relative_rate_differences": {
+    "first_387_to_423": {
+      "relative": 0.0005379547728340618,
+      "relative_interval": [
+        0.0005198147307030368,
+        0.0005560951373086832
+      ],
+      "classification": "below"
+    },
+    "neighbor_387_to_423": {
+      "relative": 0.0007080857613714797,
+      "relative_interval": [
+        0.0007062687927236252,
+        0.0007099027345438543
+      ],
+      "classification": "below"
+    }
+  },
+  "cross_budget": {
+    "status": "ready_for_spatial_step",
+    "denominator": "finer_rate_magnitude",
+    "integration_included": false
+  },
+  "unresolved_limits": [
+    "The observed modes are not a full spectral certificate.",
+    "No continuum, stability, calibration, or mode-transfer claim follows."
+  ],
+  "reproducible_cli": "python tools/bressloff_spatial_modes_423.py --assemble Figure38-120/spatial_modes_423 --report reports/bressloff-spatial-modes-423.json"
+}

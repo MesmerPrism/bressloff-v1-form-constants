@@ -1,6 +1,10 @@
 # Bressloff V1 Form Constants Lab
 
-The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_119.md) compare
+The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_120.md) test
+the coupled stability calculation, follow the branch from the hexagon
+and check a spatial extrapolation against a new resolution.
+
+The [1.19 results](docs/BRESSLOFF_FIGURE38_119.md) compare
 two slow rates across spatial and angular refinements, test possible
 branch connections and examine the remaining stability problem.
 

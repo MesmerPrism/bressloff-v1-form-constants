@@ -1,0 +1,147 @@
+{
+  "format": "bressloff-schur-reference-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "independent dense physical-variable finite-band Schur reference",
+  "public_claim_level": "finite N3 operator verification only",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "method": "explicit exponentials for Fourier/interpolation matrices; 3N response slope; actual shifted WIDER diagonal; H=S-MU*S*D*S=-S*J",
+  "retained_space": "pointwise orthonormal cos(2 theta), sin(2 theta)",
+  "rows": [
+    {
+      "n": 3,
+      "m": 48,
+      "weak_shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "weak_schur_finite": true,
+      "weak_shift_hermitian_relative": 4.608727152416853e-15,
+      "weak_shift_inertia": {
+        "tolerance": 1e-10,
+        "full": {
+          "positive": 416,
+          "negative": 16,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.0048712146625639234
+        },
+        "high": {
+          "positive": 414,
+          "negative": 0,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.2390744201336611
+        },
+        "schur": {
+          "positive": 2,
+          "negative": 16,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.004871216325782633
+        }
+      },
+      "zero_shift_hermitian_relative": 4.630069926744841e-15,
+      "zero_field_slope_identity_relative": 8.977894354773063e-16,
+      "zero_field_hessian_identity_minus_mu_D_relative": 8.492425954374664e-16,
+      "streamed_j_relative": null,
+      "active_schur_crosscheck_weak_relative": 1.0390507500580954e-14,
+      "active_schur_crosscheck_zero_relative": 1.0283227245009986e-14,
+      "zero_shift_inertia": {
+        "tolerance": 1e-10,
+        "full": {
+          "positive": 416,
+          "negative": 16,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.004895673136693428
+        },
+        "high": {
+          "positive": 414,
+          "negative": 0,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.2390739653752267
+        },
+        "schur": {
+          "positive": 2,
+          "negative": 16,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.004895674813711162
+        }
+      },
+      "complement_dimension": 414,
+      "wider_aperture_nodes": 30
+    },
+    {
+      "n": 3,
+      "m": 96,
+      "weak_shift": [
+        0.009003755154396532,
+        0.004017676080134898
+      ],
+      "weak_schur_finite": true,
+      "weak_shift_hermitian_relative": 4.5301637658914755e-15,
+      "weak_shift_inertia": {
+        "tolerance": 1e-10,
+        "full": {
+          "positive": 848,
+          "negative": 16,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.004895782633525141
+        },
+        "high": {
+          "positive": 846,
+          "negative": 0,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.23909593052115843
+        },
+        "schur": {
+          "positive": 2,
+          "negative": 16,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.004895784274993342
+        }
+      },
+      "zero_shift_hermitian_relative": 4.5438640830427845e-15,
+      "zero_field_slope_identity_relative": 8.97789435477313e-16,
+      "zero_field_hessian_identity_minus_mu_D_relative": 8.399494509864018e-16,
+      "streamed_j_relative": 2.9253290893380086e-16,
+      "active_schur_crosscheck_weak_relative": 1.2186768995563043e-14,
+      "active_schur_crosscheck_zero_relative": 1.2192372309928132e-14,
+      "zero_shift_inertia": {
+        "tolerance": 1e-10,
+        "full": {
+          "positive": 848,
+          "negative": 16,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.0049202416334778246
+        },
+        "high": {
+          "positive": 846,
+          "negative": 0,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.23909326126952987
+        },
+        "schur": {
+          "positive": 2,
+          "negative": 16,
+          "near_zero": 0,
+          "min_abs_eigenvalue": 0.004920243273481443
+        }
+      },
+      "complement_dimension": 846,
+      "wider_aperture_nodes": 30
+    }
+  ],
+  "thresholds": {
+    "zero_field_identity": 2e-11,
+    "zero_shift_hermitian": 2e-11,
+    "streamed_j": 2e-10,
+    "active_schur_crosscheck": 3e-08,
+    "inertia_eigenvalue": 1e-10
+  },
+  "limits": [
+    "N3 dense audit only",
+    "no stationary, continuum, calibration, or stability claim",
+    "M96 is included as a finite-grid replay control"
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:PYTHONPATH='tools'; python tools/bressloff_schur_reference.py --out reports/bressloff-schur-reference.json"
+}

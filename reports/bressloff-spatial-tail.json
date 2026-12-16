@@ -1,0 +1,889 @@
+{
+  "format": "bressloff-spatial-tail-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "tracked integration-inclusive M96 tail diagnostic",
+  "public_claim_level": "prospective numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "eigenvalue_computation_performed": false,
+  "target_n": 423,
+  "primary_model": "inverse",
+  "primary_prediction_predefined_before_423": true,
+  "parameter_checks": {
+    "m": 96,
+    "n_spacing": 36,
+    "n": [
+      243,
+      279,
+      315,
+      351,
+      387
+    ]
+  },
+  "normalized_source_sha256": "c244452a1a4f45bc4d7890083dd387aeca310d3424c686af2c9225e9cb251e60",
+  "fits": {
+    "first": {
+      "models": [
+        "constant",
+        "power",
+        "inverse"
+      ],
+      "records": [
+        {
+          "n": 243,
+          "rate_name": "first",
+          "value": -3.8847411731879333e-07,
+          "uncertainty": 4.040517709596343e-12,
+          "residual": 1.9139854145256473e-13,
+          "field_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+          "vector_sha256": "fc13eb940003ea68b6364042a77f7db3f9f1c32d206c3be29048d6b3f5fc2d53",
+          "source": "reports/bressloff-cross-budget.json:rows:243-96-first"
+        },
+        {
+          "n": 279,
+          "rate_name": "first",
+          "value": -3.879125745065437e-07,
+          "uncertainty": 3.383397437029598e-12,
+          "residual": 2.873081497297861e-13,
+          "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+          "vector_sha256": "bdef38ad11891bb7877854c19addb73d0fca7db00d6dd7d39a3eb799ec8e2316",
+          "source": "reports/bressloff-cross-budget.json:rows:279-96-first"
+        },
+        {
+          "n": 315,
+          "rate_name": "first",
+          "value": -3.874884098031828e-07,
+          "uncertainty": 5.740281065523511e-12,
+          "residual": 3.1264039632962267e-12,
+          "field_sha256": "c995a7a2c041a803d6498fbff36e0e34d2d3e3a69b54a22bd2bf6b1440d5a537",
+          "vector_sha256": "066ceee76701e0ad35a5cb05f743cba2117aeefe68a3106a1fce837d3ec79adb",
+          "source": "reports/bressloff-refinement-budget.json:rows:315-first"
+        },
+        {
+          "n": 351,
+          "rate_name": "first",
+          "value": -3.8716025430041157e-07,
+          "uncertainty": 5.3206171488571175e-12,
+          "residual": 3.1448347927662264e-12,
+          "field_sha256": "8896c1f880241fce40660ef619a7ef0d3a30a6344cccb8c1f83b421e3100de91",
+          "vector_sha256": "4d42e8e4ab17825677ff43dedbb24ef16ddf6a537337ebf7b712d9d843422d67",
+          "source": "reports/bressloff-cross-budget.json:rows:351-96-first"
+        },
+        {
+          "n": 387,
+          "rate_name": "first",
+          "value": -3.86901081617097e-07,
+          "uncertainty": 5.3490451441208955e-12,
+          "residual": 3.577157935757357e-12,
+          "field_sha256": "ec2df3a6572a7ff1e6ffbc1ae3412fd5d7f2ae358d08579cee8605b9ab1f3a23",
+          "vector_sha256": "80c1021ea9aab75000db327e694c69d35aa7dcf11b535e0a181ec6e07f7ffab4",
+          "source": "reports/bressloff-cross-budget.json:rows:387-96-first"
+        }
+      ],
+      "fit_range": [
+        243,
+        387
+      ],
+      "target_n": 423,
+      "integration_allowance": 0.0,
+      "fits": [
+        {
+          "model": "constant",
+          "exponent": 1.0,
+          "coefficients": [
+            -3.8775046190686565e-07
+          ],
+          "estimate": -3.8775046190686565e-07,
+          "interval": [
+            -3.8833156789557943e-07,
+            -3.871693559181519e-07
+          ],
+          "asymptote": -3.8775046190686565e-07,
+          "remaining_to_target": -8.493802897686331e-10,
+          "remaining_to_asymptote": 0.0,
+          "fit_chi2": 73976.21114766589,
+          "fit_rmse": 5.811059887137505e-10,
+          "allowance": 0.0
+        },
+        {
+          "model": "power",
+          "exponent": 1.0,
+          "coefficients": [
+            -3.8422795444918177e-07,
+            -1.0298587253141535e-06
+          ],
+          "estimate": -3.8666260864614196e-07,
+          "interval": [
+            -3.866708036869223e-07,
+            -3.8665441360536164e-07
+          ],
+          "asymptote": -3.8422795444918177e-07,
+          "remaining_to_target": 2.384729709550554e-10,
+          "remaining_to_asymptote": 2.434654196960198e-09,
+          "fit_chi2": 15.382296979667405,
+          "fit_rmse": 8.195040780319788e-12,
+          "allowance": 0.0
+        },
+        {
+          "model": "inverse",
+          "exponent": 1.0,
+          "coefficients": [
+            -3.8422795444918177e-07,
+            -1.0298587253141535e-06
+          ],
+          "estimate": -3.8666260864614196e-07,
+          "interval": [
+            -3.866708036869223e-07,
+            -3.8665441360536164e-07
+          ],
+          "asymptote": -3.8422795444918177e-07,
+          "remaining_to_target": 2.384729709550554e-10,
+          "remaining_to_asymptote": 2.434654196960198e-09,
+          "fit_chi2": 15.382296979667405,
+          "fit_rmse": 8.195040780319788e-12,
+          "allowance": 0.0
+        }
+      ],
+      "hindcasts": [
+        {
+          "target_n": 351,
+          "observed": -3.8716025430041157e-07,
+          "observed_radius": 5.3206171488571175e-12,
+          "predictions": [
+            {
+              "model": "constant",
+              "exponent": 1.0,
+              "coefficients": [
+                -3.8803284573208e-07
+              ],
+              "estimate": -3.8803284573208e-07,
+              "interval": [
+                -3.8844337232951583e-07,
+                -3.8762231913464417e-07
+              ],
+              "asymptote": -3.8803284573208e-07,
+              "remaining_to_target": -5.444359288972236e-10,
+              "remaining_to_asymptote": 0.0,
+              "fit_chi2": 22186.346249672926,
+              "fit_rmse": 4.105265974358167e-10,
+              "allowance": 0.0
+            },
+            {
+              "model": "power",
+              "exponent": 1.0,
+              "coefficients": [
+                -3.841499723502694e-07,
+                -1.0504157552437958e-06
+              ],
+              "estimate": -3.8714260982959646e-07,
+              "interval": [
+                -3.8714835011066196e-07,
+                -3.8713686954853095e-07
+              ],
+              "asymptote": -3.841499723502694e-07,
+              "remaining_to_target": 3.457999735863208e-10,
+              "remaining_to_asymptote": 2.992637479327037e-09,
+              "fit_chi2": 1.0365362184139604,
+              "fit_rmse": 2.697918321962912e-12,
+              "allowance": 0.0
+            },
+            {
+              "model": "inverse",
+              "exponent": 1.0,
+              "coefficients": [
+                -3.841499723502694e-07,
+                -1.0504157552437958e-06
+              ],
+              "estimate": -3.8714260982959646e-07,
+              "interval": [
+                -3.8714835011066196e-07,
+                -3.8713686954853095e-07
+              ],
+              "asymptote": -3.841499723502694e-07,
+              "remaining_to_target": 3.457999735863208e-10,
+              "remaining_to_asymptote": 2.992637479327037e-09,
+              "fit_chi2": 1.0365362184139604,
+              "fit_rmse": 2.697918321962912e-12,
+              "allowance": 0.0
+            }
+          ],
+          "absolute_errors": [
+            8.725914316684338e-10,
+            1.764447081511061e-11,
+            1.764447081511061e-11
+          ],
+          "best_model": "power"
+        },
+        {
+          "target_n": 387,
+          "observed": -3.86901081617097e-07,
+          "observed_radius": 5.3490451441208955e-12,
+          "predictions": [
+            {
+              "model": "constant",
+              "exponent": 1.0,
+              "coefficients": [
+                -3.878889984568121e-07
+              ],
+              "estimate": -3.878889984568121e-07,
+              "interval": [
+                -3.8839754030063416e-07,
+                -3.8738045661299005e-07
+              ],
+              "asymptote": -3.878889984568121e-07,
+              "remaining_to_target": -7.287441564005348e-10,
+              "remaining_to_asymptote": 0.0,
+              "fit_chi2": 44649.04897710275,
+              "fit_rmse": 5.085418438220303e-10,
+              "allowance": 0.0
+            },
+            {
+              "model": "power",
+              "exponent": 1.0,
+              "coefficients": [
+                -3.8419087698165655e-07,
+                -1.039733135342581e-06
+              ],
+              "estimate": -3.8687752591019037e-07,
+              "interval": [
+                -3.868832661912559e-07,
+                -3.8687178562912487e-07
+              ],
+              "asymptote": -3.8419087698165655e-07,
+              "remaining_to_target": 2.827283902211926e-10,
+              "remaining_to_asymptote": 2.6866489285338187e-09,
+              "fit_chi2": 5.508369228971067,
+              "fit_rmse": 5.1596807950718346e-12,
+              "allowance": 0.0
+            },
+            {
+              "model": "inverse",
+              "exponent": 1.0,
+              "coefficients": [
+                -3.8419087698165655e-07,
+                -1.039733135342581e-06
+              ],
+              "estimate": -3.8687752591019037e-07,
+              "interval": [
+                -3.868832661912559e-07,
+                -3.8687178562912487e-07
+              ],
+              "asymptote": -3.8419087698165655e-07,
+              "remaining_to_target": 2.827283902211926e-10,
+              "remaining_to_asymptote": 2.6866489285338187e-09,
+              "fit_chi2": 5.508369228971067,
+              "fit_rmse": 5.1596807950718346e-12,
+              "allowance": 0.0
+            }
+          ],
+          "absolute_errors": [
+            9.879168397150806e-10,
+            2.355570690664683e-11,
+            2.355570690664683e-11
+          ],
+          "best_model": "power"
+        }
+      ],
+      "primary_model": "inverse",
+      "primary_prediction": {
+        "model": "inverse",
+        "exponent": 1.0,
+        "coefficients": [
+          -3.8422795444918177e-07,
+          -1.0298587253141535e-06
+        ],
+        "estimate": -3.8666260864614196e-07,
+        "interval": [
+          -3.866708036869223e-07,
+          -3.8665441360536164e-07
+        ],
+        "asymptote": -3.8422795444918177e-07,
+        "remaining_to_target": 2.384729709550554e-10,
+        "remaining_to_asymptote": 2.434654196960198e-09,
+        "fit_chi2": 15.382296979667405,
+        "fit_rmse": 8.195040780319788e-12,
+        "allowance": 0.0
+      },
+      "asymptotic_tails": {
+        "constant": {
+          "remaining_to_target": -8.493802897686331e-10,
+          "remaining_to_asymptote": 0.0,
+          "asymptote": -3.8775046190686565e-07
+        },
+        "power": {
+          "remaining_to_target": 2.384729709550554e-10,
+          "remaining_to_asymptote": 2.434654196960198e-09,
+          "asymptote": -3.8422795444918177e-07
+        },
+        "inverse": {
+          "remaining_to_target": 2.384729709550554e-10,
+          "remaining_to_asymptote": 2.434654196960198e-09,
+          "asymptote": -3.8422795444918177e-07
+        }
+      },
+      "ensemble": {
+        "estimate": -3.8667452176837995e-07,
+        "interval": [
+          -3.8775046190686565e-07,
+          -3.8666260864614196e-07
+        ],
+        "model_weights": [
+          537487532.5098008,
+          24271739960.769855,
+          24271739960.769855
+        ]
+      }
+    },
+    "neighbor": {
+      "models": [
+        "constant",
+        "power",
+        "inverse"
+      ],
+      "records": [
+        {
+          "n": 243,
+          "rate_name": "neighbor",
+          "value": -2.133955872674065e-06,
+          "uncertainty": 3.923639037563606e-12,
+          "residual": 2.129502866989387e-12,
+          "field_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0",
+          "vector_sha256": "5a87f3adc1a09a1a2b14072438cc1e81bbef342b0598cb7c8bf54e98eb364c32",
+          "source": "reports/bressloff-cross-budget.json:rows:243-96-neighbor"
+        },
+        {
+          "n": 279,
+          "rate_name": "neighbor",
+          "value": -2.1300200636620303e-06,
+          "uncertainty": 4.043178649290411e-12,
+          "residual": 2.6292831069120683e-12,
+          "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+          "vector_sha256": "1734ea34ff3dd8a1c86ca510361268455cc250fce802a01fee61e598b35adbc0",
+          "source": "reports/bressloff-cross-budget.json:rows:279-96-neighbor"
+        },
+        {
+          "n": 315,
+          "rate_name": "neighbor",
+          "value": -2.1270292569486315e-06,
+          "uncertainty": 3.5843662834965738e-12,
+          "residual": 2.3879472246447725e-12,
+          "field_sha256": "c995a7a2c041a803d6498fbff36e0e34d2d3e3a69b54a22bd2bf6b1440d5a537",
+          "vector_sha256": "e8ec25526b15c91ab238d7a44230ce46d19ab550dc665dccafd119cefc0c5f7c",
+          "source": "reports/bressloff-refinement-budget.json:rows:315-neighbor"
+        },
+        {
+          "n": 351,
+          "rate_name": "neighbor",
+          "value": -2.124697243255369e-06,
+          "uncertainty": 4.199061287730567e-12,
+          "residual": 3.2091870144083572e-12,
+          "field_sha256": "8896c1f880241fce40660ef619a7ef0d3a30a6344cccb8c1f83b421e3100de91",
+          "vector_sha256": "1bfeaabda9cf2a2a37e6c36a83aaa13b6d65092448a7d24c2cc7bcfe6426de23",
+          "source": "reports/bressloff-cross-budget.json:rows:351-96-neighbor"
+        },
+        {
+          "n": 387,
+          "rate_name": "neighbor",
+          "value": -2.122841184615254e-06,
+          "uncertainty": 2.0172954807865288e-12,
+          "residual": 1.2113208176456973e-12,
+          "field_sha256": "ec2df3a6572a7ff1e6ffbc1ae3412fd5d7f2ae358d08579cee8605b9ab1f3a23",
+          "vector_sha256": "f0ef1f68a80b82afd377e715e69ba03385883f18e3084a77f0e8117477df8887",
+          "source": "reports/bressloff-cross-budget.json:rows:387-96-neighbor"
+        }
+      ],
+      "fit_range": [
+        243,
+        387
+      ],
+      "target_n": 423,
+      "integration_allowance": 0.0,
+      "fits": [
+        {
+          "model": "constant",
+          "exponent": 1.0,
+          "coefficients": [
+            -2.125985598810267e-06
+          ],
+          "estimate": -2.125985598810267e-06,
+          "interval": [
+            -2.1302853335713765e-06,
+            -2.121685864049158e-06
+          ],
+          "asymptote": -2.125985598810267e-06,
+          "remaining_to_target": -3.144414195013227e-09,
+          "remaining_to_asymptote": 0.0,
+          "fit_chi2": 7730616.375841485,
+          "fit_rmse": 4.2997347611093444e-09,
+          "allowance": 0.0
+        },
+        {
+          "model": "power",
+          "exponent": 1.0,
+          "coefficients": [
+            -2.1041204963307347e-06,
+            -7.236085247624134e-06
+          ],
+          "estimate": -2.1212270808404846e-06,
+          "interval": [
+            -2.1212730848737434e-06,
+            -2.121181076807226e-06
+          ],
+          "asymptote": -2.1041204963307347e-06,
+          "remaining_to_target": 1.6141037747693175e-09,
+          "remaining_to_asymptote": 1.7106584509749902e-08,
+          "fit_chi2": 814.8723027883594,
+          "fit_rmse": 4.600403325878604e-11,
+          "allowance": 0.0
+        },
+        {
+          "model": "inverse",
+          "exponent": 1.0,
+          "coefficients": [
+            -2.1041204963307347e-06,
+            -7.236085247624134e-06
+          ],
+          "estimate": -2.1212270808404846e-06,
+          "interval": [
+            -2.1212730848737434e-06,
+            -2.121181076807226e-06
+          ],
+          "asymptote": -2.1041204963307347e-06,
+          "remaining_to_target": 1.6141037747693175e-09,
+          "remaining_to_asymptote": 1.7106584509749902e-08,
+          "fit_chi2": 814.8723027883594,
+          "fit_rmse": 4.600403325878604e-11,
+          "allowance": 0.0
+        }
+      ],
+      "hindcasts": [
+        {
+          "target_n": 351,
+          "observed": -2.124697243255369e-06,
+          "observed_radius": 4.199061287730567e-12,
+          "predictions": [
+            {
+              "model": "constant",
+              "exponent": 1.0,
+              "coefficients": [
+                -2.130132173622578e-06
+              ],
+              "estimate": -2.130132173622578e-06,
+              "interval": [
+                -2.1329759583639074e-06,
+                -2.1272883888812486e-06
+              ],
+              "asymptote": -2.130132173622578e-06,
+              "remaining_to_target": -3.102916673946434e-09,
+              "remaining_to_asymptote": 0.0,
+              "fit_chi2": 1699878.1938838097,
+              "fit_rmse": 2.843784741329197e-09,
+              "allowance": 0.0
+            },
+            {
+              "model": "power",
+              "exponent": 1.0,
+              "coefficients": [
+                -2.103641943728199e-06,
+                -7.3644978879929005e-06
+              ],
+              "estimate": -2.1246234191925665e-06,
+              "interval": [
+                -2.124635513675199e-06,
+                -2.124611324709934e-06
+              ],
+              "asymptote": -2.103641943728199e-06,
+              "remaining_to_target": 2.405837756065069e-09,
+              "remaining_to_asymptote": 2.0981475464367308e-08,
+              "fit_chi2": 28.103201654371386,
+              "fit_rmse": 1.2094482632473406e-11,
+              "allowance": 0.0
+            },
+            {
+              "model": "inverse",
+              "exponent": 1.0,
+              "coefficients": [
+                -2.103641943728199e-06,
+                -7.3644978879929005e-06
+              ],
+              "estimate": -2.1246234191925665e-06,
+              "interval": [
+                -2.124635513675199e-06,
+                -2.124611324709934e-06
+              ],
+              "asymptote": -2.103641943728199e-06,
+              "remaining_to_target": 2.405837756065069e-09,
+              "remaining_to_asymptote": 2.0981475464367308e-08,
+              "fit_chi2": 28.103201654371386,
+              "fit_rmse": 1.2094482632473406e-11,
+              "allowance": 0.0
+            }
+          ],
+          "absolute_errors": [
+            5.434930367208959e-09,
+            7.382406280254453e-11,
+            7.382406280254453e-11
+          ],
+          "best_model": "power"
+        },
+        {
+          "target_n": 387,
+          "observed": -2.122841184615254e-06,
+          "observed_radius": 2.0172954807865288e-12,
+          "predictions": [
+            {
+              "model": "constant",
+              "exponent": 1.0,
+              "coefficients": [
+                -2.128949718676019e-06
+              ],
+              "estimate": -2.128949718676019e-06,
+              "interval": [
+                -2.1324130601510553e-06,
+                -2.1254863772009825e-06
+              ],
+              "asymptote": -2.128949718676019e-06,
+              "remaining_to_target": -4.252475420649882e-09,
+              "remaining_to_asymptote": 0.0,
+              "fit_chi2": 3010662.911679578,
+              "fit_rmse": 3.463341475036145e-09,
+              "allowance": 0.0
+            },
+            {
+              "model": "power",
+              "exponent": 1.0,
+              "coefficients": [
+                -2.1038078267031812e-06,
+                -7.32087256095626e-06
+              ],
+              "estimate": -2.122724810064825e-06,
+              "interval": [
+                -2.1227503585167942e-06,
+                -2.122699261612856e-06
+              ],
+              "asymptote": -2.1038078267031812e-06,
+              "remaining_to_target": 1.9724331905438683e-09,
+              "remaining_to_asymptote": 1.891698336164392e-08,
+              "fit_chi2": 163.04630884697943,
+              "fit_rmse": 2.5548451968909583e-11,
+              "allowance": 0.0
+            },
+            {
+              "model": "inverse",
+              "exponent": 1.0,
+              "coefficients": [
+                -2.1038078267031812e-06,
+                -7.32087256095626e-06
+              ],
+              "estimate": -2.122724810064825e-06,
+              "interval": [
+                -2.1227503585167942e-06,
+                -2.122699261612856e-06
+              ],
+              "asymptote": -2.1038078267031812e-06,
+              "remaining_to_target": 1.9724331905438683e-09,
+              "remaining_to_asymptote": 1.891698336164392e-08,
+              "fit_chi2": 163.04630884697943,
+              "fit_rmse": 2.5548451968909583e-11,
+              "allowance": 0.0
+            }
+          ],
+          "absolute_errors": [
+            6.108534060764948e-09,
+            1.1637455042880245e-10,
+            1.1637455042880245e-10
+          ],
+          "best_model": "power"
+        }
+      ],
+      "primary_model": "inverse",
+      "primary_prediction": {
+        "model": "inverse",
+        "exponent": 1.0,
+        "coefficients": [
+          -2.1041204963307347e-06,
+          -7.236085247624134e-06
+        ],
+        "estimate": -2.1212270808404846e-06,
+        "interval": [
+          -2.1212730848737434e-06,
+          -2.121181076807226e-06
+        ],
+        "asymptote": -2.1041204963307347e-06,
+        "remaining_to_target": 1.6141037747693175e-09,
+        "remaining_to_asymptote": 1.7106584509749902e-08,
+        "fit_chi2": 814.8723027883594,
+        "fit_rmse": 4.600403325878604e-11,
+        "allowance": 0.0
+      },
+      "asymptotic_tails": {
+        "constant": {
+          "remaining_to_target": -3.144414195013227e-09,
+          "remaining_to_asymptote": 0.0,
+          "asymptote": -2.125985598810267e-06
+        },
+        "power": {
+          "remaining_to_target": 1.6141037747693175e-09,
+          "remaining_to_asymptote": 1.7106584509749902e-08,
+          "asymptote": -2.1041204963307347e-06
+        },
+        "inverse": {
+          "remaining_to_target": 1.6141037747693175e-09,
+          "remaining_to_asymptote": 1.7106584509749902e-08,
+          "asymptote": -2.1041204963307347e-06
+        }
+      },
+      "ensemble": {
+        "estimate": -2.1212659629370873e-06,
+        "interval": [
+          -2.125985598810267e-06,
+          -2.1212270808404846e-06
+        ],
+        "model_weights": [
+          86629105.69349055,
+          5257661888.331729,
+          5257661888.331729
+        ]
+      }
+    }
+  },
+  "sensitivity": {
+    "first": {
+      "integration_allowance": [
+        {
+          "allowance": 0.0,
+          "estimate": -3.8666260864614196e-07,
+          "remaining_to_target": 2.384729709550554e-10,
+          "asymptotic_tails": {
+            "constant": {
+              "remaining_to_target": -8.493802897686331e-10,
+              "remaining_to_asymptote": 0.0,
+              "asymptote": -3.8775046190686565e-07
+            },
+            "power": {
+              "remaining_to_target": 2.384729709550554e-10,
+              "remaining_to_asymptote": 2.434654196960198e-09,
+              "asymptote": -3.8422795444918177e-07
+            },
+            "inverse": {
+              "remaining_to_target": 2.384729709550554e-10,
+              "remaining_to_asymptote": 2.434654196960198e-09,
+              "asymptote": -3.8422795444918177e-07
+            }
+          }
+        },
+        {
+          "allowance": 1e-11,
+          "estimate": -3.866640871528379e-07,
+          "remaining_to_target": 2.369944642591377e-10,
+          "asymptotic_tails": {
+            "constant": {
+              "remaining_to_target": -7.141223463544007e-10,
+              "remaining_to_asymptote": 0.0,
+              "asymptote": -3.876152039634514e-07
+            },
+            "power": {
+              "remaining_to_target": 2.369944642591377e-10,
+              "remaining_to_asymptote": 2.4322594060069706e-09,
+              "asymptote": -3.842318277468309e-07
+            },
+            "inverse": {
+              "remaining_to_target": 2.369944642591377e-10,
+              "remaining_to_asymptote": 2.4322594060069706e-09,
+              "asymptote": -3.842318277468309e-07
+            }
+          }
+        },
+        {
+          "allowance": 5e-11,
+          "estimate": -3.866642879259846e-07,
+          "remaining_to_target": 2.3679369111241365e-10,
+          "asymptotic_tails": {
+            "constant": {
+              "remaining_to_target": -6.875374950208251e-10,
+              "remaining_to_asymptote": 0.0,
+              "asymptote": -3.8758861911211785e-07
+            },
+            "power": {
+              "remaining_to_target": 2.3679369111241365e-10,
+              "remaining_to_asymptote": 2.4316677874113714e-09,
+              "asymptote": -3.8423262013857324e-07
+            },
+            "inverse": {
+              "remaining_to_target": 2.3679369111241365e-10,
+              "remaining_to_asymptote": 2.4316677874113714e-09,
+              "asymptote": -3.8423262013857324e-07
+            }
+          }
+        }
+      ],
+      "fit_start": [
+        {
+          "start_n": 243,
+          "estimate": -3.8666260864614196e-07,
+          "asymptotic_tails": {
+            "constant": {
+              "remaining_to_target": -8.493802897686331e-10,
+              "remaining_to_asymptote": 0.0,
+              "asymptote": -3.8775046190686565e-07
+            },
+            "power": {
+              "remaining_to_target": 2.384729709550554e-10,
+              "remaining_to_asymptote": 2.434654196960198e-09,
+              "asymptote": -3.8422795444918177e-07
+            },
+            "inverse": {
+              "remaining_to_target": 2.384729709550554e-10,
+              "remaining_to_asymptote": 2.434654196960198e-09,
+              "asymptote": -3.8422795444918177e-07
+            }
+          }
+        },
+        {
+          "start_n": 279,
+          "estimate": -3.866723495434722e-07,
+          "asymptotic_tails": {
+            "constant": {
+              "remaining_to_target": -6.135777897083603e-10,
+              "remaining_to_asymptote": 0.0,
+              "asymptote": -3.875146594068054e-07
+            },
+            "power": {
+              "remaining_to_target": 1.9374767978495877e-10,
+              "remaining_to_asymptote": 1.39232823337538e-09,
+              "asymptote": -3.853150057039367e-07
+            },
+            "inverse": {
+              "remaining_to_target": 2.2873207362479417e-10,
+              "remaining_to_asymptote": 2.3994235451229752e-09,
+              "asymptote": -3.8427292599834925e-07
+            }
+          }
+        }
+      ]
+    },
+    "neighbor": {
+      "integration_allowance": [
+        {
+          "allowance": 0.0,
+          "estimate": -2.1212270808404846e-06,
+          "remaining_to_target": 1.6141037747693175e-09,
+          "asymptotic_tails": {
+            "constant": {
+              "remaining_to_target": -3.144414195013227e-09,
+              "remaining_to_asymptote": 0.0,
+              "asymptote": -2.125985598810267e-06
+            },
+            "power": {
+              "remaining_to_target": 1.6141037747693175e-09,
+              "remaining_to_asymptote": 1.7106584509749902e-08,
+              "asymptote": -2.1041204963307347e-06
+            },
+            "inverse": {
+              "remaining_to_target": 1.6141037747693175e-09,
+              "remaining_to_asymptote": 1.7106584509749902e-08,
+              "asymptote": -2.1041204963307347e-06
+            }
+          }
+        },
+        {
+          "allowance": 1e-11,
+          "estimate": -2.121192386488336e-06,
+          "remaining_to_target": 1.6487981269180393e-09,
+          "asymptotic_tails": {
+            "constant": {
+              "remaining_to_target": -4.768268754522999e-09,
+              "remaining_to_asymptote": 0.0,
+              "asymptote": -2.127609453369777e-06
+            },
+            "power": {
+              "remaining_to_target": 1.6487981269180393e-09,
+              "remaining_to_asymptote": 1.717011023736046e-08,
+              "asymptote": -2.1040222762509755e-06
+            },
+            "inverse": {
+              "remaining_to_target": 1.6487981269180393e-09,
+              "remaining_to_asymptote": 1.717011023736046e-08,
+              "asymptote": -2.1040222762509755e-06
+            }
+          }
+        },
+        {
+          "allowance": 5e-11,
+          "estimate": -2.1211892232870117e-06,
+          "remaining_to_target": 1.6519613282422454e-09,
+          "asymptotic_tails": {
+            "constant": {
+              "remaining_to_target": -4.863362673300162e-09,
+              "remaining_to_asymptote": 0.0,
+              "asymptote": -2.127704547288554e-06
+            },
+            "power": {
+              "remaining_to_target": 1.6519613282422454e-09,
+              "remaining_to_asymptote": 1.7175877668580124e-08,
+              "asymptote": -2.1040133456184316e-06
+            },
+            "inverse": {
+              "remaining_to_target": 1.6519613282422454e-09,
+              "remaining_to_asymptote": 1.7175877668580124e-08,
+              "asymptote": -2.1040133456184316e-06
+            }
+          }
+        }
+      ],
+      "fit_start": [
+        {
+          "start_n": 243,
+          "estimate": -2.1212270808404846e-06,
+          "asymptotic_tails": {
+            "constant": {
+              "remaining_to_target": -3.144414195013227e-09,
+              "remaining_to_asymptote": 0.0,
+              "asymptote": -2.125985598810267e-06
+            },
+            "power": {
+              "remaining_to_target": 1.6141037747693175e-09,
+              "remaining_to_asymptote": 1.7106584509749902e-08,
+              "asymptote": -2.1041204963307347e-06
+            },
+            "inverse": {
+              "remaining_to_target": 1.6141037747693175e-09,
+              "remaining_to_asymptote": 1.7106584509749902e-08,
+              "asymptote": -2.1041204963307347e-06
+            }
+          }
+        },
+        {
+          "start_n": 279,
+          "estimate": -2.121258252995275e-06,
+          "asymptotic_tails": {
+            "constant": {
+              "remaining_to_target": -1.9716514588325766e-09,
+              "remaining_to_asymptote": 0.0,
+              "asymptote": -2.1248128360740865e-06
+            },
+            "power": {
+              "remaining_to_target": 1.5829316199791313e-09,
+              "remaining_to_asymptote": 1.6918127736977537e-08,
+              "asymptote": -2.1043401252582973e-06
+            },
+            "inverse": {
+              "remaining_to_target": 1.5829316199791313e-09,
+              "remaining_to_asymptote": 1.6918127736977537e-08,
+              "asymptote": -2.1043401252582973e-06
+            }
+          }
+        }
+      ]
+    }
+  },
+  "limits": [
+    "No N423 mode computation or future result is used.",
+    "Extrapolation is not a proof of convergence, stability, or continuum behavior.",
+    "Radius is the integration-inclusive source budget; model envelopes are diagnostic, not confidence intervals."
+  ],
+  "scoring_api": "score_observation(estimate, interval, observed, observed_interval=None)",
+  "reproducible_cli": "python tools/bressloff_spatial_tail.py --cross-budget reports/bressloff-cross-budget.json --refinement-budget reports/bressloff-refinement-budget.json --output replay/spatial-tail.json --status replay/spatial-tail-status.txt"
+}
