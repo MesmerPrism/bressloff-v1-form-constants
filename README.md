@@ -1,6 +1,11 @@
 # Bressloff V1 Form Constants Lab
 
-The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_122.md) trace
+The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_123.md) identify
+a growing shape perturbation at 10% above onset on the large-X arm.
+On a different solution, they test long-wavelength damping on a third
+grid and separate angular from spatial changes in two decay rates.
+
+The [1.22 results](docs/BRESSLOFF_FIGURE38_122.md) trace
 two shape modes through the hexagon junction, test damping across
 a band of long wavelengths and refine the spatial grid to 459 sites.
 

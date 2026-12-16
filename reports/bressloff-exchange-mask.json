@@ -1,0 +1,200 @@
+{
+  "format": "bressloff-exchange-mask-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded N31/M48 alpha-10 mask comparison",
+  "public_claim_level": "finite-grid sampled mask diagnostic; no deployment or global symmetry claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "global_symmetry_claim_allowed": false,
+  "n": 31,
+  "m": 48,
+  "alpha": 10.0,
+  "gain": 0.017199455747998037,
+  "bias": 0.01,
+  "kernel": "finite",
+  "exchange": "R u[i,j,k]=u[i,(-i-j)%N,(-k)%M]",
+  "rows": [
+    {
+      "domain": "square",
+      "gain": 0.017199455747998037,
+      "mask_count": 961,
+      "mask_fraction": 1.0,
+      "mask_closed_under_exchange": false,
+      "status": "converged",
+      "correction_history": [
+        4.98212582300539e-15
+      ],
+      "residuals": {
+        "3": {
+          "masked_stationary": 4.98212582300539e-15,
+          "masked_independent": 5.048045315092509e-15,
+          "unmasked_stationary": 4.989064716909297e-15,
+          "unmasked_independent": 5.065392549852277e-15
+        },
+        "5": {
+          "masked_stationary": 4.954370247389761e-15,
+          "masked_independent": 5.0758008907081376e-15,
+          "unmasked_stationary": 5.016820292524926e-15,
+          "unmasked_independent": 5.100087019371813e-15
+        }
+      },
+      "full_unmasked_residual_3N": 4.989064716909297e-15,
+      "field_amplitudes": [
+        0.09439873772126059,
+        0.048509326913384054,
+        0.048509327039530044
+      ],
+      "field_parity": {
+        "even_residual": 3.994120994017227e-06,
+        "odd_residual": 1.9999999999960116,
+        "even_share": 0.9999999999960117,
+        "odd_share": 3.98825062871229e-12
+      },
+      "modes": [
+        {
+          "rank": 1,
+          "rate": 0.0026582056748208783,
+          "eigen_residual_retained": 6.474329476850093e-16,
+          "masked_3N_eigen_residual": 7.206144454324885e-16,
+          "masked_5N_eigen_residual": 7.396970703597541e-16,
+          "unmasked_3N_eigen_residual": 6.647847169759316e-16,
+          "unmasked_5N_eigen_residual": 6.811617059500009e-16,
+          "physical_unprojected_parity": {
+            "even_residual": 1.9999999998109348,
+            "odd_residual": 2.750017897594926e-05,
+            "even_share": 1.890649609273104e-10,
+            "odd_share": 0.9999999998109348
+          },
+          "off_mask_leakage": 0.0,
+          "exchange_commutator_relative": 2.7597846137398238e-06,
+          "amplitude_norm": 138.29259009439855
+        },
+        {
+          "rank": 2,
+          "rate": -0.004854899215298353,
+          "eigen_residual_retained": 8.599563806926592e-16,
+          "masked_3N_eigen_residual": 9.097992181891393e-16,
+          "masked_5N_eigen_residual": 9.316654454846584e-16,
+          "unmasked_3N_eigen_residual": 8.735305964673454e-16,
+          "unmasked_5N_eigen_residual": 8.92805763148608e-16,
+          "physical_unprojected_parity": {
+            "even_residual": 5.519036643226279e-05,
+            "odd_residual": 1.999999999238506,
+            "even_share": 0.999999999238506,
+            "odd_share": 7.614941367318599e-10
+          },
+          "off_mask_leakage": 0.0,
+          "exchange_commutator_relative": 5.067757797849733e-06,
+          "amplitude_norm": 141.81308328225148
+        }
+      ],
+      "generated_field": {
+        "path": "Figure38-123/exchange_mask/square-field.npy",
+        "sha256": "2de1e812978c28f5ab3921cd7d0847e682ef9a4bdbb171fced81856b2632d370"
+      },
+      "source": {
+        "path": "Figure38-117/positive_match/positive-match-alpha-10-n31.npy",
+        "sha256": "7bc30b0d058fd57a69ce4e2eef12a453b9aeb95882fab7ce10c683a11917ddef"
+      }
+    },
+    {
+      "domain": "reflection_invariant",
+      "gain": 0.017199455747998037,
+      "mask_count": 721,
+      "mask_fraction": 0.7502601456815817,
+      "mask_closed_under_exchange": true,
+      "status": "converged",
+      "correction_history": [
+        4.6819525958656043e-08,
+        1.5026457403015033e-14
+      ],
+      "residuals": {
+        "3": {
+          "masked_stationary": 1.5026457403015033e-14,
+          "masked_independent": 1.5001784624826576e-14,
+          "unmasked_stationary": 3.242300983113955e-07,
+          "unmasked_independent": 3.242300983183344e-07
+        },
+        "5": {
+          "masked_stationary": 1.4903762075012515e-14,
+          "masked_independent": 1.4970925476462728e-14,
+          "unmasked_stationary": 3.2423009835302885e-07,
+          "unmasked_independent": 3.2423009834608996e-07
+        }
+      },
+      "full_unmasked_residual_3N": 3.242300983113955e-07,
+      "field_amplitudes": [
+        0.09439873767109934,
+        0.04850932698495059,
+        0.048509326984959
+      ],
+      "field_parity": {
+        "even_residual": 5.54479285650734e-12,
+        "odd_residual": 2.000000000000001,
+        "even_share": 1.0000000000000009,
+        "odd_share": 7.686181955393706e-24
+      },
+      "modes": [
+        {
+          "rank": 1,
+          "rate": 0.0026582056688723354,
+          "eigen_residual_retained": 9.586636220147273e-16,
+          "masked_3N_eigen_residual": 9.921774501767308e-16,
+          "masked_5N_eigen_residual": 9.545334420866792e-16,
+          "unmasked_3N_eigen_residual": 1.9607648005248607e-06,
+          "unmasked_5N_eigen_residual": 1.9607648005243593e-06,
+          "physical_unprojected_parity": {
+            "even_residual": 2.0000000000000004,
+            "odd_residual": 2.388516024941486e-12,
+            "even_share": 1.4262522003505693e-24,
+            "odd_share": 1.0000000000000004
+          },
+          "off_mask_leakage": 0.0007376269978146428,
+          "exchange_commutator_relative": 1.1258528650213262e-13,
+          "amplitude_norm": 138.2925901340018
+        },
+        {
+          "rank": 2,
+          "rate": -0.004854899245740072,
+          "eigen_residual_retained": 9.26233643730059e-16,
+          "masked_3N_eigen_residual": 9.368526858633855e-16,
+          "masked_5N_eigen_residual": 9.389196229875142e-16,
+          "unmasked_3N_eigen_residual": 3.70614742397484e-06,
+          "unmasked_5N_eigen_residual": 3.706147423976826e-06,
+          "physical_unprojected_parity": {
+            "even_residual": 4.403452514942778e-12,
+            "odd_residual": 2.0,
+            "even_share": 1.0,
+            "odd_share": 4.8475985128389685e-24
+          },
+          "off_mask_leakage": 0.0007633827514224088,
+          "exchange_commutator_relative": 1.3915666280936472e-13,
+          "amplitude_norm": 141.81308388287516
+        }
+      ],
+      "generated_field": {
+        "path": "Figure38-123/exchange_mask/reflection_invariant-field.npy",
+        "sha256": "4a5b583c67bf8fd99a0b00b1180abd5da4a3390ff6e81a688272538bea72cf83"
+      },
+      "source": {
+        "path": "Figure38-117/positive_match/positive-match-alpha-10-n31.npy",
+        "sha256": "7bc30b0d058fd57a69ce4e2eef12a453b9aeb95882fab7ce10c683a11917ddef"
+      }
+    }
+  ],
+  "comparison": {
+    "first_rate_shift_invariant_minus_square": -5.948542873557283e-12,
+    "second_rate_shift_invariant_minus_square": -3.0441718590346056e-11,
+    "field_amplitude_difference_l2": 1.0303358158457346e-10
+  },
+  "limits": [
+    "The ordinary square cutoff includes exchange-unclosed corner modes; this comparison tests that finite discretization only.",
+    "Only N31, M48, alpha=10 is tested; no parameter sweep, deployment, continuum, or global symmetry claim follows.",
+    "Rates are leading two eigenvalues of the inversion-even retained Jacobian; no exchange parity is imposed on eigenvectors.",
+    "If correction limits are reached, the report preserves the best residual history and does not claim a corrected equilibrium."
+  ],
+  "conclusion": "A square-versus-closed-mask difference is a finite-grid diagnostic and cannot by itself establish the cause of exchange leakage.",
+  "reproducible_cli": "python tools/bressloff_exchange_mask.py --input-base . --project-tools tools --work-dir Figure38-123/exchange_mask --status Figure38-123/exchange_mask/status.txt --out reports/bressloff-exchange-mask.json --pause-marker Figure38-123/PAUSE"
+}

@@ -7,7 +7,7 @@ import re
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 ROOT=Path(__file__).resolve().parents[1]
-NAME="Bressloff-reproduction-1.22"
+NAME="Bressloff-reproduction-1.23"
 ATLAS=("emergence","late","registration","domains","sidebands","relaxation","bridge","transients","match",
        "period","episode-grid","detuning","competition","oblique","alignment","third","retinal","editions","exchange","hexagon","rectangle",
        "center","basin","multicell","bias","continuation","angular","periodic","first","curvature","beyond","roll-limit")
@@ -43,7 +43,15 @@ NEW_121_STUDIES=("fold-refinement","fold-angular","fold-normal-form","schur-gap"
 NEW_122_STUDIES=("hexagon-junction","gap-extension","translation-expansion",
                  "spatial-459","spatial-modes-459","spatial-step-459","spatial-holdout",
                  "junction-angular","positive-even","translation-window","translation-refinement")
-STUDIES += NEW_114_STUDIES + NEW_115_STUDIES + NEW_116_STUDIES + NEW_117_STUDIES + NEW_118_STUDIES + NEW_119_STUDIES + NEW_120_STUDIES + NEW_121_STUDIES + NEW_122_STUDIES
+NEW_123_STUDIES=(
+    "shape-exchange","transverse-arm","exchange-refinement",
+    "exchange-mask","positive-odd-extension","positive-odd-high",
+    "positive-odd-refined","positive-odd-endpoint","positive-odd-quadrature",
+    "positive-even-high","translation-parity","translation-cubic",
+    "translation-weighted","translation-inner","schur-27",
+    "translation-27","angular-459","angular-modes-459",
+    "angular-budget-459","even-cluster")
+STUDIES += NEW_114_STUDIES + NEW_115_STUDIES + NEW_116_STUDIES + NEW_117_STUDIES + NEW_118_STUDIES + NEW_119_STUDIES + NEW_120_STUDIES + NEW_121_STUDIES + NEW_122_STUDIES + NEW_123_STUDIES
 
 
 def study_files(studies):
@@ -96,9 +104,14 @@ def required_122_files():
     return ("docs/BRESSLOFF_FIGURE38_122.md",) + study_files(NEW_122_STUDIES)
 
 
+def required_123_files():
+    return ("docs/BRESSLOFF_FIGURE38_123.md",) + study_files(NEW_123_STUDIES)
+
+
 def missing_required_files():
     required = (required_114_files()+required_115_files()+required_116_files()+
-                required_117_files()+required_118_files()+required_119_files()+required_120_files()+required_121_files()+required_122_files())
+                required_117_files()+required_118_files()+required_119_files()+required_120_files()+required_121_files()+required_122_files()+
+                required_123_files())
     return tuple(name for name in required if not (ROOT/name).is_file())
 
 
@@ -164,6 +177,7 @@ def sources():
     files.extend(required_120_files())
     files.extend(required_121_files())
     files.extend(required_122_files())
+    files.extend(required_123_files())
     files.extend(f"reports/bressloff-{s}.json" for s in STUDIES)
     files.extend("viewer/orientation-gpu/"+name for name in (
         "index.html","style.css","app.js","gpu.js","model.js","README.md",
@@ -191,11 +205,13 @@ def release(out):
     files=sources()
     html=bundle()
     files[NAME+".html"]=html
-    lab_name="Bressloff-orientation-lab-1.22.html"
+    lab_name="Bressloff-orientation-lab-1.23.html"
     files[lab_name]=orientation_lab()
-    files["README.md"]=("""# Bressloff reproduction package 1.22
+    files["README.md"]=("""# Bressloff reproduction package 1.23
 
-Start with [the Figure 38 results](docs/BRESSLOFF_FIGURE38_122.md).
+Start with [the Figure 38 results](docs/BRESSLOFF_FIGURE38_123.md).
+See [1.22](docs/BRESSLOFF_FIGURE38_122.md) for the hexagon junction,
+translation tests and preceding spatial refinement.
 See [1.21](docs/BRESSLOFF_FIGURE38_121.md) for the preceding fold, gap and
 forecast checks.
 See [1.20](docs/BRESSLOFF_FIGURE38_120.md) for the preceding Schur-spectrum and spatial-tail checks.
@@ -257,7 +273,7 @@ The [previous Figure 38 study](docs/BRESSLOFF_FIGURE38_FOLLOWUP.md) covers the
 and [tail trial](docs/BRESSLOFF_TAIL_TRIAL.md). The global branch connection
 and stability in the continuum remain open questions.
 The interactive atlas remains at version 1.6.
-Open **Bressloff-reproduction-1.22.html** in a browser. It works offline.
+Open **Bressloff-reproduction-1.23.html** in a browser. It works offline.
 See Robustness for the domain and branch tests. Human images compares
 fixed model patterns with aggregate measurements of archived recreations.
 The [reproduction report](docs/BRESSLOFF_REPRODUCTION.md) describes the

@@ -1,0 +1,1174 @@
+{
+  "format": "bressloff-positive-odd-extension-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded corrected N45 higher-gain odd-sector diagnostic",
+  "public_claim_level": "finite-grid sampled diagnostic; no global branch or connection claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "branch_claim_allowed": false,
+  "finite_grid_only": true,
+  "kind": "positive inversion-even stationary arm with inversion-odd probes",
+  "orientations": 48,
+  "retained_grid": 45,
+  "seed": {
+    "path": "Figure38-117/positive_match/positive-match-alpha-10-n31.npy",
+    "sha256": "7bc30b0d058fd57a69ce4e2eef12a453b9aeb95882fab7ce10c683a11917ddef"
+  },
+  "correction": "centered Fourier padding N31 to N45 followed by equal-gain Newton correction",
+  "continuation_gains": [
+    0.017199455747998037,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06
+  ],
+  "states": [
+    {
+      "target_excess_gain": 0.017199455747998037,
+      "gain_step_from_previous": null,
+      "secant_field_relative_change": null,
+      "input": {
+        "path": "Figure38-123/positive_odd_extension/positive-odd-n45-gain-0.017199.npy",
+        "sha256": "b9e6dbe16957b7411b81748a8ec4b8f4541ef87dc93f67c20679323e28b8da5e",
+        "shape": [
+          45,
+          45,
+          48
+        ]
+      },
+      "controls": {
+        "3": {
+          "stationary_residual": 2.9559688030644793e-15,
+          "independent_residual": 2.9559688030644793e-15
+        },
+        "5": {
+          "stationary_residual": 2.9282132274488504e-15,
+          "independent_residual": 2.914335439641036e-15
+        }
+      },
+      "invariants": {
+        "amplitudes_complex": [
+          [
+            0.09439873777951813,
+            1.513192863192806e-17
+          ],
+          [
+            0.04850932696431948,
+            4.020560747613736e-18
+          ],
+          [
+            0.0485093269643418,
+            -5.555683942157162e-18
+          ]
+        ],
+        "amplitudes_real": [
+          0.09439873777951814,
+          0.04850932696431903,
+          0.048509326964341
+        ],
+        "product_magnitude": 0.00022213484315886372,
+        "product_phase": 1.2865205864771977e-16,
+        "inversion_even_relative_residual": 0.0
+      },
+      "translation_singular_values": [
+        50.673863712830745,
+        29.50683748430605
+      ],
+      "translation_null_jacobian_residual_l2": [
+        1.0107449785374687e-14,
+        9.27037059123285e-15
+      ],
+      "translation_basis_rank": 2,
+      "returned_modes": [
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.00440958734135477,
+          "absolute_translation_overlaps": [
+            0.0003012023557085115,
+            0.00010618185491095649
+          ],
+          "quotient_translation_overlaps": [
+            1.965076415323219e-15,
+            1.270371543962527e-16
+          ],
+          "translation_overlap_squared": 3.87766375665665e-30,
+          "odd_sector_quotient_residual": 6.256985121204489e-15,
+          "full_5n_projected_quotient_eigen_residual": 5.984854034868413e-15,
+          "raw_physical_norm": 45.00000000000007,
+          "quotient_norm": 44.99999770505747,
+          "retained_norm_fraction": 0.9999999490012754,
+          "physical_observed_rate_5n": -0.004409587341352853,
+          "rate_difference_observed_minus_odd": 1.9177368026923602e-15,
+          "physical_finite_difference_residual_5n": 8.977836048567114e-13,
+          "exchange_correlation": 0.9999999999997733,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.007195583373613368,
+          "absolute_translation_overlaps": [
+            0.00017471036973020645,
+            0.0004955947968234098
+          ],
+          "quotient_translation_overlaps": [
+            3.673448219854912e-17,
+            9.510971652226975e-17
+          ],
+          "translation_overlap_squared": 1.0395280359342034e-32,
+          "odd_sector_quotient_residual": 1.422488996033274e-12,
+          "full_5n_projected_quotient_eigen_residual": 1.422497150670857e-12,
+          "raw_physical_norm": 45.00000000000006,
+          "quotient_norm": 44.99999378689651,
+          "retained_norm_fraction": 0.9999998619310323,
+          "physical_observed_rate_5n": -0.0071955833736067325,
+          "rate_difference_observed_minus_odd": 6.635317295611287e-15,
+          "physical_finite_difference_residual_5n": 1.8168642001601812e-12,
+          "exchange_correlation": -0.9999999999990865,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "identity_modes": [
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.00440958734135477,
+          "absolute_translation_overlaps": [
+            0.0003012023557085115,
+            0.00010618185491095649
+          ],
+          "quotient_translation_overlaps": [
+            1.965076415323219e-15,
+            1.270371543962527e-16
+          ],
+          "translation_overlap_squared": 3.87766375665665e-30,
+          "odd_sector_quotient_residual": 6.256985121204489e-15,
+          "full_5n_projected_quotient_eigen_residual": 5.984854034868413e-15,
+          "raw_physical_norm": 45.00000000000007,
+          "quotient_norm": 44.99999770505747,
+          "retained_norm_fraction": 0.9999999490012754,
+          "physical_observed_rate_5n": -0.004409587341352853,
+          "rate_difference_observed_minus_odd": 1.9177368026923602e-15,
+          "physical_finite_difference_residual_5n": 8.977836048567114e-13,
+          "exchange_correlation": 0.9999999999997733,
+          "accepted_as_real_physical_mode": true,
+          "identity": 1,
+          "rank_at_state": 1,
+          "overlap_with_previous_identity": null
+        },
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.007195583373613368,
+          "absolute_translation_overlaps": [
+            0.00017471036973020645,
+            0.0004955947968234098
+          ],
+          "quotient_translation_overlaps": [
+            3.673448219854912e-17,
+            9.510971652226975e-17
+          ],
+          "translation_overlap_squared": 1.0395280359342034e-32,
+          "odd_sector_quotient_residual": 1.422488996033274e-12,
+          "full_5n_projected_quotient_eigen_residual": 1.422497150670857e-12,
+          "raw_physical_norm": 45.00000000000006,
+          "quotient_norm": 44.99999378689651,
+          "retained_norm_fraction": 0.9999998619310323,
+          "physical_observed_rate_5n": -0.0071955833736067325,
+          "rate_difference_observed_minus_odd": 6.635317295611287e-15,
+          "physical_finite_difference_residual_5n": 1.8168642001601812e-12,
+          "exchange_correlation": -0.9999999999990865,
+          "accepted_as_real_physical_mode": true,
+          "identity": 2,
+          "rank_at_state": 2,
+          "overlap_with_previous_identity": null
+        }
+      ],
+      "mode_assignment": null,
+      "rates_by_identity": [
+        -0.00440958734135477,
+        -0.007195583373613368
+      ]
+    },
+    {
+      "target_excess_gain": 0.02,
+      "gain_step_from_previous": 0.002800544252001963,
+      "secant_field_relative_change": 0.08816696865637727,
+      "input": {
+        "path": "Figure38-123/positive_odd_extension/positive-odd-n45-gain-0.020000.npy",
+        "sha256": "3854409e9ab17c6989310aab1abd088852625a489ee2186b028d4013ec0d7bcb",
+        "shape": [
+          45,
+          45,
+          48
+        ]
+      },
+      "controls": {
+        "3": {
+          "stationary_residual": 2.4424906541753444e-15,
+          "independent_residual": 2.4424906541753444e-15
+        },
+        "5": {
+          "stationary_residual": 2.3869795029440866e-15,
+          "independent_residual": 2.4424906541753444e-15
+        }
+      },
+      "invariants": {
+        "amplitudes_complex": [
+          [
+            0.10211815442735588,
+            5.555683942157162e-18
+          ],
+          [
+            0.052686922768852104,
+            4.897774001638551e-18
+          ],
+          [
+            0.05268692276949349,
+            -1.5643636363442535e-17
+          ]
+        ],
+        "amplitudes_real": [
+          0.10211815442735635,
+          0.052686922768852604,
+          0.05268692276949332
+        ],
+        "product_magnitude": 0.000283470993023016,
+        "product_phase": -1.4955244876332114e-16,
+        "inversion_even_relative_residual": 0.0
+      },
+      "translation_singular_values": [
+        55.36448897068496,
+        32.344408937692826
+      ],
+      "translation_null_jacobian_residual_l2": [
+        8.48281477007554e-15,
+        9.115291726839838e-15
+      ],
+      "translation_basis_rank": 2,
+      "returned_modes": [
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.0052902018464298095,
+          "absolute_translation_overlaps": [
+            0.0004383719789120529,
+            0.00015562942871601298
+          ],
+          "quotient_translation_overlaps": [
+            4.776138209903222e-16,
+            8.917478165398549e-17
+          ],
+          "translation_overlap_squared": 2.360671036840115e-31,
+          "odd_sector_quotient_residual": 3.839684954820192e-15,
+          "full_5n_projected_quotient_eigen_residual": 3.605669477948354e-15,
+          "raw_physical_norm": 45.00000000000006,
+          "quotient_norm": 44.99999513121328,
+          "retained_norm_fraction": 0.9999998918047384,
+          "physical_observed_rate_5n": -0.005290201846441817,
+          "rate_difference_observed_minus_odd": 1.2007755900711459e-14,
+          "physical_finite_difference_residual_5n": 9.801916495110054e-13,
+          "exchange_correlation": 0.9999999999949759,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.007243423348823996,
+          "absolute_translation_overlaps": [
+            0.00020549564695460497,
+            0.0005788335287338539
+          ],
+          "quotient_translation_overlaps": [
+            1.0572600396668153e-16,
+            1.7853798843406565e-16
+          ],
+          "translation_overlap_squared": 4.305380122884532e-32,
+          "odd_sector_quotient_residual": 1.205805717474798e-12,
+          "full_5n_projected_quotient_eigen_residual": 1.2058273205261902e-12,
+          "raw_physical_norm": 45.000000000000036,
+          "quotient_norm": 44.99999151127314,
+          "retained_norm_fraction": 0.9999998113616244,
+          "physical_observed_rate_5n": -0.007243423348818475,
+          "rate_difference_observed_minus_odd": 5.521624824034177e-15,
+          "physical_finite_difference_residual_5n": 1.8067492504542834e-12,
+          "exchange_correlation": -0.9999999999869398,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "identity_modes": [
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.0052902018464298095,
+          "absolute_translation_overlaps": [
+            0.0004383719789120529,
+            0.00015562942871601298
+          ],
+          "quotient_translation_overlaps": [
+            4.776138209903222e-16,
+            8.917478165398549e-17
+          ],
+          "translation_overlap_squared": 2.360671036840115e-31,
+          "odd_sector_quotient_residual": 3.839684954820192e-15,
+          "full_5n_projected_quotient_eigen_residual": 3.605669477948354e-15,
+          "raw_physical_norm": 45.00000000000006,
+          "quotient_norm": 44.99999513121328,
+          "retained_norm_fraction": 0.9999998918047384,
+          "physical_observed_rate_5n": -0.005290201846441817,
+          "rate_difference_observed_minus_odd": 1.2007755900711459e-14,
+          "physical_finite_difference_residual_5n": 9.801916495110054e-13,
+          "exchange_correlation": 0.9999999999949759,
+          "accepted_as_real_physical_mode": true,
+          "identity": 1,
+          "rank_at_state": 1,
+          "overlap_with_previous_identity": 0.9987196606398688
+        },
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.007243423348823996,
+          "absolute_translation_overlaps": [
+            0.00020549564695460497,
+            0.0005788335287338539
+          ],
+          "quotient_translation_overlaps": [
+            1.0572600396668153e-16,
+            1.7853798843406565e-16
+          ],
+          "translation_overlap_squared": 4.305380122884532e-32,
+          "odd_sector_quotient_residual": 1.205805717474798e-12,
+          "full_5n_projected_quotient_eigen_residual": 1.2058273205261902e-12,
+          "raw_physical_norm": 45.000000000000036,
+          "quotient_norm": 44.99999151127314,
+          "retained_norm_fraction": 0.9999998113616244,
+          "physical_observed_rate_5n": -0.007243423348818475,
+          "rate_difference_observed_minus_odd": 5.521624824034177e-15,
+          "physical_finite_difference_residual_5n": 1.8067492504542834e-12,
+          "exchange_correlation": -0.9999999999869398,
+          "accepted_as_real_physical_mode": true,
+          "identity": 2,
+          "rank_at_state": 2,
+          "overlap_with_previous_identity": 0.9987139348454284
+        }
+      ],
+      "mode_assignment": {
+        "permutation": [
+          0,
+          1
+        ],
+        "overlaps": [
+          0.9987196606398688,
+          0.9987139348454284
+        ],
+        "overlap_matrix": [
+          [
+            0.9987196606398688,
+            1.1188547612020976e-10
+          ],
+          [
+            8.835391765139415e-11,
+            0.9987139348454284
+          ]
+        ],
+        "threshold": 0.9,
+        "accepted": true
+      },
+      "rates_by_identity": [
+        -0.0052902018464298095,
+        -0.007243423348823996
+      ]
+    },
+    {
+      "target_excess_gain": 0.03,
+      "gain_step_from_previous": 0.009999999999999998,
+      "secant_field_relative_change": 0.25428982564971125,
+      "input": {
+        "path": "Figure38-123/positive_odd_extension/positive-odd-n45-gain-0.030000.npy",
+        "sha256": "8451d6e9629d711f911585bb2d7f3ea79159fc65f7ba20ac4c9e28ee9e134615",
+        "shape": [
+          45,
+          45,
+          48
+        ]
+      },
+      "controls": {
+        "3": {
+          "stationary_residual": 3.3861802251067274e-15,
+          "independent_residual": 3.2751579226442118e-15
+        },
+        "5": {
+          "stationary_residual": 3.3861802251067274e-15,
+          "independent_residual": 3.219646771412954e-15
+        }
+      },
+      "invariants": {
+        "amplitudes_complex": [
+          [
+            0.12599753730799781,
+            2.6170195411740317e-17
+          ],
+          [
+            0.06574591703815179,
+            1.1549974511326732e-17
+          ],
+          [
+            0.06574591732563463,
+            -6.140492778173706e-18
+          ]
+        ],
+        "amplitudes_real": [
+          0.1259975373080001,
+          0.0657459170381512,
+          0.06574591732563488
+        ],
+        "product_magnitude": 0.0005446275838378448,
+        "product_phase": 2.8998261940002553e-16,
+        "inversion_even_relative_residual": 0.0
+      },
+      "translation_singular_values": [
+        70.56518346280409,
+        41.60554914199815
+      ],
+      "translation_null_jacobian_residual_l2": [
+        1.3167015481171208e-14,
+        1.348629569452937e-14
+      ],
+      "translation_basis_rank": 2,
+      "returned_modes": [
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.0071256082809177945,
+          "absolute_translation_overlaps": [
+            0.00031183844515947606,
+            0.0008604171485860605
+          ],
+          "quotient_translation_overlaps": [
+            1.164716624588966e-16,
+            3.1131875413164156e-17
+          ],
+          "translation_overlap_squared": 1.4534841822679917e-32,
+          "odd_sector_quotient_residual": 1.6600138501658349e-12,
+          "full_5n_projected_quotient_eigen_residual": 1.6600170371387643e-12,
+          "raw_physical_norm": 45.00000000000001,
+          "quotient_norm": 44.99998115487614,
+          "retained_norm_fraction": 0.9999995812194695,
+          "physical_observed_rate_5n": -0.0071256082808872365,
+          "rate_difference_observed_minus_odd": 3.0558021391069445e-14,
+          "physical_finite_difference_residual_5n": 2.7327530183768155e-12,
+          "exchange_correlation": -0.9999999876790906,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.007717409094478822,
+          "absolute_translation_overlaps": [
+            0.0011061697633414844,
+            0.0004009042223767563
+          ],
+          "quotient_translation_overlaps": [
+            4.568168327946241e-16,
+            3.801310225523113e-16
+          ],
+          "translation_overlap_squared": 3.5318121303117738e-31,
+          "odd_sector_quotient_residual": 8.620343843648771e-13,
+          "full_5n_projected_quotient_eigen_residual": 8.620296686459287e-13,
+          "raw_physical_norm": 45.0,
+          "quotient_norm": 44.99996885243506,
+          "retained_norm_fraction": 0.9999993078318903,
+          "physical_observed_rate_5n": -0.007717409094499413,
+          "rate_difference_observed_minus_odd": 2.05911676598447e-14,
+          "physical_finite_difference_residual_5n": 2.0069025264289845e-12,
+          "exchange_correlation": 0.9999999837520482,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "identity_modes": [
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.007717409094478822,
+          "absolute_translation_overlaps": [
+            0.0011061697633414844,
+            0.0004009042223767563
+          ],
+          "quotient_translation_overlaps": [
+            4.568168327946241e-16,
+            3.801310225523113e-16
+          ],
+          "translation_overlap_squared": 3.5318121303117738e-31,
+          "odd_sector_quotient_residual": 8.620343843648771e-13,
+          "full_5n_projected_quotient_eigen_residual": 8.620296686459287e-13,
+          "raw_physical_norm": 45.0,
+          "quotient_norm": 44.99996885243506,
+          "retained_norm_fraction": 0.9999993078318903,
+          "physical_observed_rate_5n": -0.007717409094499413,
+          "rate_difference_observed_minus_odd": 2.05911676598447e-14,
+          "physical_finite_difference_residual_5n": 2.0069025264289845e-12,
+          "exchange_correlation": 0.9999999837520482,
+          "accepted_as_real_physical_mode": true,
+          "identity": 1,
+          "rank_at_state": 2,
+          "overlap_with_previous_identity": 0.9715910132694869
+        },
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.0071256082809177945,
+          "absolute_translation_overlaps": [
+            0.00031183844515947606,
+            0.0008604171485860605
+          ],
+          "quotient_translation_overlaps": [
+            1.164716624588966e-16,
+            3.1131875413164156e-17
+          ],
+          "translation_overlap_squared": 1.4534841822679917e-32,
+          "odd_sector_quotient_residual": 1.6600138501658349e-12,
+          "full_5n_projected_quotient_eigen_residual": 1.6600170371387643e-12,
+          "raw_physical_norm": 45.00000000000001,
+          "quotient_norm": 44.99998115487614,
+          "retained_norm_fraction": 0.9999995812194695,
+          "physical_observed_rate_5n": -0.0071256082808872365,
+          "rate_difference_observed_minus_odd": 3.0558021391069445e-14,
+          "physical_finite_difference_residual_5n": 2.7327530183768155e-12,
+          "exchange_correlation": -0.9999999876790906,
+          "accepted_as_real_physical_mode": true,
+          "identity": 2,
+          "rank_at_state": 1,
+          "overlap_with_previous_identity": 0.988927484328776
+        }
+      ],
+      "mode_assignment": {
+        "permutation": [
+          1,
+          0
+        ],
+        "overlaps": [
+          0.9715910132694869,
+          0.988927484328776
+        ],
+        "overlap_matrix": [
+          [
+            4.66627921512599e-07,
+            0.9715910132694869
+          ],
+          [
+            0.988927484328776,
+            5.381131189892472e-07
+          ]
+        ],
+        "threshold": 0.9,
+        "accepted": true
+      },
+      "rates_by_identity": [
+        -0.007717409094478822,
+        -0.0071256082809177945
+      ]
+    },
+    {
+      "target_excess_gain": 0.04,
+      "gain_step_from_previous": 0.010000000000000002,
+      "secant_field_relative_change": 0.1739364272463592,
+      "input": {
+        "path": "Figure38-123/positive_odd_extension/positive-odd-n45-gain-0.040000.npy",
+        "sha256": "e9127ebbf912f37bdcaa8d2bac8d51474533b7ccad0260d68666822814ad0ac8",
+        "shape": [
+          45,
+          45,
+          48
+        ]
+      },
+      "controls": {
+        "3": {
+          "stationary_residual": 6.661338147750939e-16,
+          "independent_residual": 6.106226635438361e-16
+        },
+        "5": {
+          "stationary_residual": 6.661338147750939e-16,
+          "independent_residual": 6.106226635438361e-16
+        }
+      },
+      "invariants": {
+        "amplitudes_complex": [
+          [
+            0.14614947512163343,
+            2.887493627831683e-17
+          ],
+          [
+            0.07686165807808523,
+            3.231068818991402e-17
+          ],
+          [
+            0.07686167179633915,
+            -4.093661852115804e-18
+          ]
+        ],
+        "amplitudes_real": [
+          0.14614947512163398,
+          0.07686165807808665,
+          0.07686167179633814
+        ],
+        "product_magnitude": 0.00086340952488881,
+        "product_phase": 5.646857348584816e-16,
+        "inversion_even_relative_residual": 0.0
+      },
+      "translation_singular_values": [
+        84.27426408919928,
+        50.033999787799154
+      ],
+      "translation_null_jacobian_residual_l2": [
+        3.4487051049651987e-15,
+        3.868885695160491e-15
+      ],
+      "translation_basis_rank": 2,
+      "returned_modes": [
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.006751355389791658,
+          "absolute_translation_overlaps": [
+            0.000415861541757943,
+            0.0011283404684985588
+          ],
+          "quotient_translation_overlaps": [
+            2.479824478358525e-16,
+            3.263553160985244e-16
+          ],
+          "translation_overlap_squared": 1.6800308678042909e-31,
+          "odd_sector_quotient_residual": 2.7651197396331835e-15,
+          "full_5n_projected_quotient_eigen_residual": 2.8366197253459202e-15,
+          "raw_physical_norm": 45.0,
+          "quotient_norm": 44.99996746289496,
+          "retained_norm_fraction": 0.9999992769532212,
+          "physical_observed_rate_5n": -0.006751355389761168,
+          "rate_difference_observed_minus_odd": 3.048949981376836e-14,
+          "physical_finite_difference_residual_5n": 3.0035060841401133e-12,
+          "exchange_correlation": -0.9999989998284077,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.008791397892225383,
+          "absolute_translation_overlaps": [
+            0.00159440870039163,
+            0.0005875748089560176
+          ],
+          "quotient_translation_overlaps": [
+            4.2642063196592995e-16,
+            1.301300952031518e-16
+          ],
+          "translation_overlap_squared": 1.9876839704380442e-31,
+          "odd_sector_quotient_residual": 1.6320197268178312e-13,
+          "full_5n_projected_quotient_eigen_residual": 1.6320491496433266e-13,
+          "raw_physical_norm": 44.999999999999986,
+          "quotient_norm": 44.99993503382974,
+          "retained_norm_fraction": 0.9999985563073279,
+          "physical_observed_rate_5n": -0.008791397892246509,
+          "rate_difference_observed_minus_odd": 2.1125462490445557e-14,
+          "physical_finite_difference_residual_5n": 2.9866016988912132e-12,
+          "exchange_correlation": 0.999997192919381,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "identity_modes": [
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.008791397892225383,
+          "absolute_translation_overlaps": [
+            0.00159440870039163,
+            0.0005875748089560176
+          ],
+          "quotient_translation_overlaps": [
+            4.2642063196592995e-16,
+            1.301300952031518e-16
+          ],
+          "translation_overlap_squared": 1.9876839704380442e-31,
+          "odd_sector_quotient_residual": 1.6320197268178312e-13,
+          "full_5n_projected_quotient_eigen_residual": 1.6320491496433266e-13,
+          "raw_physical_norm": 44.999999999999986,
+          "quotient_norm": 44.99993503382974,
+          "retained_norm_fraction": 0.9999985563073279,
+          "physical_observed_rate_5n": -0.008791397892246509,
+          "rate_difference_observed_minus_odd": 2.1125462490445557e-14,
+          "physical_finite_difference_residual_5n": 2.9866016988912132e-12,
+          "exchange_correlation": 0.999997192919381,
+          "accepted_as_real_physical_mode": true,
+          "identity": 1,
+          "rank_at_state": 2,
+          "overlap_with_previous_identity": 0.9358931256318765
+        },
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.006751355389791658,
+          "absolute_translation_overlaps": [
+            0.000415861541757943,
+            0.0011283404684985588
+          ],
+          "quotient_translation_overlaps": [
+            2.479824478358525e-16,
+            3.263553160985244e-16
+          ],
+          "translation_overlap_squared": 1.6800308678042909e-31,
+          "odd_sector_quotient_residual": 2.7651197396331835e-15,
+          "full_5n_projected_quotient_eigen_residual": 2.8366197253459202e-15,
+          "raw_physical_norm": 45.0,
+          "quotient_norm": 44.99996746289496,
+          "retained_norm_fraction": 0.9999992769532212,
+          "physical_observed_rate_5n": -0.006751355389761168,
+          "rate_difference_observed_minus_odd": 3.048949981376836e-14,
+          "physical_finite_difference_residual_5n": 3.0035060841401133e-12,
+          "exchange_correlation": -0.9999989998284077,
+          "accepted_as_real_physical_mode": true,
+          "identity": 2,
+          "rank_at_state": 1,
+          "overlap_with_previous_identity": 0.9930591418752375
+        }
+      ],
+      "mode_assignment": {
+        "permutation": [
+          1,
+          0
+        ],
+        "overlaps": [
+          0.9358931256318765,
+          0.9930591418752375
+        ],
+        "overlap_matrix": [
+          [
+            1.0995320344379872e-05,
+            0.9358931256318765
+          ],
+          [
+            0.9930591418752375,
+            1.690834282927271e-05
+          ]
+        ],
+        "threshold": 0.9,
+        "accepted": true
+      },
+      "rates_by_identity": [
+        -0.008791397892225383,
+        -0.006751355389791658
+      ]
+    },
+    {
+      "target_excess_gain": 0.05,
+      "gain_step_from_previous": 0.010000000000000002,
+      "secant_field_relative_change": 0.13211282710118896,
+      "input": {
+        "path": "Figure38-123/positive_odd_extension/positive-odd-n45-gain-0.050000.npy",
+        "sha256": "8642b71c812d25037a06a11622c6c1ddf96818835a236d2906b0d7ac2da83117",
+        "shape": [
+          45,
+          45,
+          48
+        ]
+      },
+      "controls": {
+        "3": {
+          "stationary_residual": 5.224987109642143e-15,
+          "independent_residual": 5.1209037010835345e-15
+        },
+        "5": {
+          "stationary_residual": 5.197231534026514e-15,
+          "independent_residual": 5.093148125467906e-15
+        }
+      },
+      "invariants": {
+        "amplitudes_complex": [
+          [
+            0.16393716804745362,
+            2.865563296481063e-17
+          ],
+          [
+            0.086713421046261,
+            1.695945624447976e-17
+          ],
+          [
+            0.08671360375824873,
+            -3.8012574341075324e-18
+          ]
+        ],
+        "amplitudes_real": [
+          0.16393716804745437,
+          0.08671342104625981,
+          0.08671360375824941
+        ],
+        "product_magnitude": 0.0012326818021272474,
+        "product_phase": 3.265400392371869e-16,
+        "inversion_even_relative_residual": 0.0
+      },
+      "translation_singular_values": [
+        97.15646625970486,
+        58.01807960813254
+      ],
+      "translation_null_jacobian_residual_l2": [
+        1.2839760332687188e-14,
+        1.9914675491740773e-14
+      ],
+      "translation_basis_rank": 2,
+      "returned_modes": [
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.006284052781221905,
+          "absolute_translation_overlaps": [
+            0.0005190279997455532,
+            0.001387817694493198
+          ],
+          "quotient_translation_overlaps": [
+            1.1578683880258333e-16,
+            5.943651962277148e-16
+          ],
+          "translation_overlap_squared": 3.666765785267053e-31,
+          "odd_sector_quotient_residual": 6.070923121465136e-15,
+          "full_5n_projected_quotient_eigen_residual": 6.117093831575375e-15,
+          "raw_physical_norm": 45.0,
+          "quotient_norm": 44.9999506028425,
+          "retained_norm_fraction": 0.9999989022853889,
+          "physical_observed_rate_5n": -0.006284052781212431,
+          "rate_difference_observed_minus_odd": 9.474192264047332e-15,
+          "physical_finite_difference_residual_5n": 3.986999388571935e-12,
+          "exchange_correlation": -0.9999798672106681,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.008812774447550242,
+          "absolute_translation_overlaps": [
+            0.0015530191065595154,
+            0.0005801588652677126
+          ],
+          "quotient_translation_overlaps": [
+            2.2062852465589973e-17,
+            2.634738334081864e-17
+          ],
+          "translation_overlap_squared": 1.1809540678264371e-33,
+          "odd_sector_quotient_residual": 8.356609236196734e-13,
+          "full_5n_projected_quotient_eigen_residual": 8.356641221370751e-13,
+          "raw_physical_norm": 45.00000000000003,
+          "quotient_norm": 44.999938159772796,
+          "retained_norm_fraction": 0.9999986257727282,
+          "physical_observed_rate_5n": -0.008812774447512993,
+          "rate_difference_observed_minus_odd": 3.724971719964998e-14,
+          "physical_finite_difference_residual_5n": 4.149833150808116e-12,
+          "exchange_correlation": 0.9999314310902501,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "identity_modes": [
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.008812774447550242,
+          "absolute_translation_overlaps": [
+            0.0015530191065595154,
+            0.0005801588652677126
+          ],
+          "quotient_translation_overlaps": [
+            2.2062852465589973e-17,
+            2.634738334081864e-17
+          ],
+          "translation_overlap_squared": 1.1809540678264371e-33,
+          "odd_sector_quotient_residual": 8.356609236196734e-13,
+          "full_5n_projected_quotient_eigen_residual": 8.356641221370751e-13,
+          "raw_physical_norm": 45.00000000000003,
+          "quotient_norm": 44.999938159772796,
+          "retained_norm_fraction": 0.9999986257727282,
+          "physical_observed_rate_5n": -0.008812774447512993,
+          "rate_difference_observed_minus_odd": 3.724971719964998e-14,
+          "physical_finite_difference_residual_5n": 4.149833150808116e-12,
+          "exchange_correlation": 0.9999314310902501,
+          "accepted_as_real_physical_mode": true,
+          "identity": 1,
+          "rank_at_state": 2,
+          "overlap_with_previous_identity": 0.9621549297274814
+        },
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.006284052781221905,
+          "absolute_translation_overlaps": [
+            0.0005190279997455532,
+            0.001387817694493198
+          ],
+          "quotient_translation_overlaps": [
+            1.1578683880258333e-16,
+            5.943651962277148e-16
+          ],
+          "translation_overlap_squared": 3.666765785267053e-31,
+          "odd_sector_quotient_residual": 6.070923121465136e-15,
+          "full_5n_projected_quotient_eigen_residual": 6.117093831575375e-15,
+          "raw_physical_norm": 45.0,
+          "quotient_norm": 44.9999506028425,
+          "retained_norm_fraction": 0.9999989022853889,
+          "physical_observed_rate_5n": -0.006284052781212431,
+          "rate_difference_observed_minus_odd": 9.474192264047332e-15,
+          "physical_finite_difference_residual_5n": 3.986999388571935e-12,
+          "exchange_correlation": -0.9999798672106681,
+          "accepted_as_real_physical_mode": true,
+          "identity": 2,
+          "rank_at_state": 1,
+          "overlap_with_previous_identity": 0.9947304202786618
+        }
+      ],
+      "mode_assignment": {
+        "permutation": [
+          1,
+          0
+        ],
+        "overlaps": [
+          0.9621549297274814,
+          0.9947304202786618
+        ],
+        "overlap_matrix": [
+          [
+            0.0001744080364468146,
+            0.9621549297274814
+          ],
+          [
+            0.9947304202786618,
+            0.00024411133061781886
+          ]
+        ],
+        "threshold": 0.9,
+        "accepted": true
+      },
+      "rates_by_identity": [
+        -0.008812774447550242,
+        -0.006284052781221905
+      ]
+    },
+    {
+      "target_excess_gain": 0.06,
+      "gain_step_from_previous": 0.009999999999999995,
+      "secant_field_relative_change": 0.10645648425972387,
+      "input": {
+        "path": "Figure38-123/positive_odd_extension/positive-odd-n45-gain-0.060000.npy",
+        "sha256": "f3add75f081fa64dd0b51aec2f2dc352810a5510caf80fc0098b4b4afb0a5572",
+        "shape": [
+          45,
+          45,
+          48
+        ]
+      },
+      "controls": {
+        "3": {
+          "stationary_residual": 4.496403249731884e-15,
+          "independent_residual": 4.468647674116255e-15
+        },
+        "5": {
+          "stationary_residual": 4.6351811278100286e-15,
+          "independent_residual": 4.440892098500626e-15
+        }
+      },
+      "invariants": {
+        "amplitudes_complex": [
+          [
+            0.18005718424497164,
+            3.333410365294297e-17
+          ],
+          [
+            0.09566121353716722,
+            2.909423959182303e-17
+          ],
+          [
+            0.09566228725893754,
+            -1.520502973643013e-17
+          ]
+        ],
+        "amplitudes_real": [
+          0.18005718424497041,
+          0.09566121353716647,
+          0.09566228725893834
+        ],
+        "product_magnitude": 0.0016477339907826063,
+        "product_phase": 3.3032408896711505e-16,
+        "inversion_even_relative_residual": 0.0
+      },
+      "translation_singular_values": [
+        109.56884526728803,
+        65.7743824077171
+      ],
+      "translation_null_jacobian_residual_l2": [
+        1.5652605850881667e-14,
+        1.5090266624285138e-14
+      ],
+      "translation_basis_rank": 2,
+      "returned_modes": [
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.005796185810672316,
+          "absolute_translation_overlaps": [
+            0.000620797178277689,
+            0.0016431892960684035
+          ],
+          "quotient_translation_overlaps": [
+            2.6379790746934334e-16,
+            1.1738533506153164e-15
+          ],
+          "translation_overlap_squared": 1.447521024736009e-30,
+          "odd_sector_quotient_residual": 9.642431985390387e-15,
+          "full_5n_projected_quotient_eigen_residual": 1.0108728735181441e-14,
+          "raw_physical_norm": 45.0,
+          "quotient_norm": 44.999930577091966,
+          "retained_norm_fraction": 0.9999984572687103,
+          "physical_observed_rate_5n": -0.005796185810672323,
+          "rate_difference_observed_minus_odd": 6.938893903907228e-18,
+          "physical_finite_difference_residual_5n": 5.097477527217022e-12,
+          "exchange_correlation": -0.9998327259419062,
+          "accepted_as_real_physical_mode": true
+        },
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.008423856920840356,
+          "absolute_translation_overlaps": [
+            0.0013698923279704168,
+            0.0005137321542831034
+          ],
+          "quotient_translation_overlaps": [
+            8.953559121973622e-17,
+            3.0002960488975466e-16
+          ],
+          "translation_overlap_squared": 9.803438590537e-32,
+          "odd_sector_quotient_residual": 2.5677960785911123e-12,
+          "full_5n_projected_quotient_eigen_residual": 2.567221760161043e-12,
+          "raw_physical_norm": 45.00000000000001,
+          "quotient_norm": 44.99995183814561,
+          "retained_norm_fraction": 0.999998929736569,
+          "physical_observed_rate_5n": -0.008423856920773472,
+          "rate_difference_observed_minus_odd": 6.688399833976177e-14,
+          "physical_finite_difference_residual_5n": 5.760359049190214e-12,
+          "exchange_correlation": 0.9994472380125058,
+          "accepted_as_real_physical_mode": true
+        }
+      ],
+      "identity_modes": [
+        {
+          "rank_by_odd_sector_rate": 2,
+          "rate": -0.008423856920840356,
+          "absolute_translation_overlaps": [
+            0.0013698923279704168,
+            0.0005137321542831034
+          ],
+          "quotient_translation_overlaps": [
+            8.953559121973622e-17,
+            3.0002960488975466e-16
+          ],
+          "translation_overlap_squared": 9.803438590537e-32,
+          "odd_sector_quotient_residual": 2.5677960785911123e-12,
+          "full_5n_projected_quotient_eigen_residual": 2.567221760161043e-12,
+          "raw_physical_norm": 45.00000000000001,
+          "quotient_norm": 44.99995183814561,
+          "retained_norm_fraction": 0.999998929736569,
+          "physical_observed_rate_5n": -0.008423856920773472,
+          "rate_difference_observed_minus_odd": 6.688399833976177e-14,
+          "physical_finite_difference_residual_5n": 5.760359049190214e-12,
+          "exchange_correlation": 0.9994472380125058,
+          "accepted_as_real_physical_mode": true,
+          "identity": 1,
+          "rank_at_state": 2,
+          "overlap_with_previous_identity": 0.9881814258520882
+        },
+        {
+          "rank_by_odd_sector_rate": 1,
+          "rate": -0.005796185810672316,
+          "absolute_translation_overlaps": [
+            0.000620797178277689,
+            0.0016431892960684035
+          ],
+          "quotient_translation_overlaps": [
+            2.6379790746934334e-16,
+            1.1738533506153164e-15
+          ],
+          "translation_overlap_squared": 1.447521024736009e-30,
+          "odd_sector_quotient_residual": 9.642431985390387e-15,
+          "full_5n_projected_quotient_eigen_residual": 1.0108728735181441e-14,
+          "raw_physical_norm": 45.0,
+          "quotient_norm": 44.999930577091966,
+          "retained_norm_fraction": 0.9999984572687103,
+          "physical_observed_rate_5n": -0.005796185810672323,
+          "rate_difference_observed_minus_odd": 6.938893903907228e-18,
+          "physical_finite_difference_residual_5n": 5.097477527217022e-12,
+          "exchange_correlation": -0.9998327259419062,
+          "accepted_as_real_physical_mode": true,
+          "identity": 2,
+          "rank_at_state": 1,
+          "overlap_with_previous_identity": 0.9955187451868468
+        }
+      ],
+      "mode_assignment": {
+        "permutation": [
+          1,
+          0
+        ],
+        "overlaps": [
+          0.9881814258520882,
+          0.9955187451868468
+        ],
+        "overlap_matrix": [
+          [
+            0.0011240563092820336,
+            0.9881814258520882
+          ],
+          [
+            0.9955187451868468,
+            0.001437914139684427
+          ]
+        ],
+        "threshold": 0.9,
+        "accepted": true
+      },
+      "rates_by_identity": [
+        -0.008423856920840356,
+        -0.005796185810672316
+      ]
+    }
+  ],
+  "identity_rate_sequences": [
+    [
+      -0.00440958734135477,
+      -0.0052902018464298095,
+      -0.007717409094478822,
+      -0.008791397892225383,
+      -0.008812774447550242,
+      -0.008423856920840356
+    ],
+    [
+      -0.007195583373613368,
+      -0.007243423348823996,
+      -0.0071256082809177945,
+      -0.006751355389791658,
+      -0.006284052781221905,
+      -0.005796185810672316
+    ]
+  ],
+  "real_rate_sign_change_brackets": [],
+  "exchange_correlation_convention": "R u[i,j,k]=u[i,(-i-j)%N,(-k)%M]",
+  "exchange_correlation_by_rank": [
+    [
+      0.9999999999997733,
+      -0.9999999999990865
+    ],
+    [
+      0.9999999999949759,
+      -0.9999999999869398
+    ],
+    [
+      -0.9999999876790906,
+      0.9999999837520482
+    ],
+    [
+      -0.9999989998284077,
+      0.999997192919381
+    ],
+    [
+      -0.9999798672106681,
+      0.9999314310902501
+    ],
+    [
+      -0.9998327259419062,
+      0.9994472380125058
+    ]
+  ],
+  "exchange_sign_swap_verified": true,
+  "conclusion": "No identity-tracked inversion-odd rate changed sign across an adjacent accepted state pair; the finite sampled data do not support an inversion-breaking branch bracket.",
+  "limits": [
+    "Only the saved N31 seed and five corrected N45 target gains are tested.",
+    "3N and 5N residuals and 5N probes are finite-grid controls; no continuum claim follows.",
+    "The two returned odd modes are tracked by maximum-sum one-to-one assignment in the physical translation quotient, anchored on the first state.",
+    "Adjacent sign brackets are reported separately by identity and require finite rates and tracked overlap at least 0.9; no interpolation or root refinement is performed."
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; python tools/bressloff_positive_odd_extension.py --study-root . --work-dir Figure38-123/positive_odd_extension --out reports/bressloff-positive-odd-extension.json --pause-marker Figure38-122/PAUSE --pause-marker Figure38-123/PAUSE"
+}

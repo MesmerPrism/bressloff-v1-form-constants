@@ -1,0 +1,442 @@
+{
+  "format": "bressloff-angular-budget-459-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "assembled N279/N459 angular budget",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "benchmark": 0.001,
+  "denominator": "finer rate magnitude",
+  "rows": {
+    "279-120-first": {
+      "n": 279,
+      "m": 120,
+      "field_sha256": "23a44c057ff98cf63cbb6a6cb7c356afac8662cac198976f68b2a8801a9f9125",
+      "vector_sha256": "75b8eee49100352b8627455cc37086dccb32a165ef4e6afb787869e52254ca0b",
+      "vector": "Figure38-119/angular_modes_279/first-279.npy",
+      "rate": -3.879121155403453e-07,
+      "residual": 3.3221929411347783e-12,
+      "field": "Figure38-119/angular_279/m120-279.npy",
+      "transfer": {
+        "n": 279,
+        "m": 120,
+        "aperture_nodes": 2617,
+        "min_strip_width": 0.019200000000000002,
+        "max_imaginary_bound": 1.3999101386368202,
+        "max_field_l1": 2.1567513734875354,
+        "slope_floor": 0.0511403554298844,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9360832370305192,
+        "alias_10n": 6.585513924053941e-16,
+        "slope_operator_difference_3n_10n": 4.207347534094194e-10,
+        "slope_vector_difference_3n_10n": 7.527955314697917e-13,
+        "aperture_operator_bound": 8.410154948154123e-09,
+        "aperture_vector_bound": 2.076278172798102e-12,
+        "connectivity_norm_bound": 1.1999999999999997,
+        "integration_radius_only": 3.066457733510468e-12,
+        "original_metric_residual": 3.3221929411347783e-12,
+        "transferred_radius": 6.388650701977168e-12
+      },
+      "radius": 6.388650701977168e-12
+    },
+    "279-120-neighbor": {
+      "n": 279,
+      "m": 120,
+      "field_sha256": "23a44c057ff98cf63cbb6a6cb7c356afac8662cac198976f68b2a8801a9f9125",
+      "vector_sha256": "b52e205af30fbb62fbd407e3ee8b4c2467ca26392110b6c323064df94d752d1d",
+      "vector": "Figure38-119/angular_modes_279/neighbor-279.npy",
+      "rate": -2.1300198453921837e-06,
+      "residual": 2.6984186544762545e-12,
+      "field": "Figure38-119/angular_279/m120-279.npy",
+      "transfer": {
+        "n": 279,
+        "m": 120,
+        "aperture_nodes": 2617,
+        "min_strip_width": 0.019200000000000002,
+        "max_imaginary_bound": 1.3999101386368202,
+        "max_field_l1": 2.1567513734875354,
+        "slope_floor": 0.0511403554298844,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9362029773855233,
+        "alias_10n": 6.585513924053941e-16,
+        "slope_operator_difference_3n_10n": 4.207347534094194e-10,
+        "slope_vector_difference_3n_10n": 3.550256196919485e-13,
+        "aperture_operator_bound": 8.410154948154123e-09,
+        "aperture_vector_bound": 9.474946421638282e-13,
+        "connectivity_norm_bound": 1.1999999999999997,
+        "integration_radius_only": 1.4138970312130058e-12,
+        "original_metric_residual": 2.6984186544762545e-12,
+        "transferred_radius": 4.1123157078893465e-12
+      },
+      "radius": 4.1123157078893465e-12
+    },
+    "279-96-first": {
+      "n": 279,
+      "m": 96,
+      "rate": -3.879125745065437e-07,
+      "residual": 2.873081497297861e-13,
+      "radius": 3.383397437029598e-12,
+      "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+      "vector_sha256": "bdef38ad11891bb7877854c19addb73d0fca7db00d6dd7d39a3eb799ec8e2316"
+    },
+    "279-96-neighbor": {
+      "n": 279,
+      "m": 96,
+      "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd",
+      "vector_sha256": "1734ea34ff3dd8a1c86ca510361268455cc250fce802a01fee61e598b35adbc0",
+      "vector": "Figure38-117/neighbor_budget/neighbor-279-tight.npy",
+      "rate": -2.1300200636620303e-06,
+      "residual": 2.6292831069120683e-12,
+      "field": "Figure38-115/m96-279.npy",
+      "transfer": {
+        "n": 279,
+        "m": 96,
+        "aperture_nodes": 2617,
+        "min_strip_width": 0.019200000000000002,
+        "max_imaginary_bound": 1.3999101582540048,
+        "max_field_l1": 2.156302989481462,
+        "slope_floor": 0.05118504751266542,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9362029773321897,
+        "alias_10n": 6.570129201602108e-16,
+        "slope_operator_difference_3n_10n": 4.214625817710582e-10,
+        "slope_vector_difference_3n_10n": 3.5502596071750433e-13,
+        "aperture_operator_bound": 8.410154948154123e-09,
+        "aperture_vector_bound": 9.474946108610138e-13,
+        "connectivity_norm_bound": 1.2,
+        "integration_radius_only": 1.4138955207285406e-12,
+        "original_metric_residual": 2.6292831069120683e-12,
+        "transferred_radius": 4.043178649290411e-12
+      },
+      "radius": 4.043178649290411e-12
+    },
+    "459-96-first": {
+      "n": 459,
+      "m": 96,
+      "field_sha256": "6dfe90ff6f97613deb3012dccc2f3e7c71f9770a9bc7082f0a1efa4d0de58e2a",
+      "vector_sha256": "989521546b7db7f317fff85e051bb0d876286356854b0d9fd565e53ccfd4847e",
+      "vector": "Figure38-122/spatial_modes_459/first-459.npy",
+      "rate": -3.865233288991021e-07,
+      "residual": 3.0747872405644102e-12,
+      "field": "Figure38-122/spatial_459/m96-459.npy",
+      "transfer": {
+        "n": 459,
+        "m": 96,
+        "aperture_nodes": 4349,
+        "min_strip_width": 0.0126,
+        "max_imaginary_bound": 1.3998786483096106,
+        "max_field_l1": 2.2084538793431836,
+        "slope_floor": 0.04623398835235617,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9363099240242572,
+        "alias_10n": 2.3796889350876688e-17,
+        "slope_operator_difference_3n_10n": 6.563332675930988e-11,
+        "slope_vector_difference_3n_10n": 7.577596810848858e-14,
+        "aperture_operator_bound": 9.036837602438915e-09,
+        "aperture_vector_bound": 1.1364828658940199e-12,
+        "connectivity_norm_bound": 1.2,
+        "integration_radius_only": 1.2627217852402059e-12,
+        "original_metric_residual": 3.0747872405644102e-12,
+        "transferred_radius": 4.337509030169556e-12
+      },
+      "radius": 4.337509030169556e-12
+    },
+    "459-96-neighbor": {
+      "n": 459,
+      "m": 96,
+      "field_sha256": "6dfe90ff6f97613deb3012dccc2f3e7c71f9770a9bc7082f0a1efa4d0de58e2a",
+      "vector_sha256": "b2e4a041f8046c4f4a7cafb0f54d902e005f26eb196ce5e5419158694c84af72",
+      "vector": "Figure38-122/spatial_modes_459/neighbor-459.npy",
+      "rate": -2.1201060302900032e-06,
+      "residual": 2.8697519474673263e-12,
+      "field": "Figure38-122/spatial_459/m96-459.npy",
+      "transfer": {
+        "n": 459,
+        "m": 96,
+        "aperture_nodes": 4349,
+        "min_strip_width": 0.0126,
+        "max_imaginary_bound": 1.3998786483096106,
+        "max_field_l1": 2.2084538793431836,
+        "slope_floor": 0.04623398835235617,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9364933838061463,
+        "alias_10n": 2.3796889350876688e-17,
+        "slope_operator_difference_3n_10n": 6.563332675930988e-11,
+        "slope_vector_difference_3n_10n": 3.340104993690068e-14,
+        "aperture_operator_bound": 9.036837602438915e-09,
+        "aperture_vector_bound": 5.17131998791869e-13,
+        "connectivity_norm_bound": 1.2,
+        "integration_radius_only": 5.732019267844777e-13,
+        "original_metric_residual": 2.8697519474673263e-12,
+        "transferred_radius": 3.442953878325678e-12
+      },
+      "radius": 3.442953878325678e-12
+    },
+    "459-120-first": {
+      "n": 459,
+      "m": 120,
+      "field_sha256": "7066421607c4ec66b076052f5b0186f642b026ab7232e56f3f2dfa86e2dd1437",
+      "vector_sha256": "eb2876635159d0c37efcc72161916960c2732d95272451792254f9a432d374b7",
+      "vector": "Figure38-123/angular_modes_459/first-459.npy",
+      "rate": -3.865229094568434e-07,
+      "residual": 1.43369858464236e-12,
+      "field": "Figure38-123/angular_459/m120-459.npy",
+      "transfer": {
+        "n": 459,
+        "m": 120,
+        "aperture_nodes": 4349,
+        "min_strip_width": 0.0126,
+        "max_imaginary_bound": 1.39998153322335,
+        "max_field_l1": 2.208616084139231,
+        "slope_floor": 0.04621934266053666,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9363099240445121,
+        "alias_10n": 2.3796867036274018e-17,
+        "slope_operator_difference_3n_10n": 6.553054662438728e-11,
+        "slope_vector_difference_3n_10n": 7.577601220313525e-14,
+        "aperture_operator_bound": 9.036837602438915e-09,
+        "aperture_vector_bound": 1.1364832511084837e-12,
+        "connectivity_norm_bound": 1.1999999999999997,
+        "integration_radius_only": 1.2627222359196643e-12,
+        "original_metric_residual": 1.43369858464236e-12,
+        "transferred_radius": 2.6964208225947466e-12
+      },
+      "radius": 2.6964208225947466e-12
+    },
+    "459-120-neighbor": {
+      "n": 459,
+      "m": 120,
+      "field_sha256": "7066421607c4ec66b076052f5b0186f642b026ab7232e56f3f2dfa86e2dd1437",
+      "vector_sha256": "824879657eaab0eb04c733ab0cea6a1c17e71997c4a75ff57874a6682b46bd6e",
+      "vector": "Figure38-123/angular_modes_459/neighbor-459.npy",
+      "rate": -2.1201057576192284e-06,
+      "residual": 3.694252915296096e-12,
+      "field": "Figure38-123/angular_459/m120-459.npy",
+      "transfer": {
+        "n": 459,
+        "m": 120,
+        "aperture_nodes": 4349,
+        "min_strip_width": 0.0126,
+        "max_imaginary_bound": 1.39998153322335,
+        "max_field_l1": 2.208616084139231,
+        "slope_floor": 0.04621934266053666,
+        "slope_ceiling": 1.000100010001,
+        "metric_norm_sq": 0.9364933838672301,
+        "alias_10n": 2.3796867036274018e-17,
+        "slope_operator_difference_3n_10n": 6.553054662438728e-11,
+        "slope_vector_difference_3n_10n": 3.340262987650309e-14,
+        "aperture_operator_bound": 9.036837602438915e-09,
+        "aperture_vector_bound": 5.171321166428185e-13,
+        "connectivity_norm_bound": 1.1999999999999997,
+        "integration_radius_only": 5.732039981938478e-13,
+        "original_metric_residual": 3.694252915296096e-12,
+        "transferred_radius": 4.267456918727719e-12
+      },
+      "radius": 4.267456918727719e-12
+    }
+  },
+  "comparisons": {
+    "angular_279": {
+      "first": {
+        "axis": "angle",
+        "sampled": {
+          "relative": 1.183170568778753e-06,
+          "relative_interval": [
+            0.0,
+            1.0488205885038954e-05
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 1.183170568778753e-06,
+          "relative_interval": [
+            0.0,
+            2.637500203831088e-05
+          ],
+          "classification": "below"
+        }
+      },
+      "neighbor": {
+        "axis": "angle",
+        "sampled": {
+          "relative": 1.0247315165325019e-07,
+          "relative_interval": [
+            0.0,
+            2.6037215784434953e-06
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 1.0247315165325019e-07,
+          "relative_interval": [
+            0.0,
+            3.93131565827754e-06
+          ],
+          "classification": "below"
+        }
+      }
+    },
+    "angular_459": {
+      "first": {
+        "axis": "angle",
+        "sampled": {
+          "relative": 1.0851679122792495e-06,
+          "relative_interval": [
+            0.0,
+            1.274942892692518e-05
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 1.0851679122792495e-06,
+          "relative_interval": [
+            0.0,
+            1.928326607533223e-05
+          ],
+          "classification": "below"
+        }
+      },
+      "neighbor": {
+        "axis": "angle",
+        "sampled": {
+          "relative": 1.2861187413317246e-07,
+          "relative_interval": [
+            0.0,
+            3.224691752224437e-06
+          ],
+          "classification": "below"
+        },
+        "integrated": {
+          "relative": 1.2861187413317246e-07,
+          "relative_interval": [
+            0.0,
+            3.765424253954074e-06
+          ],
+          "classification": "below"
+        }
+      }
+    },
+    "spatial_96": {
+      "first": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.0035942089482630646,
+          "relative_interval": [
+            0.0035854821270525647,
+            0.0036029359083181306
+          ],
+          "classification": "above"
+        },
+        "integrated": {
+          "relative": 0.0035942089482630646,
+          "relative_interval": [
+            0.0035741935727716767,
+            0.0036142247729788056
+          ],
+          "classification": "above"
+        }
+      },
+      "neighbor": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.004676196959201615,
+          "relative_interval": [
+            0.004673596878338033,
+            0.004678797047104088
+          ],
+          "classification": "above"
+        },
+        "integrated": {
+          "relative": 0.004676196959201615,
+          "relative_interval": [
+            0.004672658353033984,
+            0.00467973557686233
+          ],
+          "classification": "above"
+        }
+      }
+    },
+    "spatial_120": {
+      "first": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.0035941105934809104,
+          "relative_interval": [
+            0.0035817930137958098,
+            0.003606428264543581
+          ],
+          "classification": "above"
+        },
+        "integrated": {
+          "relative": 0.0035941105934809104,
+          "relative_interval": [
+            0.003570581071449469,
+            0.0036176404438030395
+          ],
+          "classification": "above"
+        }
+      },
+      "neighbor": {
+        "axis": "space",
+        "sampled": {
+          "relative": 0.004676223220151219,
+          "relative_interval": [
+            0.004673199816470161,
+            0.0046792466343687665
+          ],
+          "classification": "above"
+        },
+        "integrated": {
+          "relative": 0.004676223220151219,
+          "relative_interval": [
+            0.004672261289822886,
+            0.004680185166429134
+          ],
+          "classification": "above"
+        }
+      }
+    }
+  },
+  "interactions": {
+    "first": {
+      "signed": -3.952393967665557e-14,
+      "interval": [
+        -1.6845501931447723e-11,
+        1.6766454052094412e-11
+      ],
+      "includes_zero": true,
+      "relative_abs_interval": [
+        0.0,
+        4.3582460537135856e-05
+      ]
+    },
+    "neighbor": {
+      "signed": 5.440092820663267e-14,
+      "interval": [
+        -1.581150422602652e-11,
+        1.5920306082439787e-11
+      ],
+      "includes_zero": true,
+      "relative_abs_interval": [
+        0.0,
+        7.509218854056354e-06
+      ]
+    }
+  },
+  "forecast": null,
+  "limits": [
+    "Only the two targeted modes are compared; no full-spectrum claim follows.",
+    "Intervals include residual and transfer integration uncertainty, not equilibrium or continuum error.",
+    "Signed interaction is a rectangular finite-resolution diagnostic; no forecast fitting is performed."
+  ],
+  "reproducible_cli": "python tools/bressloff_angular_budget_459.py --root . --out reports/bressloff-angular-budget-459.json"
+}

@@ -1,0 +1,813 @@
+{
+  "format": "bressloff-exchange-refinement-v1.23",
+  "study": "exchange_refinement",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded finite-cutoff positive-arm exchange diagnostic",
+  "public_claim_level": "finite-grid sampled evidence; no global symmetry or stability claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "kernel": "finite",
+  "bias": 0.01,
+  "orientations": 48,
+  "cutoffs": [
+    31,
+    37,
+    45
+  ],
+  "fixed_gain_policy": "same verified N31 excess gain for every N",
+  "exchange_definition": "R u[i,j,k] = u[i,(-i-j)%N,(-k)%M] after centered inverse FFT",
+  "input_sources": [
+    {
+      "alpha": 8.0,
+      "gain": 0.011553728575541886,
+      "path": "Figure38-117/positive_match/positive-match-alpha-8-n31.npy",
+      "sha256": "d53f8e39abd4a0766b4fd2e2f402565411e0fd0015e89d7f5aea02f89809e54c",
+      "shape": [
+        31,
+        31,
+        48
+      ]
+    },
+    {
+      "alpha": 10.0,
+      "gain": 0.017199455747998037,
+      "path": "Figure38-117/positive_match/positive-match-alpha-10-n31.npy",
+      "sha256": "7bc30b0d058fd57a69ce4e2eef12a453b9aeb95882fab7ce10c683a11917ddef",
+      "shape": [
+        31,
+        31,
+        48
+      ]
+    }
+  ],
+  "parent_defects": {
+    "growing_N31": 2.75e-05,
+    "decaying_N31": 5.52e-05
+  },
+  "states": [
+    {
+      "alpha": 8.0,
+      "gain": 0.011553728575541886,
+      "n": 31,
+      "field": {
+        "path": "Figure38-123/exchange_refinement/positive-alpha-8-N31.npy",
+        "sha256": "d53f8e39abd4a0766b4fd2e2f402565411e0fd0015e89d7f5aea02f89809e54c",
+        "shape": [
+          31,
+          31,
+          48
+        ]
+      },
+      "amplitudes_XYZ": [
+        [
+          0.07661754988386256,
+          1.3314589343189312e-17
+        ],
+        [
+          0.039029784022542514,
+          9.945025879620073e-18
+        ],
+        [
+          0.039029784024086356,
+          -4.640370255543925e-18
+        ]
+      ],
+      "product_magnitude": 0.00011671335569344626,
+      "residuals": {
+        "3": {
+          "stationary": 7.743805596760467e-15,
+          "independent": 7.688294445529209e-15
+        },
+        "5": {
+          "stationary": 7.632783294297951e-15,
+          "independent": 7.716050021144838e-15
+        }
+      },
+      "modes": [
+        {
+          "rank": 1,
+          "rate": 0.0020239427400674526,
+          "eigen_residual": 4.091145154589171e-15,
+          "padded_derivative_residual_5N": 4.12555579491355e-15,
+          "amplitude_projections_XYZ": [
+            [
+              -3.913536525235164e-12,
+              -1.7991062064414337e-19
+            ],
+            [
+              -0.0668489459989408,
+              -1.3362725964097444e-17
+            ],
+            [
+              0.06684894599869393,
+              -2.054470980359074e-17
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            4.139613832451423e-11,
+            0.7071067811878532,
+            0.7071067811852418
+          ],
+          "fourier_truncation_leakage_ratio": 1.7026837128737583e-06,
+          "exchange": {
+            "field_exchange_residual": 3.7359569521759277e-07,
+            "vector_even_residual": 1.9999999999986358,
+            "vector_odd_residual": 2.335683068490972e-06,
+            "commutator_residual": 2.3174082510879951e-07
+          },
+          "physical_shape": [
+            31,
+            31,
+            48
+          ]
+        },
+        {
+          "rank": 2,
+          "rate": -0.0029921590803080322,
+          "eigen_residual": 3.829523430298226e-12,
+          "padded_derivative_residual_5N": 3.829532596043806e-12,
+          "amplitude_projections_XYZ": [
+            [
+              0.05633601869637833,
+              1.6116140680042596e-17
+            ],
+            [
+              -0.057225826586896074,
+              -8.472045279831232e-18
+            ],
+            [
+              -0.057225826589334165,
+              1.6347196460401627e-17
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            0.5713187436542769,
+            0.5803425252041248,
+            0.5803425252288501
+          ],
+          "fourier_truncation_leakage_ratio": 2.6189934980224127e-06,
+          "exchange": {
+            "field_exchange_residual": 3.7359569521759277e-07,
+            "vector_even_residual": 3.2627421973682677e-06,
+            "vector_odd_residual": 1.9999999999973392,
+            "commutator_residual": 3.0921259272563627e-07
+          },
+          "physical_shape": [
+            31,
+            31,
+            48
+          ]
+        }
+      ],
+      "selected_mode_exchange_defects": {
+        "growing_original_vector_plus_residual": 2.335683068490972e-06,
+        "decaying_original_vector_minus_residual": 3.2627421973682677e-06
+      }
+    },
+    {
+      "alpha": 8.0,
+      "gain": 0.011553728575541886,
+      "n": 37,
+      "field": {
+        "path": "Figure38-123/exchange_refinement/positive-alpha-8-N37.npy",
+        "sha256": "92798887628b838d07b8b888befcb55c95134aea425e6c0ffd5c2a44e0b9d1ec",
+        "shape": [
+          37,
+          37,
+          48
+        ]
+      },
+      "amplitudes_XYZ": [
+        [
+          0.0766175498844175,
+          4.771228727692723e-18
+        ],
+        [
+          0.03902978402322939,
+          5.933624395062621e-18
+        ],
+        [
+          0.03902978402324478,
+          -6.3526274844633984e-18
+        ]
+      ],
+      "product_magnitude": 0.00011671335569382901,
+      "residuals": {
+        "3": {
+          "stationary": 1.2781442570997115e-14,
+          "independent": 1.2809198146612744e-14
+        },
+        "5": {
+          "stationary": 1.27675647831893e-14,
+          "independent": 1.2753686995381486e-14
+        }
+      },
+      "modes": [
+        {
+          "rank": 1,
+          "rate": 0.0020239427402015675,
+          "eigen_residual": 2.7708354822532395e-15,
+          "padded_derivative_residual_5N": 2.791969915835541e-15,
+          "amplitude_projections_XYZ": [
+            [
+              6.700152025869576e-14,
+              1.2581180213370872e-18
+            ],
+            [
+              0.06684894599891783,
+              3.946738777581516e-18
+            ],
+            [
+              -0.06684894599892785,
+              9.677619742288922e-18
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            7.087206630579853e-13,
+            0.7071067811864945,
+            0.7071067811866005
+          ],
+          "fourier_truncation_leakage_ratio": 2.1555406967939855e-07,
+          "exchange": {
+            "field_exchange_residual": 3.7550165676674126e-08,
+            "vector_even_residual": 1.9999999999999778,
+            "vector_odd_residual": 3.0432439838367885e-07,
+            "commutator_residual": 3.033731179451285e-08
+          },
+          "physical_shape": [
+            37,
+            37,
+            48
+          ]
+        },
+        {
+          "rank": 2,
+          "rate": -0.0029921590801934572,
+          "eigen_residual": 2.2570654717748495e-12,
+          "padded_derivative_residual_5N": 2.2570796675136803e-12,
+          "amplitude_projections_XYZ": [
+            [
+              -0.05633601869773817,
+              -5.379459018758367e-18
+            ],
+            [
+              0.05722582658307651,
+              6.825695488625567e-18
+            ],
+            [
+              0.0572258265813545,
+              -1.1975378619648024e-17
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            0.5713187437032404,
+            0.5803425252011181,
+            0.5803425251836547
+          ],
+          "fourier_truncation_leakage_ratio": 3.4089023631149206e-07,
+          "exchange": {
+            "field_exchange_residual": 3.7550165676674126e-08,
+            "vector_even_residual": 5.361319253993257e-07,
+            "vector_odd_residual": 1.9999999999999278,
+            "commutator_residual": 4.98490214523649e-08
+          },
+          "physical_shape": [
+            37,
+            37,
+            48
+          ]
+        }
+      ],
+      "rate_changes_relative_to_N31": [
+        6.626419745958288e-11,
+        3.829175290022383e-11
+      ],
+      "adjacent_overlap_with_N31_fourier_padding": [
+        0.9999999999985647,
+        0.9999999999961473
+      ],
+      "selected_mode_exchange_defects": {
+        "growing_original_vector_plus_residual": 3.0432439838367885e-07,
+        "decaying_original_vector_minus_residual": 5.361319253993257e-07
+      }
+    },
+    {
+      "alpha": 8.0,
+      "gain": 0.011553728575541886,
+      "n": 45,
+      "field": {
+        "path": "Figure38-123/exchange_refinement/positive-alpha-8-N45.npy",
+        "sha256": "0ac4b99f71a8371cf463521ae13948e23009ccbbf61deffe71445cb5b691238e",
+        "shape": [
+          45,
+          45,
+          48
+        ]
+      },
+      "amplitudes_XYZ": [
+        [
+          0.07661754988442308,
+          1.900628717053766e-17
+        ],
+        [
+          0.039029784023240886,
+          1.0745862361803984e-17
+        ],
+        [
+          0.03902978402323424,
+          -1.0087952421285374e-17
+        ]
+      ],
+      "product_magnitude": 0.00011671335569384038,
+      "residuals": {
+        "3": {
+          "stationary": 6.300515664747763e-15,
+          "independent": 6.328271240363392e-15
+        },
+        "5": {
+          "stationary": 6.342149028171207e-15,
+          "independent": 6.314393452555578e-15
+        }
+      },
+      "modes": [
+        {
+          "rank": 1,
+          "rate": 0.0020239427402062304,
+          "eigen_residual": 4.721906621126444e-15,
+          "padded_derivative_residual_5N": 4.508078547104667e-15,
+          "amplitude_projections_XYZ": [
+            [
+              5.025161813871467e-15,
+              -1.1170762531722255e-18
+            ],
+            [
+              0.06684894599891214,
+              2.9971452845847848e-18
+            ],
+            [
+              -0.06684894599893296,
+              2.1930331350620378e-17
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            5.315455658793245e-14,
+            0.7071067811864374,
+            0.7071067811866577
+          ],
+          "fourier_truncation_leakage_ratio": 1.3958045046534514e-08,
+          "exchange": {
+            "field_exchange_residual": 2.234086595865783e-09,
+            "vector_even_residual": 2.0000000000000004,
+            "vector_odd_residual": 1.9498435898410217e-08,
+            "commutator_residual": 1.9606018190393264e-09
+          },
+          "physical_shape": [
+            45,
+            45,
+            48
+          ]
+        },
+        {
+          "rank": 2,
+          "rate": -0.0029921590802006737,
+          "eigen_residual": 7.285255568489878e-13,
+          "padded_derivative_residual_5N": 7.285353358218998e-13,
+          "amplitude_projections_XYZ": [
+            [
+              -0.056336018695335735,
+              -6.889779099319902e-18
+            ],
+            [
+              0.057225826584862804,
+              8.699031435746083e-18
+            ],
+            [
+              0.057225826584322466,
+              -1.615534409495701e-17
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            0.5713187436708431,
+            0.5803425252110729,
+            0.5803425252055932
+          ],
+          "fourier_truncation_leakage_ratio": 2.29233677685569e-08,
+          "exchange": {
+            "field_exchange_residual": 2.234086595865783e-09,
+            "vector_even_residual": 3.094743275679639e-08,
+            "vector_odd_residual": 2.0000000000000004,
+            "commutator_residual": 2.980861738321903e-09
+          },
+          "physical_shape": [
+            45,
+            45,
+            48
+          ]
+        }
+      ],
+      "rate_changes_relative_to_N31": [
+        6.856808511960149e-11,
+        3.587996613809733e-11
+      ],
+      "adjacent_overlap_with_N31_fourier_padding": [
+        0.9999999999985221,
+        0.9999999999960344
+      ],
+      "adjacent_overlap_N37_to_N45_fourier_padding": [
+        0.999999999999977,
+        0.9999999999999374
+      ],
+      "selected_mode_exchange_defects": {
+        "growing_original_vector_plus_residual": 1.9498435898410217e-08,
+        "decaying_original_vector_minus_residual": 3.094743275679639e-08
+      }
+    },
+    {
+      "alpha": 10.0,
+      "gain": 0.017199455747998037,
+      "n": 31,
+      "field": {
+        "path": "Figure38-123/exchange_refinement/positive-alpha-10-N31.npy",
+        "sha256": "7bc30b0d058fd57a69ce4e2eef12a453b9aeb95882fab7ce10c683a11917ddef",
+        "shape": [
+          31,
+          31,
+          48
+        ]
+      },
+      "amplitudes_XYZ": [
+        [
+          0.09439873772126053,
+          1.588027123759275e-17
+        ],
+        [
+          0.048509326913384374,
+          7.591145117212418e-18
+        ],
+        [
+          0.04850932703953075,
+          -1.4200303167898942e-17
+        ]
+      ],
+      "product_magnitude": 0.00022213484313283823,
+      "residuals": {
+        "3": {
+          "stationary": 4.884981308350689e-15,
+          "independent": 4.954370247389761e-15
+        },
+        "5": {
+          "stationary": 4.8780424144467815e-15,
+          "independent": 4.954370247389761e-15
+        }
+      },
+      "modes": [
+        {
+          "rank": 1,
+          "rate": 0.0026582056748214455,
+          "eigen_residual": 1.2559153261817463e-15,
+          "padded_derivative_residual_5N": 1.2991063980866786e-15,
+          "amplitude_projections_XYZ": [
+            [
+              -2.2297587002013135e-10,
+              -6.113350855332765e-19
+            ],
+            [
+              -0.06571749210174678,
+              -4.303413909187001e-18
+            ],
+            [
+              0.06571749209664197,
+              -1.709812774656849e-17
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            2.399174781262505e-09,
+            0.7071067812140108,
+            0.7071067811590842
+          ],
+          "fourier_truncation_leakage_ratio": 2.0226668185667206e-05,
+          "exchange": {
+            "field_exchange_residual": 3.994120994016814e-06,
+            "vector_even_residual": 1.999999999810935,
+            "vector_odd_residual": 2.7500178975886294e-05,
+            "commutator_residual": 2.759784613740659e-06
+          },
+          "physical_shape": [
+            31,
+            31,
+            48
+          ]
+        },
+        {
+          "rank": 2,
+          "rate": -0.004854899215305908,
+          "eigen_residual": 8.333561867731322e-12,
+          "padded_derivative_residual_5N": 8.333543122484377e-12,
+          "amplitude_projections_XYZ": [
+            [
+              0.053995743948999954,
+              8.37577203801497e-18
+            ],
+            [
+              -0.055531098207032434,
+              -8.568318521647496e-18
+            ],
+            [
+              -0.055531098132349466,
+              1.8070487488912753e-17
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            0.5665603280785728,
+            0.5826703165430216,
+            0.5826703157593967
+          ],
+          "fourier_truncation_leakage_ratio": 4.10311393038363e-05,
+          "exchange": {
+            "field_exchange_residual": 3.994120994016814e-06,
+            "vector_even_residual": 5.5190368868518756e-05,
+            "vector_odd_residual": 1.999999999238506,
+            "commutator_residual": 5.067757791714956e-06
+          },
+          "physical_shape": [
+            31,
+            31,
+            48
+          ]
+        }
+      ],
+      "selected_mode_exchange_defects": {
+        "growing_original_vector_plus_residual": 2.7500178975886294e-05,
+        "decaying_original_vector_minus_residual": 5.5190368868518756e-05
+      }
+    },
+    {
+      "alpha": 10.0,
+      "gain": 0.017199455747998037,
+      "n": 37,
+      "field": {
+        "path": "Figure38-123/exchange_refinement/positive-alpha-10-N37.npy",
+        "sha256": "4bd7bcbde88257e8ed2c53b5905c1cd25ca2c81e910b75cb6a83b44a0b0606ff",
+        "shape": [
+          37,
+          37,
+          48
+        ]
+      },
+      "amplitudes_XYZ": [
+        [
+          0.09439873777757926,
+          1.724670780888361e-17
+        ],
+        [
+          0.04850932696246914,
+          -2.270726419978406e-18
+        ],
+        [
+          0.04850932696687592,
+          -1.1218469812988556e-17
+        ]
+      ],
+      "product_magnitude": 0.00022213484315743243,
+      "residuals": {
+        "3": {
+          "stationary": 2.8796409701214998e-15,
+          "independent": 2.824129818890242e-15
+        },
+        "5": {
+          "stationary": 2.9073965457371287e-15,
+          "independent": 2.8380076066980564e-15
+        }
+      },
+      "modes": [
+        {
+          "rank": 1,
+          "rate": 0.002658205679642256,
+          "eigen_residual": 1.6809129225128557e-15,
+          "padded_derivative_residual_5N": 1.698707703584976e-15,
+          "amplitude_projections_XYZ": [
+            [
+              9.147681010993025e-12,
+              -1.2840417255830273e-18
+            ],
+            [
+              0.06571749207782819,
+              1.4273137497007124e-17
+            ],
+            [
+              -0.06571749207822912,
+              1.1029242611323687e-17
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            9.842717776455169e-11,
+            0.7071067811843906,
+            0.7071067811887046
+          ],
+          "fourier_truncation_leakage_ratio": 3.982988379770768e-06,
+          "exchange": {
+            "field_exchange_residual": 6.488444740649904e-07,
+            "vector_even_residual": 1.9999999999921936,
+            "vector_odd_residual": 5.5876458771260495e-06,
+            "commutator_residual": 5.627913993144169e-07
+          },
+          "physical_shape": [
+            37,
+            37,
+            48
+          ]
+        },
+        {
+          "rank": 2,
+          "rate": -0.004854899178622363,
+          "eigen_residual": 1.329891131592036e-12,
+          "padded_derivative_residual_5N": 1.3298963199927614e-12,
+          "amplitude_projections_XYZ": [
+            [
+              0.05399574376490572,
+              8.515224074919024e-18
+            ],
+            [
+              -0.05553109787463315,
+              -8.893678478248758e-18
+            ],
+            [
+              -0.0555310978735384,
+              1.3827101950225653e-17
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            0.5665603288148172,
+            0.5826703157990084,
+            0.5826703157875216
+          ],
+          "fourier_truncation_leakage_ratio": 8.493942888974392e-06,
+          "exchange": {
+            "field_exchange_residual": 6.488444740649904e-07,
+            "vector_even_residual": 1.3749139138541226e-05,
+            "vector_odd_residual": 1.99999999995274,
+            "commutator_residual": 1.2506466056365022e-06
+          },
+          "physical_shape": [
+            37,
+            37,
+            48
+          ]
+        }
+      ],
+      "rate_changes_relative_to_N31": [
+        1.8135580941648443e-09,
+        7.55598488528935e-09
+      ],
+      "adjacent_overlap_with_N31_fourier_padding": [
+        0.9999999997976561,
+        0.9999999990525055
+      ],
+      "selected_mode_exchange_defects": {
+        "growing_original_vector_plus_residual": 5.5876458771260495e-06,
+        "decaying_original_vector_minus_residual": 1.3749139138541226e-05
+      }
+    },
+    {
+      "alpha": 10.0,
+      "gain": 0.017199455747998037,
+      "n": 45,
+      "field": {
+        "path": "Figure38-123/exchange_refinement/positive-alpha-10-N45.npy",
+        "sha256": "b9e6dbe16957b7411b81748a8ec4b8f4541ef87dc93f67c20679323e28b8da5e",
+        "shape": [
+          45,
+          45,
+          48
+        ]
+      },
+      "amplitudes_XYZ": [
+        [
+          0.09439873777951813,
+          1.513192863192806e-17
+        ],
+        [
+          0.04850932696431948,
+          4.020560747613736e-18
+        ],
+        [
+          0.0485093269643418,
+          -5.555683942157162e-18
+        ]
+      ],
+      "product_magnitude": 0.00022213484315886372,
+      "residuals": {
+        "3": {
+          "stationary": 2.9559688030644793e-15,
+          "independent": 2.9559688030644793e-15
+        },
+        "5": {
+          "stationary": 2.9282132274488504e-15,
+          "independent": 2.914335439641036e-15
+        }
+      },
+      "modes": [
+        {
+          "rank": 1,
+          "rate": 0.0026582056798483134,
+          "eigen_residual": 3.708321389129413e-15,
+          "padded_derivative_residual_5N": 3.4943841730516487e-15,
+          "amplitude_projections_XYZ": [
+            [
+              1.2272666650655077e-13,
+              -8.623645921728326e-19
+            ],
+            [
+              0.06571749207703868,
+              1.1513423959075699e-17
+            ],
+            [
+              -0.06571749207705567,
+              1.6374647408463215e-17
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            1.3205138446184544e-12,
+            0.7071067811864562,
+            0.7071067811866389
+          ],
+          "fourier_truncation_leakage_ratio": 4.796056279453008e-07,
+          "exchange": {
+            "field_exchange_residual": 7.185847916963766e-08,
+            "vector_even_residual": 1.9999999999998894,
+            "vector_odd_residual": 6.662335345886691e-07,
+            "commutator_residual": 6.764964417897146e-08
+          },
+          "physical_shape": [
+            45,
+            45,
+            48
+          ]
+        },
+        {
+          "rank": 2,
+          "rate": -0.004854899177036187,
+          "eigen_residual": 1.9301686353402145e-12,
+          "padded_derivative_residual_5N": 1.93015649310375e-12,
+          "amplitude_projections_XYZ": [
+            [
+              -0.05399574375727175,
+              -1.1714451996456385e-17
+            ],
+            [
+              0.05553109786199631,
+              9.576244689770899e-18
+            ],
+            [
+              0.055531097858578876,
+              -1.542433304993633e-17
+            ]
+          ],
+          "normalized_XYZ_projection_magnitudes": [
+            0.5665603288560168,
+            0.5826703157911637,
+            0.5826703157553056
+          ],
+          "fourier_truncation_leakage_ratio": 1.0726473325355915e-06,
+          "exchange": {
+            "field_exchange_residual": 7.185847916963766e-08,
+            "vector_even_residual": 1.505027764031343e-06,
+            "vector_odd_residual": 1.9999999999994331,
+            "commutator_residual": 1.4102816109494714e-07
+          },
+          "physical_shape": [
+            45,
+            45,
+            48
+          ]
+        }
+      ],
+      "rate_changes_relative_to_N31": [
+        1.891075569701898e-09,
+        7.882701376186067e-09
+      ],
+      "adjacent_overlap_with_N31_fourier_padding": [
+        0.9999999997834614,
+        0.9999999989803278
+      ],
+      "adjacent_overlap_N37_to_N45_fourier_padding": [
+        0.9999999999920031,
+        0.9999999999600652
+      ],
+      "selected_mode_exchange_defects": {
+        "growing_original_vector_plus_residual": 6.662335345886691e-07,
+        "decaying_original_vector_minus_residual": 1.505027764031343e-06
+      }
+    }
+  ],
+  "conclusion": "This is a finite sampled refinement of two positive-arm gains; it does not establish a global exchange symmetry, branch connection, or stability theorem.",
+  "limits": [
+    "Only verified alpha=8 and 10 N31 fields were used.",
+    "N37 and N45 are fixed-gain corrections, not independent gain fits.",
+    "The two leading inversion-even modes are tracked by local rate order; no global mode identity is asserted.",
+    "Exchange defects can reflect finite cutoff, centered FFT convention, or mode conditioning; reported reductions are diagnostic only."
+  ],
+  "reproducible_cli": "python tools/bressloff_exchange_refinement.py --input-base . --repo-tools tools --positive-even-report reports/bressloff-positive-even.json --out-dir Figure38-123/exchange_refinement --out reports/bressloff-exchange-refinement.json --status Figure38-123/exchange_refinement/status.txt --pause-marker Figure38-123/PAUSE"
+}

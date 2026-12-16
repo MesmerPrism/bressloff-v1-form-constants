@@ -1,0 +1,2489 @@
+{
+  "format": "bressloff-shape-exchange-v3",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded N25 X<Y continuation and archived junction-control exchange diagnostic",
+  "public_claim_level": "finite-grid local diagnostic; no global branch connection claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "kernel": "finite",
+  "kind": "even",
+  "n": 25,
+  "m": 48,
+  "bias": 0.01,
+  "excess_convention": "mu / mu_c - 1",
+  "exchange_operator": "u[i,(-i-j)%n,(-k)%M] via roll(u[...,::-1],1,axis=-1)",
+  "source_inputs": {
+    "junction_report": "reports/bressloff-hexagon-junction.json",
+    "junction_report_sha256": "56132e173fa2dafbfd71abff9d942106813350eede0e5d660c31f09dc0a55d17",
+    "fold_report": "reports/bressloff-fold-refinement.json",
+    "fold_report_sha256": "f62e35e753c1dabad9b93f8f63f31b6bded84aa9e57caa5748290a63f27df514",
+    "fold_seed": {
+      "path": "Figure38-121/fold_refinement/root-n25.npy",
+      "sha256": "9201f897b652428895866f16137ca761af506365c4c2e31ad254abab1e556eaa",
+      "shape": [
+        25,
+        25,
+        48
+      ],
+      "dtype": "float64"
+    },
+    "fold_seed_excess": 0.0006404938980199391,
+    "junction_controls": [
+      {
+        "ratio": 0.995,
+        "field_path": "Figure38-122/hexagon_junction/branch-r0.995-n25.npy",
+        "field_sha256": "7109a87bcf4a0253629b6d1c1cc2cf1a2528137f0cbd335ddaa877e956c4d5b5"
+      },
+      {
+        "ratio": 0.9975,
+        "field_path": "Figure38-122/hexagon_junction/branch-r0.9975-n25.npy",
+        "field_sha256": "4d1e0e569ab959dcf3449eebb8de067aff4ab5d10a26048b1becb00a123033a8"
+      },
+      {
+        "ratio": 1.0025,
+        "field_path": "Figure38-122/hexagon_junction/branch-r1.0025-n25.npy",
+        "field_sha256": "d6300bc97a9c44da09bfa6c8562ddef0406a86e45e27e8cfa63ec3ce1ba77843"
+      },
+      {
+        "ratio": 1.005,
+        "field_path": "Figure38-122/hexagon_junction/branch-r1.005-n25.npy",
+        "field_sha256": "2451a38f326003e16a5b56d82758e921ac572583cd187be0f58afcdd7f29a8f7"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "ratio_target": 0.6794,
+      "excess": 0.0006404939851114065,
+      "stationary": {
+        "x": 0.00907181951289272,
+        "y": 0.013352692836226462,
+        "z": 0.013352692836110246,
+        "ratio": 0.6793999999999955,
+        "residual_3n": 7.632783294297951e-17,
+        "residual_5n": 8.326672684688674e-17,
+        "reflection_field_relative": 7.841721011526746e-12
+      },
+      "leading_shape_modes": [
+        {
+          "rate": -6.619653005744721e-09,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.224506657189707e-16,
+          "jacobian_residual_5n": 5.172986772264856e-16,
+          "finite_difference_residual_5n": 3.1600505529076905e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 3.9032179729743484e-11,
+          "exchange_odd_residual": 2.0000000000000004,
+          "selected_parity_residual": 3.9032179729743484e-11,
+          "parity_margin": 1.9999999999609683,
+          "difference_share": 0.9712552663100954,
+          "amplitude_projection_normalized": [
+            0.8983698646053755,
+            -0.31058942862868544,
+            -0.3105894286562665
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 8.996876656136178e-13
+        },
+        {
+          "rate": -1.5776053630932577e-05,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.717504084114505e-16,
+          "jacobian_residual_5n": 4.927870788294879e-16,
+          "finite_difference_residual_5n": 3.2713678225628286e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 4.0978806259552124e-11,
+          "selected_parity_residual": 4.0978806259552124e-11,
+          "parity_margin": 1.9999999999590212,
+          "difference_share": 0.9976358336903449,
+          "amplitude_projection_normalized": [
+            -1.9809802444009973e-11,
+            0.7071067811902244,
+            -0.7071067811828708
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.050237011749664e-12
+        }
+      ],
+      "shape_pair_overlap": 5.702226885118122e-13,
+      "all_inversion_even_modes": [
+        {
+          "rate": -6.619653005744721e-09,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.224506657189707e-16,
+          "jacobian_residual_5n": 5.172986772264856e-16,
+          "finite_difference_residual_5n": 3.1600505529076905e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 3.9032179729743484e-11,
+          "exchange_odd_residual": 2.0000000000000004,
+          "selected_parity_residual": 3.9032179729743484e-11,
+          "parity_margin": 1.9999999999609683,
+          "difference_share": 0.9712552663100954,
+          "amplitude_projection_normalized": [
+            0.8983698646053755,
+            -0.31058942862868544,
+            -0.3105894286562665
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 8.996876656136178e-13
+        },
+        {
+          "rate": -1.5776053630932577e-05,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.717504084114505e-16,
+          "jacobian_residual_5n": 4.927870788294879e-16,
+          "finite_difference_residual_5n": 3.2713678225628286e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 4.0978806259552124e-11,
+          "selected_parity_residual": 4.0978806259552124e-11,
+          "parity_margin": 1.9999999999590212,
+          "difference_share": 0.9976358336903449,
+          "amplitude_projection_normalized": [
+            -1.9809802444009973e-11,
+            0.7071067811902244,
+            -0.7071067811828708
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.050237011749664e-12
+        },
+        {
+          "rate": -0.0012686073124871142,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.429128632303865e-16,
+          "jacobian_residual_5n": 5.428882729882577e-16,
+          "finite_difference_residual_5n": 2.8175697043646903e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 8.405043073261268e-12,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 8.405043073261268e-12,
+          "parity_margin": 1.999999999991595,
+          "difference_share": 0.025062717637636706,
+          "amplitude_projection_normalized": [
+            0.44068770718220457,
+            0.6347418155225371,
+            0.6347418155168643
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.56810502177313e-12
+        },
+        {
+          "rate": -0.007222791367348018,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.842529762014598e-16,
+          "jacobian_residual_5n": 5.782380994421193e-16,
+          "finite_difference_residual_5n": 3.1872694032337072e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0000000000000004,
+          "exchange_odd_residual": 7.053472005155052e-12,
+          "selected_parity_residual": 7.053472005155052e-12,
+          "parity_margin": 1.999999999992947,
+          "difference_share": 8.235652717961983e-05,
+          "amplitude_projection_normalized": [
+            -1.386184911333086e-11,
+            -0.7071067811785144,
+            0.7071067811945807
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.4231271017595512e-13
+        },
+        {
+          "rate": -0.007639370051478086,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.330571944437167e-16,
+          "jacobian_residual_5n": 5.373878403738952e-16,
+          "finite_difference_residual_5n": 2.892506635126308e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 1.0549712927911017e-11,
+          "selected_parity_residual": 1.0549712927911017e-11,
+          "parity_margin": 1.9999999999894502,
+          "difference_share": 0.0022263007492946537,
+          "amplitude_projection_normalized": [
+            4.477955571173964e-12,
+            0.7071067811945855,
+            -0.7071067811785096
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.5410000104404513e-12
+        },
+        {
+          "rate": -0.007677202522689742,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.743390775508658e-16,
+          "jacobian_residual_5n": 5.592789988231847e-16,
+          "finite_difference_residual_5n": 3.1452446322146968e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.2866267901686732e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.2866267901686732e-11,
+          "parity_margin": 1.9999999999871336,
+          "difference_share": 0.0036052064372824096,
+          "amplitude_projection_normalized": [
+            0.5822303367013301,
+            -0.5748947012344713,
+            -0.5748947012429179
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 9.346517681438661e-13
+        },
+        {
+          "rate": -0.022739181897030027,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 7.737151209139808e-16,
+          "jacobian_residual_5n": 7.620903306060865e-16,
+          "finite_difference_residual_5n": 3.3757857108805253e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 2.0656122081829293e-10,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 2.0656122081829293e-10,
+          "parity_margin": 1.9999999997934388,
+          "difference_share": 1.4282933174314599e-05,
+          "amplitude_projection_normalized": [
+            0.9794565125883119,
+            0.14259197019816947,
+            0.14259197026251633
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.3157679885108902e-12
+        },
+        {
+          "rate": -0.022741548967061282,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 1.1730299332361485e-15,
+          "jacobian_residual_5n": 1.1755956869037878e-15,
+          "finite_difference_residual_5n": 3.4488338088878956e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 2.0964671966288579e-10,
+          "selected_parity_residual": 2.0964671966288579e-10,
+          "parity_margin": 1.9999999997903533,
+          "difference_share": 9.328229759128955e-06,
+          "amplitude_projection_normalized": [
+            -1.8945707765429467e-10,
+            -0.7071067812451007,
+            0.7071067811279944
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.2084537384002523e-12
+        }
+      ],
+      "per_vector_reflection_checks": [
+        {
+          "parity": "even",
+          "rate": -6.619653005744721e-09,
+          "commutator_relative": 1.1323655100375801e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 8.996876656136178e-13
+        },
+        {
+          "parity": "odd",
+          "rate": -1.5776053630932577e-05,
+          "commutator_relative": 1.3319808279456358e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.050237011749664e-12
+        }
+      ],
+      "growing_direction": "neither measured shape grows",
+      "degeneracy_note": "Modes are matched by exchange parity; no rank-only label is used.",
+      "field": {
+        "path": "Figure38-123/shape_exchange/shapes/shape-ratio-0.679400-n25.npy",
+        "sha256": "7083c90f01e5aa81dd51f767f618982603dd856286b6587977569004327a2d42",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_kind": "continuation",
+      "adjacent_cosine_by_parity": {}
+    },
+    {
+      "ratio_target": 0.679739,
+      "excess": 0.0006404938979119827,
+      "stationary": {
+        "x": 0.009075483948266488,
+        "y": 0.01335142451485886,
+        "z": 0.013351424514743795,
+        "ratio": 0.6797389999999962,
+        "residual_3n": 8.326672684688674e-17,
+        "residual_5n": 8.326672684688674e-17,
+        "reflection_field_relative": 7.77913685819805e-12
+      },
+      "leading_shape_modes": [
+        {
+          "rate": 7.001713735976792e-12,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.454082879690131e-16,
+          "jacobian_residual_5n": 5.408328132790756e-16,
+          "finite_difference_residual_5n": 3.310364658243099e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 4.273779727993103e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 4.273779727993103e-11,
+          "parity_margin": 1.9999999999572622,
+          "difference_share": 0.9713134398335548,
+          "amplitude_projection_normalized": [
+            0.898287539478655,
+            -0.31070846174397565,
+            -0.3107084617741785
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 9.004719407456898e-13
+        },
+        {
+          "rate": -1.5759472951550867e-05,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.9271358304909725e-16,
+          "jacobian_residual_5n": 5.98125648224712e-16,
+          "finite_difference_residual_5n": 3.3004317251041134e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 4.2605126818565255e-11,
+          "selected_parity_residual": 4.2605126818565255e-11,
+          "parity_margin": 1.999999999957395,
+          "difference_share": 0.997634754665011,
+          "amplitude_projection_normalized": [
+            -2.0528220139172213e-11,
+            0.7071067811905467,
+            -0.7071067811825482
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.0514297204083486e-12
+        }
+      ],
+      "shape_pair_overlap": 4.365726530286551e-13,
+      "all_inversion_even_modes": [
+        {
+          "rate": 7.001713735976792e-12,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.454082879690131e-16,
+          "jacobian_residual_5n": 5.408328132790756e-16,
+          "finite_difference_residual_5n": 3.310364658243099e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 4.273779727993103e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 4.273779727993103e-11,
+          "parity_margin": 1.9999999999572622,
+          "difference_share": 0.9713134398335548,
+          "amplitude_projection_normalized": [
+            0.898287539478655,
+            -0.31070846174397565,
+            -0.3107084617741785
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 9.004719407456898e-13
+        },
+        {
+          "rate": -1.5759472951550867e-05,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.9271358304909725e-16,
+          "jacobian_residual_5n": 5.98125648224712e-16,
+          "finite_difference_residual_5n": 3.3004317251041134e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 4.2605126818565255e-11,
+          "selected_parity_residual": 4.2605126818565255e-11,
+          "parity_margin": 1.999999999957395,
+          "difference_share": 0.997634754665011,
+          "amplitude_projection_normalized": [
+            -2.0528220139172213e-11,
+            0.7071067811905467,
+            -0.7071067811825482
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.0514297204083486e-12
+        },
+        {
+          "rate": -0.0012686168687718585,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.176499258840204e-16,
+          "jacobian_residual_5n": 5.177033431658806e-16,
+          "finite_difference_residual_5n": 2.8995573167812477e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 8.214369701684114e-12,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 8.214369701684114e-12,
+          "parity_margin": 1.9999999999917857,
+          "difference_share": 0.025004769825955984,
+          "amplitude_projection_normalized": [
+            0.4408544626432629,
+            0.63468391454902,
+            0.6346839145434933
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.5700672871398146e-12
+        },
+        {
+          "rate": -0.007222789474792146,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.052314487195637e-16,
+          "jacobian_residual_5n": 5.091408789604715e-16,
+          "finite_difference_residual_5n": 2.9336206492196647e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0000000000000004,
+          "exchange_odd_residual": 6.955817604252568e-12,
+          "selected_parity_residual": 6.955817604252568e-12,
+          "parity_margin": 1.9999999999930447,
+          "difference_share": 8.216254787387146e-05,
+          "amplitude_projection_normalized": [
+            1.426951012203641e-11,
+            0.7071067811794236,
+            -0.7071067811936714
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.4251973212541652e-13
+        },
+        {
+          "rate": -0.007639388927351868,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.212185039871323e-16,
+          "jacobian_residual_5n": 5.100929989129797e-16,
+          "finite_difference_residual_5n": 3.048973125423089e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 1.0928736670182279e-11,
+          "selected_parity_residual": 1.0928736670182279e-11,
+          "parity_margin": 1.9999999999890712,
+          "difference_share": 0.0022275847324451006,
+          "amplitude_projection_normalized": [
+            -4.165832847261116e-12,
+            -0.7071067811945295,
+            0.7071067811785655
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.5428317674081299e-12
+        },
+        {
+          "rate": -0.007677174496306828,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.340368298254414e-16,
+          "jacobian_residual_5n": 5.394127736575313e-16,
+          "finite_difference_residual_5n": 2.8984488837967684e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.2811551892723996e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.2811551892723996e-11,
+          "parity_margin": 1.9999999999871885,
+          "difference_share": 0.003605031244331015,
+          "amplitude_projection_normalized": [
+            -0.5825118689115398,
+            0.5747520868024196,
+            0.5747520868108691
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 9.356908851583847e-13
+        },
+        {
+          "rate": -0.022739172716243327,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 1.2124427791968954e-14,
+          "jacobian_residual_5n": 1.2128651392325366e-14,
+          "finite_difference_residual_5n": 1.2541659210645437e-14,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.4576572996763525e-10,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.4576572996763525e-10,
+          "parity_margin": 1.9999999998542344,
+          "difference_share": 1.4246213490808638e-05,
+          "amplitude_projection_normalized": [
+            0.9794292573849133,
+            0.1426855454605563,
+            0.14268554550150042
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.3194492891913894e-12
+        },
+        {
+          "rate": -0.022741543229056357,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 3.0294212641989995e-14,
+          "jacobian_residual_5n": 3.0286034404787834e-14,
+          "finite_difference_residual_5n": 3.039681133286345e-14,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 1.4014215597712414e-10,
+          "selected_parity_residual": 1.4014215597712414e-10,
+          "parity_margin": 1.9999999998598579,
+          "difference_share": 9.30906374966066e-06,
+          "amplitude_projection_normalized": [
+            -1.2792496434281454e-10,
+            -0.7071067812357384,
+            0.7071067811373566
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.209665616616308e-12
+        }
+      ],
+      "per_vector_reflection_checks": [
+        {
+          "parity": "even",
+          "rate": 7.001713735976792e-12,
+          "commutator_relative": 1.133315270197601e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 9.004719407456898e-13
+        },
+        {
+          "parity": "odd",
+          "rate": -1.5759472951550867e-05,
+          "commutator_relative": 1.3333562413356318e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.0514297204083486e-12
+        }
+      ],
+      "growing_direction": "in X,Y=Z subspace",
+      "degeneracy_note": "Modes are matched by exchange parity; no rank-only label is used.",
+      "field": {
+        "path": "Figure38-123/shape_exchange/shapes/shape-ratio-0.679739-n25.npy",
+        "sha256": "9d7ada1f2e9c983d534bb6e40e8e6fcff8f366d85157d96c337e410bf2e92509",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_kind": "continuation",
+      "adjacent_cosine_by_parity": {
+        "even": 0.9999999824423395,
+        "odd": 0.9999999999201679
+      }
+    },
+    {
+      "ratio_target": 0.72,
+      "excess": 0.000641695399434276,
+      "stationary": {
+        "x": 0.009512434911764437,
+        "y": 0.013211715155283625,
+        "z": 0.013211715155173278,
+        "ratio": 0.7199999999999964,
+        "residual_3n": 2.498001805406602e-16,
+        "residual_5n": 2.498001805406602e-16,
+        "reflection_field_relative": 7.440962724412674e-12
+      },
+      "leading_shape_modes": [
+        {
+          "rate": 6.761432895982814e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 6.174881439108074e-16,
+          "jacobian_residual_5n": 6.219319269369596e-16,
+          "finite_difference_residual_5n": 3.4025597210666017e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 4.0566143509587374e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 4.0566143509587374e-11,
+          "parity_margin": 1.9999999999594338,
+          "difference_share": 0.9776754001674036,
+          "amplitude_projection_normalized": [
+            0.8884113676707025,
+            -0.32459608883569635,
+            -0.32459608886436164
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.0065270032875286e-12
+        },
+        {
+          "rate": -1.3821392096694878e-05,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.667722402536871e-16,
+          "jacobian_residual_5n": 5.830503221823939e-16,
+          "finite_difference_residual_5n": 3.1883165114748965e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 4.2751015115481553e-11,
+          "selected_parity_residual": 4.2751015115481553e-11,
+          "parity_margin": 1.999999999957249,
+          "difference_share": 0.9974999419155725,
+          "amplitude_projection_normalized": [
+            -2.0408946000006604e-11,
+            0.7071067811910149,
+            -0.70710678118208
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.208599089850086e-12
+        }
+      ],
+      "shape_pair_overlap": 7.544052188501738e-13,
+      "all_inversion_even_modes": [
+        {
+          "rate": 6.761432895982814e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 6.174881439108074e-16,
+          "jacobian_residual_5n": 6.219319269369596e-16,
+          "finite_difference_residual_5n": 3.4025597210666017e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 4.0566143509587374e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 4.0566143509587374e-11,
+          "parity_margin": 1.9999999999594338,
+          "difference_share": 0.9776754001674036,
+          "amplitude_projection_normalized": [
+            0.8884113676707025,
+            -0.32459608883569635,
+            -0.32459608886436164
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.0065270032875286e-12
+        },
+        {
+          "rate": -1.3821392096694878e-05,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.667722402536871e-16,
+          "jacobian_residual_5n": 5.830503221823939e-16,
+          "finite_difference_residual_5n": 3.1883165114748965e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 4.2751015115481553e-11,
+          "selected_parity_residual": 4.2751015115481553e-11,
+          "parity_margin": 1.999999999957249,
+          "difference_share": 0.9974999419155725,
+          "amplitude_projection_normalized": [
+            -2.0408946000006604e-11,
+            0.7071067811910149,
+            -0.70710678118208
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.208599089850086e-12
+        },
+        {
+          "rate": -0.0012720288158723715,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.112741920366297e-16,
+          "jacobian_residual_5n": 5.181799901742965e-16,
+          "finite_difference_residual_5n": 2.833404216262631e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 7.981276455520857e-12,
+          "exchange_odd_residual": 2.0000000000000004,
+          "selected_parity_residual": 7.981276455520857e-12,
+          "parity_margin": 1.9999999999920193,
+          "difference_share": 0.018662015707133064,
+          "amplitude_projection_normalized": [
+            0.46030743448691647,
+            0.6277408166443752,
+            0.6277408166391015
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.835103190549281e-12
+        },
+        {
+          "rate": -0.0072225889731878405,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.089427301048074e-16,
+          "jacobian_residual_5n": 5.115200269266744e-16,
+          "finite_difference_residual_5n": 2.9894045049663547e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 6.693577562172095e-12,
+          "selected_parity_residual": 6.693577562172095e-12,
+          "parity_margin": 1.9999999999933065,
+          "difference_share": 6.112748736141547e-05,
+          "amplitude_projection_normalized": [
+            -1.664427338756095e-11,
+            -0.7071067811783758,
+            0.7071067811947193
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.6572521694893845e-13
+        },
+        {
+          "rate": -0.007642389354856697,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.324339685980027e-16,
+          "jacobian_residual_5n": 5.166312323395711e-16,
+          "finite_difference_residual_5n": 3.0674422321923715e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 1.1198253828712506e-11,
+          "selected_parity_residual": 1.1198253828712506e-11,
+          "parity_margin": 1.9999999999888018,
+          "difference_share": 0.0023844017709488173,
+          "amplitude_projection_normalized": [
+            3.43711571760666e-12,
+            0.7071067811941552,
+            -0.70710678117894
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.7856221486315196e-12
+        },
+        {
+          "rate": -0.007674797699951664,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.573088016727053e-16,
+          "jacobian_residual_5n": 5.635427029566861e-16,
+          "finite_difference_residual_5n": 3.0322904847630058e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.3459511144631293e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.3459511144631293e-11,
+          "parity_margin": 1.9999999999865405,
+          "difference_share": 0.0035910655483146255,
+          "amplitude_projection_normalized": [
+            -0.6155587075407458,
+            0.5572645141943323,
+            0.5572645142035525
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.0746353896697399e-12
+        },
+        {
+          "rate": -0.022738209872395703,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 9.657995135123748e-14,
+          "jacobian_residual_5n": 9.658357044396326e-14,
+          "finite_difference_residual_5n": 9.669231859604833e-14,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.0182752115226318e-10,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.0182752115226318e-10,
+          "parity_margin": 1.9999999998981726,
+          "difference_share": 1.0323459115869948e-05,
+          "amplitude_projection_normalized": [
+            0.9760105268906969,
+            0.15395364788063812,
+            0.15395364790348062
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.7234693519219925e-12
+        },
+        {
+          "rate": -0.022740892219609413,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 2.445131252245255e-13,
+          "jacobian_residual_5n": 2.445065917782099e-13,
+          "finite_difference_residual_5n": 2.44482165759485e-13,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 1.189523130510953e-10,
+          "selected_parity_residual": 1.189523130510953e-10,
+          "parity_margin": 1.9999999998810476,
+          "difference_share": 7.1895399754197465e-06,
+          "amplitude_projection_normalized": [
+            -1.0870272353575105e-10,
+            -0.7071067812346444,
+            0.7071067811384507
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.410951569183367e-12
+        }
+      ],
+      "per_vector_reflection_checks": [
+        {
+          "parity": "even",
+          "rate": 6.761432895982814e-07,
+          "commutator_relative": 1.2658602162309018e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.0065270032875286e-12
+        },
+        {
+          "parity": "odd",
+          "rate": -1.3821392096694878e-05,
+          "commutator_relative": 1.5297641953904634e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.208599089850086e-12
+        }
+      ],
+      "growing_direction": "in X,Y=Z subspace",
+      "degeneracy_note": "Modes are matched by exchange parity; no rank-only label is used.",
+      "field": {
+        "path": "Figure38-123/shape_exchange/shapes/shape-ratio-0.720000-n25.npy",
+        "sha256": "a9f8e1a1a3b3cc428955543fa549c322c5a581af8bc00aa396eea1a12c0a7f30",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_kind": "continuation",
+      "adjacent_cosine_by_parity": {
+        "even": 0.9997583989961657,
+        "odd": 0.999998832947979
+      }
+    },
+    {
+      "ratio_target": 0.8,
+      "excess": 0.0006507872977023105,
+      "stationary": {
+        "x": 0.01039412038242947,
+        "y": 0.01299265047809062,
+        "z": 0.012992650477983168,
+        "ratio": 0.7999999999999965,
+        "residual_3n": 7.632783294297951e-17,
+        "residual_5n": 7.632783294297951e-17,
+        "reflection_field_relative": 7.220540138723273e-12
+      },
+      "leading_shape_modes": [
+        {
+          "rate": 1.4113673565976469e-06,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.858010328282336e-16,
+          "jacobian_residual_5n": 4.27935022329849e-16,
+          "finite_difference_residual_5n": 3.3442255002844486e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 5.12969005920413e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 5.12969005920413e-11,
+          "parity_margin": 1.999999999948703,
+          "difference_share": 0.9872672766529484,
+          "amplitude_projection_normalized": [
+            0.8683017784921033,
+            -0.35075063894598074,
+            -0.3507506389822215
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.2986217102614705e-12
+        },
+        {
+          "rate": -1.0062973817749407e-05,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.535660527842611e-16,
+          "jacobian_residual_5n": 5.533750973492211e-16,
+          "finite_difference_residual_5n": 3.3253725478723082e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 5.167596399608226e-11,
+          "selected_parity_residual": 5.167596399608226e-11,
+          "parity_margin": 1.999999999948324,
+          "difference_share": 0.9971906456597199,
+          "amplitude_projection_normalized": [
+            -2.394177005942138e-11,
+            0.7071067811933709,
+            -0.7071067811797241
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.6482494616862779e-12
+        }
+      ],
+      "shape_pair_overlap": 5.758588050852609e-14,
+      "all_inversion_even_modes": [
+        {
+          "rate": 1.4113673565976469e-06,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.858010328282336e-16,
+          "jacobian_residual_5n": 4.27935022329849e-16,
+          "finite_difference_residual_5n": 3.3442255002844486e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 5.12969005920413e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 5.12969005920413e-11,
+          "parity_margin": 1.999999999948703,
+          "difference_share": 0.9872672766529484,
+          "amplitude_projection_normalized": [
+            0.8683017784921033,
+            -0.35075063894598074,
+            -0.3507506389822215
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.2986217102614705e-12
+        },
+        {
+          "rate": -1.0062973817749407e-05,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.535660527842611e-16,
+          "jacobian_residual_5n": 5.533750973492211e-16,
+          "finite_difference_residual_5n": 3.3253725478723082e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 5.167596399608226e-11,
+          "selected_parity_residual": 5.167596399608226e-11,
+          "parity_margin": 1.999999999948324,
+          "difference_share": 0.9971906456597199,
+          "amplitude_projection_normalized": [
+            -2.394177005942138e-11,
+            0.7071067811933709,
+            -0.7071067811797241
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.6482494616862779e-12
+        },
+        {
+          "rate": -0.0012914206855904231,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.062520714104137e-16,
+          "jacobian_residual_5n": 5.262557050242974e-16,
+          "finite_difference_residual_5n": 2.88105878722826e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 7.93313033317131e-12,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 7.93313033317131e-12,
+          "parity_margin": 1.9999999999920668,
+          "difference_share": 0.009067513888811348,
+          "amplitude_projection_normalized": [
+            -0.496928883905801,
+            -0.6136210900654238,
+            -0.613621090060516
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.576739495411198e-12
+        },
+        {
+          "rate": -0.007222316803640926,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.817769487220064e-16,
+          "jacobian_residual_5n": 5.676731615799111e-16,
+          "finite_difference_residual_5n": 2.8273488182667195e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0000000000000004,
+          "exchange_odd_residual": 6.6450654635947035e-12,
+          "selected_parity_residual": 6.6450654635947035e-12,
+          "parity_margin": 1.9999999999933553,
+          "difference_share": 2.9831720671463626e-05,
+          "amplitude_projection_normalized": [
+            -2.5035532222374503e-11,
+            -0.707106781173295,
+            0.7071067811998001
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.310068581114073e-13
+        },
+        {
+          "rate": -0.007652627541400924,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.708656867276888e-16,
+          "jacobian_residual_5n": 5.577835944580375e-16,
+          "finite_difference_residual_5n": 3.0145362468015656e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 2.1639031078346168e-11,
+          "selected_parity_residual": 2.1639031078346168e-11,
+          "parity_margin": 1.9999999999783609,
+          "difference_share": 0.0027250157625387664,
+          "amplitude_projection_normalized": [
+            -1.3751636451100657e-12,
+            0.7071067811966796,
+            -0.7071067811764155
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.466594109715232e-12
+        },
+        {
+          "rate": -0.007675220366311932,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.165406572125093e-16,
+          "jacobian_residual_5n": 5.231888877324739e-16,
+          "finite_difference_residual_5n": 2.9003210773701318e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 2.244632070740893e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 2.244632070740893e-11,
+          "parity_margin": 1.9999999999775537,
+          "difference_share": 0.0036002149015471954,
+          "amplitude_projection_normalized": [
+            -0.6786241865379159,
+            0.5193598046775387,
+            0.519359804693298
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.46980331366601e-12
+        },
+        {
+          "rate": -0.022736973561039313,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.44730946872056e-14,
+          "jacobian_residual_5n": 5.447289017509423e-14,
+          "finite_difference_residual_5n": 5.452141339603114e-14,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.607928398582546e-10,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.607928398582546e-10,
+          "parity_margin": 1.999999999839207,
+          "difference_share": 4.744662623372997e-06,
+          "amplitude_projection_normalized": [
+            0.967873586640496,
+            0.1777930261148695,
+            0.17779302615282627
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.8874683752629866e-12
+        },
+        {
+          "rate": -0.022739737921868498,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 1.4056674735400974e-13,
+          "jacobian_residual_5n": 1.4057228477677646e-13,
+          "finite_difference_residual_5n": 1.4063592970625527e-13,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 1.9999999999999998,
+          "exchange_odd_residual": 1.5849580672190504e-10,
+          "selected_parity_residual": 1.5849580672190504e-10,
+          "parity_margin": 1.999999999841504,
+          "difference_share": 3.82680665835285e-06,
+          "amplitude_projection_normalized": [
+            -1.3963521768970032e-10,
+            -0.7071067812528652,
+            0.7071067811202298
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.039894175676828e-12
+        }
+      ],
+      "per_vector_reflection_checks": [
+        {
+          "parity": "even",
+          "rate": 1.4113673565976469e-06,
+          "commutator_relative": 1.6319895638531176e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.2986217102614705e-12
+        },
+        {
+          "parity": "odd",
+          "rate": -1.0062973817749407e-05,
+          "commutator_relative": 2.0815348741270222e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.6482494616862779e-12
+        }
+      ],
+      "growing_direction": "in X,Y=Z subspace",
+      "degeneracy_note": "Modes are matched by exchange parity; no rank-only label is used.",
+      "field": {
+        "path": "Figure38-123/shape_exchange/shapes/shape-ratio-0.800000-n25.npy",
+        "sha256": "15a32935062b337bfd7162eb8f421167fdb25a19fb92f4efa57f4c86485f8388",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_kind": "continuation",
+      "adjacent_cosine_by_parity": {
+        "even": 0.9991141882093333,
+        "odd": 0.9999947967029758
+      }
+    },
+    {
+      "ratio_target": 0.9,
+      "excess": 0.0006738481532001942,
+      "stationary": {
+        "x": 0.011532594556794782,
+        "y": 0.01281399395203408,
+        "z": 0.012813993951954544,
+        "ratio": 0.8999999999999923,
+        "residual_3n": 6.938893903907228e-17,
+        "residual_5n": 6.245004513516506e-17,
+        "reflection_field_relative": 5.263020973377933e-12
+      },
+      "leading_shape_modes": [
+        {
+          "rate": 1.2800940963006332e-06,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 6.217180329941875e-16,
+          "jacobian_residual_5n": 6.337291782520505e-16,
+          "finite_difference_residual_5n": 3.543567132443543e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 5.017430496583931e-11,
+          "exchange_odd_residual": 2.0000000000000004,
+          "selected_parity_residual": 5.017430496583931e-11,
+          "parity_margin": 1.9999999999498261,
+          "difference_share": 0.9941350808047791,
+          "amplitude_projection_normalized": [
+            0.8425564867091716,
+            -0.38085336198943703,
+            -0.38085336202486175
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.888337149753124e-12
+        },
+        {
+          "rate": -5.265997795016106e-06,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.300593742277391e-16,
+          "jacobian_residual_5n": 5.202684846318835e-16,
+          "finite_difference_residual_5n": 3.261091717245166e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 1.9999999999999998,
+          "exchange_odd_residual": 5.283055571122945e-11,
+          "selected_parity_residual": 5.283055571122945e-11,
+          "parity_margin": 1.9999999999471691,
+          "difference_share": 0.9967154002729841,
+          "amplitude_projection_normalized": [
+            -2.3486302271886153e-11,
+            0.7071067811950043,
+            -0.7071067811780907
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.5659855338013244e-12
+        }
+      ],
+      "shape_pair_overlap": 1.1755180162609236e-12,
+      "all_inversion_even_modes": [
+        {
+          "rate": 1.2800940963006332e-06,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 6.217180329941875e-16,
+          "jacobian_residual_5n": 6.337291782520505e-16,
+          "finite_difference_residual_5n": 3.543567132443543e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 5.017430496583931e-11,
+          "exchange_odd_residual": 2.0000000000000004,
+          "selected_parity_residual": 5.017430496583931e-11,
+          "parity_margin": 1.9999999999498261,
+          "difference_share": 0.9941350808047791,
+          "amplitude_projection_normalized": [
+            0.8425564867091716,
+            -0.38085336198943703,
+            -0.38085336202486175
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.888337149753124e-12
+        },
+        {
+          "rate": -5.265997795016106e-06,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.300593742277391e-16,
+          "jacobian_residual_5n": 5.202684846318835e-16,
+          "finite_difference_residual_5n": 3.261091717245166e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 1.9999999999999998,
+          "exchange_odd_residual": 5.283055571122945e-11,
+          "selected_parity_residual": 5.283055571122945e-11,
+          "parity_margin": 1.9999999999471691,
+          "difference_share": 0.9967154002729841,
+          "amplitude_projection_normalized": [
+            -2.3486302271886153e-11,
+            0.7071067811950043,
+            -0.7071067811780907
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.5659855338013244e-12
+        },
+        {
+          "rate": -0.0013377004199910867,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.20840776717527e-16,
+          "jacobian_residual_5n": 5.431159358754946e-16,
+          "finite_difference_residual_5n": 2.986953053955691e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 7.78842431080421e-12,
+          "exchange_odd_residual": 1.9999999999999998,
+          "selected_parity_residual": 7.78842431080421e-12,
+          "parity_margin": 1.9999999999922113,
+          "difference_share": 0.002128052872356991,
+          "amplitude_projection_normalized": [
+            -0.5390509170682848,
+            -0.5955770767969887,
+            -0.5955770767934196
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.136481205807944e-12
+        },
+        {
+          "rate": -0.007222173028571506,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.906795332836312e-16,
+          "jacobian_residual_5n": 5.834957154363162e-16,
+          "finite_difference_residual_5n": 2.820123572041771e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 4.838124493170863e-12,
+          "selected_parity_residual": 4.838124493170863e-12,
+          "parity_margin": 1.9999999999951619,
+          "difference_share": 7.163557460633615e-06,
+          "amplitude_projection_normalized": [
+            -4.1610475364559384e-11,
+            -0.7071067811665185,
+            0.7071067812065766
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.6927086964064017e-13
+        },
+        {
+          "rate": -0.0076731427927554914,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.460362642261057e-16,
+          "jacobian_residual_5n": 5.638482672055079e-16,
+          "finite_difference_residual_5n": 3.0428817839950826e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 3.133483940916925e-11,
+          "selected_parity_residual": 3.133483940916925e-11,
+          "parity_margin": 1.999999999968665,
+          "difference_share": 0.0032193580380500382,
+          "amplitude_projection_normalized": [
+            -7.384958806858522e-12,
+            0.7071067811969555,
+            -0.7071067811761397
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.902441271009238e-12
+        },
+        {
+          "rate": -0.007684357377485854,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.255728302182544e-16,
+          "jacobian_residual_5n": 5.387433933750053e-16,
+          "finite_difference_residual_5n": 3.0216821002379866e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 3.321568619187446e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 3.321568619187446e-11,
+          "parity_margin": 1.9999999999667843,
+          "difference_share": 0.0036740903804180175,
+          "amplitude_projection_normalized": [
+            -0.7515410429314762,
+            0.46646868103190986,
+            0.46646868105567335
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.3101829933569406e-12
+        },
+        {
+          "rate": -0.02273652744890986,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.343840105095429e-15,
+          "jacobian_residual_5n": 5.345088431191569e-15,
+          "finite_difference_residual_5n": 6.297290201363283e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 8.203553145095314e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 8.203553145095314e-11,
+          "parity_margin": 1.9999999999179645,
+          "difference_share": 9.999149534074236e-07,
+          "amplitude_projection_normalized": [
+            0.9519268476544299,
+            0.21660479763617646,
+            0.21660479762851728
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.4226203387875645e-12
+        },
+        {
+          "rate": -0.022738445686992972,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 1.3885174747896317e-14,
+          "jacobian_residual_5n": 1.3880194149561289e-14,
+          "finite_difference_residual_5n": 1.4259475252849393e-14,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 9.462121882419385e-11,
+          "selected_parity_residual": 9.462121882419385e-11,
+          "parity_margin": 1.9999999999053788,
+          "difference_share": 1.0868544311063146e-06,
+          "amplitude_projection_normalized": [
+            -7.342779944397131e-11,
+            -0.7071067812663188,
+            0.7071067811067763
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 5.427510731836453e-12
+        }
+      ],
+      "per_vector_reflection_checks": [
+        {
+          "parity": "even",
+          "rate": 1.2800940963006332e-06,
+          "commutator_relative": 2.3727055239798546e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.888337149753124e-12
+        },
+        {
+          "parity": "odd",
+          "rate": -5.265997795016106e-06,
+          "commutator_relative": 3.2346455668717204e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.5659855338013244e-12
+        }
+      ],
+      "growing_direction": "in X,Y=Z subspace",
+      "degeneracy_note": "Modes are matched by exchange parity; no rank-only label is used.",
+      "field": {
+        "path": "Figure38-123/shape_exchange/shapes/shape-ratio-0.900000-n25.npy",
+        "sha256": "a632ee91478c4ed7d072916bab3cef25e48bb399f17decf36fe1b726f48b3cc6",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_kind": "continuation",
+      "adjacent_cosine_by_parity": {
+        "even": 0.9987634825703549,
+        "odd": 0.9999899493534776
+      }
+    },
+    {
+      "ratio_target": 0.95,
+      "excess": 0.0006901544052881348,
+      "stationary": {
+        "x": 0.012122252325705449,
+        "y": 0.012760265606035116,
+        "z": 0.012760265605976139,
+        "ratio": 0.9500000000000081,
+        "residual_3n": 6.938893903907228e-17,
+        "residual_5n": 6.938893903907228e-17,
+        "reflection_field_relative": 3.88501898908109e-12
+      },
+      "leading_shape_modes": [
+        {
+          "rate": 7.870404611672896e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.754293002758584e-16,
+          "jacobian_residual_5n": 5.186629145726666e-16,
+          "finite_difference_residual_5n": 3.4579043868900875e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 6.238601433334548e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 6.238601433334548e-11,
+          "parity_margin": 1.999999999937614,
+          "difference_share": 0.9956848245729979,
+          "amplitude_projection_normalized": [
+            0.8295445207483563,
+            -0.3948771252311222,
+            -0.39487712527517294
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.326885525624776e-12
+        },
+        {
+          "rate": -2.716164307796793e-06,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.904907905184456e-16,
+          "jacobian_residual_5n": 4.884051897205802e-16,
+          "finite_difference_residual_5n": 3.3814325513465975e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 1.9999999999999998,
+          "exchange_odd_residual": 7.692293433394153e-11,
+          "selected_parity_residual": 7.692293433394153e-11,
+          "parity_margin": 1.9999999999230769,
+          "difference_share": 0.9964339643801395,
+          "amplitude_projection_normalized": [
+            -3.2841175020271114e-11,
+            0.7071067812006117,
+            -0.7071067811724835
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.2690459111751266e-12
+        }
+      ],
+      "shape_pair_overlap": 7.198248941353569e-12,
+      "all_inversion_even_modes": [
+        {
+          "rate": 7.870404611672896e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.754293002758584e-16,
+          "jacobian_residual_5n": 5.186629145726666e-16,
+          "finite_difference_residual_5n": 3.4579043868900875e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 6.238601433334548e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 6.238601433334548e-11,
+          "parity_margin": 1.999999999937614,
+          "difference_share": 0.9956848245729979,
+          "amplitude_projection_normalized": [
+            0.8295445207483563,
+            -0.3948771252311222,
+            -0.39487712527517294
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.326885525624776e-12
+        },
+        {
+          "rate": -2.716164307796793e-06,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.904907905184456e-16,
+          "jacobian_residual_5n": 4.884051897205802e-16,
+          "finite_difference_residual_5n": 3.3814325513465975e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 1.9999999999999998,
+          "exchange_odd_residual": 7.692293433394153e-11,
+          "selected_parity_residual": 7.692293433394153e-11,
+          "parity_margin": 1.9999999999230769,
+          "difference_share": 0.9964339643801395,
+          "amplitude_projection_normalized": [
+            -3.2841175020271114e-11,
+            0.7071067812006117,
+            -0.7071067811724835
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.2690459111751266e-12
+        },
+        {
+          "rate": -0.0013698500545599101,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.127507067444161e-16,
+          "jacobian_residual_5n": 5.074572278782062e-16,
+          "finite_difference_residual_5n": 2.9642510846647272e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 8.406077652636107e-12,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 8.406077652636107e-12,
+          "parity_margin": 1.9999999999915938,
+          "difference_share": 0.000515095715428734,
+          "amplitude_projection_normalized": [
+            -0.5586615077800484,
+            -0.586471363208777,
+            -0.5864713632062197
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 5.340637735992032e-12
+        },
+        {
+          "rate": -0.0072221724851598244,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.075141207653092e-16,
+          "jacobian_residual_5n": 5.041612858093897e-16,
+          "finite_difference_residual_5n": 2.9635679747021933e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 3.6899278870862916e-12,
+          "selected_parity_residual": 3.6899278870862916e-12,
+          "parity_margin": 1.99999999999631,
+          "difference_share": 1.7653738641111628e-06,
+          "amplitude_projection_normalized": [
+            -6.710620802199173e-11,
+            -0.7071067811547046,
+            0.7071067812183904
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.765262100368933e-13
+        },
+        {
+          "rate": -0.007686660349861944,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.598841416688348e-16,
+          "jacobian_residual_5n": 5.54061886463324e-16,
+          "finite_difference_residual_5n": 3.041519537862913e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 5.924737720347729e-11,
+          "selected_parity_residual": 5.924737720347729e-11,
+          "parity_margin": 1.9999999999407527,
+          "difference_share": 0.003502763499955242,
+          "amplitude_projection_normalized": [
+            -2.0290497756637985e-11,
+            0.7071067812018119,
+            -0.707106781171283
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 5.0136741829785645e-12
+        },
+        {
+          "rate": -0.007692297061583659,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.512332428171902e-16,
+          "jacobian_residual_5n": 5.443613100025974e-16,
+          "finite_difference_residual_5n": 3.023975217461969e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 6.653527899148657e-11,
+          "exchange_odd_residual": 1.9999999999999998,
+          "selected_parity_residual": 6.653527899148657e-11,
+          "parity_margin": 1.9999999999334646,
+          "difference_share": 0.003736270386525734,
+          "amplitude_projection_normalized": [
+            -0.785099076088357,
+            0.4379608662220807,
+            0.43796086626913705
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.96186664390744e-12
+        },
+        {
+          "rate": -0.022736724537880677,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 1.3707677164625943e-13,
+          "jacobian_residual_5n": 1.370764279378927e-13,
+          "finite_difference_residual_5n": 1.3711458618828325e-13,
+          "exchange_parity": "even",
+          "exchange_even_residual": 3.582461072546203e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 3.582461072546203e-11,
+          "parity_margin": 1.9999999999641753,
+          "difference_share": 1.992814518329415e-07,
+          "amplitude_projection_normalized": [
+            0.9309109443112178,
+            0.25826809110772125,
+            0.25826809109367427
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 8.435579335677902e-12
+        },
+        {
+          "rate": -0.022737823332445305,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 3.618461597697477e-13,
+          "jacobian_residual_5n": 3.618423582073889e-13,
+          "finite_difference_residual_5n": 3.61786436843372e-13,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 2.360783190325979e-11,
+          "selected_parity_residual": 2.360783190325979e-11,
+          "parity_margin": 1.9999999999763922,
+          "difference_share": 3.282309668118406e-07,
+          "amplitude_projection_normalized": [
+            1.348572956871501e-11,
+            -0.7071067812901748,
+            0.7071067810829202
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.498160880775428e-12
+        }
+      ],
+      "per_vector_reflection_checks": [
+        {
+          "parity": "even",
+          "rate": 7.870404611672896e-07,
+          "commutator_relative": 2.924612544363249e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.326885525624776e-12
+        },
+        {
+          "parity": "odd",
+          "rate": -2.716164307796793e-06,
+          "commutator_relative": 4.1193459188635225e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.2690459111751266e-12
+        }
+      ],
+      "growing_direction": "in X,Y=Z subspace",
+      "degeneracy_note": "Modes are matched by exchange parity; no rank-only label is used.",
+      "field": {
+        "path": "Figure38-123/shape_exchange/shapes/shape-ratio-0.950000-n25.npy",
+        "sha256": "111c44c0f6a59c8997ecb7ad8d1a8c7e6ce92b7c4b2af9997b739f12a8f6b924",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_kind": "continuation",
+      "adjacent_cosine_by_parity": {
+        "even": 0.9997189622410827,
+        "odd": 0.9999969487719197
+      }
+    },
+    {
+      "ratio_target": 0.995,
+      "excess": 0.0007076207567006605,
+      "stationary": {
+        "x": 0.012667431326125604,
+        "y": 0.012731086760283675,
+        "z": 0.012731086759566693,
+        "ratio": 0.9950000000000035,
+        "residual_3n": 8.326672684688674e-17,
+        "residual_5n": 8.326672684688674e-17,
+        "reflection_field_relative": 4.6147378754804166e-11
+      },
+      "leading_shape_modes": [
+        {
+          "rate": 9.23493801020495e-08,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.398048718128981e-16,
+          "jacobian_residual_5n": 4.48813645312975e-16,
+          "finite_difference_residual_5n": 3.4458084262867443e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 9.909623683063123e-09,
+          "exchange_odd_residual": 1.9999999999999998,
+          "selected_parity_residual": 9.909623683063123e-09,
+          "parity_margin": 1.999999990090376,
+          "difference_share": 0.9961219808208941,
+          "amplitude_projection_normalized": [
+            0.8178019077787008,
+            -0.40693981983245153,
+            -0.40693982683960694
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.8420764152151992e-12
+        },
+        {
+          "rate": -2.806003692546205e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.610506220334793e-16,
+          "jacobian_residual_5n": 4.85927876723786e-16,
+          "finite_difference_residual_5n": 3.5164749196102858e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 9.918197990659819e-09,
+          "selected_parity_residual": 9.918197990659819e-09,
+          "parity_margin": 1.999999990081802,
+          "difference_share": 0.9961512113302817,
+          "amplitude_projection_normalized": [
+            -4.068238595884808e-09,
+            0.7071067831917993,
+            -0.7071067791812956
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.111531923130019e-12
+        }
+      ],
+      "shape_pair_overlap": 4.237598119627428e-12,
+      "all_inversion_even_modes": [
+        {
+          "rate": 9.23493801020495e-08,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.398048718128981e-16,
+          "jacobian_residual_5n": 4.48813645312975e-16,
+          "finite_difference_residual_5n": 3.4458084262867443e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 9.909623683063123e-09,
+          "exchange_odd_residual": 1.9999999999999998,
+          "selected_parity_residual": 9.909623683063123e-09,
+          "parity_margin": 1.999999990090376,
+          "difference_share": 0.9961219808208941,
+          "amplitude_projection_normalized": [
+            0.8178019077787008,
+            -0.40693981983245153,
+            -0.40693982683960694
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.8420764152151992e-12
+        },
+        {
+          "rate": -2.806003692546205e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.610506220334793e-16,
+          "jacobian_residual_5n": 4.85927876723786e-16,
+          "finite_difference_residual_5n": 3.5164749196102858e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 9.918197990659819e-09,
+          "selected_parity_residual": 9.918197990659819e-09,
+          "parity_margin": 1.999999990081802,
+          "difference_share": 0.9961512113302817,
+          "amplitude_projection_normalized": [
+            -4.068238595884808e-09,
+            0.7071067831917993,
+            -0.7071067791812956
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.111531923130019e-12
+        },
+        {
+          "rate": -0.0014040511088459216,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 6.026776687459357e-16,
+          "jacobian_residual_5n": 6.007518254189878e-16,
+          "finite_difference_residual_5n": 2.9967516470538535e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 4.5595873547432206e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 4.5595873547432206e-11,
+          "parity_margin": 1.999999999954404,
+          "difference_share": 5.001608741115356e-06,
+          "amplitude_projection_normalized": [
+            -0.575521883403192,
+            -0.5782622941882607,
+            -0.5782622941573937
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.791798554034595e-12
+        },
+        {
+          "rate": -0.0072222101176610196,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.640679999830138e-16,
+          "jacobian_residual_5n": 5.679847008235194e-16,
+          "finite_difference_residual_5n": 3.063718059372782e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 4.1719076057844826e-11,
+          "selected_parity_residual": 4.1719076057844826e-11,
+          "parity_margin": 1.999999999958281,
+          "difference_share": 1.7481970377222835e-08,
+          "amplitude_projection_normalized": [
+            -7.9482315382654e-09,
+            -0.7071067772099654,
+            0.7071067851631296
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.061256052187605e-13
+        },
+        {
+          "rate": -0.0077007815458326355,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.065473045241522e-16,
+          "jacobian_residual_5n": 5.071767729990824e-16,
+          "finite_difference_residual_5n": 3.0397020674901192e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 9.676235648840744e-09,
+          "selected_parity_residual": 9.676235648840744e-09,
+          "parity_margin": 1.9999999903237644,
+          "difference_share": 0.003783108748836009,
+          "amplitude_projection_normalized": [
+            -3.9058989814550876e-09,
+            0.7071067832059152,
+            -0.7071067791671798
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.355813927293708e-12
+        },
+        {
+          "rate": -0.007701350622635639,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.509655205497306e-16,
+          "jacobian_residual_5n": 4.467012064954884e-16,
+          "finite_difference_residual_5n": 3.0414873943373073e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 9.706239592458283e-09,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 9.706239592458283e-09,
+          "parity_margin": 1.9999999902937604,
+          "difference_share": 0.0038071240135263977,
+          "amplitude_projection_normalized": [
+            -0.8134583630136496,
+            0.41126967186861274,
+            0.4112696787318964
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.749072656836906e-12
+        },
+        {
+          "rate": -0.022737136956986752,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 1.4512832947876256e-14,
+          "jacobian_residual_5n": 1.4516425940545618e-14,
+          "finite_difference_residual_5n": 1.4925968902649736e-14,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.0425978747175932e-08,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.0425978747175932e-08,
+          "parity_margin": 1.9999999895740213,
+          "difference_share": 1.3351053544527458e-09,
+          "amplitude_projection_normalized": [
+            0.12984366000814238,
+            0.7011207521378261,
+            0.7011207562733962
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.0888477921413589e-11
+        },
+        {
+          "rate": -0.02273725995196647,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 3.826629535635654e-14,
+          "jacobian_residual_5n": 3.826780180798703e-14,
+          "finite_difference_residual_5n": 3.8434383692256715e-14,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 1.052521884668735e-08,
+          "selected_parity_residual": 1.052521884668735e-08,
+          "parity_margin": 1.999999989474781,
+          "difference_share": 1.9191369009910787e-08,
+          "amplitude_projection_normalized": [
+            2.0692664051417493e-10,
+            0.7071067876060292,
+            -0.7071067747670658
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 7.77888042054402e-12
+        }
+      ],
+      "per_vector_reflection_checks": [
+        {
+          "parity": "even",
+          "rate": 9.23493801020495e-08,
+          "commutator_relative": 3.597324637477296e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.8420764152151992e-12
+        },
+        {
+          "parity": "odd",
+          "rate": -2.806003692546205e-07,
+          "commutator_relative": 5.239864504373384e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.111531923130019e-12
+        }
+      ],
+      "growing_direction": "in X,Y=Z subspace",
+      "degeneracy_note": "Modes are matched by exchange parity; no rank-only label is used.",
+      "field": {
+        "path": "Figure38-123/shape_exchange/shapes/shape-ratio-0.995000-n25.npy",
+        "sha256": "7109a87bcf4a0253629b6d1c1cc2cf1a2528137f0cbd335ddaa877e956c4d5b5",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_kind": "archived_junction_control",
+      "adjacent_cosine_by_parity": {
+        "even": 0.9997857650046567,
+        "odd": 0.9999971815692846
+      }
+    },
+    {
+      "ratio_target": 0.9975,
+      "excess": 0.0007086706514669677,
+      "stationary": {
+        "x": 0.012698164832461492,
+        "y": 0.012729989807340423,
+        "z": 0.0127299898066176,
+        "ratio": 0.9974999999999943,
+        "residual_3n": 5.745404152435185e-15,
+        "residual_5n": 5.745404152435185e-15,
+        "reflection_field_relative": 4.6495544775383746e-11
+      },
+      "leading_shape_modes": [
+        {
+          "rate": 4.6559802956087365e-08,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.554975228591763e-16,
+          "jacobian_residual_5n": 4.644344040812058e-16,
+          "finite_difference_residual_5n": 3.730901046074554e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.9718098339902036e-08,
+          "exchange_odd_residual": 1.9999999999999998,
+          "selected_parity_residual": 1.9718098339902036e-08,
+          "parity_margin": 1.9999999802819015,
+          "difference_share": 0.9961212213499403,
+          "amplitude_projection_normalized": [
+            0.8171492449400465,
+            -0.40759483566887994,
+            -0.4075948496116831
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.8748123450754344e-12
+        },
+        {
+          "rate": -1.405729630988849e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.341655016304409e-16,
+          "jacobian_residual_5n": 4.3945278836162604e-16,
+          "finite_difference_residual_5n": 3.4949971369247503e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 1.9999999999999998,
+          "exchange_odd_residual": 1.9670694150828946e-08,
+          "selected_parity_residual": 1.9670694150828946e-08,
+          "parity_margin": 1.9999999803293056,
+          "difference_share": 0.9961346086971241,
+          "amplitude_projection_normalized": [
+            -8.049755553183618e-09,
+            0.707106785182513,
+            -0.7071067771905819
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.16558265380676e-12
+        }
+      ],
+      "shape_pair_overlap": 2.3727431477937877e-11,
+      "all_inversion_even_modes": [
+        {
+          "rate": 4.6559802956087365e-08,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.554975228591763e-16,
+          "jacobian_residual_5n": 4.644344040812058e-16,
+          "finite_difference_residual_5n": 3.730901046074554e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.9718098339902036e-08,
+          "exchange_odd_residual": 1.9999999999999998,
+          "selected_parity_residual": 1.9718098339902036e-08,
+          "parity_margin": 1.9999999802819015,
+          "difference_share": 0.9961212213499403,
+          "amplitude_projection_normalized": [
+            0.8171492449400465,
+            -0.40759483566887994,
+            -0.4075948496116831
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.8748123450754344e-12
+        },
+        {
+          "rate": -1.405729630988849e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.341655016304409e-16,
+          "jacobian_residual_5n": 4.3945278836162604e-16,
+          "finite_difference_residual_5n": 3.4949971369247503e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 1.9999999999999998,
+          "exchange_odd_residual": 1.9670694150828946e-08,
+          "selected_parity_residual": 1.9670694150828946e-08,
+          "parity_margin": 1.9999999803293056,
+          "difference_share": 0.9961346086971241,
+          "amplitude_projection_normalized": [
+            -8.049755553183618e-09,
+            0.707106785182513,
+            -0.7071067771905819
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.16558265380676e-12
+        },
+        {
+          "rate": -0.001406101253465008,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.463118678446105e-16,
+          "jacobian_residual_5n": 5.735808013297656e-16,
+          "finite_difference_residual_5n": 2.9342593206882368e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 4.5945191690374416e-11,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 4.5945191690374416e-11,
+          "parity_margin": 1.9999999999540548,
+          "difference_share": 1.248349250613928e-06,
+          "amplitude_projection_normalized": [
+            -0.5764371871390294,
+            -0.5778062691418203,
+            -0.5778062691107239
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.885083096011568e-12
+        },
+        {
+          "rate": -0.007222213253060466,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.319532071225851e-16,
+          "jacobian_residual_5n": 5.613037982884432e-16,
+          "finite_difference_residual_5n": 2.996381223900803e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 4.223686302369605e-11,
+          "selected_parity_residual": 4.223686302369605e-11,
+          "parity_margin": 1.9999999999577631,
+          "difference_share": 4.3684940184919255e-09,
+          "amplitude_projection_normalized": [
+            -1.6147900464423723e-08,
+            -0.7071067731652481,
+            0.7071067892078468
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.14457483719249e-13
+        },
+        {
+          "rate": -0.007701622464741094,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.207464859799728e-16,
+          "jacobian_residual_5n": 5.49640510795923e-16,
+          "finite_difference_residual_5n": 2.980126353657137e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 1.9999999999999998,
+          "exchange_odd_residual": 1.9459153247747874e-08,
+          "selected_parity_residual": 1.9459153247747874e-08,
+          "parity_margin": 1.9999999805408466,
+          "difference_share": 0.003799461340559839,
+          "amplitude_projection_normalized": [
+            -7.899498135695945e-09,
+            0.707106785203051,
+            -0.7071067771700439
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.442221608297858e-12
+        },
+        {
+          "rate": -0.007701907191760564,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.919844746009145e-16,
+          "jacobian_residual_5n": 5.245032671911035e-16,
+          "finite_difference_residual_5n": 3.3186718867083765e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.9536499629981936e-08,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.9536499629981936e-08,
+          "parity_margin": 1.9999999804635005,
+          "difference_share": 0.003811489053269623,
+          "amplitude_projection_normalized": [
+            -0.8149803476806853,
+            0.40976030894479476,
+            0.4097603227592144
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.799770175057385e-12
+        },
+        {
+          "rate": -0.022737166462277875,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.675236271163478e-14,
+          "jacobian_residual_5n": 4.675494155973449e-14,
+          "finite_difference_residual_5n": 4.680936583153215e-14,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.961770728884582e-08,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.961770728884582e-08,
+          "parity_margin": 1.9999999803822928,
+          "difference_share": 3.9702987120913286e-09,
+          "amplitude_projection_normalized": [
+            -0.436858824438268,
+            0.6360638144060766,
+            0.6360638266035937
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.1045681745418736e-11
+        },
+        {
+          "rate": -0.022737228333312494,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 1.239919452772385e-13,
+          "jacobian_residual_5n": 1.2398799299842605e-13,
+          "finite_difference_residual_5n": 1.239531288511939e-13,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 2.0122425938346318e-08,
+          "selected_parity_residual": 2.0122425938346318e-08,
+          "parity_margin": 1.999999979877574,
+          "difference_share": 1.2998771798933352e-08,
+          "amplitude_projection_normalized": [
+            2.903790151215978e-09,
+            -0.7071067904671513,
+            0.7071067719059435
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 7.863419063874882e-12
+        }
+      ],
+      "per_vector_reflection_checks": [
+        {
+          "parity": "even",
+          "rate": 4.6559802956087365e-08,
+          "commutator_relative": 3.6387237081020797e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.8748123450754344e-12
+        },
+        {
+          "parity": "odd",
+          "rate": -1.405729630988849e-07,
+          "commutator_relative": 5.30821770590306e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.16558265380676e-12
+        }
+      ],
+      "growing_direction": "in X,Y=Z subspace",
+      "degeneracy_note": "Modes are matched by exchange parity; no rank-only label is used.",
+      "field": {
+        "path": "Figure38-123/shape_exchange/shapes/shape-ratio-0.997500-n25.npy",
+        "sha256": "4d1e0e569ab959dcf3449eebb8de067aff4ab5d10a26048b1becb00a123033a8",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_kind": "archived_junction_control",
+      "adjacent_cosine_by_parity": {
+        "even": 0.9999993586062856,
+        "odd": 0.9999999906954978
+      }
+    },
+    {
+      "ratio_target": 1.0025,
+      "excess": 0.0007107961085649881,
+      "stationary": {
+        "x": 0.012759781397001768,
+        "y": 0.012727961493636001,
+        "z": 0.012727961492901195,
+        "ratio": 1.0024999999999997,
+        "residual_3n": 6.938893903907228e-17,
+        "residual_5n": 6.938893903907228e-17,
+        "reflection_field_relative": 4.7197913872521186e-11
+      },
+      "leading_shape_modes": [
+        {
+          "rate": 1.4112176822103705e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.621700340479793e-16,
+          "jacobian_residual_5n": 4.74329351256394e-16,
+          "finite_difference_residual_5n": 3.505421874154392e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 1.984680272035898e-08,
+          "selected_parity_residual": 1.984680272035898e-08,
+          "parity_margin": 1.9999999801531974,
+          "difference_share": 0.9961011057133711,
+          "amplitude_projection_normalized": [
+            -8.08288166914412e-09,
+            -0.7071067771158652,
+            0.7071067852572297
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.276153417429583e-12
+        },
+        {
+          "rate": -4.733659545988868e-08,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.2249140795161984e-16,
+          "jacobian_residual_5n": 4.171661050845915e-16,
+          "finite_difference_residual_5n": 3.450478724928596e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 2.0028872154626836e-08,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 2.0028872154626836e-08,
+          "parity_margin": 1.9999999799711279,
+          "difference_share": 0.9961120500951658,
+          "amplitude_projection_normalized": [
+            -0.8158439200950519,
+            0.40890017707631127,
+            0.4089001629137602
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.941659474486981e-12
+        }
+      ],
+      "shape_pair_overlap": 9.10605098269901e-11,
+      "all_inversion_even_modes": [
+        {
+          "rate": 1.4112176822103705e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.621700340479793e-16,
+          "jacobian_residual_5n": 4.74329351256394e-16,
+          "finite_difference_residual_5n": 3.505421874154392e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 1.984680272035898e-08,
+          "selected_parity_residual": 1.984680272035898e-08,
+          "parity_margin": 1.9999999801531974,
+          "difference_share": 0.9961011057133711,
+          "amplitude_projection_normalized": [
+            -8.08288166914412e-09,
+            -0.7071067771158652,
+            0.7071067852572297
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.276153417429583e-12
+        },
+        {
+          "rate": -4.733659545988868e-08,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.2249140795161984e-16,
+          "jacobian_residual_5n": 4.171661050845915e-16,
+          "finite_difference_residual_5n": 3.450478724928596e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 2.0028872154626836e-08,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 2.0028872154626836e-08,
+          "parity_margin": 1.9999999799711279,
+          "difference_share": 0.9961120500951658,
+          "amplitude_projection_normalized": [
+            -0.8158439200950519,
+            0.40890017707631127,
+            0.4089001629137602
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.941659474486981e-12
+        },
+        {
+          "rate": -0.0014102499745931886,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.080423062889649e-16,
+          "jacobian_residual_5n": 5.218951086193745e-16,
+          "finite_difference_residual_5n": 2.9134303109172686e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 4.659285309477483e-11,
+          "exchange_odd_residual": 1.9999999999999998,
+          "selected_parity_residual": 4.659285309477483e-11,
+          "parity_margin": 1.9999999999534068,
+          "difference_share": 1.244250249863699e-06,
+          "amplitude_projection_normalized": [
+            -0.5782611339389231,
+            -0.5768942975155951,
+            -0.5768942974840876
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 7.076204700765351e-12
+        },
+        {
+          "rate": -0.007222219853404305,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.798300078327473e-16,
+          "jacobian_residual_5n": 5.68193799857616e-16,
+          "finite_difference_residual_5n": 3.054814015226044e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 4.258524134670842e-11,
+          "selected_parity_residual": 4.258524134670842e-11,
+          "parity_margin": 1.9999999999574147,
+          "difference_share": 4.364618339506985e-09,
+          "amplitude_projection_normalized": [
+            -1.6312911868329688e-08,
+            0.7071067893747329,
+            -0.7071067729983619
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.315387151997513e-13
+        },
+        {
+          "rate": -0.007703037496275199,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.527911095188849e-16,
+          "jacobian_residual_5n": 5.52951489559775e-16,
+          "finite_difference_residual_5n": 3.142658474410062e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.9954945827615883e-08,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.9954945827615883e-08,
+          "parity_margin": 1.999999980045054,
+          "difference_share": 0.003820358893616333,
+          "amplitude_projection_normalized": [
+            0.8180070461169394,
+            -0.4067336253503093,
+            -0.4067336112401255
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.903514347474041e-12
+        },
+        {
+          "rate": -0.007703322612848975,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.136391015556449e-16,
+          "jacobian_residual_5n": 5.238678825373476e-16,
+          "finite_difference_residual_5n": 3.1779814146416703e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 1.9999999999999998,
+          "exchange_odd_residual": 2.0015073463448367e-08,
+          "selected_parity_residual": 2.0015073463448367e-08,
+          "parity_margin": 1.9999999799849264,
+          "difference_share": 0.003832427295126619,
+          "amplitude_projection_normalized": [
+            -8.216482243296237e-09,
+            -0.7071067771463424,
+            0.7071067852267525
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.6192656860274346e-12
+        },
+        {
+          "rate": -0.022737164955462737,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 7.90686119874444e-14,
+          "jacobian_residual_5n": 7.906801348521625e-14,
+          "finite_difference_residual_5n": 7.920160929755898e-14,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 1.9932386515274752e-08,
+          "selected_parity_residual": 1.9932386515274752e-08,
+          "parity_margin": 1.9999999800676136,
+          "difference_share": 4.203864904314225e-09,
+          "amplitude_projection_normalized": [
+            1.7712132359223942e-08,
+            0.707106786232709,
+            -0.7071067761403859
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 8.026972323485235e-12
+        },
+        {
+          "rate": -0.02273722757681348,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 2.976555748933899e-14,
+          "jacobian_residual_5n": 2.977101564618084e-14,
+          "finite_difference_residual_5n": 3.007638995021342e-14,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.9704668926776636e-08,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.9704668926776636e-08,
+          "parity_margin": 1.999999980295331,
+          "difference_share": 1.342121659442082e-08,
+          "amplitude_projection_normalized": [
+            -0.9479938510862178,
+            0.22506406240590937,
+            0.22506404891957044
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.1382592222958678e-11
+        }
+      ],
+      "per_vector_reflection_checks": [
+        {
+          "parity": "odd",
+          "rate": 1.4112176822103705e-07,
+          "commutator_relative": 5.448048478706711e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.276153417429583e-12
+        },
+        {
+          "parity": "even",
+          "rate": -4.733659545988868e-08,
+          "commutator_relative": 3.7233230917663393e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.941659474486981e-12
+        }
+      ],
+      "growing_direction": "transverse to X,Y=Z subspace",
+      "degeneracy_note": "Modes are matched by exchange parity; no rank-only label is used.",
+      "field": {
+        "path": "Figure38-123/shape_exchange/shapes/shape-ratio-1.002500-n25.npy",
+        "sha256": "d6300bc97a9c44da09bfa6c8562ddef0406a86e45e27e8cfa63ec3ce1ba77843",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_kind": "archived_junction_control",
+      "adjacent_cosine_by_parity": {
+        "even": 0.9999974467222328,
+        "odd": 0.9999999623742546
+      }
+    },
+    {
+      "ratio_target": 1.005,
+      "excess": 0.0007118716697487388,
+      "stationary": {
+        "x": 0.01279066478802032,
+        "y": 0.012727029640191801,
+        "z": 0.012727029639450547,
+        "ratio": 1.005000000000003,
+        "residual_3n": 5.800915303666443e-15,
+        "residual_5n": 5.800915303666443e-15,
+        "reflection_field_relative": 4.7564664250037286e-11
+      },
+      "leading_shape_modes": [
+        {
+          "rate": 2.8280127378750117e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.14632053955104e-16,
+          "jacobian_residual_5n": 5.081272175542504e-16,
+          "finite_difference_residual_5n": 3.479018358745765e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 9.74602911292437e-09,
+          "selected_parity_residual": 9.74602911292437e-09,
+          "parity_margin": 1.999999990253971,
+          "difference_share": 0.9960842044074396,
+          "amplitude_projection_normalized": [
+            -3.959234686123354e-09,
+            -0.7071067791777279,
+            0.7071067831953671
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.332773397907009e-12
+        },
+        {
+          "rate": -9.54509206222536e-08,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.940324449557551e-16,
+          "jacobian_residual_5n": 5.20125005738518e-16,
+          "finite_difference_residual_5n": 3.5932417675877624e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 9.837634107068201e-09,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 9.837634107068201e-09,
+          "parity_margin": 1.999999990162366,
+          "difference_share": 0.9961036630282205,
+          "amplitude_projection_normalized": [
+            -0.8151912667608398,
+            0.40955048791006243,
+            0.40955048095379787
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.9758291957655524e-12
+        }
+      ],
+      "shape_pair_overlap": 4.5855824346019425e-11,
+      "all_inversion_even_modes": [
+        {
+          "rate": 2.8280127378750117e-07,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.14632053955104e-16,
+          "jacobian_residual_5n": 5.081272175542504e-16,
+          "finite_difference_residual_5n": 3.479018358745765e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 9.74602911292437e-09,
+          "selected_parity_residual": 9.74602911292437e-09,
+          "parity_margin": 1.999999990253971,
+          "difference_share": 0.9960842044074396,
+          "amplitude_projection_normalized": [
+            -3.959234686123354e-09,
+            -0.7071067791777279,
+            0.7071067831953671
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.332773397907009e-12
+        },
+        {
+          "rate": -9.54509206222536e-08,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.940324449557551e-16,
+          "jacobian_residual_5n": 5.20125005738518e-16,
+          "finite_difference_residual_5n": 3.5932417675877624e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 9.837634107068201e-09,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 9.837634107068201e-09,
+          "parity_margin": 1.999999990162366,
+          "difference_share": 0.9961036630282205,
+          "amplitude_projection_normalized": [
+            -0.8151912667608398,
+            0.40955048791006243,
+            0.40955048095379787
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.9758291957655524e-12
+        },
+        {
+          "rate": -0.0014123485449633205,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.912881650305133e-16,
+          "jacobian_residual_5n": 6.010475988243477e-16,
+          "finite_difference_residual_5n": 3.0225333553678632e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 4.699504514956378e-11,
+          "exchange_odd_residual": 2.0000000000000004,
+          "selected_parity_residual": 4.699504514956378e-11,
+          "parity_margin": 1.9999999999530054,
+          "difference_share": 4.968816867382759e-06,
+          "amplitude_projection_normalized": [
+            -0.5791697857860025,
+            -0.5764383571854059,
+            -0.5764383571536391
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 7.17404997402186e-12
+        },
+        {
+          "rate": -0.007222223318228719,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.247738301050612e-16,
+          "jacobian_residual_5n": 5.323404092042984e-16,
+          "finite_difference_residual_5n": 2.960715437401209e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 4.313579730138373e-11,
+          "selected_parity_residual": 4.313579730138373e-11,
+          "parity_margin": 1.9999999999568643,
+          "difference_share": 1.745096219000389e-08,
+          "amplitude_projection_normalized": [
+            -8.318883754105046e-09,
+            0.7071067853130569,
+            -0.7071067770600381
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.402752167402744e-13
+        },
+        {
+          "rate": -0.007703611219221109,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.993417269718271e-16,
+          "jacobian_residual_5n": 5.081993733286196e-16,
+          "finite_difference_residual_5n": 3.3051922906599444e-15,
+          "exchange_parity": "even",
+          "exchange_even_residual": 1.0104505021367152e-08,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 1.0104505021367152e-08,
+          "parity_margin": 1.999999989895495,
+          "difference_share": 0.0038248635739755632,
+          "amplitude_projection_normalized": [
+            0.8195117267506618,
+            -0.4052163221715615,
+            -0.4052163150268037
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 3.956679533386711e-12
+        },
+        {
+          "rate": -0.007704181854191422,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 4.924662617103178e-16,
+          "jacobian_residual_5n": 5.111016679751864e-16,
+          "finite_difference_residual_5n": 3.046756100274892e-15,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 2.0,
+          "exchange_odd_residual": 1.0106598975088305e-08,
+          "selected_parity_residual": 1.0106598975088305e-08,
+          "parity_margin": 1.999999989893401,
+          "difference_share": 0.00384904159382508,
+          "amplitude_projection_normalized": [
+            -4.171637232140074e-09,
+            -0.7071067791692055,
+            0.7071067832038895
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 6.709881096679867e-12
+        },
+        {
+          "rate": -0.02273713319247539,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 5.5222533374442164e-14,
+          "jacobian_residual_5n": 5.5221502608249666e-14,
+          "finite_difference_residual_5n": 5.526840587804057e-14,
+          "exchange_parity": "odd",
+          "exchange_even_residual": 1.9999999999999998,
+          "exchange_odd_residual": 9.72326111878702e-09,
+          "selected_parity_residual": 9.72326111878702e-09,
+          "parity_margin": 1.9999999902767387,
+          "difference_share": 1.6145889846415324e-09,
+          "amplitude_projection_normalized": [
+            1.8200884172353068e-08,
+            0.7071067944393882,
+            -0.7071067679337064
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 8.115077364291392e-12
+        },
+        {
+          "rate": -0.022737259188764864,
+          "imaginary_rate": 0.0,
+          "eigen_residual": 2.0843613667914363e-14,
+          "jacobian_residual_5n": 2.0846749037349884e-14,
+          "finite_difference_residual_5n": 2.1208934821482078e-14,
+          "exchange_parity": "even",
+          "exchange_even_residual": 9.967561280095041e-09,
+          "exchange_odd_residual": 2.0,
+          "selected_parity_residual": 9.967561280095041e-09,
+          "parity_margin": 1.9999999900324388,
+          "difference_share": 2.0226354852506225e-08,
+          "amplitude_projection_normalized": [
+            -0.9871855149190045,
+            0.11283784951379339,
+            0.1128378431697556
+          ],
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 1.1541146405960763e-11
+        }
+      ],
+      "per_vector_reflection_checks": [
+        {
+          "parity": "odd",
+          "rate": 2.8280127378750117e-07,
+          "commutator_relative": 5.519577591494122e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 4.332773397907009e-12
+        },
+        {
+          "parity": "even",
+          "rate": -9.54509206222536e-08,
+          "commutator_relative": 3.7666100719382626e-13,
+          "mode_leakage_abs_i_minus_j_gt_N_over_2": 2.9758291957655524e-12
+        }
+      ],
+      "growing_direction": "transverse to X,Y=Z subspace",
+      "degeneracy_note": "Modes are matched by exchange parity; no rank-only label is used.",
+      "field": {
+        "path": "Figure38-123/shape_exchange/shapes/shape-ratio-1.005000-n25.npy",
+        "sha256": "2451a38f326003e16a5b56d82758e921ac572583cd187be0f58afcdd7f29a8f7",
+        "shape": [
+          25,
+          25,
+          48
+        ],
+        "dtype": "float64"
+      },
+      "input_kind": "archived_junction_control",
+      "adjacent_cosine_by_parity": {
+        "even": 0.9999993647410124,
+        "odd": 0.9999999904908043
+      }
+    }
+  ],
+  "sign_brackets": [
+    {
+      "parity": "even",
+      "lower_ratio": 0.6794,
+      "upper_ratio": 0.679739,
+      "lower_rate": -6.619653005744721e-09,
+      "upper_rate": 7.001713735976792e-12,
+      "adjacent_cosine": 0.9999999824423395,
+      "lower_selected_parity_residual": 3.9032179729743484e-11,
+      "upper_selected_parity_residual": 4.273779727993103e-11,
+      "lower_jacobian_residual_5n": 5.172986772264856e-16,
+      "upper_jacobian_residual_5n": 5.408328132790756e-16
+    },
+    {
+      "parity": "even",
+      "lower_ratio": 0.9975,
+      "upper_ratio": 1.0025,
+      "lower_rate": 4.6559802956087365e-08,
+      "upper_rate": -4.733659545988868e-08,
+      "adjacent_cosine": 0.9999974467222328,
+      "lower_selected_parity_residual": 1.9718098339902036e-08,
+      "upper_selected_parity_residual": 2.0028872154626836e-08,
+      "lower_jacobian_residual_5n": 4.644344040812058e-16,
+      "upper_jacobian_residual_5n": 4.171661050845915e-16
+    },
+    {
+      "parity": "odd",
+      "lower_ratio": 0.9975,
+      "upper_ratio": 1.0025,
+      "lower_rate": -1.405729630988849e-07,
+      "upper_rate": 1.4112176822103705e-07,
+      "adjacent_cosine": 0.9999999623742546,
+      "lower_selected_parity_residual": 1.9670694150828946e-08,
+      "upper_selected_parity_residual": 1.984680272035898e-08,
+      "lower_jacobian_residual_5n": 4.3945278836162604e-16,
+      "upper_jacobian_residual_5n": 4.74329351256394e-16
+    }
+  ],
+  "limits": [
+    "The square Fourier truncation does not commute globally; per-vector commutators and leakage are reported.",
+    "Both leading shape modes pass 5N Jacobian, parity, projection, and overlap guards.",
+    "Sign brackets are local sampled evidence only; no global branch connection or exact fold claim is made."
+  ],
+  "reproducible_cli": "python tools/bressloff_shape_exchange.py --repo-tools tools --fold-report reports/bressloff-fold-refinement.json --fold-seed Figure38-121/fold_refinement/root-n25.npy --junction-report reports/bressloff-hexagon-junction.json --junction-dir Figure38-122/hexagon_junction --out reports/bressloff-shape-exchange.json --work Figure38-123/shape_exchange --shapes Figure38-123/shape_exchange/shapes --pause Figure38-123/PAUSE"
+}

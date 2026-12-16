@@ -1,0 +1,345 @@
+{
+  "format": "bressloff-angular-459-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "stationary N459 M120 angular refinement",
+  "public_claim_level": "conditional numerical diagnostic only",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "n": 459,
+  "m": 120,
+  "p": 1377,
+  "fine_diagnostic_p": 2295,
+  "source_m": 96,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "aperture_nodes": 4349,
+  "input_sha256": "6dfe90ff6f97613deb3012dccc2f3e7c71f9770a9bc7082f0a1efa4d0de58e2a",
+  "output_sha256": "7066421607c4ec66b076052f5b0186f642b026ab7232e56f3f2dfa86e2dd1437",
+  "fresh_map_validation": {
+    "rms": 1.0584701203523686e-13,
+    "max": 8.292116993047216e-13,
+    "finite": true
+  },
+  "fine_residual_diagnostic": {
+    "rms": 1.0584843344519747e-13,
+    "max": 8.292672104559529e-13,
+    "finite": true
+  },
+  "stationary_solve_performed": true,
+  "metadata": {
+    "angular_resampling": "real periodic FFT interpolation with explicit split of M96 Nyquist coefficient",
+    "response_grid": "3N",
+    "independent_check_grid": "5N",
+    "max_steps": 75,
+    "max_seconds": 7200.0,
+    "history_memory": 6,
+    "estimated_peak_memory_gib": 7.5,
+    "memory_accounting": "14 retained history arrays (7 fields + 7 deltas), one streamed difference at a time; transient response/slope/local batches; histories freed before verification",
+    "estimated_runtime_minutes": "20-120, based on the N459 M96 streamed solver and M120 cost multiplier",
+    "checkpoint": "atomic checkpoint.npz with input hash, dimensions, and accepted-step history",
+    "pause_markers": [
+      "Figure38-122/PAUSE",
+      "Figure38-123/PAUSE"
+    ],
+    "input_report": "reports/bressloff-spatial-459.json"
+  },
+  "false_claims": [
+    "No eigenvalue, stability, calibration, continuum, or perceptual claim follows.",
+    "No source-paper figure is reproduced; all intended outputs are generated diagnostics."
+  ],
+  "interpolation_check": {
+    "max": 1.74475586210423e-16,
+    "nyquist_half_max_error": 1.3417233519790298e-17
+  },
+  "output_written": true,
+  "inversion_validation": {
+    "rms": 0.0,
+    "max": 0.0,
+    "finite": true
+  },
+  "accepted_steps": 17,
+  "drift_against_interpolated_input": {
+    "rms": 1.5541629198032943e-07,
+    "max": 1.5279048965477493e-06,
+    "finite": true,
+    "relative_l2": 3.4997954947793926e-07
+  },
+  "rows": [
+    {
+      "step": 1,
+      "method": "anderson",
+      "history_count": 0,
+      "regularizer": 0.0,
+      "rms": 7.514472061987908e-08,
+      "max": 7.461251079754483e-07,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 7.738969027812742e-08,
+        "max": 7.628043348084645e-07,
+        "finite": true,
+        "relative_l2": 1.7427264923451543e-07
+      }
+    },
+    {
+      "step": 2,
+      "method": "anderson",
+      "history_count": 1,
+      "regularizer": 3.755677441127584e-20,
+      "rms": 1.750525663987641e-10,
+      "max": 1.6590068208088837e-09,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.5539150650475535e-07,
+        "max": 1.5300790502381645e-06,
+        "finite": true,
+        "relative_l2": 3.499237354479673e-07
+      }
+    },
+    {
+      "step": 3,
+      "method": "anderson",
+      "history_count": 2,
+      "regularizer": 3.814830373327788e-20,
+      "rms": 4.379975718070585e-12,
+      "max": 1.3860507533380861e-10,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.5540255424475123e-07,
+        "max": 1.5284596214804047e-06,
+        "finite": true,
+        "relative_l2": 3.4994861368321204e-07
+      }
+    },
+    {
+      "step": 4,
+      "method": "half_step",
+      "history_count": 3,
+      "regularizer": 3.814830373327788e-20,
+      "rms": 3.909837290004256e-12,
+      "max": 5.19088383388322e-11,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.5540261338809547e-07,
+        "max": 1.5284523216529955e-06,
+        "finite": true,
+        "relative_l2": 3.4994874686720343e-07
+      }
+    },
+    {
+      "step": 5,
+      "method": "anderson",
+      "history_count": 4,
+      "regularizer": 3.814830373327788e-20,
+      "rms": 3.5186345178906384e-12,
+      "max": 3.99239183379585e-11,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.5540294212853832e-07,
+        "max": 1.5284244933577718e-06,
+        "finite": true,
+        "relative_l2": 3.499494871527524e-07
+      }
+    },
+    {
+      "step": 6,
+      "method": "half_step",
+      "history_count": 5,
+      "regularizer": 3.814830373327788e-20,
+      "rms": 3.370959162570666e-12,
+      "max": 3.9082848068972e-11,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.5540296333666783e-07,
+        "max": 1.528425941865752e-06,
+        "finite": true,
+        "relative_l2": 3.499495349110145e-07
+      }
+    },
+    {
+      "step": 7,
+      "method": "half_step",
+      "history_count": 6,
+      "regularizer": 3.814830373327788e-20,
+      "rms": 3.2762764332880955e-12,
+      "max": 3.7957303966607014e-11,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.5540298611177355e-07,
+        "max": 1.528426394836746e-06,
+        "finite": true,
+        "relative_l2": 3.499495861979256e-07
+      }
+    },
+    {
+      "step": 8,
+      "method": "anderson",
+      "history_count": 6,
+      "regularizer": 3.814830373327788e-20,
+      "rms": 2.9361465560429274e-12,
+      "max": 1.4457240959941942e-11,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.554038357905011e-07,
+        "max": 1.5283885913541795e-06,
+        "finite": true,
+        "relative_l2": 3.4995149957636173e-07
+      }
+    },
+    {
+      "step": 9,
+      "method": "anderson",
+      "history_count": 6,
+      "regularizer": 1.4008543200257512e-24,
+      "rms": 2.8954018430278047e-12,
+      "max": 1.5729292868194023e-11,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.554045349554151e-07,
+        "max": 1.5283398561716233e-06,
+        "finite": true,
+        "relative_l2": 3.499530740150324e-07
+      }
+    },
+    {
+      "step": 10,
+      "method": "half_step",
+      "history_count": 6,
+      "regularizer": 1.012254594979659e-26,
+      "rms": 2.75278236789009e-12,
+      "max": 1.5386969476338663e-11,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.554045621816784e-07,
+        "max": 1.5283364441232017e-06,
+        "finite": true,
+        "relative_l2": 3.499531353254331e-07
+      }
+    },
+    {
+      "step": 11,
+      "method": "anderson",
+      "history_count": 6,
+      "regularizer": 4.522270479287572e-27,
+      "rms": 2.134303785147403e-12,
+      "max": 2.2287921508379327e-11,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.5540964585999924e-07,
+        "max": 1.5281210469786366e-06,
+        "finite": true,
+        "relative_l2": 3.499645831821595e-07
+      }
+    },
+    {
+      "step": 12,
+      "method": "half_step",
+      "history_count": 6,
+      "regularizer": 4.522270479287572e-27,
+      "rms": 1.8056412773507e-12,
+      "max": 1.80532117033394e-11,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.554096893270148e-07,
+        "max": 1.528115734283908e-06,
+        "finite": true,
+        "relative_l2": 3.4996468106486137e-07
+      }
+    },
+    {
+      "step": 13,
+      "method": "anderson",
+      "history_count": 6,
+      "regularizer": 4.522270479287572e-27,
+      "rms": 1.2050285151456014e-12,
+      "max": 1.1929041088265535e-11,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.5541498632107787e-07,
+        "max": 1.5279451969774094e-06,
+        "finite": true,
+        "relative_l2": 3.4997660928403487e-07
+      }
+    },
+    {
+      "step": 14,
+      "method": "anderson",
+      "history_count": 6,
+      "regularizer": 4.522270479287572e-27,
+      "rms": 8.974503622812132e-13,
+      "max": 7.939982005211732e-12,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.5541624055846229e-07,
+        "max": 1.5278996098322395e-06,
+        "finite": true,
+        "relative_l2": 3.499794336818389e-07
+      }
+    },
+    {
+      "step": 15,
+      "method": "anderson",
+      "history_count": 6,
+      "regularizer": 2.188268514745036e-27,
+      "rms": 5.245904918975693e-13,
+      "max": 4.4396708531735385e-12,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.554163198076356e-07,
+        "max": 1.5278996141065981e-06,
+        "finite": true,
+        "relative_l2": 3.499796121418265e-07
+      }
+    },
+    {
+      "step": 16,
+      "method": "anderson",
+      "history_count": 6,
+      "regularizer": 2.188268514745036e-27,
+      "rms": 3.4800496757566654e-13,
+      "max": 2.9150570846070423e-12,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.5541634465667216e-07,
+        "max": 1.5279010489588352e-06,
+        "finite": true,
+        "relative_l2": 3.4997966809898435e-07
+      }
+    },
+    {
+      "step": 17,
+      "method": "anderson",
+      "history_count": 6,
+      "regularizer": 2.188268514745036e-27,
+      "rms": 1.0584701203523686e-13,
+      "max": 8.292116993047216e-13,
+      "finite": true,
+      "drift_against_interpolated_input": {
+        "rms": 1.5541629198032943e-07,
+        "max": 1.5279048965477493e-06,
+        "finite": true,
+        "relative_l2": 3.4997954947793926e-07
+      }
+    }
+  ],
+  "input": {
+    "file": "m96-459.npy",
+    "sha256": "6dfe90ff6f97613deb3012dccc2f3e7c71f9770a9bc7082f0a1efa4d0de58e2a",
+    "shape": [
+      459,
+      459,
+      96
+    ]
+  },
+  "output": {
+    "file": "m120-459.npy",
+    "shape": [
+      459,
+      459,
+      120
+    ]
+  },
+  "reproducible_cli": "python tools/bressloff_angular_459.py --input Figure38-122/spatial_459/m96-459.npy --work Figure38-123/angular_459 --out Figure38-123/angular_459/m120-459.npy --report Figure38-123/angular_459/result.json --pause Figure38-122/PAUSE --pause Figure38-123/PAUSE"
+}
