@@ -1,0 +1,762 @@
+{
+  "format": "bressloff-fold-angular-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded angular-only M48-to-M72 positive unequal fold diagnostic",
+  "public_claim_level": "finite-grid sampled angular refinement; no continuum or stability claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "kernel": "finite",
+  "bias": 0.01,
+  "cell_degrees": 120,
+  "aperture_nodes": 96,
+  "branch_descriptor": "positive X<Y unequal inversion-even fold; distinct from equal hexagon and switched branch",
+  "dimensions": {
+    "m48": {
+      "n": 25,
+      "m": 48,
+      "critical_q": 1.0036017573926368,
+      "critical_mu": 0.9049027317097685
+    },
+    "m72": {
+      "n": 25,
+      "m": 72,
+      "critical_q": 1.0036018145617858,
+      "critical_mu": 0.9049027317097689
+    },
+    "m72_fixed_old_q": {
+      "n": 25,
+      "m": 72,
+      "critical_q": 1.0036017573926368,
+      "critical_mu": 0.9049027317097685
+    }
+  },
+  "critical_q_confound": {
+    "m72_minus_m48": 5.716914897035963e-08,
+    "description": "M72 recomputes critical_q; the fixed-old-q control isolates this convention change without replacing the main evidence."
+  },
+  "locked_input": {
+    "report": "bressloff-fold-refinement.json",
+    "root_field": {
+      "path": "root-n25.npy",
+      "sha256": "9201f897b652428895866f16137ca761af506365c4c2e31ad254abab1e556eaa",
+      "shape": [
+        25,
+        25,
+        48
+      ]
+    },
+    "reported_ratio": 0.6797390136718836,
+    "narrow_bracket": [
+      0.6797382812500044,
+      0.6797397460937543
+    ]
+  },
+  "m48_rows": [
+    {
+      "excess": 0.0006404943129002659,
+      "x": 0.009067495978773578,
+      "y": 0.01335419142682443,
+      "z": 0.013354191426706666,
+      "ratio": 0.6789999999999828,
+      "product_magnitude": 1.6170467147759016e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 9.020562075079397e-17,
+          "independent": 9.71445146547012e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 9.71445146547012e-17
+        }
+      },
+      "shape": {
+        "rate": -1.4459357822182994e-08,
+        "sign": "negative",
+        "eigen_residual": 5.635499746110424e-13,
+        "unprojected_eigen_residual": 5.635637713189151e-13,
+        "finite_difference_residual": 5.634838507232012e-13,
+        "difference_share": 0.9711865243222938
+      },
+      "mode_overlap_previous": null,
+      "ratio_target": 0.679,
+      "input_kind": "locked-N25-M48"
+    },
+    {
+      "excess": 0.0006404939851260128,
+      "x": 0.009071819512994964,
+      "y": 0.013352692836377654,
+      "z": 0.013352692836259762,
+      "ratio": 0.6794000000000026,
+      "product_magnitude": 1.6174546712369799e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 6.938893903907228e-17
+        },
+        "5": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": -6.619653603046061e-09,
+        "sign": "negative",
+        "eigen_residual": 5.629966159502175e-13,
+        "unprojected_eigen_residual": 5.630020561236929e-13,
+        "finite_difference_residual": 5.628851422777844e-13,
+        "difference_share": 0.9712552663100749
+      },
+      "mode_overlap_previous": 0.9999999755441982,
+      "ratio_target": 0.6794,
+      "input_kind": "locked-N25-M48"
+    },
+    {
+      "excess": 0.0006404938979267338,
+      "x": 0.009075483948371366,
+      "y": 0.013351424515014773,
+      "z": 0.013351424514895016,
+      "ratio": 0.679739000000033,
+      "product_magnitude": 1.6178006383465934e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 6.245004513516506e-17
+        },
+        "5": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 7.632783294297951e-17
+        }
+      },
+      "shape": {
+        "rate": 7.001732527101012e-12,
+        "sign": "positive",
+        "eigen_residual": 5.626239917203794e-13,
+        "unprojected_eigen_residual": 5.626353051945647e-13,
+        "finite_difference_residual": 5.627984547163427e-13,
+        "difference_share": 0.9713134398334723
+      },
+      "mode_overlap_previous": 0.9999999824423393,
+      "ratio_target": 0.679739,
+      "input_kind": "locked-N25-M48"
+    },
+    {
+      "excess": 0.0006404939498455448,
+      "x": 0.00907830538982849,
+      "y": 0.013350449102748923,
+      "z": 0.013350449102629312,
+      "ratio": 0.6799999999999918,
+      "product_magnitude": 1.6180671425091382e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 7.632783294297951e-17,
+          "independent": 9.020562075079397e-17
+        }
+      },
+      "shape": {
+        "rate": 5.098016675475492e-09,
+        "sign": "positive",
+        "eigen_residual": 5.622731503321828e-13,
+        "unprojected_eigen_residual": 5.622844539042251e-13,
+        "finite_difference_residual": 5.621697273476173e-13,
+        "difference_share": 0.9713581749934688
+      },
+      "mode_overlap_previous": 0.999999989596243,
+      "ratio_target": 0.68,
+      "input_kind": "locked-N25-M48"
+    },
+    {
+      "excess": 0.0006404943383673095,
+      "x": 0.009083710816928527,
+      "y": 0.013348583125597892,
+      "z": 0.01334858312547801,
+      "ratio": 0.6804999999999962,
+      "product_magnitude": 1.618578027546576e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 7.632783294297951e-17
+        },
+        "5": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": 1.4824373284483272e-08,
+        "sign": "positive",
+        "eigen_residual": 5.61793582855579e-13,
+        "unprojected_eigen_residual": 5.618019115823137e-13,
+        "finite_difference_residual": 5.618119498857042e-13,
+        "difference_share": 0.9714437450746994
+      },
+      "mode_overlap_previous": 0.9999999618364566,
+      "ratio_target": 0.6805,
+      "input_kind": "locked-N25-M48"
+    }
+  ],
+  "m72_rows": [
+    {
+      "excess": 0.0006404942679628984,
+      "x": 0.009067495645699255,
+      "y": 0.013354190936287483,
+      "z": 0.013354190936170064,
+      "ratio": 0.6789999999999938,
+      "product_magnitude": 1.6170465365799986e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 7.632783294297951e-17
+        },
+        "5": {
+          "stationary": 7.632783294297951e-17,
+          "independent": 7.632783294297951e-17
+        }
+      },
+      "shape": {
+        "rate": -1.4459408448352917e-08,
+        "sign": "negative",
+        "eigen_residual": 1.3605185469683854e-12,
+        "unprojected_eigen_residual": 1.3605148392881878e-12,
+        "finite_difference_residual": 1.3607137081494293e-12,
+        "difference_share": 0.9711865248504331
+      },
+      "mode_overlap_previous": null,
+      "ratio_target": 0.679,
+      "input_kind": "angular-resampled-locked-M48"
+    },
+    {
+      "excess": 0.0006404939401953522,
+      "x": 0.009071819179810002,
+      "y": 0.013352692345967051,
+      "z": 0.01335269234584934,
+      "ratio": 0.679399999999998,
+      "product_magnitude": 1.617454493021963e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": -6.619706449662033e-09,
+        "sign": "negative",
+        "eigen_residual": 1.3610238665587935e-12,
+        "unprojected_eigen_residual": 1.3610149059489374e-12,
+        "finite_difference_residual": 1.3612377292332598e-12,
+        "difference_share": 0.971255266838264
+      },
+      "mode_overlap_previous": 0.999999975544199,
+      "ratio_target": 0.6794,
+      "input_kind": "angular-resampled-locked-M48"
+    },
+    {
+      "excess": 0.0006404938529961836,
+      "x": 0.009075483615052095,
+      "y": 0.013351424024650027,
+      "z": 0.013351424024533718,
+      "ratio": 0.679739000000003,
+      "product_magnitude": 1.6178004600937263e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 7.28583859910259e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": 6.9464434204746794e-12,
+        "sign": "positive",
+        "eigen_residual": 1.3613243468017926e-12,
+        "unprojected_eigen_residual": 1.3613275099856848e-12,
+        "finite_difference_residual": 1.36151322369305e-12,
+        "difference_share": 0.971313440362254
+      },
+      "mode_overlap_previous": 0.9999999824423396,
+      "ratio_target": 0.679739,
+      "input_kind": "angular-resampled-locked-M48"
+    },
+    {
+      "excess": 0.0006404939049174528,
+      "x": 0.009078305056425972,
+      "y": 0.013350448612450704,
+      "z": 0.013350448612331773,
+      "ratio": 0.6799999999999947,
+      "product_magnitude": 1.6180669642376461e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 7.632783294297951e-17,
+          "independent": 9.71445146547012e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 1.1102230246251565e-16
+        }
+      },
+      "shape": {
+        "rate": 5.097959832056631e-09,
+        "sign": "positive",
+        "eigen_residual": 1.3614890741023093e-12,
+        "unprojected_eigen_residual": 1.3614969775034878e-12,
+        "finite_difference_residual": 1.3614554781550906e-12,
+        "difference_share": 0.9713581755225466
+      },
+      "mode_overlap_previous": 0.999999989596243,
+      "ratio_target": 0.68,
+      "input_kind": "angular-resampled-locked-M48"
+    },
+    {
+      "excess": 0.0006404942934344925,
+      "x": 0.009083710483293895,
+      "y": 0.013348582635319245,
+      "z": 0.01334858263519959,
+      "ratio": 0.6804999999999896,
+      "product_magnitude": 1.6185778492008826e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 7.632783294297951e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 7.632783294297951e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": 1.4824315996975201e-08,
+        "sign": "positive",
+        "eigen_residual": 1.3619370403638609e-12,
+        "unprojected_eigen_residual": 1.3619390019307056e-12,
+        "finite_difference_residual": 1.3618868027593763e-12,
+        "difference_share": 0.9714437456046613
+      },
+      "mode_overlap_previous": 0.9999999618364565,
+      "ratio_target": 0.6805,
+      "input_kind": "angular-resampled-locked-M48"
+    }
+  ],
+  "m48_narrow_rows": [
+    {
+      "excess": 0.0006404938979127162,
+      "x": 0.00907547617868014,
+      "y": 0.013351427202290924,
+      "z": 0.013351427202173928,
+      "ratio": 0.6797382812500131,
+      "product_magnitude": 1.617799904555045e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 9.71445146547012e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 9.71445146547012e-17,
+          "independent": 7.632783294297951e-17
+        }
+      },
+      "shape": {
+        "rate": -7.030265258833879e-12,
+        "sign": "negative",
+        "eigen_residual": 5.625352949762962e-13,
+        "unprojected_eigen_residual": 5.625436919498651e-13,
+        "finite_difference_residual": 5.62846737257455e-13,
+        "difference_share": 0.9713133165765253
+      },
+      "mode_overlap_previous": null,
+      "ratio_target": 0.6797382812500044,
+      "input_kind": "locked-root-corrected-narrow-M48"
+    },
+    {
+      "excess": 0.0006404938979135507,
+      "x": 0.009075492013449918,
+      "y": 0.013351421725217015,
+      "z": 0.013351421725100027,
+      "ratio": 0.6797397460937564,
+      "product_magnitude": 1.6178013999484754e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 9.71445146547012e-17,
+          "independent": 7.632783294297951e-17
+        }
+      },
+      "shape": {
+        "rate": 2.1568746788602766e-11,
+        "sign": "positive",
+        "eigen_residual": 5.625737918136154e-13,
+        "unprojected_eigen_residual": 5.62579181332415e-13,
+        "finite_difference_residual": 5.624673194822371e-13,
+        "difference_share": 0.9713135677796783
+      },
+      "mode_overlap_previous": 0.9999999999996723,
+      "ratio_target": 0.6797397460937543,
+      "input_kind": "locked-root-corrected-narrow-M48"
+    }
+  ],
+  "m72_narrow_rows": [
+    {
+      "excess": 0.0006404938530013874,
+      "x": 0.009075475845495893,
+      "y": 0.013351426712125431,
+      "z": 0.01335142671200918,
+      "ratio": 0.6797382812499944,
+      "product_magnitude": 1.6177997263742611e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 7.632783294297951e-17
+        },
+        "5": {
+          "stationary": 9.020562075079397e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": -7.083111874806036e-12,
+        "sign": "negative",
+        "eigen_residual": 1.361251395311563e-12,
+        "unprojected_eigen_residual": 1.3612467889512004e-12,
+        "finite_difference_residual": 1.3612858405457436e-12,
+        "difference_share": 0.9713133171052819
+      },
+      "mode_overlap_previous": null,
+      "ratio_target": 0.6797382812500044,
+      "input_kind": "narrow-M48-corrected-angular-M72"
+    },
+    {
+      "excess": 0.0006404938529987237,
+      "x": 0.009075491680240641,
+      "y": 0.013351421235015287,
+      "z": 0.013351421234898839,
+      "ratio": 0.6797397460937669,
+      "product_magnitude": 1.617801221754314e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 9.020562075079397e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": 2.151590017263061e-11,
+        "sign": "positive",
+        "eigen_residual": 1.3613755514616868e-12,
+        "unprojected_eigen_residual": 1.361388631727442e-12,
+        "finite_difference_residual": 1.3612618085698248e-12,
+        "difference_share": 0.9713135683081547
+      },
+      "mode_overlap_previous": 0.999999999999672,
+      "ratio_target": 0.6797397460937543,
+      "input_kind": "narrow-M48-corrected-angular-M72"
+    }
+  ],
+  "m72_fixed_old_q_rows": [
+    {
+      "excess": 0.0006404938979127163,
+      "x": 0.009075476178680071,
+      "y": 0.01335142720229106,
+      "z": 0.013351427202174018,
+      "ratio": 0.6797382812500022,
+      "product_magnitude": 1.61779990455506e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 6.938893903907228e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 6.938893903907228e-17
+        }
+      },
+      "shape": {
+        "rate": -7.033040816395442e-12,
+        "sign": "negative",
+        "eigen_residual": 1.3613073626832745e-12,
+        "unprojected_eigen_residual": 1.3613020274724136e-12,
+        "finite_difference_residual": 1.3610810322035733e-12,
+        "difference_share": 0.9713133165765816
+      },
+      "mode_overlap_previous": null,
+      "ratio_target": 0.6797382812500044,
+      "input_kind": "M72-fixed-M48-q-mu-control"
+    },
+    {
+      "excess": 0.0006404938979135508,
+      "x": 0.009075492013449836,
+      "y": 0.013351421725216866,
+      "z": 0.013351421725100107,
+      "ratio": 0.6797397460937521,
+      "product_magnitude": 1.6178013999484525e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": 2.156674838715844e-11,
+        "sign": "positive",
+        "eigen_residual": 1.3613041698610654e-12,
+        "unprojected_eigen_residual": 1.361299717693378e-12,
+        "finite_difference_residual": 1.3611912236947432e-12,
+        "difference_share": 0.9713135677795576
+      },
+      "mode_overlap_previous": 0.9999999999996724,
+      "ratio_target": 0.6797397460937543,
+      "input_kind": "M72-fixed-M48-q-mu-control"
+    }
+  ],
+  "m48_gain_fit": {
+    "coefficients_descending": [
+      0.0007601911527504745,
+      -0.0010334628607035004,
+      0.0009917363060337222
+    ],
+    "vertex_ratio": 0.6797388110636988
+  },
+  "m72_gain_fit": {
+    "coefficients_descending": [
+      0.0007601807460361245,
+      -0.001033448709766039,
+      0.0009917314505319625
+    ],
+    "vertex_ratio": 0.6797388089311911
+  },
+  "m72_root": {
+    "metrics": {
+      "excess": 0.0006404938530056089,
+      "x": 0.009075479804186585,
+      "y": 0.013351425342910317,
+      "z": 0.013351425342794576,
+      "ratio": 0.67973864745797,
+      "product_magnitude": 1.6178001002356557e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "x_less_than_y_fold_side": true,
+      "unequal_from_hexagon": true,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 9.71445146547012e-17
+        }
+      },
+      "shape": {
+        "rate": 6.372680161348399e-14,
+        "sign": "positive",
+        "eigen_residual": 1.3613796650030748e-12,
+        "unprojected_eigen_residual": 1.3613791994204898e-12,
+        "finite_difference_residual": 1.3613238540276558e-12,
+        "difference_share": 0.971313379905562
+      },
+      "mode_overlap_previous": null
+    },
+    "bracket": {
+      "lower": 0.6797382812470351,
+      "upper": 0.6797390136689156,
+      "width": 7.324218805893068e-07,
+      "history": [
+        {
+          "ratio": 0.6797382812500044,
+          "rate": -7.083111874806036e-12
+        },
+        {
+          "ratio": 0.6797397460937543,
+          "rate": 2.151590017263061e-11
+        },
+        {
+          "ratio": 0.6797390136689188,
+          "rate": 7.2157835262487424e-12
+        }
+      ]
+    },
+    "field": {
+      "path": "root-n25-m72.npy",
+      "sha256": "9212985850738581d81adc25ec19e0ffb4f89f0cbc03d8a14ff293a4541dd367",
+      "shape": [
+        25,
+        25,
+        72
+      ]
+    }
+  },
+  "representative_fields": [
+    {
+      "path": "sample-lower-m72.npy",
+      "sha256": "73884fbe08e829ec9cf56a9b0a715e50564426bde216b5f9aa7b6977c6d71d70",
+      "shape": [
+        25,
+        25,
+        72
+      ]
+    },
+    {
+      "path": "sample-center-m72.npy",
+      "sha256": "764cf316df9ec8c7d605b215436c6f6545e3453bdbf8f150451e495cf6eb4bd8",
+      "shape": [
+        25,
+        25,
+        72
+      ]
+    },
+    {
+      "path": "sample-upper-m72.npy",
+      "sha256": "98561da686bdd9cf030af845253956347203c9660c9e2efa553ca6a690d6bd52",
+      "shape": [
+        25,
+        25,
+        72
+      ]
+    }
+  ],
+  "narrow_fields": [
+    {
+      "resolution": "N25 M48",
+      "ratio": 0.6797382812500044,
+      "field": {
+        "path": "narrow-1-m48.npy",
+        "sha256": "29b196615328dd4d8756239a47aff585f9b53942eb828ee72b82117f6de49cc8",
+        "shape": [
+          25,
+          25,
+          48
+        ]
+      }
+    },
+    {
+      "resolution": "N25 M48",
+      "ratio": 0.6797397460937543,
+      "field": {
+        "path": "narrow-2-m48.npy",
+        "sha256": "a8d975e772885f34d153532a628661f0dc1f12c8553d1dab09ac5779ad0dfcf6",
+        "shape": [
+          25,
+          25,
+          48
+        ]
+      }
+    },
+    {
+      "resolution": "N25 M72",
+      "ratio": 0.6797382812500044,
+      "field": {
+        "path": "narrow-1-m72.npy",
+        "sha256": "e536c0864f56126e727e5a193178a23b90f80155468af4de6a88bba1df0dbb55",
+        "shape": [
+          25,
+          25,
+          72
+        ]
+      }
+    },
+    {
+      "resolution": "N25 M72",
+      "ratio": 0.6797397460937543,
+      "field": {
+        "path": "narrow-2-m72.npy",
+        "sha256": "786de3a7f7dd8d664861ae67db326ae0c350ce7a7524448f9b0fd402384df1a9",
+        "shape": [
+          25,
+          25,
+          72
+        ]
+      }
+    }
+  ],
+  "limits": [
+    "M72 changes only the angular quadrature dimension; spatial N remains 25.",
+    "The narrow endpoint bracket is inherited from the locked M48 report and independently corrected at both M48 and M72.",
+    "The reported root is a bracket/refinement estimate, not an exact junction or continuum limit.",
+    "The M72 critical-q difference is a possible confound; fixed-old-q control rows are diagnostic only.",
+    "Residuals and mode tracking are sampled at N25 M48 and N25 M72 only; no global branch or stability claim follows."
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:PYTHONPATH='tools;' + $env:PYTHONPATH; python tools/bressloff_fold_angular.py --prior-report reports/bressloff-fold-refinement.json --prior-dir Figure38-121/fold_refinement --work-dir Figure38-121/fold_angular --status Figure38-121/fold_angular/status.txt --out reports/bressloff-fold-angular.json --pause-marker Figure38-121/PAUSE"
+}

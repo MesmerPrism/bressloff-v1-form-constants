@@ -1,0 +1,163 @@
+{
+  "format": "bressloff-schur-patch-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "conditional finite sampled weak-shift neighborhood control",
+  "public_claim_level": "conditional finite N15/M96 sampled-form diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "method": "exact implemented WIDER quadrature shift derivative plus block-congruence full-form transfer",
+  "confirmed_1_20_evidence": {
+    "report": "reports/bressloff-schur-spectrum.json",
+    "field_hash": "7f3e6ba1433be985fcf1759e0e823d1db5b97f03a967708144f7f3e549c5752a",
+    "weak_schur_minimum": 4.12189354827537e-07,
+    "weak_schur_estimated_error": 3.20306485848228e-11
+  },
+  "input": {
+    "path": "Figure38-120/schur_spectrum/corrected-n15-5n.npy",
+    "shape": [
+      15,
+      15,
+      96
+    ],
+    "sha256": "7f3e6ba1433be985fcf1759e0e823d1db5b97f03a967708144f7f3e549c5752a"
+  },
+  "control": {
+    "n": 15,
+    "m": 96,
+    "base_shift": [
+      0.009003755154396532,
+      0.004017676080134898
+    ],
+    "radius_euclidean": 1.3485342025221633e-06,
+    "source_sha256": "7f3e6ba1433be985fcf1759e0e823d1db5b97f03a967708144f7f3e549c5752a",
+    "source_expected_sha256": "7f3e6ba1433be985fcf1759e0e823d1db5b97f03a967708144f7f3e549c5752a",
+    "slope_range": [
+      0.6411537105203723,
+      1.000100009985753
+    ],
+    "high_base_coercivity": 0.07440195608959731,
+    "high_uniform_lower_bound": 0.07440182971513709,
+    "schur_base_lower_after_report_error": 4.121563241789522e-07,
+    "coupling": {
+      "matrix_shape": [
+        21600,
+        450
+      ],
+      "spectral_norm": 0.020606286082481353,
+      "spectral_bound": 0.020606286082481766,
+      "gram_min_eigenvalue": 1.1665259750201689e-05,
+      "gram_max_eigenvalue": 0.00042461902611306467,
+      "frobenius_norm": 0.2129176317195836,
+      "frobenius_squared": 0.04533391789707624,
+      "gram_trace": 0.04533391789707624,
+      "frobenius_crosscheck_error": 0.0,
+      "bound_qualification": "explicit Gram eigensolve with relative floating-point margin only"
+    },
+    "coupling_bound": 0.020606286082481766,
+    "congruence_inverse_factor_bound": 1.2769589291129253,
+    "full_base_lower_bound": 2.527598620064036e-07,
+    "uniform_h_perturbation_bound": 1.2637446022050993e-07,
+    "uniform_full_lower_bound": 1.2638540178589366e-07,
+    "diagonal_lipschitz_at_center": 0.0941232899681169,
+    "independent_centered_derivative_probe": {
+      "step": 1e-07,
+      "axis_maxima": [
+        0.06771644057990134,
+        0.06774108704532544
+      ],
+      "max": 0.06774108704532544
+    },
+    "diagonal_lipschitz_curvature_envelope": 3.0216494623247674,
+    "trimmed_endpoint_additive": 7.714999391855672e-23,
+    "uniform_diagonal_difference_bound": 1.269339707799136e-07,
+    "shift_metric": "Euclidean norm of the two native WIDER shift coordinates",
+    "actual_boundary_controls": [
+      {
+        "shift": [
+          0.009005103688599055,
+          0.004017676080134898
+        ],
+        "distance": 1.3485342025224695e-06,
+        "exact_diagonal_delta": 9.131795018768604e-08,
+        "continuous_lipschitz_bound": 1.2693397077994234e-07,
+        "trimmed_endpoint_additive": 7.714999391855672e-23,
+        "lipschitz_bound": 1.2693397077994242e-07,
+        "high_bound": 0.07440193777527192
+      },
+      {
+        "shift": [
+          0.00900240662019401,
+          0.004017676080134898
+        ],
+        "distance": 1.3485342025224695e-06,
+        "exact_diagonal_delta": 9.131792215455467e-08,
+        "continuous_lipschitz_bound": 1.2693397077994234e-07,
+        "trimmed_endpoint_additive": 7.714999391855672e-23,
+        "lipschitz_bound": 1.2693397077994242e-07,
+        "high_bound": 0.0744019744041258
+      },
+      {
+        "shift": [
+          0.009003755154396532,
+          0.004019024614337421
+        ],
+        "distance": 1.3485342025224695e-06,
+        "exact_diagonal_delta": 9.135115759673082e-08,
+        "continuous_lipschitz_bound": 1.2693397077994234e-07,
+        "trimmed_endpoint_additive": 7.714999391855672e-23,
+        "lipschitz_bound": 1.2693397077994242e-07,
+        "high_bound": 0.07440196558792728
+      },
+      {
+        "shift": [
+          0.009003755154396532,
+          0.004016327545932376
+        ],
+        "distance": 1.3485342025224695e-06,
+        "exact_diagonal_delta": 9.135118833603081e-08,
+        "continuous_lipschitz_bound": 1.2693397077994234e-07,
+        "trimmed_endpoint_additive": 7.714999391855672e-23,
+        "lipschitz_bound": 1.2693397077994242e-07,
+        "high_bound": 0.07440194659143196
+      },
+      {
+        "shift": [
+          0.009004708712075798,
+          0.004018629637814164
+        ],
+        "distance": 1.3485342025220466e-06,
+        "exact_diagonal_delta": 6.458869085401727e-08,
+        "continuous_lipschitz_bound": 1.2693397077990253e-07,
+        "trimmed_endpoint_additive": 7.714999391855672e-23,
+        "lipschitz_bound": 1.269339707799026e-07,
+        "high_bound": 0.07440194985565862
+      },
+      {
+        "shift": [
+          0.009002801596717267,
+          0.004016722522455633
+        ],
+        "distance": 1.3485342025220466e-06,
+        "exact_diagonal_delta": 6.45886767125515e-08,
+        "continuous_lipschitz_bound": 1.2693397077990253e-07,
+        "trimmed_endpoint_additive": 7.714999391855672e-23,
+        "lipschitz_bound": 1.269339707799026e-07,
+        "high_bound": 0.07440196232361891
+      }
+    ],
+    "numerical_acceptance": {
+      "schur_source": "1.20 bressloff-schur-spectrum report, weak minimum minus estimated solve error and 1e-12 margin",
+      "coupling_source": "explicit B=QHP, all columns, largest eigenvalue of B.T@B; relative floating-point margin only",
+      "hessian_source": "0.2*1.5*Q^2*(1+9) continuous envelope plus 0.4*exp(-50) two-endpoint trim bound"
+    }
+  },
+  "limits": [
+    "N15/M96 sampled field and finite WIDER band only",
+    "base Schur positivity is inherited from the confirmed 1.20 report with a numerical error margin",
+    "coupling factor uses explicit finite B=QHP Gram eigenspectrum with a floating-point margin",
+    "no global stability, stationary, or continuum claim"
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:PYTHONPATH='tools'; python tools/bressloff_schur_patch.py --field Figure38-120/schur_spectrum/corrected-n15-5n.npy --out reports/bressloff-schur-patch.json"
+}

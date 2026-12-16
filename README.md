@@ -1,8 +1,12 @@
 # Bressloff V1 Form Constants Lab
 
-The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_120.md) test
-the coupled stability calculation, follow the branch from the hexagon
-and check a spatial extrapolation against a new resolution.
+The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_121.md) locate
+the low-gain turn on the unequal branch, estimate the damping beyond
+translations and test seven forecasts against a finer spatial grid.
+
+The [1.20 results](docs/BRESSLOFF_FIGURE38_120.md) compare the
+two slow rates at N423, check the coupled stability calculation
+and track the branch from the hexagon.
 
 The [1.19 results](docs/BRESSLOFF_FIGURE38_119.md) compare
 two slow rates across spatial and angular refinements, test possible

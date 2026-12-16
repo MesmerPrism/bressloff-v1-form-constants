@@ -1,0 +1,838 @@
+{
+  "format": "bressloff-forecast-score-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "retrospective scoring with N423 input",
+  "public_claim_level": "descriptive point comparison",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "heuristic_forecasts_not_confidence_bands": true,
+  "shared_observations": true,
+  "compatibility_definition": "finite asymptote and absolute signed miss <= observed radius + fixed-weight propagated input sensitivity",
+  "excluded_duplicate_vote": "power p=1 is represented once as inverse",
+  "forecast_digests": {
+    "spatial_backtest": "7a14f56604352c647d8fe212074bc3cdd2291fc9a4394439aa929828c5c2bb81",
+    "spatial_tail": "e91389f8a36f975b53318e7c29886f8fe3ba9f757e6ba39ad14ca256f696efb9"
+  },
+  "modes": {
+    "first": {
+      "targets": {
+        "351": {
+          "observed": -3.8716025430041157e-07,
+          "observed_radius": 5.3206171488571175e-12,
+          "forecasts": {
+            "constant": {
+              "estimate": -3.8803284573208e-07,
+              "observed": -3.8716025430041157e-07,
+              "signed_miss": 8.725914316684338e-10,
+              "absolute_miss": 8.725914316684338e-10,
+              "relative_absolute_miss": 0.0022538249264382358,
+              "observed_radius": 5.3206171488571175e-12,
+              "input_sensitivity": 4.008003172559614e-12,
+              "compatibility_allowance": 9.32862032141673e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8775046190686565e-07,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p0.25": {
+              "estimate": -3.8707012238561165e-07,
+              "observed": -3.8716025430041157e-07,
+              "signed_miss": -9.0131914799919e-11,
+              "absolute_miss": 9.0131914799919e-11,
+              "relative_absolute_miss": 0.0002328026025367325,
+              "observed_radius": 5.3206171488571175e-12,
+              "input_sensitivity": 1.1545693639470246e-11,
+              "compatibility_allowance": 1.6866310788327362e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.7402189144026013e-07,
+              "source": "spatial_backtest"
+            },
+            "power_p0.5": {
+              "estimate": -3.8709494595732415e-07,
+              "observed": -3.8716025430041157e-07,
+              "signed_miss": -6.530834308741287e-11,
+              "absolute_miss": 6.530834308741287e-11,
+              "relative_absolute_miss": 0.0001686855568514473,
+              "observed_radius": 5.3206171488571175e-12,
+              "input_sensitivity": 1.130530788872964e-11,
+              "compatibility_allowance": 1.6625925037586756e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.808263171087394e-07,
+              "source": "spatial_backtest"
+            },
+            "power_p0.75": {
+              "estimate": -3.871191067593599e-07,
+              "observed": -3.8716025430041157e-07,
+              "signed_miss": -4.114754105168923e-11,
+              "absolute_miss": 4.114754105168923e-11,
+              "relative_absolute_miss": 0.00010628038543378311,
+              "observed_radius": 5.3206171488571175e-12,
+              "input_sensitivity": 1.1070466448271299e-11,
+              "compatibility_allowance": 1.6391083597128416e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.830941620380239e-07,
+              "source": "spatial_backtest"
+            },
+            "inverse": {
+              "estimate": -3.8714260982959646e-07,
+              "observed": -3.8716025430041157e-07,
+              "signed_miss": -1.764447081511061e-11,
+              "absolute_miss": 1.764447081511061e-11,
+              "relative_absolute_miss": 4.5574075900414176e-05,
+              "observed_radius": 5.3206171488571175e-12,
+              "input_sensitivity": 1.084117878362647e-11,
+              "compatibility_allowance": 1.6161795932483588e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8422795444918177e-07,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p1.5": {
+              "estimate": -3.8718766601051117e-07,
+              "observed": -3.8716025430041157e-07,
+              "signed_miss": 2.7411710099602036e-11,
+              "absolute_miss": 2.7411710099602036e-11,
+              "relative_absolute_miss": 7.080197358877728e-05,
+              "observed_radius": 5.3206171488571175e-12,
+              "input_sensitivity": 1.0399267724448947e-11,
+              "compatibility_allowance": 1.5719884873306064e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8536172493148585e-07,
+              "source": "spatial_backtest"
+            },
+            "power_p2": {
+              "estimate": -3.872301671772276e-07,
+              "observed": -3.8716025430041157e-07,
+              "signed_miss": 6.991287681602696e-11,
+              "absolute_miss": 6.991287681602696e-11,
+              "relative_absolute_miss": 0.00018057865196508278,
+              "observed_radius": 5.3206171488571175e-12,
+              "input_sensitivity": 9.979507947647501e-12,
+              "compatibility_allowance": 1.530012509650462e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8592886514260337e-07,
+              "source": "spatial_backtest"
+            }
+          },
+          "summary": {
+            "models_scored": [
+              "constant",
+              "power_p0.25",
+              "power_p0.5",
+              "power_p0.75",
+              "inverse",
+              "power_p1.5",
+              "power_p2"
+            ],
+            "compatible_models": [],
+            "spread_all": {
+              "min": -3.8803284573208e-07,
+              "max": -3.8707012238561165e-07,
+              "width": 9.627233464683528e-10
+            },
+            "spread_compatible": null,
+            "finite_limit_inference": {
+              "models": [],
+              "min": null,
+              "max": null,
+              "spread": null
+            }
+          }
+        },
+        "387": {
+          "observed": -3.86901081617097e-07,
+          "observed_radius": 5.3490451441208955e-12,
+          "forecasts": {
+            "constant": {
+              "estimate": -3.878889984568121e-07,
+              "observed": -3.86901081617097e-07,
+              "signed_miss": 9.879168397150806e-10,
+              "absolute_miss": 9.879168397150806e-10,
+              "relative_absolute_miss": 0.002553409351005094,
+              "observed_radius": 5.3490451441208955e-12,
+              "input_sensitivity": 4.224388455655979e-12,
+              "compatibility_allowance": 9.573433599776875e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8775046190686565e-07,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p0.25": {
+              "estimate": -3.867952382375928e-07,
+              "observed": -3.86901081617097e-07,
+              "signed_miss": -1.058433795042453e-10,
+              "absolute_miss": 1.058433795042453e-10,
+              "relative_absolute_miss": 0.00027356702923098813,
+              "observed_radius": 5.3490451441208955e-12,
+              "input_sensitivity": 1.0138829926914153e-11,
+              "compatibility_allowance": 1.548787507103505e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.7402189144026013e-07,
+              "source": "spatial_backtest"
+            },
+            "power_p0.5": {
+              "estimate": -3.8682321765627365e-07,
+              "observed": -3.86901081617097e-07,
+              "signed_miss": -7.786396082336838e-11,
+              "absolute_miss": 7.786396082336838e-11,
+              "relative_absolute_miss": 0.00020125030536985607,
+              "observed_radius": 5.3490451441208955e-12,
+              "input_sensitivity": 9.985229753999766e-12,
+              "compatibility_allowance": 1.533427489812066e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.808263171087394e-07,
+              "source": "spatial_backtest"
+            },
+            "power_p0.75": {
+              "estimate": -3.868506502855545e-07,
+              "observed": -3.86901081617097e-07,
+              "signed_miss": -5.043133154254474e-11,
+              "absolute_miss": 5.043133154254474e-11,
+              "relative_absolute_miss": 0.00013034683524729696,
+              "observed_radius": 5.3490451441208955e-12,
+              "input_sensitivity": 9.832687831893825e-12,
+              "compatibility_allowance": 1.518173297601472e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.830941620380239e-07,
+              "source": "spatial_backtest"
+            },
+            "inverse": {
+              "estimate": -3.8687752591019037e-07,
+              "observed": -3.86901081617097e-07,
+              "signed_miss": -2.355570690664683e-11,
+              "absolute_miss": 2.355570690664683e-11,
+              "relative_absolute_miss": 6.0883021593511904e-05,
+              "observed_radius": 5.3490451441208955e-12,
+              "input_sensitivity": 9.68133666893874e-12,
+              "compatibility_allowance": 1.5030381813059637e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8422795444918177e-07,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p1.5": {
+              "estimate": -3.8692956652832573e-07,
+              "observed": -3.86901081617097e-07,
+              "signed_miss": 2.8484911228714805e-11,
+              "absolute_miss": 2.8484911228714805e-11,
+              "relative_absolute_miss": 7.362324010483219e-05,
+              "observed_radius": 5.3490451441208955e-12,
+              "input_sensitivity": 9.382761402696388e-12,
+              "compatibility_allowance": 1.4731806546817282e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8536172493148585e-07,
+              "source": "spatial_backtest"
+            },
+            "power_p2": {
+              "estimate": -3.8697926553012194e-07,
+              "observed": -3.86901081617097e-07,
+              "signed_miss": 7.818391302492472e-11,
+              "absolute_miss": 7.818391302492472e-11,
+              "relative_absolute_miss": 0.0002020772666185015,
+              "observed_radius": 5.3490451441208955e-12,
+              "input_sensitivity": 9.090637084902865e-12,
+              "compatibility_allowance": 1.4439682229023761e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8592886514260337e-07,
+              "source": "spatial_backtest"
+            }
+          },
+          "summary": {
+            "models_scored": [
+              "constant",
+              "power_p0.25",
+              "power_p0.5",
+              "power_p0.75",
+              "inverse",
+              "power_p1.5",
+              "power_p2"
+            ],
+            "compatible_models": [],
+            "spread_all": {
+              "min": -3.878889984568121e-07,
+              "max": -3.867952382375928e-07,
+              "width": 1.0937602192193259e-09
+            },
+            "spread_compatible": null,
+            "finite_limit_inference": {
+              "models": [],
+              "min": null,
+              "max": null,
+              "spread": null
+            }
+          }
+        },
+        "423": {
+          "observed": -3.866930582407946e-07,
+          "observed_radius": 4.885746317568311e-12,
+          "forecasts": {
+            "constant": {
+              "estimate": -3.8775046190686565e-07,
+              "observed": -3.866930582407946e-07,
+              "signed_miss": 1.0574036660710684e-09,
+              "absolute_miss": 1.0574036660710684e-09,
+              "relative_absolute_miss": 0.0027344780143754763,
+              "observed_radius": 4.885746317568311e-12,
+              "input_sensitivity": 4.382100169061756e-12,
+              "compatibility_allowance": 9.267846486630068e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8775046190686565e-07,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p0.25": {
+              "estimate": -3.8656861520448265e-07,
+              "observed": -3.866930582407946e-07,
+              "signed_miss": -1.2444303631193245e-10,
+              "absolute_miss": 1.2444303631193245e-10,
+              "relative_absolute_miss": 0.00032181347365806996,
+              "observed_radius": 4.885746317568311e-12,
+              "input_sensitivity": 9.267485717163822e-12,
+              "compatibility_allowance": 1.4153232034732134e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.7402189144026013e-07,
+              "source": "spatial_backtest"
+            },
+            "power_p0.5": {
+              "estimate": -3.8660056990712944e-07,
+              "observed": -3.866930582407946e-07,
+              "signed_miss": -9.248833366514606e-11,
+              "absolute_miss": 9.248833366514606e-11,
+              "relative_absolute_miss": 0.0002391776415276464,
+              "observed_radius": 4.885746317568311e-12,
+              "input_sensitivity": 9.148510402313988e-12,
+              "compatibility_allowance": 1.4034256719882298e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.808263171087394e-07,
+              "source": "spatial_backtest"
+            },
+            "power_p0.75": {
+              "estimate": -3.8663190672949113e-07,
+              "observed": -3.866930582407946e-07,
+              "signed_miss": -6.115151130345285e-11,
+              "absolute_miss": 6.115151130345285e-11,
+              "relative_absolute_miss": 0.00015813966659151578,
+              "observed_radius": 4.885746317568311e-12,
+              "input_sensitivity": 9.029723933176672e-12,
+              "compatibility_allowance": 1.3915470250744982e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.830941620380239e-07,
+              "source": "spatial_backtest"
+            },
+            "inverse": {
+              "estimate": -3.8666260864614196e-07,
+              "observed": -3.866930582407946e-07,
+              "signed_miss": -3.044959465262011e-11,
+              "absolute_miss": 3.044959465262011e-11,
+              "relative_absolute_miss": 7.874357711810561e-05,
+              "observed_radius": 4.885746317568311e-12,
+              "input_sensitivity": 8.911248060440891e-12,
+              "compatibility_allowance": 1.3796994378009203e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8422795444918177e-07,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p1.5": {
+              "estimate": -3.867220419893234e-07,
+              "observed": -3.866930582407946e-07,
+              "signed_miss": 2.8983748528836526e-11,
+              "absolute_miss": 2.8983748528836526e-11,
+              "relative_absolute_miss": 7.495285449574398e-05,
+              "observed_radius": 4.885746317568311e-12,
+              "input_sensitivity": 8.675761687230962e-12,
+              "compatibility_allowance": 1.3561508004799274e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8536172493148585e-07,
+              "source": "spatial_backtest"
+            },
+            "power_p2": {
+              "estimate": -3.867787469006384e-07,
+              "observed": -3.866930582407946e-07,
+              "signed_miss": 8.568865984382558e-11,
+              "absolute_miss": 8.568865984382558e-11,
+              "relative_absolute_miss": 0.00022159347838736498,
+              "observed_radius": 4.885746317568311e-12,
+              "input_sensitivity": 8.443184377898248e-12,
+              "compatibility_allowance": 1.332893069546656e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -3.8592886514260337e-07,
+              "source": "spatial_backtest"
+            }
+          },
+          "summary": {
+            "models_scored": [
+              "constant",
+              "power_p0.25",
+              "power_p0.5",
+              "power_p0.75",
+              "inverse",
+              "power_p1.5",
+              "power_p2"
+            ],
+            "compatible_models": [],
+            "spread_all": {
+              "min": -3.8775046190686565e-07,
+              "max": -3.8656861520448265e-07,
+              "width": 1.1818467023830008e-09
+            },
+            "spread_compatible": null,
+            "finite_limit_inference": {
+              "models": [],
+              "min": null,
+              "max": null,
+              "spread": null
+            }
+          }
+        }
+      },
+      "untested_459_predictions": {
+        "constant": {
+          "estimate": -3.8775046190686565e-07,
+          "asymptote": -3.8775046190686565e-07,
+          "source": "spatial_backtest+spatial_tail"
+        },
+        "power_p0.25": {
+          "estimate": -3.863150152856639e-07,
+          "asymptote": -3.7402189144026013e-07,
+          "source": "spatial_backtest"
+        },
+        "power_p0.5": {
+          "estimate": -3.8636950544385494e-07,
+          "asymptote": -3.808263171087394e-07,
+          "source": "spatial_backtest"
+        },
+        "power_p0.75": {
+          "estimate": -3.864216941045044e-07,
+          "asymptote": -3.830941620380239e-07,
+          "source": "spatial_backtest"
+        },
+        "inverse": {
+          "estimate": -3.864716553757921e-07,
+          "asymptote": -3.8422795444918177e-07,
+          "source": "spatial_backtest+spatial_tail"
+        },
+        "power_p1.5": {
+          "estimate": -3.8656518495016826e-07,
+          "asymptote": -3.8536172493148585e-07,
+          "source": "spatial_backtest"
+        },
+        "power_p2": {
+          "estimate": -3.866506601458711e-07,
+          "asymptote": -3.8592886514260337e-07,
+          "source": "spatial_backtest"
+        }
+      }
+    },
+    "neighbor": {
+      "targets": {
+        "351": {
+          "observed": -2.124697243255369e-06,
+          "observed_radius": 4.199061287730567e-12,
+          "forecasts": {
+            "constant": {
+              "estimate": -2.130132173622578e-06,
+              "observed": -2.124697243255369e-06,
+              "signed_miss": 5.434930367208959e-09,
+              "absolute_miss": 5.434930367208959e-09,
+              "relative_absolute_miss": 0.0025579787353052683,
+              "observed_radius": 4.199061287730567e-12,
+              "input_sensitivity": 3.830020340050026e-12,
+              "compatibility_allowance": 8.029081627780593e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.125985598810267e-06,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p0.25": {
+              "estimate": -2.1242142694671915e-06,
+              "observed": -2.124697243255369e-06,
+              "signed_miss": -4.829737881774979e-10,
+              "absolute_miss": 4.829737881774979e-10,
+              "relative_absolute_miss": 0.0002273141689766145,
+              "observed_radius": 4.199061287730567e-12,
+              "input_sensitivity": 7.727628222314202e-12,
+              "compatibility_allowance": 1.1926689510044769e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.0345724236190934e-06,
+              "source": "spatial_backtest"
+            },
+            "power_p0.5": {
+              "estimate": -2.124354659969029e-06,
+              "observed": -2.124697243255369e-06,
+              "signed_miss": -3.4258328634013756e-10,
+              "absolute_miss": 3.4258328634013756e-10,
+              "relative_absolute_miss": 0.0001612386364352063,
+              "observed_radius": 4.199061287730567e-12,
+              "input_sensitivity": 7.605948164428969e-12,
+              "compatibility_allowance": 1.1805009452159536e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.080963071273839e-06,
+              "source": "spatial_backtest"
+            },
+            "power_p0.75": {
+              "estimate": -2.1244910180501977e-06,
+              "observed": -2.124697243255369e-06,
+              "signed_miss": -2.0622520517132902e-10,
+              "absolute_miss": 2.0622520517132902e-10,
+              "relative_absolute_miss": 9.706098401829698e-05,
+              "observed_radius": 4.199061287730567e-12,
+              "input_sensitivity": 7.487122380082515e-12,
+              "compatibility_allowance": 1.1686183667813082e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.0964099659565518e-06,
+              "source": "spatial_backtest"
+            },
+            "inverse": {
+              "estimate": -2.1246234191925665e-06,
+              "observed": -2.124697243255369e-06,
+              "signed_miss": -7.382406280254453e-11,
+              "absolute_miss": 7.382406280254453e-11,
+              "relative_absolute_miss": 3.474568578506484e-05,
+              "observed_radius": 4.199061287730567e-12,
+              "input_sensitivity": 7.37112235766519e-12,
+              "compatibility_allowance": 1.1570183645395757e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.1041204963307347e-06,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p1.5": {
+              "estimate": -2.1248766501710477e-06,
+              "observed": -2.124697243255369e-06,
+              "signed_miss": 1.7940691567867596e-10,
+              "absolute_miss": 1.7940691567867596e-10,
+              "relative_absolute_miss": 8.443881416431663e-05,
+              "observed_radius": 4.199061287730567e-12,
+              "input_sensitivity": 7.1474862594526175e-12,
+              "compatibility_allowance": 1.1346547547183186e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.1118041706966176e-06,
+              "source": "spatial_backtest"
+            },
+            "power_p2": {
+              "estimate": -2.125114948622489e-06,
+              "observed": -2.124697243255369e-06,
+              "signed_miss": 4.177053671199474e-10,
+              "absolute_miss": 4.177053671199474e-10,
+              "relative_absolute_miss": 0.00019659524124950498,
+              "observed_radius": 4.199061287730567e-12,
+              "input_sensitivity": 6.934811923855236e-12,
+              "compatibility_allowance": 1.1133873211585803e-11,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.1156180791959176e-06,
+              "source": "spatial_backtest"
+            }
+          },
+          "summary": {
+            "models_scored": [
+              "constant",
+              "power_p0.25",
+              "power_p0.5",
+              "power_p0.75",
+              "inverse",
+              "power_p1.5",
+              "power_p2"
+            ],
+            "compatible_models": [],
+            "spread_all": {
+              "min": -2.130132173622578e-06,
+              "max": -2.1242142694671915e-06,
+              "width": 5.917904155386457e-09
+            },
+            "spread_compatible": null,
+            "finite_limit_inference": {
+              "models": [],
+              "min": null,
+              "max": null,
+              "spread": null
+            }
+          }
+        },
+        "387": {
+          "observed": -2.122841184615254e-06,
+          "observed_radius": 2.0172954807865288e-12,
+          "forecasts": {
+            "constant": {
+              "estimate": -2.128949718676019e-06,
+              "observed": -2.122841184615254e-06,
+              "signed_miss": 6.108534060764948e-09,
+              "absolute_miss": 6.108534060764948e-09,
+              "relative_absolute_miss": 0.002877527581919448,
+              "observed_radius": 2.0172954807865288e-12,
+              "input_sensitivity": 3.910311027250021e-12,
+              "compatibility_allowance": 5.92760650803655e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.125985598810267e-06,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p0.25": {
+              "estimate": -2.122169471512753e-06,
+              "observed": -2.122841184615254e-06,
+              "signed_miss": -6.71713102500766e-10,
+              "absolute_miss": 6.71713102500766e-10,
+              "relative_absolute_miss": 0.00031642174052813474,
+              "observed_radius": 2.0172954807865288e-12,
+              "input_sensitivity": 7.571015449233998e-12,
+              "compatibility_allowance": 9.588310930020527e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.0345724236190934e-06,
+              "source": "spatial_backtest"
+            },
+            "power_p0.5": {
+              "estimate": -2.122359610371225e-06,
+              "observed": -2.122841184615254e-06,
+              "signed_miss": -4.815742440290345e-10,
+              "absolute_miss": 4.815742440290345e-10,
+              "relative_absolute_miss": 0.00022685363724762837,
+              "observed_radius": 2.0172954807865288e-12,
+              "input_sensitivity": 7.454478447391857e-12,
+              "compatibility_allowance": 9.471773928178386e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.080963071273839e-06,
+              "source": "spatial_backtest"
+            },
+            "power_p0.75": {
+              "estimate": -2.12254473247149e-06,
+              "observed": -2.122841184615254e-06,
+              "signed_miss": -2.9645214376400697e-10,
+              "absolute_miss": 2.9645214376400697e-10,
+              "relative_absolute_miss": 0.0001396487621930777,
+              "observed_radius": 2.0172954807865288e-12,
+              "input_sensitivity": 7.339842377577249e-12,
+              "compatibility_allowance": 9.357137858363778e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.0964099659565518e-06,
+              "source": "spatial_backtest"
+            },
+            "inverse": {
+              "estimate": -2.122724810064825e-06,
+              "observed": -2.122841184615254e-06,
+              "signed_miss": -1.1637455042880245e-10,
+              "absolute_miss": 1.1637455042880245e-10,
+              "relative_absolute_miss": 5.4820186866637554e-05,
+              "observed_radius": 2.0172954807865288e-12,
+              "input_sensitivity": 7.2271896719174834e-12,
+              "compatibility_allowance": 9.244485152704013e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.1041204963307347e-06,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p1.5": {
+              "estimate": -2.1230697675825124e-06,
+              "observed": -2.122841184615254e-06,
+              "signed_miss": 2.2858296725840896e-10,
+              "absolute_miss": 2.2858296725840896e-10,
+              "relative_absolute_miss": 0.00010767784651767889,
+              "observed_radius": 2.0172954807865288e-12,
+              "input_sensitivity": 7.008145861218848e-12,
+              "compatibility_allowance": 9.025441342005377e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.1118041706966176e-06,
+              "source": "spatial_backtest"
+            },
+            "power_p2": {
+              "estimate": -2.123394453348235e-06,
+              "observed": -2.122841184615254e-06,
+              "signed_miss": 5.532687329811631e-10,
+              "absolute_miss": 5.532687329811631e-10,
+              "relative_absolute_miss": 0.00026062653060946627,
+              "observed_radius": 2.0172954807865288e-12,
+              "input_sensitivity": 6.797922680680188e-12,
+              "compatibility_allowance": 8.815218161466718e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.1156180791959176e-06,
+              "source": "spatial_backtest"
+            }
+          },
+          "summary": {
+            "models_scored": [
+              "constant",
+              "power_p0.25",
+              "power_p0.5",
+              "power_p0.75",
+              "inverse",
+              "power_p1.5",
+              "power_p2"
+            ],
+            "compatible_models": [],
+            "spread_all": {
+              "min": -2.128949718676019e-06,
+              "max": -2.122169471512753e-06,
+              "width": 6.780247163265714e-09
+            },
+            "spread_compatible": null,
+            "finite_limit_inference": {
+              "models": [],
+              "min": null,
+              "max": null,
+              "spread": null
+            }
+          }
+        },
+        "423": {
+          "observed": -2.121339094607322e-06,
+          "observed_radius": 3.2994856605016326e-12,
+          "forecasts": {
+            "constant": {
+              "estimate": -2.125985598810267e-06,
+              "observed": -2.121339094607322e-06,
+              "signed_miss": 4.646504202945338e-09,
+              "absolute_miss": 4.646504202945338e-09,
+              "relative_absolute_miss": 0.002190363725798136,
+              "observed_radius": 3.2994856605016326e-12,
+              "input_sensitivity": 2.9917395775973343e-12,
+              "compatibility_allowance": 6.291225238098967e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.125985598810267e-06,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p0.25": {
+              "estimate": -2.1207848466931423e-06,
+              "observed": -2.121339094607322e-06,
+              "signed_miss": -5.542479141795673e-10,
+              "absolute_miss": 5.542479141795673e-10,
+              "relative_absolute_miss": 0.0002612726629083142,
+              "observed_radius": 3.2994856605016326e-12,
+              "input_sensitivity": 4.0317762138379746e-12,
+              "compatibility_allowance": 7.331261874339607e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.0345724236190934e-06,
+              "source": "spatial_backtest"
+            },
+            "power_p0.5": {
+              "estimate": -2.1209356386464168e-06,
+              "observed": -2.121339094607322e-06,
+              "signed_miss": -4.034559609050555e-10,
+              "absolute_miss": 4.034559609050555e-10,
+              "relative_absolute_miss": 0.00019018928276515767,
+              "observed_radius": 3.2994856605016326e-12,
+              "input_sensitivity": 3.963879653582497e-12,
+              "compatibility_allowance": 7.26336531408413e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.080963071273839e-06,
+              "source": "spatial_backtest"
+            },
+            "power_p0.75": {
+              "estimate": -2.121083070198779e-06,
+              "observed": -2.121339094607322e-06,
+              "signed_miss": -2.5602440854300253e-10,
+              "absolute_miss": 2.5602440854300253e-10,
+              "relative_absolute_miss": 0.00012068999680147546,
+              "observed_radius": 3.2994856605016326e-12,
+              "input_sensitivity": 3.896377052729492e-12,
+              "compatibility_allowance": 7.195862713231125e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.0964099659565518e-06,
+              "source": "spatial_backtest"
+            },
+            "inverse": {
+              "estimate": -2.1212270808404846e-06,
+              "observed": -2.121339094607322e-06,
+              "signed_miss": -1.1201376683720664e-10,
+              "absolute_miss": 1.1201376683720664e-10,
+              "relative_absolute_miss": 5.280332933191021e-05,
+              "observed_radius": 3.2994856605016326e-12,
+              "input_sensitivity": 3.829351627498742e-12,
+              "compatibility_allowance": 7.128837288000375e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.1041204963307347e-06,
+              "source": "spatial_backtest+spatial_tail"
+            },
+            "power_p1.5": {
+              "estimate": -2.1215045954893925e-06,
+              "observed": -2.121339094607322e-06,
+              "signed_miss": 1.6550088207069249e-10,
+              "absolute_miss": 1.6550088207069249e-10,
+              "relative_absolute_miss": 7.801717438358347e-05,
+              "observed_radius": 3.2994856605016326e-12,
+              "input_sensitivity": 3.697085620780854e-12,
+              "compatibility_allowance": 6.996571281282487e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.1118041706966176e-06,
+              "source": "spatial_backtest"
+            },
+            "power_p2": {
+              "estimate": -2.121767713854052e-06,
+              "observed": -2.121339094607322e-06,
+              "signed_miss": 4.2861924673029926e-10,
+              "absolute_miss": 4.2861924673029926e-10,
+              "relative_absolute_miss": 0.00020205126460917856,
+              "observed_radius": 3.2994856605016326e-12,
+              "input_sensitivity": 3.5678108169759635e-12,
+              "compatibility_allowance": 6.867296477477596e-12,
+              "compatible_with_data_radius": false,
+              "asymptote": -2.1156180791959176e-06,
+              "source": "spatial_backtest"
+            }
+          },
+          "summary": {
+            "models_scored": [
+              "constant",
+              "power_p0.25",
+              "power_p0.5",
+              "power_p0.75",
+              "inverse",
+              "power_p1.5",
+              "power_p2"
+            ],
+            "compatible_models": [],
+            "spread_all": {
+              "min": -2.125985598810267e-06,
+              "max": -2.1207848466931423e-06,
+              "width": 5.200752117124905e-09
+            },
+            "spread_compatible": null,
+            "finite_limit_inference": {
+              "models": [],
+              "min": null,
+              "max": null,
+              "spread": null
+            }
+          }
+        }
+      },
+      "untested_459_predictions": {
+        "constant": {
+          "estimate": -2.125985598810267e-06,
+          "asymptote": -2.125985598810267e-06,
+          "source": "spatial_backtest+spatial_tail"
+        },
+        "power_p0.25": {
+          "estimate": -2.1190422831439957e-06,
+          "asymptote": -2.0345724236190934e-06,
+          "source": "spatial_backtest"
+        },
+        "power_p0.5": {
+          "estimate": -2.1193360827994293e-06,
+          "asymptote": -2.080963071273839e-06,
+          "source": "spatial_backtest"
+        },
+        "power_p0.75": {
+          "estimate": -2.1196169954925293e-06,
+          "asymptote": -2.0964099659565518e-06,
+          "source": "spatial_backtest"
+        },
+        "inverse": {
+          "estimate": -2.119885387937759e-06,
+          "asymptote": -2.1041204963307347e-06,
+          "source": "spatial_backtest+spatial_tail"
+        },
+        "power_p1.5": {
+          "estimate": -2.1203860474988524e-06,
+          "asymptote": -2.1118041706966176e-06,
+          "source": "spatial_backtest"
+        },
+        "power_p2": {
+          "estimate": -2.1208408946360633e-06,
+          "asymptote": -2.1156180791959176e-06,
+          "source": "spatial_backtest"
+        }
+      }
+    }
+  },
+  "untested_targets": [
+    459
+  ],
+  "limits": [
+    "N423 is scored only from the supplied spatial-step rows.",
+    "Compatibility is a radius heuristic, not a confidence or prediction interval.",
+    "Shared observations make model comparisons descriptive rather than independent evidence.",
+    "459 predictions remain prospective and untested."
+  ],
+  "reproducible_cli": "python tools/bressloff_forecast_score.py --backtest reports/bressloff-spatial-backtest.json --tail-report reports/bressloff-spatial-tail.json --spatial-step reports/bressloff-spatial-step.json --output reports/bressloff-forecast-score.json --status Figure38-121/forecast_score/status.txt"
+}

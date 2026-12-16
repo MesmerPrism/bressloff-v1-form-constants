@@ -1,0 +1,719 @@
+{
+  "format": "bressloff-fold-refinement-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded independent positive unequal inversion-even fold refinement",
+  "public_claim_level": "finite-grid sampled fold diagnostic; no global connection or stability claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "kernel": "finite",
+  "bias": 0.01,
+  "orientations": 48,
+  "aperture_nodes": 96,
+  "resolutions": {
+    "n19": "N19 M48",
+    "n25": "N25 M48"
+  },
+  "branch_descriptor": "positive unequal inversion-even contoured branch; distinct from equal hexagon and switched branch",
+  "documented_fold_ratio": 0.679739,
+  "n19_rows": [
+    {
+      "excess": 0.0006404943129002433,
+      "x": 0.00906749597877362,
+      "y": 0.013354191426824102,
+      "z": 0.013354191426706288,
+      "ratio": 0.6790000000000039,
+      "product_magnitude": 1.6170467147758237e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 1.1102230246251565e-16,
+          "independent": 1.1102230246251565e-16
+        },
+        "5": {
+          "stationary": 9.71445146547012e-17,
+          "independent": 9.71445146547012e-17
+        }
+      },
+      "shape": {
+        "rate": -1.4459359265472926e-08,
+        "eigen_residual": 7.07647300965443e-12,
+        "finite_difference_residual": 7.076351562129264e-12,
+        "difference_share": 0.9711865243227564
+      },
+      "mode_overlap_previous": null,
+      "ratio_target": 0.6790000000000038,
+      "input_kind": "fresh_near19_through_seed",
+      "field": {
+        "path": "positive-fold-ratio-0.679000-n19.npy",
+        "sha256": "f45ac5fda77f092063675b10598cf407aa5ca821207828eea560688926c42ee0",
+        "shape": [
+          19,
+          19,
+          48
+        ]
+      }
+    },
+    {
+      "excess": 0.0006404939851260659,
+      "x": 0.009071819512994976,
+      "y": 0.013352692836377704,
+      "z": 0.013352692836259823,
+      "ratio": 0.6794000000000007,
+      "product_magnitude": 1.6174546712369956e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 7.632783294297951e-17
+        }
+      },
+      "shape": {
+        "rate": -6.619652048733826e-09,
+        "eigen_residual": 7.046416834186743e-12,
+        "finite_difference_residual": 7.046236792741299e-12,
+        "difference_share": 0.9712552663097561
+      },
+      "mode_overlap_previous": 0.9999999755441985,
+      "ratio_target": 0.6794000000000004,
+      "input_kind": "fresh_near19_through_seed",
+      "field": {
+        "path": "positive-fold-ratio-0.679400-n19.npy",
+        "sha256": "6d286bfd53821fc0a02c2db331b3e81ce81673a70df786d7a8f7a44411000fdb",
+        "shape": [
+          19,
+          19,
+          48
+        ]
+      }
+    },
+    {
+      "excess": 0.000640493897927106,
+      "x": 0.009075483948372097,
+      "y": 0.01335142451501619,
+      "z": 0.013351424514896761,
+      "ratio": 0.6797390000000072,
+      "product_magnitude": 1.6178006383471067e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 9.020562075079397e-17,
+          "independent": 6.938893903907228e-17
+        },
+        "5": {
+          "stationary": 9.71445146547012e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": 7.002620705520712e-12,
+        "eigen_residual": 7.021169398479551e-12,
+        "finite_difference_residual": 7.021204573355565e-12,
+        "difference_share": 0.9713134398332277
+      },
+      "mode_overlap_previous": 0.9999999824423391,
+      "ratio_target": 0.6797390000000072,
+      "input_kind": "fresh_near19_through_seed",
+      "field": {
+        "path": "positive-fold-ratio-0.679739-n19.npy",
+        "sha256": "4b567796332cf97695cb9c0a4806566a9b99220544c130a1b6a1852f216fcc8b",
+        "shape": [
+          19,
+          19,
+          48
+        ]
+      }
+    },
+    {
+      "excess": 0.0006404939498455429,
+      "x": 0.00907830538982841,
+      "y": 0.01335044910274871,
+      "z": 0.013350449102629032,
+      "ratio": 0.6799999999999983,
+      "product_magnitude": 1.618067142509064e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 9.71445146547012e-17,
+          "independent": 9.020562075079397e-17
+        },
+        "5": {
+          "stationary": 9.71445146547012e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": 5.098011568449579e-09,
+        "eigen_residual": 7.001693930539428e-12,
+        "finite_difference_residual": 7.001673756963239e-12,
+        "difference_share": 0.9713581749929943
+      },
+      "mode_overlap_previous": 0.999999989596243,
+      "ratio_target": 0.6799999999999982,
+      "input_kind": "fresh_near19_through_seed",
+      "field": {
+        "path": "positive-fold-ratio-0.680000-n19.npy",
+        "sha256": "d8efd0681045a0d4940df79fcbb20af8dec5b19c39a8592e205e91f8a9401a46",
+        "shape": [
+          19,
+          19,
+          48
+        ]
+      }
+    },
+    {
+      "excess": 0.0006404943383672903,
+      "x": 0.009083710816928544,
+      "y": 0.013348583125597826,
+      "z": 0.013348583125477787,
+      "ratio": 0.680500000000005,
+      "product_magnitude": 1.618578027546544e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 1.1102230246251565e-16,
+          "independent": 1.1102230246251565e-16
+        },
+        "5": {
+          "stationary": 1.0408340855860843e-16,
+          "independent": 9.71445146547012e-17
+        }
+      },
+      "shape": {
+        "rate": 1.4824371064037223e-08,
+        "eigen_residual": 6.964114700673628e-12,
+        "finite_difference_residual": 6.9638679183474576e-12,
+        "difference_share": 0.9714437450743993
+      },
+      "mode_overlap_previous": 0.9999999618364566,
+      "ratio_target": 0.6805000000000048,
+      "input_kind": "fresh_near19_through_seed",
+      "field": {
+        "path": "positive-fold-ratio-0.680500-n19.npy",
+        "sha256": "fcc2696bba1dea4b08f04de16e43b2455da2487cfa105f741b51b7d5aefac784",
+        "shape": [
+          19,
+          19,
+          48
+        ]
+      }
+    }
+  ],
+  "n25_rows": [
+    {
+      "excess": 0.0006404943129002659,
+      "x": 0.009067495978773578,
+      "y": 0.01335419142682443,
+      "z": 0.013354191426706666,
+      "ratio": 0.6789999999999828,
+      "product_magnitude": 1.6170467147759016e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 9.020562075079397e-17,
+          "independent": 9.71445146547012e-17
+        },
+        "5": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 9.71445146547012e-17
+        }
+      },
+      "shape": {
+        "rate": -1.4459357822182994e-08,
+        "eigen_residual": 5.635499746110424e-13,
+        "finite_difference_residual": 5.634838507232012e-13,
+        "difference_share": 0.9711865243222996
+      },
+      "mode_overlap_previous": null,
+      "ratio_target": 0.6790000000000038,
+      "input_kind": "fresh_near19_through_seed",
+      "field": {
+        "path": "positive-fold-ratio-0.679000-n25.npy",
+        "sha256": "da4d03558dff5ea0f03b3551967bdfe69ae675d68b44d36866a229cede875d4b",
+        "shape": [
+          25,
+          25,
+          48
+        ]
+      }
+    },
+    {
+      "excess": 0.0006404939851260128,
+      "x": 0.009071819512994964,
+      "y": 0.013352692836377654,
+      "z": 0.013352692836259762,
+      "ratio": 0.6794000000000026,
+      "product_magnitude": 1.6174546712369799e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 6.938893903907228e-17
+        },
+        "5": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": -6.619653603046061e-09,
+        "eigen_residual": 5.629966159502175e-13,
+        "finite_difference_residual": 5.628851422777844e-13,
+        "difference_share": 0.9712552663100708
+      },
+      "mode_overlap_previous": 0.9999999755441982,
+      "ratio_target": 0.6794000000000004,
+      "input_kind": "fresh_near19_through_seed",
+      "field": {
+        "path": "positive-fold-ratio-0.679400-n25.npy",
+        "sha256": "dc9fe6ecc448dd59bdde57680352300de06dbbe49078bf35580f1f6d21e8cc2a",
+        "shape": [
+          25,
+          25,
+          48
+        ]
+      }
+    },
+    {
+      "excess": 0.0006404938979267338,
+      "x": 0.009075483948371366,
+      "y": 0.013351424515014773,
+      "z": 0.013351424514895016,
+      "ratio": 0.679739000000033,
+      "product_magnitude": 1.6178006383465934e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 6.245004513516506e-17
+        },
+        "5": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 7.632783294297951e-17
+        }
+      },
+      "shape": {
+        "rate": 7.001732527101012e-12,
+        "eigen_residual": 5.626239917203794e-13,
+        "finite_difference_residual": 5.627984547163427e-13,
+        "difference_share": 0.9713134398334689
+      },
+      "mode_overlap_previous": 0.9999999824423393,
+      "ratio_target": 0.6797390000000072,
+      "input_kind": "fresh_near19_through_seed",
+      "field": {
+        "path": "positive-fold-ratio-0.679739-n25.npy",
+        "sha256": "efb4607409be79233f473b89f608c32d260c4215ee93c3336f28788b54ba1256",
+        "shape": [
+          25,
+          25,
+          48
+        ]
+      }
+    },
+    {
+      "excess": 0.0006404939498455448,
+      "x": 0.00907830538982849,
+      "y": 0.013350449102748923,
+      "z": 0.013350449102629312,
+      "ratio": 0.6799999999999918,
+      "product_magnitude": 1.6180671425091382e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 8.326672684688674e-17
+        },
+        "5": {
+          "stationary": 7.632783294297951e-17,
+          "independent": 9.020562075079397e-17
+        }
+      },
+      "shape": {
+        "rate": 5.098016675475492e-09,
+        "eigen_residual": 5.622731503321828e-13,
+        "finite_difference_residual": 5.621697273476173e-13,
+        "difference_share": 0.9713581749934452
+      },
+      "mode_overlap_previous": 0.999999989596243,
+      "ratio_target": 0.6799999999999982,
+      "input_kind": "fresh_near19_through_seed",
+      "field": {
+        "path": "positive-fold-ratio-0.680000-n25.npy",
+        "sha256": "8179cfcd15971be3b8e87b1092f41dca8d48e8d0cdb321edb7bf376c5f26b6d1",
+        "shape": [
+          25,
+          25,
+          48
+        ]
+      }
+    },
+    {
+      "excess": 0.0006404943383673095,
+      "x": 0.009083710816928527,
+      "y": 0.013348583125597892,
+      "z": 0.01334858312547801,
+      "ratio": 0.6804999999999962,
+      "product_magnitude": 1.618578027546576e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 8.326672684688674e-17,
+          "independent": 7.632783294297951e-17
+        },
+        "5": {
+          "stationary": 6.938893903907228e-17,
+          "independent": 8.326672684688674e-17
+        }
+      },
+      "shape": {
+        "rate": 1.4824373284483272e-08,
+        "eigen_residual": 5.61793582855579e-13,
+        "finite_difference_residual": 5.618119498857042e-13,
+        "difference_share": 0.9714437450747166
+      },
+      "mode_overlap_previous": 0.9999999618364566,
+      "ratio_target": 0.6805000000000048,
+      "input_kind": "fresh_near19_through_seed",
+      "field": {
+        "path": "positive-fold-ratio-0.680500-n25.npy",
+        "sha256": "549a0b2eebd481532c69b099c34f522184291a2ffbd8f0977c0826af186116c7",
+        "shape": [
+          25,
+          25,
+          48
+        ]
+      }
+    }
+  ],
+  "root_n19": {
+    "metrics": {
+      "excess": 0.0006404938980308798,
+      "x": 0.009075484096707546,
+      "y": 0.013351424464697507,
+      "z": 0.013351424464578468,
+      "ratio": 0.6797390136718734,
+      "product_magnitude": 1.6178006525952169e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 3.696695727306576e-15,
+          "independent": 3.696695727306576e-15
+        },
+        "5": {
+          "stationary": 3.7088387916384136e-15,
+          "independent": 3.70536934468646e-15
+        }
+      },
+      "shape": {
+        "rate": 7.302380922169505e-12,
+        "eigen_residual": 7.021395892996286e-12,
+        "finite_difference_residual": 7.021271938641295e-12,
+        "difference_share": 0.9713134421777562
+      },
+      "mode_overlap_previous": null
+    },
+    "bracket": {
+      "lower": 0.6797382812500044,
+      "upper": 0.6797397460937543,
+      "width": 1.464843749965361e-06,
+      "history": [
+        {
+          "ratio": 0.6790000000000038,
+          "rate": -1.4459360264673649e-08
+        },
+        {
+          "ratio": 0.6805000000000048,
+          "rate": 1.4824371508126433e-08
+        },
+        {
+          "ratio": 0.6797500000000043,
+          "rate": 2.2175949965230757e-10
+        },
+        {
+          "ratio": 0.6793750000000041,
+          "rate": -7.1089781839006605e-09
+        },
+        {
+          "ratio": 0.6795625000000042,
+          "rate": -3.441156692929326e-09
+        },
+        {
+          "ratio": 0.6796562500000043,
+          "rate": -1.6090836441051692e-09
+        },
+        {
+          "ratio": 0.6797031250000043,
+          "rate": -6.935075846925542e-10
+        },
+        {
+          "ratio": 0.6797265625000043,
+          "rate": -2.3583890396139395e-10
+        },
+        {
+          "ratio": 0.6797382812500044,
+          "rate": -6.997180612700049e-12
+        },
+        {
+          "ratio": 0.6797441406250043,
+          "rate": 1.0738943068133722e-10
+        },
+        {
+          "ratio": 0.6797412109375043,
+          "rate": 5.020051041526585e-11
+        },
+        {
+          "ratio": 0.6797397460937543,
+          "rate": 2.159983303329227e-11
+        }
+      ]
+    }
+  },
+  "root_n25": {
+    "metrics": {
+      "excess": 0.0006404938980199391,
+      "x": 0.009075484096631796,
+      "y": 0.01335142446458511,
+      "z": 0.013351424464467587,
+      "ratio": 0.6797390136718836,
+      "product_magnitude": 1.6178006525546586e-06,
+      "product_phase": 0.0,
+      "positive_product": true,
+      "unequal_from_hexagon": true,
+      "x_less_than_y_fold_side": true,
+      "residuals": {
+        "3": {
+          "stationary": 3.686287386450715e-15,
+          "independent": 3.684552662974738e-15
+        },
+        "5": {
+          "stationary": 3.681083216022785e-15,
+          "independent": 3.686287386450715e-15
+        }
+      },
+      "shape": {
+        "rate": 7.30127069914488e-12,
+        "eigen_residual": 5.625626466530907e-13,
+        "finite_difference_residual": 5.628475292893689e-13,
+        "difference_share": 0.9713134421775828
+      },
+      "mode_overlap_previous": null
+    },
+    "bracket": {
+      "lower": 0.6797382812500044,
+      "upper": 0.6797397460937543,
+      "width": 1.464843749965361e-06,
+      "history": [
+        {
+          "ratio": 0.6790000000000038,
+          "rate": -1.4459359265472926e-08
+        },
+        {
+          "ratio": 0.6805000000000048,
+          "rate": 1.4824373506527877e-08
+        },
+        {
+          "ratio": 0.6797500000000043,
+          "rate": 2.2175927760770264e-10
+        },
+        {
+          "ratio": 0.6793750000000041,
+          "rate": -7.1089794051459876e-09
+        },
+        {
+          "ratio": 0.6795625000000042,
+          "rate": -3.4411569149739307e-09
+        },
+        {
+          "ratio": 0.6796562500000043,
+          "rate": -1.6090861976181259e-09
+        },
+        {
+          "ratio": 0.6797031250000043,
+          "rate": -6.935106933170232e-10
+        },
+        {
+          "ratio": 0.6797265625000043,
+          "rate": -2.358396811175112e-10
+        },
+        {
+          "ratio": 0.6797382812500044,
+          "rate": -6.997957768817287e-12
+        },
+        {
+          "ratio": 0.6797441406250043,
+          "rate": 1.0739009681515199e-10
+        },
+        {
+          "ratio": 0.6797412109375043,
+          "rate": 5.01965136123772e-11
+        },
+        {
+          "ratio": 0.6797397460937543,
+          "rate": 2.159894485487257e-11
+        }
+      ]
+    }
+  },
+  "representatives": [
+    {
+      "label": "root-n19",
+      "field": {
+        "path": "root-n19.npy",
+        "sha256": "0ee35b5da964c385ca7e4f1d384ed3ac583f66d6b298918a9da04c2047c169ad",
+        "shape": [
+          19,
+          19,
+          48
+        ]
+      },
+      "metrics": {
+        "excess": 0.0006404938980308798,
+        "x": 0.009075484096707546,
+        "y": 0.013351424464697507,
+        "z": 0.013351424464578468,
+        "ratio": 0.6797390136718734,
+        "product_magnitude": 1.6178006525952169e-06,
+        "product_phase": 0.0,
+        "positive_product": true,
+        "unequal_from_hexagon": true,
+        "x_less_than_y_fold_side": true,
+        "residuals": {
+          "3": {
+            "stationary": 3.696695727306576e-15,
+            "independent": 3.696695727306576e-15
+          },
+          "5": {
+            "stationary": 3.7088387916384136e-15,
+            "independent": 3.70536934468646e-15
+          }
+        },
+        "shape": {
+          "rate": 7.302380922169505e-12,
+          "eigen_residual": 7.021395892996286e-12,
+          "finite_difference_residual": 7.021271938641295e-12,
+          "difference_share": 0.9713134421777562
+        },
+        "mode_overlap_previous": null
+      }
+    },
+    {
+      "label": "root-n25",
+      "field": {
+        "path": "root-n25.npy",
+        "sha256": "9201f897b652428895866f16137ca761af506365c4c2e31ad254abab1e556eaa",
+        "shape": [
+          25,
+          25,
+          48
+        ]
+      },
+      "metrics": {
+        "excess": 0.0006404938980199391,
+        "x": 0.009075484096631796,
+        "y": 0.01335142446458511,
+        "z": 0.013351424464467587,
+        "ratio": 0.6797390136718836,
+        "product_magnitude": 1.6178006525546586e-06,
+        "product_phase": 0.0,
+        "positive_product": true,
+        "unequal_from_hexagon": true,
+        "x_less_than_y_fold_side": true,
+        "residuals": {
+          "3": {
+            "stationary": 3.686287386450715e-15,
+            "independent": 3.684552662974738e-15
+          },
+          "5": {
+            "stationary": 3.681083216022785e-15,
+            "independent": 3.686287386450715e-15
+          }
+        },
+        "shape": {
+          "rate": 7.30127069914488e-12,
+          "eigen_residual": 5.625626466530907e-13,
+          "finite_difference_residual": 5.628475292893689e-13,
+          "difference_share": 0.9713134421775828
+        },
+        "mode_overlap_previous": null
+      }
+    }
+  ],
+  "local_gain_fit_n19": {
+    "coefficients_descending": [
+      0.0007601907736416744,
+      -0.001033462345313955,
+      0.0009917361308688902
+    ],
+    "vertex_ratio": 0.6797388110639518
+  },
+  "odd_sign_check": {
+    "status": "checked_at_n25_root",
+    "sector": "periodic inversion-odd with translation-overlap exclusion",
+    "rates": [
+      -3.622619960230722e-05,
+      -0.007312672181150726,
+      -0.007315806404148528
+    ],
+    "translation_nulls": [
+      2.4733024532329955e-13,
+      2.0612583101447314e-13
+    ],
+    "translation_overlap_policy": "modes with translation overlap are excluded",
+    "residuals": {
+      "3": {
+        "stationary": 3.686287386450715e-15,
+        "independent": 3.684552662974738e-15
+      },
+      "5": {
+        "stationary": 3.681083216022785e-15,
+        "independent": 3.686287386450715e-15
+      }
+    }
+  },
+  "limits": [
+    "The N19 zero bracket is refined to below 2e-6 in ratio; N25 is independently corrected and checked at the corresponding bracket.",
+    "The quadratic gain fit is local sampled evidence, not a proof of a continuum minimum.",
+    "Shape eigenmodes are inversion-even amplitude-difference modes at the controlled ratios; no completeness or global stability claim follows.",
+    "The switched branch and equal hexagon are not used as fold states."
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:PYTHONPATH='tools;' + $env:PYTHONPATH; python tools/bressloff_fold_refinement.py --work-dir Figure38-121/fold_refinement --status Figure38-121/fold_refinement/status.txt --out reports/bressloff-fold-refinement.json --pause-marker Figure38-121/PAUSE"
+}

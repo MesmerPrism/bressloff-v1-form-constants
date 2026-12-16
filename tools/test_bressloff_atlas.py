@@ -344,7 +344,6 @@ class AtlasTest(unittest.TestCase):
     def test_120_snapshot_contents(self):
         import bressloff_release as release
         import posixpath
-        self.assertEqual(release.NAME, "Bressloff-reproduction-1.20")
         archive = sources()
         for path in release.required_120_files():
             self.assertIn(path, archive)
@@ -363,6 +362,92 @@ class AtlasTest(unittest.TestCase):
         for href in re.findall(r"\]\(([^)]+)\)",overview):
             if not href.startswith(("https://","#")):
                 self.assertIn(posixpath.normpath("docs/"+href.split("#")[0]),archive)
+
+    def _load_121(self, *stems):
+        return [load(stem) for stem in stems]
+
+    def test_121_current_release_name_and_study_contract(self):
+        import bressloff_release as release
+        self.assertEqual(release.NAME, "Bressloff-reproduction-1.21")
+        self.assertEqual(release.NEW_121_STUDIES, (
+            "fold-refinement", "fold-angular", "fold-normal-form", "schur-gap",
+            "schur-patch", "schur-window", "window-refinement", "gap-scan",
+            "spatial-backtest", "forecast-score"))
+
+    def test_121_fold_signs_and_normal_form_cross_report(self):
+        refinement, angular, normal = self._load_121(
+            "fold-refinement", "fold-angular", "fold-normal-form")
+        for report in (refinement, angular):
+            metrics = report["root_n25"]["metrics"] if "root_n25" in report else report["m72_root"]["metrics"]
+            self.assertTrue(metrics["positive_product"])
+            self.assertTrue(metrics["x_less_than_y_fold_side"])
+            self.assertGreater(metrics["shape"]["rate"], -1.e-10)
+        nf = normal["normal_form"]
+        self.assertLess(nf["transversality_a"], 0.)
+        self.assertGreater(nf["quadratic_b"], 0.)
+        self.assertLess(abs(normal["curvature_comparison"]["relative_difference"]), 0.001)
+        for label in ("m48_narrow_rows", "m72_narrow_rows", "m72_fixed_old_q_rows"):
+            a,b = angular[label]
+            self.assertLess(a["shape"]["rate"], -a["shape"]["eigen_residual"])
+            self.assertGreater(b["shape"]["rate"], b["shape"]["eigen_residual"])
+
+    def test_121_spectral_windows_and_n21_ritz_bounds(self):
+        gap, window, refined = self._load_121(
+            "schur-gap", "schur-window", "window-refinement")
+        row = next(item for item in gap["rows"] if item.get("n") == 21)
+        self.assertEqual(row["ordinary_schur_excluded_modes"], 2)
+        self.assertGreater(row["third_generalized_eigenvalue_after_two"],
+                           row["ordinary_third_schur_eigenvalue_after_two"])
+        self.assertLessEqual(row["three_mode_ritz_upper_bound_full_minus_J"],
+                             row["third_generalized_eigenvalue_after_two"])
+        self.assertGreater(row["conditional_full_minus_J_lower_bound_after_two"], 0.)
+        for report in (window, refined):
+            control = report["control"]
+            self.assertTrue(control["certificate"]["weyl_ordering"])
+            self.assertGreater(control["certificate"]["complement_lower"], 0.)
+            self.assertGreater(control["ordinary_eigenvalues_first_four"][2],
+                               control["ordinary_eigenvalues_first_four"][1])
+        self.assertEqual(refined["control"]["n"], 21)
+
+    def test_121_action_forecast_inputs_and_archive_completeness(self):
+        import bressloff_release as release
+        gap, backtest = self._load_121("schur-gap", "spatial-backtest")
+        for row in gap["rows"]:
+            self.assertLessEqual(row["error_budget"]["action_error"],
+                                 row["error_budget"]["combined"])
+            self.assertGreaterEqual(row["three_mode_ritz_rank"], 3.)
+        self.assertFalse(backtest["metadata"]["future_data_read"])
+        self.assertIn("first", backtest["frozen_1_20_predictions"])
+        self.assertIn("neighbor", backtest["frozen_1_20_predictions"])
+        forecasts = load("forecast-score")
+        for label in ("first","neighbor"):
+            old = load("spatial-step")["forecast"][label]
+            actual = forecasts["modes"][label]["targets"]["423"]
+            self.assertEqual(len(actual["forecasts"]),7)
+            self.assertEqual(actual["observed"], old["observed"])
+            inv = actual["forecasts"]["inverse"]
+            self.assertAlmostEqual(inv["estimate"],old["predicted"],delta=1e-18)
+            self.assertLess(inv["relative_absolute_miss"],.001)
+            self.assertFalse(inv["compatible_with_data_radius"])
+        self.assertEqual(forecasts["untested_targets"],[459])
+        scan = load("gap-scan")["rows"]
+        self.assertEqual([r["n"] for r in scan],[21,27,33])
+        for r in scan:
+            self.assertGreater(r["field"]["correction_iterations"],0)
+            self.assertGreater(min(r["scan"]["translation_plane_principal_cosines"]),.999999)
+        for r,study in zip(gap["rows"], ("schur-spectrum","schur-refinement")):
+            self.assertEqual(r["schur_eigenvalues"],load(study)["sectors"]["zero"]["eigenvalues"])
+        e21 = scan[0]["scan"]["eigenpairs"][2]["rate"][0]
+        self.assertLess(gap["rows"][1]["conditional_full_minus_J_lower_bound_after_two"],e21)
+        self.assertLess(e21,gap["rows"][1]["three_mode_ritz_upper_bound_full_minus_J"])
+        archive = sources()
+        self.assertTrue(set(release.required_121_files()).issubset(archive))
+        overview = archive["docs/BRESSLOFF_FIGURE38_121.md"].decode()
+        for name in release.NEW_121_STUDIES:
+            record = load(name)
+            self.assertFalse(record["stability_claim_allowed"])
+            self.assertFalse(record["calibration_claim_allowed"])
+            self.assertIn("BRESSLOFF_"+name.replace("-","_").upper()+".md",overview)
 
     def test_120_rate_provenance(self):
         import bressloff_spatial_step as step

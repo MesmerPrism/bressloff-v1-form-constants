@@ -1,0 +1,160 @@
+{
+  "format": "bressloff-schur-window-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "conditional finite two-mode weak-shift window",
+  "public_claim_level": "conditional finite N15/M96 sampled-form diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "method": "ordinary H eigsh k=4 SA with deterministic v0/ncv=48; two-mode projected derivative determinant certificate",
+  "input": {
+    "path": "Figure38-120/schur_spectrum/corrected-n15-5n.npy",
+    "shape": [
+      15,
+      15,
+      96
+    ],
+    "sha256": "7f3e6ba1433be985fcf1759e0e823d1db5b97f03a967708144f7f3e549c5752a"
+  },
+  "spectrum_source": "reports/bressloff-schur-spectrum.json",
+  "control": {
+    "n": 15,
+    "m": 96,
+    "base_shift": [
+      0.009003755154396532,
+      0.004017676080134898
+    ],
+    "radius_euclidean": 0.0002453182726697399,
+    "safety_slack": 0.9,
+    "ordinary_eigenvalues_first_four": [
+      4.1178505127604317e-07,
+      2.335776743554154e-06,
+      0.002833196021994409,
+      0.005085199396594248
+    ],
+    "ordinary_basis_residual": 8.363637151770093e-16,
+    "orthonormality_error": 8.903103149385416e-16,
+    "weyl_projected_max_eigenvalue": 2.335776743850956e-06,
+    "third_schur_lower": 0.0028360581508588044,
+    "full_third_lower_g": 0.0017392470400186446,
+    "high_coercivity": 0.07440195608959731,
+    "coupling_ratio": 0.27695892911292536,
+    "projected_derivative_frobenius_norms": [
+      0.0003889898745614807,
+      0.00034091351288434196
+    ],
+    "cross_derivative_norms": [
+      0.023074262724398487,
+      0.02246415221004162
+    ],
+    "certificate": {
+      "complement_lower": 0.00171607761143104,
+      "projected_error": 3.079324274456442e-07,
+      "cross_error": 8.081129865393807e-06,
+      "effective_block": [
+        [
+          6.579801632426229e-08,
+          -8.82683848675925e-18
+        ],
+        [
+          -8.82683848675925e-18,
+          1.989789708929312e-06
+        ]
+      ],
+      "weyl_ordering": true,
+      "determinant": 1.3092421574997987e-13,
+      "principal_minor": 6.579801632426229e-08
+    },
+    "global_lipschitz_at_zero": 0.0941232899681169,
+    "curvature_envelope": 3.0216494623247674,
+    "trimmed_endpoint_additive": 7.714999391855672e-23,
+    "shifted_eigsh_controls": [
+      {
+        "shift": [
+          0.009003755154396532,
+          0.004017676080134898
+        ],
+        "eigenvalues_first_four": [
+          4.1178505127604317e-07,
+          2.335776743554154e-06,
+          0.002833196021994409,
+          0.005085199396594248
+        ],
+        "minimum_first_four": 4.1178505127604317e-07
+      },
+      {
+        "shift": [
+          0.009126414290731402,
+          0.004017676080134898
+        ],
+        "eigenvalues_first_four": [
+          4.2352877872253975e-07,
+          2.3819719756765416e-06,
+          0.0028332654765403755,
+          0.005085245388934781
+        ],
+        "minimum_first_four": 4.2352877872253975e-07
+      },
+      {
+        "shift": [
+          0.009249073427066273,
+          0.004017676080134898
+        ],
+        "eigenvalues_first_four": [
+          4.3573822971260584e-07,
+          2.4286980925265966e-06,
+          0.0028333361390593483,
+          0.005085291906268397
+        ],
+        "minimum_first_four": 4.3573822971260584e-07
+      },
+      {
+        "shift": [
+          0.008758436881726792,
+          0.004017676080134898
+        ],
+        "eigenvalues_first_four": [
+          3.8969556010124875e-07,
+          2.2449782036834556e-06,
+          0.0028330607367852948,
+          0.005085108985468752
+        ],
+        "minimum_first_four": 3.8969556010124875e-07
+      },
+      {
+        "shift": [
+          0.009003755154396532,
+          0.004262994352804638
+        ],
+        "eigenvalues_first_four": [
+          4.135615971665101e-07,
+          2.4166147715450032e-06,
+          0.002833140438482358,
+          0.005084836870368623
+        ],
+        "minimum_first_four": 4.135615971665101e-07
+      },
+      {
+        "shift": [
+          0.009003755154396532,
+          0.0037723578074651586
+        ],
+        "eigenvalues_first_four": [
+          4.161365457370883e-07,
+          2.257883683191211e-06,
+          0.0028332535730658205,
+          0.0050855451698014285
+        ],
+        "minimum_first_four": 4.161365457370883e-07
+      }
+    ],
+    "comparison_crude_patch_radius": 1.34853420252216e-06
+  },
+  "limits": [
+    "N15/M96 finite WIDER band and one confirmed weak shift only",
+    "third-Schur and coupling inputs are inherited from confirmed generated report",
+    "floating-point eigsh and analytic envelope margins are explicit; no continuum or global stability claim"
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:PYTHONPATH='tools'; python tools/bressloff_schur_window.py --field Figure38-120/schur_spectrum/corrected-n15-5n.npy --spectrum reports/bressloff-schur-spectrum.json --out reports/bressloff-schur-window.json"
+}

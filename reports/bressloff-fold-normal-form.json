@@ -1,0 +1,115 @@
+{
+  "format": "bressloff-fold-normal-form-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "local fixed-grid saddle-node transversality and quadratic diagnostic",
+  "public_claim_level": "conditional finite-grid local normal-form diagnostic; no exact fold claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "kernel": "finite",
+  "bias": 0.01,
+  "n": 25,
+  "m": 48,
+  "aperture_nodes": 96,
+  "cell_degrees": 120,
+  "excess": 0.0006404938980199391,
+  "critical_q": 1.0036017573926368,
+  "critical_mu": 0.9049027317097685,
+  "branch_descriptor": "positive X<Y unequal inversion-even root from locked fold refinement",
+  "field_normalization": "retained real N x N x M field; Euclidean norm-one shape mode; amplitudes h.waves.real @ u.ravel()/u.size",
+  "map_normalization": "F(u,e)=(1+e) critical_mu K R(u)-u; J=F_u; F_e=critical_mu K R(u)",
+  "factorization": "J=D S-I in retained coordinates, S(v)=project(slope*lift(v)), D(v)=critical_mu*h.apply(v); left candidate w=S(v)/<S(v),v>",
+  "locked_input": {
+    "report": "bressloff-fold-refinement.json",
+    "field": {
+      "path": "root-n25.npy",
+      "sha256": "9201f897b652428895866f16137ca761af506365c4c2e31ad254abab1e556eaa",
+      "shape": [
+        25,
+        25,
+        48
+      ]
+    },
+    "root_report_ratio": 0.6797390136718836
+  },
+  "normal_form": {
+    "shape_rate": 7.30127069914488e-12,
+    "shape_eigen_residual": 5.625626466530907e-13,
+    "mode": {
+      "parity_relative": 0.0,
+      "full_residual": 5.62571994602068e-13
+    },
+    "right_jacobian_residual": 5.62571283929766e-13,
+    "left_adjoint_residual": 7.32182017763817e-12,
+    "adjoint_identity_error": 1.3356150329820957e-17,
+    "left_normalization": 0.9993869292725662,
+    "transversality_a": -0.03793711662132221,
+    "quadratic_b": 3.306271311821725e-06,
+    "quadratic_finite_differences": [
+      {
+        "h": 0.001,
+        "b": 3.3064503720580603e-06,
+        "second_norm": 0.00030532611006878533
+      },
+      {
+        "h": 0.0005,
+        "b": 3.3063160768808087e-06,
+        "second_norm": 0.00030532658341057085
+      },
+      {
+        "h": 0.00025,
+        "b": 3.306407267813284e-06,
+        "second_norm": 0.00030532964016772023
+      },
+      {
+        "h": 0.000125,
+        "b": 3.3063295889546165e-06,
+        "second_norm": 0.0003053352631316086
+      }
+    ],
+    "quadratic_richardson_from_h1_h2": 3.306271311821725e-06,
+    "dr_du_v": 0.3387036872323717,
+    "predicted_gain_curvature": 0.0007596863447774314,
+    "stationary_residual": 3.686287386450715e-15,
+    "left_vector_norm": 1.000000439682015,
+    "right_vector_norm": 1.0
+  },
+  "simplicity": {
+    "rates": [
+      7.30526750203353e-12,
+      -1.5759472250076456e-05,
+      -0.0012686168692884747,
+      -0.007222789474679803
+    ],
+    "residuals": [
+      5.374406140062633e-15,
+      5.794337788872672e-15,
+      4.48356022720997e-15,
+      1.5893075638922692e-13
+    ],
+    "leading_to_next_gap": 1.5759479555343958e-05,
+    "imaginary_max": 0.0
+  },
+  "independent_gain_fit": {
+    "coefficients_descending": [
+      0.0007601911527504745,
+      -0.0010334628607035004,
+      0.0009917363060337222
+    ],
+    "quadratic_coefficient": 0.0007601911527504745,
+    "vertex_ratio": 0.6797388110636988
+  },
+  "curvature_comparison": {
+    "normal_form_predicted_gain_curvature": 0.0007596863447774314,
+    "independent_gain_fit_quadratic_coefficient": 0.0007601911527504745,
+    "relative_difference": -0.0006640539964410649
+  },
+  "limits": [
+    "The root field and its small nonzero shape rate are approximate finite-grid inputs; this does not establish an exact saddle-node.",
+    "The quadratic coefficient is checked by finite differences of the actual stationary map at fixed q and bias; h-dependence remains part of the evidence.",
+    "Simplicity is checked only among four leading inversion-even eigenvalues at N25 M48.",
+    "The gain fit is the independent five-point N25 M48 fit from the locked report and is not a continuum result."
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:PYTHONPATH='tools;' + $env:PYTHONPATH; python tools/bressloff_fold_normal_form.py --prior-report reports/bressloff-fold-refinement.json --prior-dir Figure38-121/fold_refinement --work-dir Figure38-121/fold_normal_form --status Figure38-121/fold_normal_form/status.txt --out reports/bressloff-fold-normal-form.json --pause-marker Figure38-121/PAUSE"
+}
