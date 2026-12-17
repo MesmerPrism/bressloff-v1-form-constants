@@ -1,0 +1,255 @@
+{
+  "bias": 0.01,
+  "calibration_claim_allowed": false,
+  "cases": [
+    {
+      "bias": 0.01,
+      "brackets": {
+        "broad": [
+          0.0001,
+          0.001
+        ],
+        "broad_rate_signs": [
+          -2.8139112761005336e-06,
+          5.542209005948706e-05
+        ],
+        "narrow_centered_at_refined": [
+          0.00024912510617355015,
+          0.00024912510717355014
+        ],
+        "narrow_rate_signs": [
+          -1.4988010832439613e-14,
+          1.4876988529977098e-14
+        ],
+        "tight": [
+          0.0002491250070363301,
+          0.0002491252070363301
+        ],
+        "tight_rate_signs": [
+          -3.0838664955012973e-12,
+          3.1081803797405883e-12
+        ]
+      },
+      "branch": "negative-product paired roll",
+      "delta_from_original": {
+        "e0": -3.6277995581548983e-13,
+        "x0_abs": -9.353448571225442e-12,
+        "x0_signed": 9.353448571225442e-12
+      },
+      "evidence": {
+        "other_rate": -0.0004974083896679415,
+        "paired_rate_at_refined": -1.1102230246251565e-15,
+        "stationary_residual": 2.1510571102112408e-16,
+        "translation_residual": 7.13617027454912e-13,
+        "transverse_rate": 1.6659710939226358e-05
+      },
+      "local_sensitivity": {
+        "paired_rate_per_excess": 0.03096405354341414,
+        "rate_minus": -3.0963387409599363e-10,
+        "rate_plus": 3.0964719677228913e-10,
+        "step": 1e-08,
+        "x0_abs_per_excess": 25.787824162182282,
+        "x0_signed_per_excess": -25.787824162182282
+      },
+      "m": 48,
+      "n": 19,
+      "original_exchange_crossing": {
+        "e0": 0.0002491251070363301,
+        "paired_rate": 1.2212453270876722e-14,
+        "x0_abs": 0.012830417434037376,
+        "x0_signed": -0.012830417434037376
+      },
+      "refined": {
+        "e0": 0.00024912510667355014,
+        "x0_abs": 0.012830417424683927,
+        "x0_signed": -0.012830417424683927
+      },
+      "root_by_xtol": {
+        "1e-13": 0.0002491251066919119,
+        "1e-14": 0.00024912510667478,
+        "2e-12": 0.0002491251070363301,
+        "5e-15": 0.00024912510667734285
+      },
+      "uncertainty_diagnostics": {
+        "eigensolver_rate_scale": 1.1102230246251565e-15,
+        "eigensolver_scale_divided_by_sensitivity": 3.5855222348990354e-14,
+        "interpretation": "empirical scales only; not rigorous error bounds",
+        "original_to_refined_scale": 3.6277995581548983e-13,
+        "tight_root_spread_xtol_le_1e-14": 2.5628370953212354e-15,
+        "translation_scale_divided_by_sensitivity": 2.304662813137054e-11
+      }
+    },
+    {
+      "bias": 0.01,
+      "brackets": {
+        "broad": [
+          0.0001,
+          0.001
+        ],
+        "broad_rate_signs": [
+          -2.8139112745462214e-06,
+          5.542209006126342e-05
+        ],
+        "narrow_centered_at_refined": [
+          0.00024912510616177577,
+          0.00024912510716177576
+        ],
+        "narrow_rate_signs": [
+          -1.587618925213974e-14,
+          1.6653345369377348e-14
+        ],
+        "tight": [
+          0.0002491250070441341,
+          0.00024912520704413406
+        ],
+        "tight_rate_signs": [
+          -3.0843105847111474e-12,
+          3.1086244689504383e-12
+        ]
+      },
+      "branch": "negative-product paired roll",
+      "delta_from_original": {
+        "e0": -3.823583160159072e-13,
+        "x0_abs": -9.861122335363959e-12,
+        "x0_signed": 9.861122335363959e-12
+      },
+      "evidence": {
+        "other_rate": -0.0004974083896448489,
+        "paired_rate_at_refined": -2.220446049250313e-16,
+        "stationary_residual": 2.0816681711721685e-16,
+        "translation_residual": 7.576973613251442e-15,
+        "transverse_rate": 1.6659710939004313e-05
+      },
+      "local_sensitivity": {
+        "paired_rate_per_excess": 0.030963920316651183,
+        "rate_minus": -3.09632763872969e-10,
+        "rate_plus": 3.0964564246005466e-10,
+        "step": 1e-08,
+        "x0_abs_per_excess": 25.78782417423861,
+        "x0_signed_per_excess": -25.78782417423861
+      },
+      "m": 48,
+      "n": 25,
+      "original_exchange_crossing": {
+        "e0": 0.0002491251070441341,
+        "paired_rate": 1.176836406102666e-14,
+        "x0_abs": 0.012830417434242089,
+        "x0_signed": -0.012830417434242089
+      },
+      "refined": {
+        "e0": 0.00024912510666177576,
+        "x0_abs": 0.012830417424380966,
+        "x0_signed": -0.012830417424380966
+      },
+      "root_by_xtol": {
+        "1e-13": 0.00024912510666405763,
+        "1e-14": 0.00024912510666405763,
+        "2e-12": 0.0002491251070441341,
+        "5e-15": 0.0002491251066677975
+      },
+      "uncertainty_diagnostics": {
+        "eigensolver_rate_scale": 2.220446049250313e-16,
+        "eigensolver_scale_divided_by_sensitivity": 7.171075324258099e-15,
+        "interpretation": "empirical scales only; not rigorous error bounds",
+        "original_to_refined_scale": 3.823583160159072e-13,
+        "tight_root_spread_xtol_le_1e-14": 3.739846973771499e-15,
+        "translation_scale_divided_by_sensitivity": 2.447033042252354e-13
+      }
+    },
+    {
+      "bias": 0.01,
+      "brackets": {
+        "broad": [
+          0.0001,
+          0.001
+        ],
+        "broad_rate_signs": [
+          -2.8139114324199355e-06,
+          5.542209091147221e-05
+        ],
+        "narrow_centered_at_refined": [
+          0.0002491251108807688,
+          0.0002491251118807688
+        ],
+        "narrow_rate_signs": [
+          -1.609823385706477e-14,
+          1.509903313490213e-14
+        ],
+        "tight": [
+          0.0002491250118110169,
+          0.00024912521181101686
+        ],
+        "tight_rate_signs": [
+          -3.0824232055692846e-12,
+          3.1104008257898386e-12
+        ]
+      },
+      "branch": "negative-product paired roll",
+      "delta_from_original": {
+        "e0": -4.3024806807567817e-13,
+        "x0_abs": -1.1098042623780557e-11,
+        "x0_signed": 1.1098042623780557e-11
+      },
+      "evidence": {
+        "other_rate": -0.0004974083990414435,
+        "paired_rate_at_refined": 6.661338147750939e-16,
+        "stationary_residual": 2.1510571102112408e-16,
+        "translation_residual": 7.136039853549347e-13,
+        "transverse_rate": 1.6659711753019835e-05
+      },
+      "local_sensitivity": {
+        "paired_rate_per_excess": 0.03096403689006877,
+        "rate_minus": -3.0963354102908625e-10,
+        "rate_plus": 3.0964719677228913e-10,
+        "step": 1e-08,
+        "x0_abs_per_excess": 25.787823612621885,
+        "x0_signed_per_excess": -25.787823612621885
+      },
+      "m": 96,
+      "n": 19,
+      "original_exchange_crossing": {
+        "e0": 0.0002491251118110169,
+        "paired_rate": 1.2878587085651816e-14,
+        "x0_abs": 0.01283041755520567,
+        "x0_signed": -0.01283041755520567
+      },
+      "refined": {
+        "e0": 0.0002491251113807688,
+        "x0_abs": 0.012830417544107627,
+        "x0_signed": -0.012830417544107627
+      },
+      "root_by_xtol": {
+        "1e-13": 0.0002491251113950858,
+        "1e-14": 0.0002491251113950858,
+        "2e-12": 0.0002491251118110169,
+        "5e-15": 0.0002491251113925857
+      },
+      "uncertainty_diagnostics": {
+        "eigensolver_rate_scale": 6.661338147750939e-16,
+        "eigensolver_scale_divided_by_sensitivity": 2.151314497977316e-14,
+        "interpretation": "empirical scales only; not rigorous error bounds",
+        "original_to_refined_scale": 4.3024806807567817e-13,
+        "tight_root_spread_xtol_le_1e-14": 2.500115999642949e-15,
+        "translation_scale_divided_by_sensitivity": 2.3046219324968313e-11
+      }
+    }
+  ],
+  "excess": "mu/mu_c - 1",
+  "format": "bressloff-roll-anchor-v1",
+  "implementation_status": "generated finite-grid roll crossing diagnostic",
+  "method": "stationary 1D roll; paired j=1 rate; no three-wave continuation",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "normalization": "repository bressloff_exchange normalization; x0_abs is the roll amplitude and x0_signed is its negative phase-gauge value",
+  "prediction_claim_allowed": false,
+  "public_claim_level": "numerical uncertainty diagnostic only",
+  "reproducible_cli": "python tools/bressloff_roll_anchor.py --repo-tools tools --pause Figure38-123/PAUSE --pause Figure38-124/PAUSE --pause Figure38-125/PAUSE --out reports/bressloff-roll-anchor.json",
+  "rights_status": "generated summary metrics only",
+  "solver": {
+    "claim": "reported scales are observed diagnostics, not proofs",
+    "crossing_xtol": 2e-12,
+    "refined_xtol": 5e-15,
+    "threads": 1
+  },
+  "source_key": "bressloff-2001",
+  "stability_claim_allowed": false
+}

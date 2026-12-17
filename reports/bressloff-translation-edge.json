@@ -1,0 +1,944 @@
+{
+  "format": "bressloff-translation-edge-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "compact finite N21/N33 M96 coupled-stability radius spot checks",
+  "public_claim_level": "finite sampled-grid diagnostic only; no stability claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "n_values": [
+    21,
+    33
+  ],
+  "m": 96,
+  "weak_radius": 0.009859479091980988,
+  "true_weak_shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "true_weak_shift_angle": 0.419707927114631,
+  "edge_radii": [
+    0.0105,
+    0.015
+  ],
+  "direction_conventions": {
+    "coordinate_axis": {
+      "angle": 0.0,
+      "meaning": "coordinate-axis spot check; not the physical weak shift"
+    },
+    "stored_off_axis": "prior report off-axis coordinate angle, retained per N",
+    "true_weak_shift": "physical SHIFT vector and angle; not identified with coordinate angle 0"
+  },
+  "sources": {
+    "21": {
+      "field_path": "Figure38-120/schur_refinement/corrected-n21-5n.npy",
+      "report_path": "reports/bressloff-translation-weighted.json",
+      "field_sha256": "6e07fe178c6fac89faf689cf6b87624a2e9a9a60b086a9d2b0a1847a77b66b63",
+      "report_sha256": "5069d3a221f9c696dd0e8aff44f443ab661919e44f5808642462545473b68e97",
+      "shape": [
+        21,
+        21,
+        96
+      ],
+      "format": "bressloff-translation-weighted-v1"
+    },
+    "33": {
+      "field_path": "Figure38-121/gap_scan/corrected-n33-5n.npy",
+      "report_path": "reports/bressloff-translation-33.json",
+      "field_sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+      "report_sha256": "e1caff7232c6d4d5535e324a8faf25503259f5ec4882de7f13a6ec83aea2f959",
+      "shape": [
+        33,
+        33,
+        96
+      ],
+      "format": "bressloff-translation-weighted-33-v1"
+    }
+  },
+  "cases": [
+    {
+      "n": 21,
+      "m": 96,
+      "radius": 0.009859479091980988,
+      "radius_kind": "prior_control",
+      "angle": 0.0,
+      "direction_kind": "coordinate_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          1.2894615725058104e-06,
+          1.8216045163796623e-06,
+          0.001186663329623705,
+          0.004494533595128123
+        ],
+        "eigsh_residuals": [
+          8.373482304989045e-16,
+          8.283829026760143e-16,
+          8.6788265778881305e-16,
+          2.407416293583335e-13
+        ],
+        "max_eigsh_residual": 2.407416293583335e-13,
+        "orthogonality_max_abs_off_diagonal": 3.885780586188048e-15,
+        "eigenvector_norms": [
+          0.9999999999999997,
+          0.9999999999999998,
+          1.0000000000000022,
+          0.9999999999999986
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "pivot_indices": [
+          156,
+          42275,
+          40320,
+          180
+        ],
+        "signed_pivot_values": [
+          0.06771544202536336,
+          0.059953017444225945,
+          0.07313537375980125,
+          0.044188762813031066
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": {
+        "prior_damping_eigenvalues": [
+          1.2894615724971523e-06,
+          1.821604516306018e-06,
+          0.0011866633296237722,
+          0.004494533595128011
+        ],
+        "difference_from_prior": [
+          8.658159028596644e-18,
+          7.364422080784108e-17,
+          -6.722053469410127e-17,
+          1.1188966420050406e-16
+        ],
+        "max_abs_difference": 1.1188966420050406e-16,
+        "prior_max_eigsh_residual": 2.6258445730087453e-13
+      }
+    },
+    {
+      "n": 21,
+      "m": 96,
+      "radius": 0.009859479091980988,
+      "radius_kind": "prior_control",
+      "angle": 0.4580850127823496,
+      "direction_kind": "stored_off_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          3.919964766448592e-07,
+          2.300390987570737e-06,
+          0.0011847762331514214,
+          0.0044946167468685435
+        ],
+        "eigsh_residuals": [
+          7.3169699958703495e-16,
+          8.524005388834415e-16,
+          8.491566184788344e-16,
+          9.952313472211658e-14
+        ],
+        "max_eigsh_residual": 9.952313472211658e-14,
+        "orthogonality_max_abs_off_diagonal": 5.403663627667754e-16,
+        "eigenvector_norms": [
+          1.0000000000000009,
+          0.9999999999999998,
+          0.999999999999998,
+          1.0000000000000004
+        ],
+        "sign_multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          -1.0
+        ],
+        "pivot_indices": [
+          157,
+          42275,
+          40320,
+          2004
+        ],
+        "signed_pivot_values": [
+          0.08620908979441355,
+          0.08740135420641598,
+          0.07304463357451722,
+          0.04570054247634405
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": {
+        "prior_damping_eigenvalues": [
+          3.919964764673764e-07,
+          2.3003909874955973e-06,
+          0.0011847762331514224,
+          0.004494616746868587
+        ],
+        "difference_from_prior": [
+          1.774827839051338e-16,
+          7.513986923445536e-17,
+          -1.0842021724855044e-18,
+          -4.336808689942018e-17
+        ],
+        "max_abs_difference": 1.774827839051338e-16,
+        "prior_max_eigsh_residual": 5.950442291721607e-15
+      }
+    },
+    {
+      "n": 21,
+      "m": 96,
+      "radius": 0.0105,
+      "radius_kind": "edge",
+      "angle": 0.0,
+      "direction_kind": "coordinate_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          1.4624239951939528e-06,
+          2.065923345961344e-06,
+          0.001187157907638439,
+          0.004494470319282473
+        ],
+        "eigsh_residuals": [
+          7.267743491002632e-16,
+          7.040283836171482e-16,
+          7.887433617119403e-16,
+          2.6773534302881787e-13
+        ],
+        "max_eigsh_residual": 2.6773534302881787e-13,
+        "orthogonality_max_abs_off_diagonal": 2.5977484052752686e-16,
+        "eigenvector_norms": [
+          0.9999999999999999,
+          0.9999999999999998,
+          0.9999999999999986,
+          1.0
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "pivot_indices": [
+          156,
+          42275,
+          40320,
+          180
+        ],
+        "signed_pivot_values": [
+          0.06772620924872362,
+          0.05995543512016048,
+          0.07315290181551598,
+          0.044190649258136
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    },
+    {
+      "n": 21,
+      "m": 96,
+      "radius": 0.015,
+      "radius_kind": "edge",
+      "angle": 0.0,
+      "direction_kind": "coordinate_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          2.9841904895367117e-06,
+          4.215269071482565e-06,
+          0.0011915102170590999,
+          0.004493913440654457
+        ],
+        "eigsh_residuals": [
+          6.847319950552053e-16,
+          7.84937058615233e-16,
+          8.930191103338527e-16,
+          3.6401394727557587e-14
+        ],
+        "max_eigsh_residual": 3.6401394727557587e-14,
+        "orthogonality_max_abs_off_diagonal": 8.491471414906471e-16,
+        "eigenvector_norms": [
+          0.9999999999999966,
+          0.9999999999999968,
+          0.9999999999999976,
+          0.9999999999999998
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "pivot_indices": [
+          156,
+          42275,
+          40320,
+          180
+        ],
+        "signed_pivot_values": [
+          0.0677999531657745,
+          0.059971786629796894,
+          0.0732743475125065,
+          0.04420421921443352
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    },
+    {
+      "n": 21,
+      "m": 96,
+      "radius": 0.0105,
+      "radius_kind": "edge",
+      "angle": 0.4580850127823496,
+      "direction_kind": "stored_off_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          4.446004165303723e-07,
+          2.608975793884963e-06,
+          0.0011850176168728035,
+          0.004494564809698319
+        ],
+        "eigsh_residuals": [
+          8.729454677705878e-16,
+          8.519979977496548e-16,
+          7.66692374208772e-16,
+          2.4970060221861385e-14
+        ],
+        "max_eigsh_residual": 2.4970060221861385e-14,
+        "orthogonality_max_abs_off_diagonal": 7.194765616613807e-16,
+        "eigenvector_norms": [
+          1.0000000000000007,
+          1.0000000000000007,
+          0.9999999999999999,
+          1.0000000000000007
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          1.0
+        ],
+        "pivot_indices": [
+          157,
+          42275,
+          40320,
+          2004
+        ],
+        "signed_pivot_values": [
+          0.08620870989424537,
+          0.08740915060991516,
+          0.07305648004782941,
+          0.045799907604222714
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    },
+    {
+      "n": 21,
+      "m": 96,
+      "radius": 0.015,
+      "radius_kind": "edge",
+      "angle": 0.4580850127823496,
+      "direction_kind": "stored_off_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          9.076614929072378e-07,
+          5.324195520414629e-06,
+          0.0011871415684630402,
+          0.004494109561131278
+        ],
+        "eigsh_residuals": [
+          9.778016768846776e-16,
+          7.963246970174707e-16,
+          7.332799667584224e-16,
+          6.73523427726283e-14
+        ],
+        "max_eigsh_residual": 6.73523427726283e-14,
+        "orthogonality_max_abs_off_diagonal": 8.101158632811689e-16,
+        "eigenvector_norms": [
+          0.9999999999999953,
+          1.0000000000000002,
+          1.0000000000000029,
+          0.999999999999999
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          1.0
+        ],
+        "pivot_indices": [
+          156,
+          42275,
+          40320,
+          2004
+        ],
+        "signed_pivot_values": [
+          0.08622672305927483,
+          0.08746300661229876,
+          0.07313886165777958,
+          0.0464935215459795
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    },
+    {
+      "n": 21,
+      "m": 96,
+      "radius": 0.0105,
+      "radius_kind": "edge",
+      "angle": 0.419707927114631,
+      "direction_kind": "true_weak_shift",
+      "measurement": {
+        "damping_eigenvalues": [
+          4.538006358158801e-07,
+          2.5500885589220417e-06,
+          0.0011851932380235535,
+          0.004494559679035946
+        ],
+        "eigsh_residuals": [
+          7.705902990790334e-16,
+          1.0128720182904558e-15,
+          6.750877883746313e-16,
+          1.0173308822843686e-13
+        ],
+        "max_eigsh_residual": 1.0173308822843686e-13,
+        "orthogonality_max_abs_off_diagonal": 6.01732205729455e-16,
+        "eigenvector_norms": [
+          1.0000000000000007,
+          1.0000000000000047,
+          1.0000000000000029,
+          0.999999999999999
+        ],
+        "sign_multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          -1.0
+        ],
+        "pivot_indices": [
+          157,
+          42275,
+          40320,
+          2004
+        ],
+        "signed_pivot_values": [
+          0.08629890500463207,
+          0.08728918170305014,
+          0.0730665545194534,
+          0.04567029746311466
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    },
+    {
+      "n": 21,
+      "m": 96,
+      "radius": 0.015,
+      "radius_kind": "edge",
+      "angle": 0.419707927114631,
+      "direction_kind": "true_weak_shift",
+      "measurement": {
+        "damping_eigenvalues": [
+          9.26440209127835e-07,
+          5.203940391410244e-06,
+          0.0011875000224469102,
+          0.004494098594492193
+        ],
+        "eigsh_residuals": [
+          8.342909836859264e-16,
+          6.518742790649635e-16,
+          8.298574945381368e-16,
+          5.829486401565931e-14
+        ],
+        "max_eigsh_residual": 5.829486401565931e-14,
+        "orthogonality_max_abs_off_diagonal": 9.796850830579018e-16,
+        "eigenvector_norms": [
+          0.999999999999999,
+          0.9999999999999993,
+          0.9999999999999999,
+          1.000000000000001
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          1.0
+        ],
+        "pivot_indices": [
+          156,
+          42275,
+          40320,
+          2004
+        ],
+        "signed_pivot_values": [
+          0.08632323631985374,
+          0.08734219553112943,
+          0.07315309688772564,
+          0.04631016130127604
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    },
+    {
+      "n": 33,
+      "m": 96,
+      "radius": 0.009859479091980988,
+      "radius_kind": "prior_control",
+      "angle": 0.0,
+      "direction_kind": "coordinate_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          1.244924828246225e-06,
+          1.7494636996298658e-06,
+          0.0014209249628966086,
+          0.004356429638858403
+        ],
+        "eigsh_residuals": [
+          9.157210861758165e-16,
+          1.070575939326177e-15,
+          1.2395984031957374e-15,
+          8.06383266677292e-14
+        ],
+        "max_eigsh_residual": 8.06383266677292e-14,
+        "orthogonality_max_abs_off_diagonal": 6.4791921827733745e-16,
+        "eigenvector_norms": [
+          0.9999999999999998,
+          1.0000000000000002,
+          0.9999999999999993,
+          0.9999999999999994
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "pivot_indices": [
+          156,
+          104483,
+          101376,
+          180
+        ],
+        "signed_pivot_values": [
+          0.06594960092293332,
+          0.05787986040936471,
+          0.07147058722803755,
+          0.04153656454375232
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": {
+        "prior_damping_eigenvalues": [
+          1.2449248284592805e-06,
+          1.7494636999208392e-06,
+          0.0014209249628967296,
+          0.004356429638858318
+        ],
+        "difference_from_prior": [
+          -2.1305546777229505e-16,
+          -2.909733933155077e-16,
+          -1.209969624493823e-16,
+          8.500145032286355e-17
+        ],
+        "max_abs_difference": 2.909733933155077e-16,
+        "prior_max_eigsh_residual": 6.502272065586939e-15
+      }
+    },
+    {
+      "n": 33,
+      "m": 96,
+      "radius": 0.009859479091980988,
+      "radius_kind": "prior_control",
+      "angle": 0.4579891389831067,
+      "direction_kind": "stored_off_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          3.78737702980106e-07,
+          2.206562873893631e-06,
+          0.00141912949711482,
+          0.004356622623380834
+        ],
+        "eigsh_residuals": [
+          7.934897269466773e-16,
+          9.18727696955719e-16,
+          9.159791543851181e-16,
+          2.408665961486535e-13
+        ],
+        "max_eigsh_residual": 2.408665961486535e-13,
+        "orthogonality_max_abs_off_diagonal": 4.163336342344337e-16,
+        "eigenvector_norms": [
+          1.0000000000000007,
+          0.9999999999999979,
+          1.0000000000000004,
+          0.9999999999999987
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          1.0
+        ],
+        "pivot_indices": [
+          157,
+          104483,
+          101376,
+          3156
+        ],
+        "signed_pivot_values": [
+          0.08481571454146704,
+          0.08563516798505111,
+          0.07138159502389944,
+          0.04261609165619705
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": {
+        "prior_damping_eigenvalues": [
+          3.7873770277456546e-07,
+          2.206562874029401e-06,
+          0.0014191294971149049,
+          0.004356622623380916
+        ],
+        "difference_from_prior": [
+          2.055405385246957e-16,
+          -1.3577006408244455e-16,
+          -8.478460988836645e-17,
+          -8.239936510889834e-17
+        ],
+        "max_abs_difference": 2.055405385246957e-16,
+        "prior_max_eigsh_residual": 1.183946609969048e-15
+      }
+    },
+    {
+      "n": 33,
+      "m": 96,
+      "radius": 0.0105,
+      "radius_kind": "edge",
+      "angle": 0.0,
+      "direction_kind": "coordinate_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          1.4119149167598022e-06,
+          1.984105663573006e-06,
+          0.0014213947048484867,
+          0.004356369642579175
+        ],
+        "eigsh_residuals": [
+          7.728384651141602e-16,
+          9.335444880632804e-16,
+          9.978450563643867e-16,
+          3.317896799886158e-13
+        ],
+        "max_eigsh_residual": 3.317896799886158e-13,
+        "orthogonality_max_abs_off_diagonal": 9.992007221626409e-16,
+        "eigenvector_norms": [
+          1.0,
+          0.9999999999999994,
+          1.0000000000000013,
+          0.9999999999999993
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "pivot_indices": [
+          156,
+          104483,
+          101376,
+          180
+        ],
+        "signed_pivot_values": [
+          0.06596019621768484,
+          0.057882088050542777,
+          0.07148799484306981,
+          0.04154200837957175
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    },
+    {
+      "n": 33,
+      "m": 96,
+      "radius": 0.015,
+      "radius_kind": "edge",
+      "angle": 0.0,
+      "direction_kind": "coordinate_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          2.8811518347586637e-06,
+          4.0483097112577894e-06,
+          0.001425528419144933,
+          0.004355841620549458
+        ],
+        "eigsh_residuals": [
+          8.702642291644048e-16,
+          9.776280824858514e-16,
+          8.280877568719019e-16,
+          2.6187405428673255e-13
+        ],
+        "max_eigsh_residual": 2.6187405428673255e-13,
+        "orthogonality_max_abs_off_diagonal": 2.1371793224034263e-15,
+        "eigenvector_norms": [
+          0.9999999999999999,
+          0.9999999999999993,
+          1.0,
+          0.9999999999999999
+        ],
+        "sign_multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot_indices": [
+          156,
+          104483,
+          101376,
+          180
+        ],
+        "signed_pivot_values": [
+          0.066032810154473,
+          0.05789708853586994,
+          0.07160846628732576,
+          0.04158022762079485
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    },
+    {
+      "n": 33,
+      "m": 96,
+      "radius": 0.0105,
+      "radius_kind": "edge",
+      "angle": 0.4579891389831067,
+      "direction_kind": "stored_off_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          4.2956259528279855e-07,
+          2.50256021977979e-06,
+          0.001419358341880198,
+          0.004356588614255953
+        ],
+        "eigsh_residuals": [
+          7.431091299980798e-16,
+          9.81339825344238e-16,
+          9.159393827269286e-16,
+          8.742162405633341e-14
+        ],
+        "max_eigsh_residual": 8.742162405633341e-14,
+        "orthogonality_max_abs_off_diagonal": 7.862634154864878e-16,
+        "eigenvector_norms": [
+          1.000000000000002,
+          1.0000000000000007,
+          1.0000000000000007,
+          0.9999999999999998
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          1.0
+        ],
+        "pivot_indices": [
+          157,
+          104483,
+          101376,
+          3156
+        ],
+        "signed_pivot_values": [
+          0.0848153232563631,
+          0.08564280977527795,
+          0.07139345419969076,
+          0.04269170028835663
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    },
+    {
+      "n": 33,
+      "m": 96,
+      "radius": 0.015,
+      "radius_kind": "edge",
+      "angle": 0.4579891389831067,
+      "direction_kind": "stored_off_axis",
+      "measurement": {
+        "damping_eigenvalues": [
+          8.769646140436208e-07,
+          5.107014884025777e-06,
+          0.0014213719545241288,
+          0.004356290257399353
+        ],
+        "eigsh_residuals": [
+          9.385078984049961e-16,
+          8.479563578855382e-16,
+          8.473978730015364e-16,
+          1.646966195785831e-14
+        ],
+        "max_eigsh_residual": 1.646966195785831e-14,
+        "orthogonality_max_abs_off_diagonal": 1.1336417915508434e-15,
+        "eigenvector_norms": [
+          1.0,
+          0.999999999999998,
+          1.0,
+          1.000000000000001
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          1.0
+        ],
+        "pivot_indices": [
+          156,
+          104483,
+          101376,
+          3156
+        ],
+        "signed_pivot_values": [
+          0.08483302139737069,
+          0.08569552549394154,
+          0.07147586730168896,
+          0.043221696208523494
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    },
+    {
+      "n": 33,
+      "m": 96,
+      "radius": 0.0105,
+      "radius_kind": "edge",
+      "angle": 0.419707927114631,
+      "direction_kind": "true_weak_shift",
+      "measurement": {
+        "damping_eigenvalues": [
+          4.384391552609111e-07,
+          2.445966924577995e-06,
+          0.0014195250707688058,
+          0.0043565720463419845
+        ],
+        "eigsh_residuals": [
+          8.032148881218061e-16,
+          1.0510897317550928e-15,
+          1.1704409548981983e-15,
+          4.4598306671880655e-14
+        ],
+        "max_eigsh_residual": 4.4598306671880655e-14,
+        "orthogonality_max_abs_off_diagonal": 4.926614671774132e-16,
+        "eigenvector_norms": [
+          1.0000000000000013,
+          0.9999999999999976,
+          0.999999999999999,
+          1.0000000000000024
+        ],
+        "sign_multipliers": [
+          -1.0,
+          -1.0,
+          -1.0,
+          1.0
+        ],
+        "pivot_indices": [
+          157,
+          104483,
+          101376,
+          3156
+        ],
+        "signed_pivot_values": [
+          0.08490596965025682,
+          0.08552609318095979,
+          0.07140334695074153,
+          0.04258806648593118
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    },
+    {
+      "n": 33,
+      "m": 96,
+      "radius": 0.015,
+      "radius_kind": "edge",
+      "angle": 0.419707927114631,
+      "direction_kind": "true_weak_shift",
+      "measurement": {
+        "damping_eigenvalues": [
+          8.950833018384691e-07,
+          4.991446285203664e-06,
+          0.0014217122563669206,
+          0.0043562561667808575
+        ],
+        "eigsh_residuals": [
+          1.0815508916469134e-15,
+          1.1611838882401712e-15,
+          8.961753869926563e-16,
+          1.1082843587509923e-13
+        ],
+        "max_eigsh_residual": 1.1082843587509923e-13,
+        "orthogonality_max_abs_off_diagonal": 1.1587952819525071e-15,
+        "eigenvector_norms": [
+          1.0000000000000018,
+          1.000000000000003,
+          1.0000000000000002,
+          1.0000000000000016
+        ],
+        "sign_multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          -1.0
+        ],
+        "pivot_indices": [
+          156,
+          104483,
+          101376,
+          3156
+        ],
+        "signed_pivot_values": [
+          0.0849299023338304,
+          0.08557799943848995,
+          0.07148982523478845,
+          0.0430745079752685
+        ],
+        "v0": "deterministic normalized linspace(1,2,size)",
+        "quantity": "ordinary damping eigenvalue of H; no growth-rate conversion and no global-bound interpretation"
+      },
+      "positive_control": null
+    }
+  ],
+  "status": "complete",
+  "reproducible_cli": "python tools/bressloff_translation_edge.py --repo-root . --study-root . --pause Figure38-124/PAUSE --out reports/bressloff-translation-edge.json",
+  "false_claims": [
+    "Ordinary H damping eigenvalues are not negatives of dynamical growth rates.",
+    "No exact, continuum, all-angle, global stability, calibration, or sufficient-bound claim is made.",
+    "Finite-grid coordinate angles are not physical angles under the hexagonal basis."
+  ]
+}

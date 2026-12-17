@@ -1,0 +1,98 @@
+{
+  "pairs": {
+    "423_to_459": {
+      "common_drift_squared": 2.0955082518177628e-08,
+      "added_shell_squared": 7.19128523059513e-08,
+      "wide_drift_squared": 9.286793482412887e-08,
+      "finer_field_squared": 18.931236618339824,
+      "common_drift_norm": 0.000144758704464283,
+      "added_shell_norm": 0.0002681657179916018,
+      "wide_drift_norm": 0.0003047424073281053,
+      "finer_field_norm": 4.351004093119176,
+      "relative_to_finer": 7.003955887102823e-05,
+      "shell_fraction_of_drift": 0.7743561051738491
+    },
+    "459_to_495": {
+      "common_drift_squared": 1.4401065142077432e-08,
+      "added_shell_squared": 4.851947388703282e-08,
+      "wide_drift_squared": 6.292053902911027e-08,
+      "finer_field_squared": 18.931237517599758,
+      "common_drift_norm": 0.00012000443800992291,
+      "added_shell_norm": 0.00022027136420114355,
+      "wide_drift_norm": 0.0002508396679736087,
+      "finer_field_norm": 4.351004196458533,
+      "relative_to_finer": 5.7650982772615524e-05,
+      "shell_fraction_of_drift": 0.7711229852081405
+    },
+    "423_to_495": {
+      "common_drift_squared": 4.855637576049562e-08,
+      "added_shell_squared": 1.7073131433559405e-07,
+      "wide_drift_squared": 2.1928769009608976e-07,
+      "finer_field_squared": 18.931237517599758,
+      "common_drift_norm": 0.00022035511285308453,
+      "added_shell_norm": 0.00041319645973264833,
+      "wide_drift_norm": 0.0004682816354461167,
+      "finer_field_norm": 4.351004196458533,
+      "relative_to_finer": 0.00010762610521664654,
+      "shell_fraction_of_drift": 0.7785722685153063
+    }
+  },
+  "successive_projection": {
+    "inner_product": 1.0795998484813924e-08,
+    "angle_cosine": 0.9620692174496623,
+    "angle_degrees": 15.831276700455252,
+    "ratio_norm_b_over_a": 0.5355094269995005,
+    "first_423_band_squared": 2.0955082518177628e-08,
+    "second_423_band_squared": 6.0092962726901444e-09,
+    "wide_423_band_squared": 4.855637576049562e-08,
+    "cancellation_check": {
+      "sum_vs_wide_relative_error": 7.995431741322389e-18
+    }
+  },
+  "format": "bressloff-spatial-field-shell-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "stationary field Fourier shell diagnostic",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "stationary_solve_performed": false,
+  "continuum_claim_allowed": false,
+  "field_sha256": [
+    "d56e9810cf6cea5538de27798be7059cac5f7eaf6725975fd1da39581bbc569a",
+    "6dfe90ff6f97613deb3012dccc2f3e7c71f9770a9bc7082f0a1efa4d0de58e2a",
+    "18b68ec0e51dd866de900945119effd4de1d0566ec26d4424ed3f68390817927"
+  ],
+  "controls": {
+    "m": 96,
+    "q": 1.0036017573926368,
+    "mu": 0.9953930048807454,
+    "bias": 0.01
+  },
+  "report_lf_sha256": [
+    "52b13e3e86d3a9ef948c204c02c2abc7de63d75c6a0fc9d51d187c4712b8ce67",
+    "d072a8bfb3ed24b994dc6f53a1f300ae9e5ec9a0d3a6d08c70fd4f1c2f210e6a",
+    "86be949d28ee91a9dbbdcd846c6e786532828d090ed351651a3d7fcaeef65384"
+  ],
+  "method": {
+    "fft": "fft2 norm=forward, fftshift, centered odd crop",
+    "energy": "Parseval sum of squared forward coefficients over space and orientations",
+    "relative_denominator": "norm of the corrected finer field in the same Fourier coordinates",
+    "guards": {
+      "free_start_gib": 4,
+      "free_iteration_gib": 3.25,
+      "working_set_mib": 350,
+      "deadline_seconds": 150
+    }
+  },
+  "false_claims": {
+    "not_eigenvectors": true,
+    "not_continuum": true,
+    "not_power_law": true,
+    "not_stability": true,
+    "not_calibration": true,
+    "not_forecast": true
+  },
+  "reproducible_cli": "python tools/bressloff_spatial_field_shell.py --root . --reports reports --field-423 Figure38-120/spatial_423/m96-423.npy --field-459 Figure38-122/spatial_459/m96-459.npy --field-495 Figure38-124/spatial_495/m96-495.npy --out reports/bressloff-spatial-field-shell.json"
+}

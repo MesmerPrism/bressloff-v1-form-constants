@@ -1,0 +1,570 @@
+{
+  "E": 1e-08,
+  "anchor_a": 0.0105,
+  "calibration_claim_allowed": false,
+  "continuum_claim_allowed": false,
+  "d": 1e-08,
+  "floating_margin": 5e-12,
+  "format": "bressloff-translation-relative-v1",
+  "implementation_status": "complete measurement-backed conditional finite-grid assessment",
+  "metadata_flags": {
+    "implementation_status": "complete measurement-backed assessment",
+    "model_family": "bressloff_orientation_hypercolumn",
+    "public_claim_level": "conditional diagnostic",
+    "rights_status": "generated report metadata only",
+    "source_key": "bressloff-2001"
+  },
+  "model_family": "bressloff_orientation_hypercolumn",
+  "moment_scale": 0.71,
+  "moment_verification": {
+    "normalized_sha256": "9175D2C7519198E7E9DA44B89F241D64BF17867C6C5AEB338DD0DD8FE9BAF4D5",
+    "scale": 0.71,
+    "size": 10179,
+    "status": "verified_lf_normalized"
+  },
+  "production_report": true,
+  "public_claim_level": "conditional arithmetic diagnostic; no stability claim",
+  "radius": 0.015,
+  "radius_diagnostics": {
+    "connected_interval_start": 0.0105,
+    "fixed_radii": [
+      {
+        "cases": [
+          {
+            "n": 21,
+            "relative_only": {
+              "a": 0.0105,
+              "b": 0.0105,
+              "base": 0.0021623021513574705,
+              "coefficient": 0.002128871362530139,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 43.997296114461726,
+              "moment_scale": 1.0,
+              "relative_first": 43.99730528588258,
+              "rho": 0.5513114732032538,
+              "trial_loss": 0.0018674955362146912,
+              "weighted_E": 0.003872984816467603,
+              "weighted_penalty": 3.343078882733172e-05
+            },
+            "relative_plus_moment": {
+              "a": 0.0105,
+              "b": 0.0105,
+              "base": 0.0026042835194303327,
+              "coefficient": 0.002572499202557013,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 43.997296114461726,
+              "moment_scale": 0.71,
+              "relative_first": 43.99730528588258,
+              "rho": 0.5505782192106115,
+              "trial_loss": 0.0014255141681418287,
+              "weighted_E": 0.003779492596947565,
+              "weighted_penalty": 3.178431687331947e-05
+            }
+          },
+          {
+            "n": 27,
+            "relative_only": {
+              "a": 0.0105,
+              "b": 0.0105,
+              "base": 0.0020997942801020053,
+              "coefficient": 0.0020767221291096505,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 34.21346930782283,
+              "moment_scale": 1.0,
+              "relative_first": 34.21347500525958,
+              "rho": 0.4147410063965576,
+              "trial_loss": 0.0018403908215177877,
+              "weighted_E": 0.0036746678584672465,
+              "weighted_penalty": 2.3072150992354838e-05
+            },
+            "relative_plus_moment": {
+              "a": 0.0105,
+              "b": 0.0105,
+              "base": 0.0025370623144446475,
+              "coefficient": 0.0025149163266855695,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 34.21346930782283,
+              "moment_scale": 0.71,
+              "relative_first": 34.21347500525958,
+              "rho": 0.414285495431764,
+              "trial_loss": 0.0014031227871751455,
+              "weighted_E": 0.0036015588636703583,
+              "weighted_penalty": 2.214598775907789e-05
+            }
+          },
+          {
+            "n": 33,
+            "relative_only": {
+              "a": 0.0105,
+              "b": 0.0105,
+              "base": 0.0020604942765570424,
+              "coefficient": 0.0020306227094841925,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 40.82565256226565,
+              "moment_scale": 1.0,
+              "relative_first": 40.82566021654934,
+              "rho": 0.5032307215847089,
+              "trial_loss": 0.0018329932899787005,
+              "weighted_E": 0.0038521781916097315,
+              "weighted_penalty": 2.987156707284992e-05
+            },
+            "relative_plus_moment": {
+              "a": 0.0105,
+              "b": 0.0105,
+              "base": 0.0024964707436531458,
+              "coefficient": 0.002467931297574719,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 40.82565256226565,
+              "moment_scale": 0.71,
+              "relative_first": 40.82566021654934,
+              "rho": 0.5026187615976795,
+              "trial_loss": 0.0013970168228825972,
+              "weighted_E": 0.0037676232605986805,
+              "weighted_penalty": 2.8539446078426925e-05
+            }
+          }
+        ],
+        "common_moment_sufficient": true,
+        "common_relative_sufficient": true,
+        "radius": 0.0105
+      },
+      {
+        "cases": [
+          {
+            "n": 21,
+            "relative_only": {
+              "a": 0.0105,
+              "b": 0.015,
+              "base": 0.00020939737676107465,
+              "coefficient": -5.846762453692552e-05,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 43.997296114461726,
+              "moment_scale": 1.0,
+              "relative_first": 43.99730528588258,
+              "rho": 0.8444971186588479,
+              "trial_loss": 0.0038204003108110868,
+              "weighted_E": 0.006453973931795082,
+              "weighted_penalty": 0.00026786500129800017
+            },
+            "relative_plus_moment": {
+              "a": 0.0105,
+              "b": 0.015,
+              "base": 0.001114063798673029,
+              "coefficient": 0.0008716810490313733,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 43.997296114461726,
+              "moment_scale": 0.71,
+              "relative_first": 43.99730528588258,
+              "rho": 0.8423593519164503,
+              "trial_loss": 0.0029157338888991325,
+              "weighted_E": 0.006181373127209146,
+              "weighted_penalty": 0.00024238274964165571
+            }
+          },
+          {
+            "n": 27,
+            "relative_only": {
+              "a": 0.0105,
+              "b": 0.015,
+              "base": 0.0001753907711233441,
+              "coefficient": 7.970576475334986e-05,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 34.21346930782283,
+              "moment_scale": 1.0,
+              "relative_first": 34.21347500525958,
+              "rho": 0.6278402633540366,
+              "trial_loss": 0.003764794330496449,
+              "weighted_E": 0.005967420445353619,
+              "weighted_penalty": 9.568500636999423e-05
+            },
+            "relative_plus_moment": {
+              "a": 0.0105,
+              "b": 0.015,
+              "base": 0.0010703539761560575,
+              "coefficient": 0.000981699330466896,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 34.21346930782283,
+              "moment_scale": 0.71,
+              "relative_first": 34.21347500525958,
+              "rho": 0.626512243048516,
+              "trial_loss": 0.0028698311254637355,
+              "weighted_E": 0.005754252754422027,
+              "weighted_penalty": 8.865464568916153e-05
+            }
+          },
+          {
+            "n": 33,
+            "relative_only": {
+              "a": 0.0105,
+              "b": 0.015,
+              "base": 0.00014386897345677755,
+              "coefficient": -2.7786996567267857e-05,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 40.82565256226565,
+              "moment_scale": 1.0,
+              "relative_first": 40.82566021654934,
+              "rho": 0.7663964617707071,
+              "trial_loss": 0.0037496185930789654,
+              "weighted_E": 0.00633241201721733,
+              "weighted_penalty": 0.0001716559700240454
+            },
+            "relative_plus_moment": {
+              "a": 0.0105,
+              "b": 0.015,
+              "base": 0.00103617349402576,
+              "coefficient": 0.000878825301679261,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 40.82565256226565,
+              "moment_scale": 0.71,
+              "relative_first": 40.82566021654934,
+              "rho": 0.7646123218668314,
+              "trial_loss": 0.002857314072509983,
+              "weighted_E": 0.00608587098572535,
+              "weighted_penalty": 0.0001573481923464991
+            }
+          }
+        ],
+        "common_moment_sufficient": true,
+        "common_relative_sufficient": false,
+        "radius": 0.015
+      },
+      {
+        "cases": [
+          {
+            "n": 21,
+            "relative_only": {
+              "a": 0.0105,
+              "b": 0.016,
+              "base": -0.00031931500019233717,
+              "coefficient": -0.000913269651719319,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 43.997296114461726,
+              "moment_scale": 1.0,
+              "relative_first": 43.99730528588258,
+              "rho": 0.9144787462641997,
+              "trial_loss": 0.004349112687764499,
+              "weighted_E": 0.0071271134732651675,
+              "weighted_penalty": 0.0005939546515269818
+            },
+            "relative_plus_moment": {
+              "a": 0.0105,
+              "b": 0.016,
+              "base": 0.0007106747234142362,
+              "coefficient": 0.00018648609223571074,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 43.997296114461726,
+              "moment_scale": 0.71,
+              "relative_first": 43.99730528588258,
+              "rho": 0.9118842892043891,
+              "trial_loss": 0.0033191229641579252,
+              "weighted_E": 0.006796267639467569,
+              "weighted_penalty": 0.0005241886311785254
+            }
+          },
+          {
+            "n": 27,
+            "relative_only": {
+              "a": 0.0105,
+              "b": 0.016,
+              "base": -0.0003455862022814539,
+              "coefficient": -0.00047909204759717926,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 34.21346930782283,
+              "moment_scale": 1.0,
+              "relative_first": 34.21347500525958,
+              "rho": 0.6781956807803602,
+              "trial_loss": 0.004285771303901247,
+              "weighted_E": 0.0065545982076454954,
+              "weighted_penalty": 0.00013350584531572537
+            },
+            "relative_plus_moment": {
+              "a": 0.0105,
+              "b": 0.016,
+              "base": 0.000673341917593545,
+              "coefficient": 0.0005507810211703882,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 34.21346930782283,
+              "moment_scale": 0.71,
+              "relative_first": 34.21347500525958,
+              "rho": 0.6765839559888305,
+              "trial_loss": 0.003266843184026248,
+              "weighted_E": 0.0062958843915402445,
+              "weighted_penalty": 0.00012256089642315683
+            }
+          },
+          {
+            "n": 33,
+            "relative_only": {
+              "a": 0.0105,
+              "b": 0.016,
+              "base": -0.000374997009431062,
+              "coefficient": -0.0006592149266291084,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 40.82565256226565,
+              "moment_scale": 1.0,
+              "relative_first": 40.82566021654934,
+              "rho": 0.8289081485335112,
+              "trial_loss": 0.004268484575966805,
+              "weighted_E": 0.00697333275223282,
+              "weighted_penalty": 0.0002842179171980464
+            },
+            "relative_plus_moment": {
+              "a": 0.0105,
+              "b": 0.016,
+              "base": 0.0006409002861125432,
+              "coefficient": 0.0003838037427317555,
+              "denominators_positive": true,
+              "direct_relative_coefficient": 40.82565256226565,
+              "moment_scale": 0.71,
+              "relative_first": 40.82566021654934,
+              "rho": 0.8267428634827632,
+              "trial_loss": 0.0032525872804231998,
+              "weighted_E": 0.006674114991115664,
+              "weighted_penalty": 0.0002570965433807877
+            }
+          }
+        ],
+        "common_moment_sufficient": true,
+        "common_relative_sufficient": false,
+        "radius": 0.016
+      }
+    ],
+    "relative_only": {
+      "floor_radius": 0.014913554,
+      "hi": 0.014913554374102658,
+      "lo": 0.014913554374094017,
+      "next_quantum_fails": true,
+      "width": 8.640657633840476e-15
+    },
+    "relative_plus_moment": {
+      "floor_radius": 0.016181853,
+      "hi": 0.016181853102045805,
+      "lo": 0.016181853102037163,
+      "next_quantum_fails": true,
+      "width": 8.642392357316453e-15
+    }
+  },
+  "rank_verification": {
+    "cases": {
+      "21": {
+        "E_measured": 8.640068754926652e-16,
+        "d_measured": 2.8024579112079907e-17,
+        "derivative_relative_error": 1.2813100122440347e-09,
+        "field_sha256": "6e07fe178c6fac89faf689cf6b87624a2e9a9a60b086a9d2b0a1847a77b66b63",
+        "orthogonality_error": 2.2840726821742136e-16,
+        "residual": 8.640068754926652e-16,
+        "ritz_max": 0.0011829768245075593
+      },
+      "27": {
+        "E_measured": 1.042996987411677e-15,
+        "d_measured": 4.010715960791161e-17,
+        "derivative_relative_error": 1.2650220252982828e-09,
+        "field_sha256": "569ad5d6609f79449f643dd993d4419327634b4861c675e63600cfe0904f020d",
+        "orthogonality_error": 1.4444686880038589e-15,
+        "residual": 1.042996987411677e-15,
+        "ritz_max": 0.001904168314244157
+      },
+      "33": {
+        "E_measured": 1.2610446857327386e-15,
+        "d_measured": 5.706338800075596e-17,
+        "derivative_relative_error": 1.2725041206898e-09,
+        "field_sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+        "orthogonality_error": 6.386030488951289e-16,
+        "residual": 1.2610446857327386e-15,
+        "ritz_max": 0.0014174235551137433
+      }
+    },
+    "normalized_sha256": "4052C1040FCE443AF0EA44EF4D72515BC5E4C1EA2C727143E3A99F3A04406D4B",
+    "size": 10694,
+    "status": "validated_complete"
+  },
+  "reproducible_cli": "python tools/bressloff_translation_relative.py --n21 reports/bressloff-translation-weighted.json --n27 reports/bressloff-translation-27.json --n33 reports/bressloff-translation-33.json --schur21 reports/bressloff-schur-refinement.json --schur27 reports/bressloff-schur-27.json --schur33 reports/bressloff-schur-33.json --rank-report reports/bressloff-translation-rank.json --moment-report reports/bressloff-translation-moment.json --out reports/bressloff-translation-relative.json",
+  "rights_status": "generated report metadata only",
+  "rows": [
+    {
+      "conversion": {
+        "action_error": 3.786898595293405e-11,
+        "g": 0.0010903535960885091,
+        "g3_exact": 0.0010903535960893054,
+        "g4": 0.004141812260887932,
+        "high_block": 0.07340679155284795,
+        "inertia_margin": 1e-10,
+        "lambda3": 0.0011841295586726983,
+        "lambda4": 0.004498028809103585,
+        "lift_sigma": 0.0421156182075793
+      },
+      "files": {
+        "schur_normalized_sha256": "872DC39255DEB81859AB351994D2A0C24FEDBCF16873B6EC0657BD1A2B09C42D",
+        "schur_size": 75906,
+        "translation_normalized_sha256": "5069D3A221F9C696DD0E8AFF44F443AB661919E44F5808642462545473B68E97",
+        "translation_size": 45136
+      },
+      "measurement_gate": {
+        "accepted": true,
+        "derivative_relative_error": 1.2813100122440347e-09,
+        "orthogonality_error": 2.2840726821742136e-16,
+        "orthogonality_tolerance": 1e-10,
+        "rank_E": 8.640068754926652e-16,
+        "rank_d": 2.8024579112079907e-17,
+        "rank_measurements_accepted": true,
+        "rank_three_residual": 8.640068754926652e-16,
+        "residual_tolerance": 1e-10,
+        "ritz_max": 0.0011829768245075593,
+        "status": "accepted"
+      },
+      "n": 21,
+      "relative_only": {
+        "a": 0.0105,
+        "b": 0.015,
+        "base": 0.00020939737676107465,
+        "coefficient": -5.846762453692552e-05,
+        "denominators_positive": true,
+        "direct_relative_coefficient": 43.997296114461726,
+        "moment_scale": 1.0,
+        "relative_first": 43.99730528588258,
+        "rho": 0.8444971186588479,
+        "trial_loss": 0.0038204003108110868,
+        "weighted_E": 0.006453973931795082,
+        "weighted_penalty": 0.00026786500129800017
+      },
+      "relative_plus_moment": {
+        "a": 0.0105,
+        "b": 0.015,
+        "base": 0.001114063798673029,
+        "coefficient": 0.0008716810490313733,
+        "denominators_positive": true,
+        "direct_relative_coefficient": 43.997296114461726,
+        "moment_scale": 0.71,
+        "relative_first": 43.99730528588258,
+        "rho": 0.8423593519164503,
+        "trial_loss": 0.0029157338888991325,
+        "weighted_E": 0.006181373127209146,
+        "weighted_penalty": 0.00024238274964165571
+      }
+    },
+    {
+      "conversion": {
+        "action_error": 3.997003773355656e-11,
+        "g": 0.0017551852524551302,
+        "g3_exact": 0.0017551852524561526,
+        "g4": 0.004254915988490143,
+        "high_block": 0.07440365959541585,
+        "inertia_margin": 1e-10,
+        "lambda3": 0.0019060220875094546,
+        "lambda4": 0.004620574084559072,
+        "lift_sigma": 0.042083374967246706
+      },
+      "files": {
+        "schur_normalized_sha256": "C9F577352F12958BD8DAA5EC624545940AF6EB72FED4BF627CF32B70F027BDA1",
+        "schur_size": 81605,
+        "translation_normalized_sha256": "18E9A0570178983A73188987CF11FC027AD9EF1D778E24E4710B5ADE64FD8C5F",
+        "translation_size": 48443
+      },
+      "measurement_gate": {
+        "accepted": true,
+        "derivative_relative_error": 1.2650220252982828e-09,
+        "orthogonality_error": 1.4444686880038589e-15,
+        "orthogonality_tolerance": 1e-10,
+        "rank_E": 1.042996987411677e-15,
+        "rank_d": 4.010715960791161e-17,
+        "rank_measurements_accepted": true,
+        "rank_three_residual": 1.042996987411677e-15,
+        "residual_tolerance": 1e-10,
+        "ritz_max": 0.001904168314244157,
+        "status": "accepted"
+      },
+      "n": 27,
+      "relative_only": {
+        "a": 0.0105,
+        "b": 0.015,
+        "base": 0.0001753907711233441,
+        "coefficient": 7.970576475334986e-05,
+        "denominators_positive": true,
+        "direct_relative_coefficient": 34.21346930782283,
+        "moment_scale": 1.0,
+        "relative_first": 34.21347500525958,
+        "rho": 0.6278402633540366,
+        "trial_loss": 0.003764794330496449,
+        "weighted_E": 0.005967420445353619,
+        "weighted_penalty": 9.568500636999423e-05
+      },
+      "relative_plus_moment": {
+        "a": 0.0105,
+        "b": 0.015,
+        "base": 0.0010703539761560575,
+        "coefficient": 0.000981699330466896,
+        "denominators_positive": true,
+        "direct_relative_coefficient": 34.21346930782283,
+        "moment_scale": 0.71,
+        "relative_first": 34.21347500525958,
+        "rho": 0.626512243048516,
+        "trial_loss": 0.0028698311254637355,
+        "weighted_E": 0.005754252754422027,
+        "weighted_penalty": 8.865464568916153e-05
+      }
+    },
+    {
+      "conversion": {
+        "action_error": 2.777841962628892e-11,
+        "g": 0.0013064679794212782,
+        "g3_exact": 0.001306467979422526,
+        "g4": 0.004014616928689291,
+        "high_block": 0.07511286270973061,
+        "inertia_margin": 1e-10,
+        "lambda3": 0.0014187693389297448,
+        "lambda4": 0.004359705048219102,
+        "lift_sigma": 0.04209303159845817
+      },
+      "files": {
+        "schur_normalized_sha256": "85876C1CCC15E4A23C1F2A69F28EBBE7A8509BA4EB275CE59C43FD40AD5858C7",
+        "schur_size": 120902,
+        "translation_normalized_sha256": "E1CAFF7232C6D4D5535E324A8FAF25503259F5EC4882DE7F13A6EC83AEA2F959",
+        "translation_size": 49093
+      },
+      "measurement_gate": {
+        "accepted": true,
+        "derivative_relative_error": 1.2725041206898e-09,
+        "orthogonality_error": 6.386030488951289e-16,
+        "orthogonality_tolerance": 1e-10,
+        "rank_E": 1.2610446857327386e-15,
+        "rank_d": 5.706338800075596e-17,
+        "rank_measurements_accepted": true,
+        "rank_three_residual": 1.2610446857327386e-15,
+        "residual_tolerance": 1e-10,
+        "ritz_max": 0.0014174235551137433,
+        "status": "accepted"
+      },
+      "n": 33,
+      "relative_only": {
+        "a": 0.0105,
+        "b": 0.015,
+        "base": 0.00014386897345677755,
+        "coefficient": -2.7786996567267857e-05,
+        "denominators_positive": true,
+        "direct_relative_coefficient": 40.82565256226565,
+        "moment_scale": 1.0,
+        "relative_first": 40.82566021654934,
+        "rho": 0.7663964617707071,
+        "trial_loss": 0.0037496185930789654,
+        "weighted_E": 0.00633241201721733,
+        "weighted_penalty": 0.0001716559700240454
+      },
+      "relative_plus_moment": {
+        "a": 0.0105,
+        "b": 0.015,
+        "base": 0.00103617349402576,
+        "coefficient": 0.000878825301679261,
+        "denominators_positive": true,
+        "direct_relative_coefficient": 40.82565256226565,
+        "moment_scale": 0.71,
+        "relative_first": 40.82566021654934,
+        "rho": 0.7646123218668314,
+        "trial_loss": 0.002857314072509983,
+        "weighted_E": 0.00608587098572535,
+        "weighted_penalty": 0.0001573481923464991
+      }
+    }
+  ],
+  "source_key": "bressloff-2001",
+  "stability_claim_allowed": false
+}

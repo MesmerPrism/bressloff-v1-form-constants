@@ -1,0 +1,1231 @@
+{
+  "format": "bressloff-midpoint-geometry-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "post-hoc finite sampled tangent geometry",
+  "public_claim_level": "finite sampled geometry only",
+  "rights_status": "generated code and study data only",
+  "stability_claim_allowed": false,
+  "calibration_claim_allowed": false,
+  "continuity_claim_allowed": false,
+  "solve_performed": false,
+  "parameters": {
+    "shape": [
+      45,
+      45,
+      72
+    ],
+    "gains": [
+      0.01032,
+      0.01091543288683652,
+      0.011510865773673043,
+      0.012106298660509565,
+      0.012701731547346086
+    ],
+    "threads": 1,
+    "memory_start_gate_mib": 3600.0,
+    "memory_floor_mib": 3072.0,
+    "phase_newton_gradient_tolerance": 1e-12
+  },
+  "study_input": "Figure38-125/midpoint_segment/{ascending,descending}-00..04.npy plus adjacent metadata",
+  "segment_report": {
+    "format": "bressloff-midpoint-segment-v2",
+    "sha256_lf_normalized": "dfa28ee750a58143253dba4c4c15b65a0782d21ccfe9172644fb61e6b7f39f99",
+    "bound_fields": 10
+  },
+  "analysis": {
+    "alignment": {
+      "ascending": [
+        {
+          "index": 0,
+          "gain": 0.01032,
+          "shift": [
+            0.0,
+            0.0
+          ],
+          "method": "orthonormal_fft_phase_gradient_newton",
+          "initial_index": [
+            0,
+            0
+          ],
+          "initial_theta": [
+            0.0,
+            0.0
+          ],
+          "theta": [
+            0.0,
+            0.0
+          ],
+          "iterations": 1,
+          "gradient_norm": 4.567432488328078e-14,
+          "step_norm": 0.0,
+          "hessian_min_eigenvalue": 519.790113460044,
+          "correlation": 2620.0242555052796,
+          "scale": 1.060724178330388,
+          "aligned_relative_error": 0.1115021972191513
+        },
+        {
+          "index": 1,
+          "gain": 0.01091543288683652,
+          "shift": [
+            0.0,
+            0.0
+          ],
+          "method": "orthonormal_fft_phase_gradient_newton",
+          "initial_index": [
+            0,
+            0
+          ],
+          "initial_theta": [
+            0.0,
+            0.0
+          ],
+          "theta": [
+            0.0,
+            0.0
+          ],
+          "iterations": 1,
+          "gradient_norm": 1.0342974458004913e-14,
+          "step_norm": 0.0,
+          "hessian_min_eigenvalue": 536.5611027254473,
+          "correlation": 2700.688799191173,
+          "scale": 1.029092599471001,
+          "aligned_relative_error": 0.05587639009590322
+        },
+        {
+          "index": 2,
+          "gain": 0.011510865773673043,
+          "shift": [
+            0.0,
+            0.0
+          ],
+          "method": "orthonormal_fft_phase_gradient_newton",
+          "initial_index": [
+            0,
+            0
+          ],
+          "initial_theta": [
+            0.0,
+            0.0
+          ],
+          "theta": [
+            0.0,
+            0.0
+          ],
+          "iterations": 1,
+          "gradient_norm": 3.334837743981348e-15,
+          "step_norm": 0.0,
+          "hessian_min_eigenvalue": 552.9477609690085,
+          "correlation": 2779.3009590364995,
+          "scale": 0.9999999999999999,
+          "aligned_relative_error": 3.4188508421639007e-16
+        },
+        {
+          "index": 3,
+          "gain": 0.012106298660509565,
+          "shift": [
+            0.0,
+            0.0
+          ],
+          "method": "orthonormal_fft_phase_gradient_newton",
+          "initial_index": [
+            0,
+            0
+          ],
+          "initial_theta": [
+            0.0,
+            0.0
+          ],
+          "theta": [
+            0.0,
+            0.0
+          ],
+          "iterations": 1,
+          "gradient_norm": 2.5301881892150912e-14,
+          "step_norm": 0.0,
+          "hessian_min_eigenvalue": 568.9783155784907,
+          "correlation": 2856.014396598451,
+          "scale": 0.973126372605444,
+          "aligned_relative_error": 0.05611582371465491
+        },
+        {
+          "index": 4,
+          "gain": 0.012701731547346086,
+          "shift": [
+            0.0,
+            0.0
+          ],
+          "method": "orthonormal_fft_phase_gradient_newton",
+          "initial_index": [
+            0,
+            0
+          ],
+          "initial_theta": [
+            0.0,
+            0.0
+          ],
+          "theta": [
+            0.0,
+            0.0
+          ],
+          "iterations": 1,
+          "gradient_norm": 3.301038744914953e-14,
+          "step_norm": 0.0,
+          "hessian_min_eigenvalue": 584.6776304982566,
+          "correlation": 2930.9644980166922,
+          "scale": 0.948205239487057,
+          "aligned_relative_error": 0.11246114412596106
+        }
+      ],
+      "descending": [
+        {
+          "index": 0,
+          "gain": 0.01032,
+          "shift": [
+            -4.426838790134953,
+            -20.286580595727393
+          ],
+          "method": "orthonormal_fft_phase_gradient_newton",
+          "initial_index": [
+            5,
+            20
+          ],
+          "initial_theta": [
+            -0.6981317007977319,
+            -2.792526803190927
+          ],
+          "theta": [
+            -0.6181032987428576,
+            -2.8325410029330857
+          ],
+          "iterations": 3,
+          "gradient_norm": 2.3510978781121545e-11,
+          "step_norm": 7.013859697038535e-05,
+          "hessian_min_eigenvalue": 584.6776304982633,
+          "correlation": 2930.9644980167022,
+          "scale": 0.9482052394870538,
+          "aligned_relative_error": 0.11246114412596844
+        },
+        {
+          "index": 1,
+          "gain": 0.01091543288683652,
+          "shift": [
+            -4.426838790134941,
+            -20.286580595727397
+          ],
+          "method": "orthonormal_fft_phase_gradient_newton",
+          "initial_index": [
+            5,
+            20
+          ],
+          "initial_theta": [
+            -0.6981317007977319,
+            -2.792526803190927
+          ],
+          "theta": [
+            -0.6181032987428559,
+            -2.832541002933086
+          ],
+          "iterations": 3,
+          "gradient_norm": 2.0955000958135928e-11,
+          "step_norm": 6.934823542244151e-05,
+          "hessian_min_eigenvalue": 568.9783155784969,
+          "correlation": 2856.0143965984525,
+          "scale": 0.9731263726054431,
+          "aligned_relative_error": 0.056115823714656496
+        },
+        {
+          "index": 2,
+          "gain": 0.011510865773673043,
+          "shift": [
+            -4.426838790134934,
+            -20.286580595727404
+          ],
+          "method": "orthonormal_fft_phase_gradient_newton",
+          "initial_index": [
+            5,
+            20
+          ],
+          "initial_theta": [
+            -0.6981317007977319,
+            -2.792526803190927
+          ],
+          "theta": [
+            -0.618103298742855,
+            -2.832541002933087
+          ],
+          "iterations": 3,
+          "gradient_norm": 2.0404999471710186e-11,
+          "step_norm": 6.8543829988327e-05,
+          "hessian_min_eigenvalue": 552.9477609690093,
+          "correlation": 2779.3009590364945,
+          "scale": 1.000000000000002,
+          "aligned_relative_error": 1.7866484932220695e-14
+        },
+        {
+          "index": 3,
+          "gain": 0.012106298660509565,
+          "shift": [
+            -4.426838790134921,
+            -20.286580595727408
+          ],
+          "method": "orthonormal_fft_phase_gradient_newton",
+          "initial_index": [
+            5,
+            20
+          ],
+          "initial_theta": [
+            -0.6981317007977319,
+            -2.792526803190927
+          ],
+          "theta": [
+            -0.6181032987428532,
+            -2.8325410029330875
+          ],
+          "iterations": 3,
+          "gradient_norm": 1.784954232669013e-11,
+          "step_norm": 6.772473271024494e-05,
+          "hessian_min_eigenvalue": 536.5611027254449,
+          "correlation": 2700.6887991911685,
+          "scale": 1.0290925994710023,
+          "aligned_relative_error": 0.055876390095906094
+        },
+        {
+          "index": 4,
+          "gain": 0.012701731547346086,
+          "shift": [
+            -4.426838790134915,
+            -20.28658059572741
+          ],
+          "method": "orthonormal_fft_phase_gradient_newton",
+          "initial_index": [
+            5,
+            20
+          ],
+          "initial_theta": [
+            -0.6981317007977319,
+            -2.792526803190927
+          ],
+          "theta": [
+            -0.6181032987428523,
+            -2.8325410029330884
+          ],
+          "iterations": 3,
+          "gradient_norm": 1.7241571701954375e-11,
+          "step_norm": 6.689022747677481e-05,
+          "hessian_min_eigenvalue": 519.7901134600526,
+          "correlation": 2620.024255505284,
+          "scale": 1.0607241783303862,
+          "aligned_relative_error": 0.11150219721914838
+        }
+      ]
+    },
+    "one_sided_secants_oriented_increasing_gain": {
+      "ascending": [
+        {
+          "from_index": 0,
+          "to_index": 1,
+          "delta_gain": 0.0005954328868365208,
+          "raw_norm": 2591.181274760135,
+          "gauge": {
+            "translation_projection_norm": 3.7040952885615467e-13
+          },
+          "shape_only_norm": 348.1665146739956,
+          "normalized_norm": 1.0
+        },
+        {
+          "from_index": 1,
+          "to_index": 2,
+          "delta_gain": 0.0005954328868365225,
+          "raw_norm": 2526.604288662244,
+          "gauge": {
+            "translation_projection_norm": 3.2239339393572703e-13
+          },
+          "shape_only_norm": 339.66238208729874,
+          "normalized_norm": 0.9999999999999993
+        },
+        {
+          "from_index": 2,
+          "to_index": 3,
+          "delta_gain": 0.0005954328868365225,
+          "raw_norm": 2466.894545402178,
+          "gauge": {
+            "translation_projection_norm": 1.2230983240683712e-12
+          },
+          "shape_only_norm": 331.97085176485535,
+          "normalized_norm": 1.0
+        },
+        {
+          "from_index": 3,
+          "to_index": 4,
+          "delta_gain": 0.0005954328868365208,
+          "raw_norm": 2411.473092764126,
+          "gauge": {
+            "translation_projection_norm": 7.438053805867618e-13
+          },
+          "shape_only_norm": 324.99191317931144,
+          "normalized_norm": 1.0
+        }
+      ],
+      "descending": [
+        {
+          "from_index": 0,
+          "to_index": 1,
+          "delta_gain": 0.0005954328868365208,
+          "raw_norm": 2591.1812747598415,
+          "gauge": {
+            "translation_projection_norm": 8.166441220987841e-11
+          },
+          "shape_only_norm": 348.1665146739289,
+          "normalized_norm": 1.0000000000000002
+        },
+        {
+          "from_index": 1,
+          "to_index": 2,
+          "delta_gain": 0.0005954328868365225,
+          "raw_norm": 2526.6042886622245,
+          "gauge": {
+            "translation_projection_norm": 1.2361228008331107e-10
+          },
+          "shape_only_norm": 339.6623820872674,
+          "normalized_norm": 1.0
+        },
+        {
+          "from_index": 2,
+          "to_index": 3,
+          "delta_gain": 0.0005954328868365225,
+          "raw_norm": 2466.8945454024147,
+          "gauge": {
+            "translation_projection_norm": 8.741627753593864e-11
+          },
+          "shape_only_norm": 331.9708517650112,
+          "normalized_norm": 1.0000000000000002
+        },
+        {
+          "from_index": 3,
+          "to_index": 4,
+          "delta_gain": 0.0005954328868365208,
+          "raw_norm": 2411.4730927643704,
+          "gauge": {
+            "translation_projection_norm": 1.2968854677273085e-10
+          },
+          "shape_only_norm": 324.9919131793007,
+          "normalized_norm": 1.0
+        }
+      ]
+    },
+    "normalized_secant_agreement": [
+      {
+        "from_index": 0,
+        "to_index": 1,
+        "norm_left": 1.0,
+        "norm_right": 1.0000000000000002,
+        "cosine": 1.0,
+        "angle_degrees": 0.0,
+        "relative_difference": 1.2507723969076343e-12
+      },
+      {
+        "from_index": 1,
+        "to_index": 2,
+        "norm_left": 0.9999999999999993,
+        "norm_right": 1.0,
+        "cosine": 1.0,
+        "angle_degrees": 0.0,
+        "relative_difference": 4.5467008319469124e-13
+      },
+      {
+        "from_index": 2,
+        "to_index": 3,
+        "norm_left": 1.0,
+        "norm_right": 1.0000000000000002,
+        "cosine": 0.9999999999999998,
+        "angle_degrees": 1.2074182697257333e-06,
+        "relative_difference": 4.937174757965977e-13
+      },
+      {
+        "from_index": 3,
+        "to_index": 4,
+        "norm_left": 1.0,
+        "norm_right": 1.0,
+        "cosine": 1.0,
+        "angle_degrees": 0.0,
+        "relative_difference": 1.438196704229241e-13
+      }
+    ],
+    "paired_aligned_field_agreement": [
+      {
+        "index": 0,
+        "gain": 0.01032,
+        "relative_l2": 3.599173565900711e-14,
+        "scale": 0.9999999999999981,
+        "scale_adjusted_relative_l2": 3.5953346855228484e-14
+      },
+      {
+        "index": 1,
+        "gain": 0.01091543288683652,
+        "relative_l2": 1.7777519283683847e-14,
+        "scale": 1.0000000000000016,
+        "scale_adjusted_relative_l2": 1.7696073372673833e-14
+      },
+      {
+        "index": 2,
+        "gain": 0.011510865773673043,
+        "relative_l2": 1.755310690934152e-14,
+        "scale": 1.000000000000002,
+        "scale_adjusted_relative_l2": 1.7457925649328025e-14
+      },
+      {
+        "index": 3,
+        "gain": 0.012106298660509565,
+        "relative_l2": 2.4329781025266385e-14,
+        "scale": 0.9999999999999993,
+        "scale_adjusted_relative_l2": 2.4322550346246222e-14
+      },
+      {
+        "index": 4,
+        "gain": 0.012701731547346086,
+        "relative_l2": 2.6167751773000978e-14,
+        "scale": 0.9999999999999967,
+        "scale_adjusted_relative_l2": 2.5965898229438887e-14
+      }
+    ],
+    "adjacent_turning_angles": {
+      "ascending": [
+        {
+          "at_index": 1,
+          "norm_left": 2591.181274760135,
+          "norm_right": 2526.604288662244,
+          "cosine": 0.9999837736337664,
+          "angle_degrees": 0.3263990262469266,
+          "relative_difference": 0.025548810022811636
+        },
+        {
+          "at_index": 2,
+          "norm_left": 2526.604288662244,
+          "norm_right": 2466.8945454021787,
+          "cosine": 0.9999849076462077,
+          "angle_degrees": 0.31478691044001267,
+          "relative_difference": 0.024247929302150927
+        },
+        {
+          "at_index": 3,
+          "norm_left": 2466.8945454021787,
+          "norm_right": 2411.473092764126,
+          "cosine": 0.9999859049253533,
+          "angle_degrees": 0.30420884028638007,
+          "relative_difference": 0.023071229311283675
+        }
+      ],
+      "descending": [
+        {
+          "at_index": 1,
+          "norm_left": 2591.181274759841,
+          "norm_right": 2526.6042886622245,
+          "cosine": 0.9999837736337662,
+          "angle_degrees": 0.32639902624915984,
+          "relative_difference": 0.025548810022714367
+        },
+        {
+          "at_index": 2,
+          "norm_left": 2526.6042886622245,
+          "norm_right": 2466.8945454024147,
+          "cosine": 0.9999849076462078,
+          "angle_degrees": 0.3147869104388548,
+          "relative_difference": 0.024247929302053998
+        },
+        {
+          "at_index": 3,
+          "norm_left": 2466.8945454024147,
+          "norm_right": 2411.4730927643704,
+          "cosine": 0.9999859049253537,
+          "angle_degrees": 0.30420884028278583,
+          "relative_difference": 0.02307122931127221
+        }
+      ]
+    },
+    "tangent_agreement": [
+      {
+        "from_index": 0,
+        "to_index": 1,
+        "norm_left": 1.0,
+        "norm_right": 1.0000000000000002,
+        "cosine": 1.0,
+        "angle_degrees": 0.0,
+        "relative_difference": 1.2507723969076343e-12,
+        "shape_only_norm_ascending": 348.1665146739956,
+        "shape_only_norm_descending": 348.1665146739289
+      },
+      {
+        "from_index": 1,
+        "to_index": 2,
+        "norm_left": 0.9999999999999993,
+        "norm_right": 1.0,
+        "cosine": 1.0,
+        "angle_degrees": 0.0,
+        "relative_difference": 4.5467008319469124e-13,
+        "shape_only_norm_ascending": 339.66238208729874,
+        "shape_only_norm_descending": 339.6623820872674
+      },
+      {
+        "from_index": 2,
+        "to_index": 3,
+        "norm_left": 1.0,
+        "norm_right": 1.0000000000000002,
+        "cosine": 0.9999999999999998,
+        "angle_degrees": 1.2074182697257333e-06,
+        "relative_difference": 4.937174757965977e-13,
+        "shape_only_norm_ascending": 331.97085176485535,
+        "shape_only_norm_descending": 331.9708517650112
+      },
+      {
+        "from_index": 3,
+        "to_index": 4,
+        "norm_left": 1.0,
+        "norm_right": 1.0,
+        "cosine": 1.0,
+        "angle_degrees": 0.0,
+        "relative_difference": 1.438196704229241e-13,
+        "shape_only_norm_ascending": 324.99191317931144,
+        "shape_only_norm_descending": 324.9919131793007
+      }
+    ],
+    "center_finite_difference_step_sensitivity": [
+      {
+        "direction": "ascending",
+        "norm_left": 2496.739997905014,
+        "norm_right": 2498.99104187065,
+        "cosine": 0.9999999690267216,
+        "angle_degrees": 0.014260383970486793,
+        "relative_difference": 0.0009345038228208265,
+        "fine_delta_gain": 0.001190865773673045,
+        "coarse_delta_gain": 0.0023817315473460866
+      },
+      {
+        "direction": "descending",
+        "norm_left": 2496.739997905123,
+        "norm_right": 2498.9910418706922,
+        "cosine": 0.9999999690267216,
+        "angle_degrees": 0.014260383970486793,
+        "relative_difference": 0.0009345038227995324,
+        "fine_delta_gain": 0.001190865773673045,
+        "coarse_delta_gain": 0.0023817315473460866
+      }
+    ],
+    "center_shape_step_sensitivity": [
+      {
+        "direction": "ascending",
+        "fine_shape_only_norm": 335.6719265650382,
+        "coarse_shape_only_norm": 335.44780349639416,
+        "fine_shape_only_fraction": 0.13444408582659653,
+        "coarse_shape_only_fraction": 0.13423329570853149
+      },
+      {
+        "direction": "descending",
+        "fine_shape_only_norm": 335.67192656510286,
+        "coarse_shape_only_norm": 335.44780349640956,
+        "fine_shape_only_fraction": 0.1344440858266166,
+        "coarse_shape_only_fraction": 0.13423329570853537
+      }
+    ],
+    "template": "ascending-02 only; no unaligned central-field averaging",
+    "ordering": {
+      "ascending": "increasing gain",
+      "descending": "reversed before derivatives and comparisons"
+    },
+    "interpretation": {
+      "shape_change": "scalar growth removed after translation gauge",
+      "tangent_dependence": "ascending and descending tangents are built from the same five agreeing samples and are therefore not independent evidence",
+      "claims": [
+        "finite sampled geometry only",
+        "no continuity claim",
+        "no stability claim",
+        "no solve performed"
+      ]
+    },
+    "input_metadata": {
+      "ascending-00.npy": {
+        "study_format": "bressloff-midpoint-segment-v2",
+        "source_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "seed_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "target_gain": 0.01032,
+        "direction": "ascending",
+        "index": 0,
+        "gain": 0.01032,
+        "parent_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "status": "converged",
+        "iteration_count": 1,
+        "successful_gmres_steps": 0,
+        "gmres_codes": [],
+        "predictor_relative_l2": 0.0,
+        "step_relative_l2": 0.0,
+        "translation_gauge_residual": 0.0,
+        "metrics": {
+          "gain": 0.01032,
+          "amplitudes_complex": [
+            [
+              0.0008813448682178776,
+              -0.0006266798187873539
+            ],
+            [
+              0.06098834288486909,
+              0.019472490041758633
+            ],
+            [
+              0.06098834293492715,
+              0.019472489884985428
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.0010814325554602741,
+            0.0640215263506639,
+            0.06402152635066691
+          ],
+          "invariant_phase": -1.5060560384325277e-13,
+          "rms": 0.13015853741088626,
+          "translation_gauge_residual": 0.0,
+          "residual_3n": 3.3306690738754696e-16,
+          "independent_residual_3n": 3.608224830031759e-16,
+          "residual_5n": 3.608224830031759e-16,
+          "independent_residual_5n": 3.885780586188048e-16,
+          "residual_7n": 4.718447854656915e-16,
+          "independent_residual_7n": 3.885780586188048e-16
+        },
+        "field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "field_shape": [
+          45,
+          45,
+          72
+        ],
+        "field_dtype": "float64"
+      },
+      "ascending-01.npy": {
+        "study_format": "bressloff-midpoint-segment-v2",
+        "source_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "seed_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "target_gain": 0.01032,
+        "direction": "ascending",
+        "index": 1,
+        "gain": 0.01091543288683652,
+        "parent_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "status": "converged",
+        "iteration_count": 4,
+        "successful_gmres_steps": 3,
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "predictor_relative_l2": 0.004690912836656813,
+        "step_relative_l2": 0.031044108499349143,
+        "translation_gauge_residual": 2.5729261047559814e-16,
+        "metrics": {
+          "gain": 0.01091543288683652,
+          "amplitudes_complex": [
+            [
+              0.0008867957923128514,
+              -0.0006305556955833655
+            ],
+            [
+              0.06282078435829774,
+              0.020057555919196914
+            ],
+            [
+              0.06282078440985683,
+              0.02005755575771242
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.0010881209778771843,
+            0.06594510214446148,
+            0.06594510214446145
+          ],
+          "invariant_phase": -1.0677577918378576e-13,
+          "rms": 0.13416254316613505,
+          "translation_gauge_residual": 2.5729261047559814e-16,
+          "residual_3n": 3.885780586188048e-16,
+          "independent_residual_3n": 3.3306690738754696e-16,
+          "residual_5n": 3.3306690738754696e-16,
+          "independent_residual_5n": 3.885780586188048e-16,
+          "residual_7n": 3.885780586188048e-16,
+          "independent_residual_7n": 3.885780586188048e-16
+        },
+        "field_sha256": "0b096898490b4338d9939cbcc0da603c275945c1f2380615558ef8c3fbd67546",
+        "field_shape": [
+          45,
+          45,
+          72
+        ],
+        "field_dtype": "float64"
+      },
+      "ascending-02.npy": {
+        "study_format": "bressloff-midpoint-segment-v2",
+        "source_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "seed_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "target_gain": 0.01032,
+        "direction": "ascending",
+        "index": 2,
+        "gain": 0.011510865773673043,
+        "parent_field_sha256": "0b096898490b4338d9939cbcc0da603c275945c1f2380615558ef8c3fbd67546",
+        "status": "converged",
+        "iteration_count": 4,
+        "successful_gmres_steps": 3,
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "predictor_relative_l2": 0.004440654107310406,
+        "step_relative_l2": 0.029367028366722916,
+        "translation_gauge_residual": 7.533222512282089e-17,
+        "metrics": {
+          "gain": 0.011510865773673043,
+          "amplitudes_complex": [
+            [
+              0.0008934086181576687,
+              -0.0006352577420257372
+            ],
+            [
+              0.06460575176920104,
+              0.020627464175259742
+            ],
+            [
+              0.06460575182222525,
+              0.020627464009186903
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.0010962350832745835,
+            0.06781884280909876,
+            0.06781884280909888
+          ],
+          "invariant_phase": -1.1098783239719342e-13,
+          "rms": 0.13806672605617812,
+          "translation_gauge_residual": 7.533222512282089e-17,
+          "residual_3n": 3.3306690738754696e-16,
+          "independent_residual_3n": 3.0531133177191805e-16,
+          "residual_5n": 3.608224830031759e-16,
+          "independent_residual_5n": 3.3306690738754696e-16,
+          "residual_7n": 3.3306690738754696e-16,
+          "independent_residual_7n": 3.3306690738754696e-16
+        },
+        "field_sha256": "14ed5884fdf51ac0ed6033811d7f569a0230b844c9d112bbd2f23f849df25540",
+        "field_shape": [
+          45,
+          45,
+          72
+        ],
+        "field_dtype": "float64"
+      },
+      "ascending-03.npy": {
+        "study_format": "bressloff-midpoint-segment-v2",
+        "source_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "seed_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "target_gain": 0.01032,
+        "direction": "ascending",
+        "index": 3,
+        "gain": 0.012106298660509565,
+        "parent_field_sha256": "14ed5884fdf51ac0ed6033811d7f569a0230b844c9d112bbd2f23f849df25540",
+        "status": "converged",
+        "iteration_count": 4,
+        "successful_gmres_steps": 3,
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "predictor_relative_l2": 0.004217614386461782,
+        "step_relative_l2": 0.027862213380254457,
+        "translation_gauge_residual": 4.481318069397318e-16,
+        "metrics": {
+          "gain": 0.012106298660509565,
+          "amplitudes_complex": [
+            [
+              0.0009010035004069783,
+              -0.0006406580791733431
+            ],
+            [
+              0.06634685092038871,
+              0.021183366078467984
+            ],
+            [
+              0.06634685097484284,
+              0.021183365907919895
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.0011055541968423373,
+            0.06964653347774512,
+            0.06964653347774624
+          ],
+          "invariant_phase": -9.452468252559645e-14,
+          "rms": 0.14187857338612136,
+          "translation_gauge_residual": 4.481318069397318e-16,
+          "residual_3n": 4.440892098500626e-16,
+          "independent_residual_3n": 3.608224830031759e-16,
+          "residual_5n": 3.885780586188048e-16,
+          "independent_residual_5n": 3.885780586188048e-16,
+          "residual_7n": 4.440892098500626e-16,
+          "independent_residual_7n": 3.885780586188048e-16
+        },
+        "field_sha256": "7691ce2c7c5096bbb1d1c7b5f988d3c592ee749ce61ef0100df0a280e901bdca",
+        "field_shape": [
+          45,
+          45,
+          72
+        ],
+        "field_dtype": "float64"
+      },
+      "ascending-04.npy": {
+        "study_format": "bressloff-midpoint-segment-v2",
+        "source_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "seed_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "target_gain": 0.01032,
+        "direction": "ascending",
+        "index": 4,
+        "gain": 0.012701731547346086,
+        "parent_field_sha256": "7691ce2c7c5096bbb1d1c7b5f988d3c592ee749ce61ef0100df0a280e901bdca",
+        "status": "converged",
+        "iteration_count": 4,
+        "successful_gmres_steps": 3,
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "predictor_relative_l2": 0.004017755472393499,
+        "step_relative_l2": 0.026504502902909035,
+        "translation_gauge_residual": 6.455467054618578e-17,
+        "metrics": {
+          "gain": 0.012701731547346086,
+          "amplitudes_complex": [
+            [
+              0.000909435747234436,
+              -0.000646653823976927
+            ],
+            [
+              0.06804725302259074,
+              0.021726274139843255
+            ],
+            [
+              0.06804725307844056,
+              0.021726273964924256
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.0011159007780317386,
+            0.0714315030775645,
+            0.07143150307756574
+          ],
+          "invariant_phase": -7.891018939763799e-14,
+          "rms": 0.1456046824800118,
+          "translation_gauge_residual": 6.455467054618578e-17,
+          "residual_3n": 3.885780586188048e-16,
+          "independent_residual_3n": 3.885780586188048e-16,
+          "residual_5n": 3.885780586188048e-16,
+          "independent_residual_5n": 3.885780586188048e-16,
+          "residual_7n": 4.163336342344337e-16,
+          "independent_residual_7n": 3.885780586188048e-16
+        },
+        "field_sha256": "9e2d0eba7beb434f3c5272f0203df0f8c0cbe369ca2726028b025eabde01d482",
+        "field_shape": [
+          45,
+          45,
+          72
+        ],
+        "field_dtype": "float64"
+      },
+      "descending-00.npy": {
+        "study_format": "bressloff-midpoint-segment-v2",
+        "source_sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505",
+        "seed_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+        "target_gain": 0.012701731547346086,
+        "direction": "descending",
+        "index": 0,
+        "gain": 0.012701731547346086,
+        "parent_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+        "status": "converged",
+        "iteration_count": 1,
+        "successful_gmres_steps": 0,
+        "gmres_codes": [],
+        "predictor_relative_l2": 0.0,
+        "step_relative_l2": 0.0,
+        "translation_gauge_residual": 0.0,
+        "metrics": {
+          "gain": 0.012701731547346086,
+          "amplitudes_complex": [
+            [
+              0.0011159007780319828,
+              3.6721121494872117e-17
+            ],
+            [
+              -0.07143150307756614,
+              -1.5533984706689433e-17
+            ],
+            [
+              -0.07143150307756456,
+              2.769313508886673e-17
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.0011159007780319828,
+            0.07143150307756614,
+            0.07143150307756456
+          ],
+          "invariant_phase": 3.273693533956008e-14,
+          "rms": 0.14560468248001224,
+          "translation_gauge_residual": 0.0,
+          "residual_3n": 4.718447854656915e-16,
+          "independent_residual_3n": 4.440892098500626e-16,
+          "residual_5n": 4.440892098500626e-16,
+          "independent_residual_5n": 4.996003610813204e-16,
+          "residual_7n": 4.440892098500626e-16,
+          "independent_residual_7n": 4.163336342344337e-16
+        },
+        "field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+        "field_shape": [
+          45,
+          45,
+          72
+        ],
+        "field_dtype": "float64"
+      },
+      "descending-01.npy": {
+        "study_format": "bressloff-midpoint-segment-v2",
+        "source_sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505",
+        "seed_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+        "target_gain": 0.012701731547346086,
+        "direction": "descending",
+        "index": 1,
+        "gain": 0.012106298660509565,
+        "parent_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+        "status": "converged",
+        "iteration_count": 4,
+        "successful_gmres_steps": 3,
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "predictor_relative_l2": 0.004010058844210171,
+        "step_relative_l2": 0.025826237152020374,
+        "translation_gauge_residual": 1.5862432325345585e-16,
+        "metrics": {
+          "gain": 0.012106298660509565,
+          "amplitudes_complex": [
+            [
+              0.0011055541968427655,
+              3.2042650806739775e-17
+            ],
+            [
+              -0.0696465334777464,
+              -6.347612574262898e-18
+            ],
+            [
+              -0.06964653347774502,
+              2.848506372097247e-17
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.0011055541968427655,
+            0.0696465334777464,
+            0.06964653347774502
+          ],
+          "invariant_phase": 2.866548354301288e-14,
+          "rms": 0.14187857338612145,
+          "translation_gauge_residual": 1.5862432325345585e-16,
+          "residual_3n": 3.608224830031759e-16,
+          "independent_residual_3n": 4.440892098500626e-16,
+          "residual_5n": 3.885780586188048e-16,
+          "independent_residual_5n": 3.885780586188048e-16,
+          "residual_7n": 4.440892098500626e-16,
+          "independent_residual_7n": 3.885780586188048e-16
+        },
+        "field_sha256": "22df5198073aa9aae6f0c70d3c5616b74c0343c42ede6efab6647a465ef8140b",
+        "field_shape": [
+          45,
+          45,
+          72
+        ],
+        "field_dtype": "float64"
+      },
+      "descending-02.npy": {
+        "study_format": "bressloff-midpoint-segment-v2",
+        "source_sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505",
+        "seed_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+        "target_gain": 0.012701731547346086,
+        "direction": "descending",
+        "index": 2,
+        "gain": 0.011510865773673043,
+        "parent_field_sha256": "22df5198073aa9aae6f0c70d3c5616b74c0343c42ede6efab6647a465ef8140b",
+        "status": "converged",
+        "iteration_count": 4,
+        "successful_gmres_steps": 3,
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "predictor_relative_l2": 0.00420911489479687,
+        "step_relative_l2": 0.0271136401380467,
+        "translation_gauge_residual": 9.522990255655126e-17,
+        "metrics": {
+          "gain": 0.011510865773673043,
+          "amplitudes_complex": [
+            [
+              0.0010962350832751818,
+              2.2375029736341288e-17
+            ],
+            [
+              -0.06781884280909897,
+              -5.275463041565901e-18
+            ],
+            [
+              -0.06781884280909836,
+              1.9067204757622717e-17
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.0010962350832751818,
+            0.06781884280909897,
+            0.06781884280909836
+          ],
+          "invariant_phase": 2.0207433662336295e-14,
+          "rms": 0.13806672605617787,
+          "translation_gauge_residual": 9.522990255655126e-17,
+          "residual_3n": 4.440892098500626e-16,
+          "independent_residual_3n": 4.163336342344337e-16,
+          "residual_5n": 4.163336342344337e-16,
+          "independent_residual_5n": 3.608224830031759e-16,
+          "residual_7n": 4.996003610813204e-16,
+          "independent_residual_7n": 4.163336342344337e-16
+        },
+        "field_sha256": "160ebc943333eb6923e0230e1fe272b795a73326c4ce2512d735624941af7628",
+        "field_shape": [
+          45,
+          45,
+          72
+        ],
+        "field_dtype": "float64"
+      },
+      "descending-03.npy": {
+        "study_format": "bressloff-midpoint-segment-v2",
+        "source_sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505",
+        "seed_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+        "target_gain": 0.012701731547346086,
+        "direction": "descending",
+        "index": 3,
+        "gain": 0.01091543288683652,
+        "parent_field_sha256": "160ebc943333eb6923e0230e1fe272b795a73326c4ce2512d735624941af7628",
+        "status": "converged",
+        "iteration_count": 4,
+        "successful_gmres_steps": 3,
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "predictor_relative_l2": 0.004431213902912757,
+        "step_relative_l2": 0.028536602000024384,
+        "translation_gauge_residual": 2.895287786239655e-16,
+        "metrics": {
+          "gain": 0.01091543288683652,
+          "amplitudes_complex": [
+            [
+              0.001088120977877759,
+              3.9431954120157135e-17
+            ],
+            [
+              -0.06594510214446102,
+              -1.1513423959075697e-17
+            ],
+            [
+              -0.06594510214446171,
+              3.041005947286025e-17
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.001088120977877759,
+            0.06594510214446102,
+            0.06594510214446171
+          ],
+          "invariant_phase": 3.5952024409144604e-14,
+          "rms": 0.13416254316613482,
+          "translation_gauge_residual": 2.895287786239655e-16,
+          "residual_3n": 3.3306690738754696e-16,
+          "independent_residual_3n": 3.3306690738754696e-16,
+          "residual_5n": 3.608224830031759e-16,
+          "independent_residual_5n": 3.3306690738754696e-16,
+          "residual_7n": 3.885780586188048e-16,
+          "independent_residual_7n": 3.608224830031759e-16
+        },
+        "field_sha256": "786a05cf02007c3ff229372e00f8779f7e4812c0bfb802aabaa5d54ce303b2bf",
+        "field_shape": [
+          45,
+          45,
+          72
+        ],
+        "field_dtype": "float64"
+      },
+      "descending-04.npy": {
+        "study_format": "bressloff-midpoint-segment-v2",
+        "source_sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505",
+        "seed_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+        "target_gain": 0.012701731547346086,
+        "direction": "descending",
+        "index": 4,
+        "gain": 0.01032,
+        "parent_field_sha256": "786a05cf02007c3ff229372e00f8779f7e4812c0bfb802aabaa5d54ce303b2bf",
+        "status": "converged",
+        "iteration_count": 4,
+        "successful_gmres_steps": 3,
+        "gmres_codes": [
+          0,
+          0,
+          0
+        ],
+        "predictor_relative_l2": 0.004680361240661966,
+        "step_relative_l2": 0.030117614515521692,
+        "translation_gauge_residual": 5.361276510800373e-17,
+        "metrics": {
+          "gain": 0.01032,
+          "amplitudes_complex": [
+            [
+              0.0010814325554612432,
+              3.611194562402155e-17
+            ],
+            [
+              -0.06402152635066598,
+              -9.807731520694112e-18
+            ],
+            [
+              -0.064021526350665,
+              2.7559116397279607e-17
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.0010814325554612432,
+            0.06402152635066598,
+            0.064021526350665
+          ],
+          "invariant_phase": 3.311542114833141e-14,
+          "rms": 0.13015853741088648,
+          "translation_gauge_residual": 5.361276510800373e-17,
+          "residual_3n": 3.3306690738754696e-16,
+          "independent_residual_3n": 3.3306690738754696e-16,
+          "residual_5n": 3.885780586188048e-16,
+          "independent_residual_5n": 3.3306690738754696e-16,
+          "residual_7n": 3.608224830031759e-16,
+          "independent_residual_7n": 3.3306690738754696e-16
+        },
+        "field_sha256": "3bdcb4bad935ae1e00b72082090fd6bbc6580268d767504aa213f77d4030271f",
+        "field_shape": [
+          45,
+          45,
+          72
+        ],
+        "field_dtype": "float64"
+      }
+    }
+  },
+  "reproducible_cli": "python tools/bressloff_midpoint_geometry.py --study-root <study-root> --segment-report reports/bressloff-midpoint-segment.json --out reports/bressloff-midpoint-geometry.json"
+}

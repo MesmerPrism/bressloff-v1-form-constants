@@ -1,0 +1,280 @@
+{
+  "format": "bressloff-translation-moment-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "independent analytical aperture-moment audit",
+  "public_claim_level": "conditional finite arithmetic bound only",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "scale": 0.71,
+  "bound_method": "|cos|^p <= cos^2 for p=3,4. The shifted weighted cos^2 mean is bounded from the exact integral mean plus a degree-20 complex-exponential Taylor remainder",
+  "normalization": {
+    "gauss_weight_sum_target": 2.0,
+    "half_weight_sum_target": 1.0,
+    "production_schedule_orders": {
+      "21": 188,
+      "27": 242,
+      "33": 297
+    },
+    "taylor_degree": 20,
+    "alpha": 2.0943951023931953,
+    "omitted_remainder_per_node": 1.0811525445693821e-13,
+    "integral_and_quadrature_remainder_before_quarter_factor": 4.3246101782775283e-13,
+    "integral_mean_bound": 0.7067483357831721,
+    "exact_gauss_bound": 0.7067483357832802,
+    "finite_floating_allowance": 1e-12,
+    "finite_gauss_bound": 0.7067483357842802,
+    "conservative_bound": 0.71,
+    "derivation": "Gauss integrates the degree-20 Taylor polynomial exactly. Each remainder has modulus at most R = alpha^21/21!. The integral and the quadrature each have mass two, so their difference contributes at most 4R. The cos^2 average includes one quarter of that difference. The floating allowance is assumed."
+  },
+  "affected_terms": [
+    "l3",
+    "l4"
+  ],
+  "unchanged_terms": [
+    "l1",
+    "l2",
+    "tau",
+    "T3",
+    "E2",
+    "E3",
+    "weighted_E2",
+    "original absolute Weyl denominator",
+    "fixed stored gap and projection constants"
+  ],
+  "source_checks": [
+    {
+      "path": "reports/bressloff-translation-weighted.json",
+      "normalized_lf_sha256": "5069d3a221f9c696dd0e8aff44f443ab661919e44f5808642462545473b68e97"
+    },
+    {
+      "path": "reports/bressloff-translation-27.json",
+      "normalized_lf_sha256": "18e9a0570178983a73188987cf11fc027ad9ef1d778e24e4710b5ade64fd8c5f"
+    },
+    {
+      "path": "reports/bressloff-translation-33.json",
+      "normalized_lf_sha256": "e1caff7232c6d4d5535e324a8faf25503259f5ec4882de7f13a6ec83aea2f959"
+    }
+  ],
+  "weak_radius": 0.009859479091980988,
+  "results": [
+    {
+      "n": 21,
+      "m": 96,
+      "aperture_order": 188,
+      "source_report": "reports/bressloff-translation-weighted.json",
+      "source_normalized_lf_sha256": "5069d3a221f9c696dd0e8aff44f443ab661919e44f5808642462545473b68e97",
+      "old_l3": 14.289174897603992,
+      "old_l4": 111.80847423951424,
+      "new_l3": 10.145314177298834,
+      "new_l4": 79.3840167100551,
+      "row_sign_audit": {
+        "old_positive_count": 25,
+        "new_positive_count": 25,
+        "actual_sign_changes": 0,
+        "inconsistencies": 0
+      },
+      "endpoint": {
+        "raw": 0.010552790476825592,
+        "rounded": 0.010552790000000001,
+        "row": {
+          "a": 0.009859479091980988,
+          "b": 0.010552790000000001,
+          "l3": 10.145314177298834,
+          "l4": 79.3840167100551,
+          "trial_loss": 0.0014399216353282805,
+          "base": 0.0025898695787565243,
+          "complement_lower": 6.093673139763315e-06,
+          "positive": true,
+          "normalized_lower_coefficient": 2.317241682824739e-08,
+          "limit_branch": null
+        },
+        "next_row": {
+          "a": 0.009859479091980988,
+          "b": 0.010552791,
+          "l3": 10.145314177298834,
+          "l4": 79.3840167100551,
+          "trial_loss": 0.0014399219089384326,
+          "base": 0.0025898693051463724,
+          "complement_lower": 6.093560956796406e-06,
+          "positive": false,
+          "normalized_lower_coefficient": -2.5425307880778958e-08,
+          "limit_branch": "schur_coefficient"
+        }
+      },
+      "at_conservative_endpoint": {
+        "a": 0.009859479091980988,
+        "b": 0.0105,
+        "l3": 10.145314177298834,
+        "l4": 79.3840167100551,
+        "trial_loss": 0.0014255141681418287,
+        "base": 0.0026042770459429763,
+        "complement_lower": 1.2013270389756546e-05,
+        "positive": true,
+        "normalized_lower_coefficient": 0.0013077752992508092,
+        "limit_branch": null
+      },
+      "common_rounded_row": {
+        "a": 0.009859479091980988,
+        "b": 0.010552790000000001,
+        "l3": 10.145314177298834,
+        "l4": 79.3840167100551,
+        "trial_loss": 0.0014399216353282805,
+        "base": 0.0025898695787565243,
+        "complement_lower": 6.093673139763315e-06,
+        "positive": true,
+        "normalized_lower_coefficient": 2.317241682824739e-08,
+        "limit_branch": null
+      }
+    },
+    {
+      "n": 27,
+      "m": 96,
+      "aperture_order": 242,
+      "source_report": "reports/bressloff-translation-27.json",
+      "source_normalized_lf_sha256": "18e9a0570178983a73188987cf11fc027ad9ef1d778e24e4710b5ade64fd8c5f",
+      "old_l3": 14.289174897843575,
+      "old_l4": 111.80847424138888,
+      "new_l3": 10.145314177468938,
+      "new_l4": 79.3840167113861,
+      "row_sign_audit": {
+        "old_positive_count": 26,
+        "new_positive_count": 26,
+        "actual_sign_changes": 0,
+        "inconsistencies": 0
+      },
+      "endpoint": {
+        "raw": 0.01562123668377837,
+        "rounded": 0.015621236,
+        "row": {
+          "a": 0.009859479091980988,
+          "b": 0.015621236,
+          "l3": 10.145314177468938,
+          "l4": 79.3840167113861,
+          "trial_loss": 0.0031134205282048735,
+          "base": 0.0008267583395121826,
+          "complement_lower": 7.86813192107604e-05,
+          "positive": true,
+          "normalized_lower_coefficient": 1.2481460602477984e-09,
+          "limit_branch": null
+        },
+        "next_row": {
+          "a": 0.009859479091980988,
+          "b": 0.015621237,
+          "l3": 10.145314177468938,
+          "l4": 79.3840167113861,
+          "trial_loss": 0.00311342092835706,
+          "base": 0.000826757939359996,
+          "complement_lower": 7.868119765182886e-05,
+          "positive": false,
+          "normalized_lower_coefficient": -5.772210440744066e-10,
+          "limit_branch": "schur_coefficient"
+        }
+      },
+      "at_conservative_endpoint": {
+        "a": 0.009859479091980988,
+        "b": 0.0105,
+        "l3": 10.145314177468938,
+        "l4": 79.3840167113861,
+        "trial_loss": 0.0014031227871751457,
+        "base": 0.00253705608054191,
+        "complement_lower": 0.0006768449267382931,
+        "positive": true,
+        "normalized_lower_coefficient": 0.0025034192693313756,
+        "limit_branch": null
+      },
+      "common_rounded_row": {
+        "a": 0.009859479091980988,
+        "b": 0.010552790000000001,
+        "l3": 10.145314177468938,
+        "l4": 79.3840167113861,
+        "trial_loss": 0.0014173033511554627,
+        "base": 0.0025228755165615934,
+        "complement_lower": 0.0006709253294882006,
+        "positive": true,
+        "normalized_lower_coefficient": 0.002488511847918153,
+        "limit_branch": null
+      }
+    },
+    {
+      "n": 33,
+      "m": 96,
+      "aperture_order": 297,
+      "source_report": "reports/bressloff-translation-33.json",
+      "source_normalized_lf_sha256": "e1caff7232c6d4d5535e324a8faf25503259f5ec4882de7f13a6ec83aea2f959",
+      "old_l3": 14.289174897908872,
+      "old_l4": 111.8084742418998,
+      "new_l3": 10.1453141775153,
+      "new_l4": 79.38401671174886,
+      "row_sign_audit": {
+        "old_positive_count": 26,
+        "new_positive_count": 26,
+        "actual_sign_changes": 0,
+        "inconsistencies": 0
+      },
+      "endpoint": {
+        "raw": 0.012376135057666068,
+        "rounded": 0.012376135,
+        "row": {
+          "a": 0.009859479091980988,
+          "b": 0.012376135,
+          "l3": 10.1453141775153,
+          "l4": 79.38401671174886,
+          "trial_loss": 0.0019426229259742339,
+          "base": 0.0019508584245801826,
+          "complement_lower": 1.4617268532351492e-05,
+          "positive": true,
+          "normalized_lower_coefficient": 9.315877730689537e-10,
+          "limit_branch": null
+        },
+        "next_row": {
+          "a": 0.009859479091980988,
+          "b": 0.012376136,
+          "l3": 10.1453141775153,
+          "l4": 79.38401671174886,
+          "trial_loss": 0.0019426232408502936,
+          "base": 0.001950858109704123,
+          "complement_lower": 1.4617153006448629e-05,
+          "positive": false,
+          "normalized_lower_coefficient": -1.5223399284008607e-08,
+          "limit_branch": "schur_coefficient"
+        }
+      },
+      "at_conservative_endpoint": {
+        "a": 0.009859479091980988,
+        "b": 0.0105,
+        "l3": 10.1453141775153,
+        "l4": 79.38401671174886,
+        "trial_loss": 0.0013970168228825974,
+        "base": 0.002496464527671819,
+        "complement_lower": 0.000228127653699477,
+        "positive": true,
+        "normalized_lower_coefficient": 0.0024151710364339585,
+        "limit_branch": null
+      },
+      "common_rounded_row": {
+        "a": 0.009859479091980988,
+        "b": 0.010552790000000001,
+        "l3": 10.1453141775153,
+        "l4": 79.38401671174886,
+        "trial_loss": 0.001411135513713692,
+        "base": 0.0024823458368407247,
+        "complement_lower": 0.00022220805644935734,
+        "positive": true,
+        "normalized_lower_coefficient": 0.0023978064171902317,
+        "limit_branch": null
+      }
+    }
+  ],
+  "common_rounded_conditional_radius": 0.010552790000000001,
+  "limits": [
+    "fixed stored N21/N27/N33 M96 reports",
+    "finite aperture orders only",
+    "production schedule orders are checked; N33=9*n is coincidental, not the schedule rule",
+    "full smooth symbol derivative bound; tau remains separate",
+    "conditional sufficient-bound radius, not stability or continuum coverage",
+    "no field arrays, solves, or eigensolves"
+  ],
+  "reproducible_cli": "python tools/bressloff_translation_moment.py --n21 reports/bressloff-translation-weighted.json --n27 reports/bressloff-translation-27.json --n33 reports/bressloff-translation-33.json --out reports/bressloff-translation-moment.json"
+}

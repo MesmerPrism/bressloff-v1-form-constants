@@ -1,0 +1,263 @@
+{
+  "format": "bressloff-roll-curvature-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "analytic finite-grid paired-roll Lyapunov-Schmidt curvature diagnostic",
+  "public_claim_level": "local conditional branch-curvature diagnostic",
+  "rights_status": "generated summary metrics only",
+  "stability_claim_allowed": false,
+  "calibration_claim_allowed": false,
+  "kernel": "finite",
+  "kind": "even",
+  "bias": 0.01,
+  "normalization": "Y=(A2+A3)/2 real; Y(v)=1; Y(w)=Y(z)=0; e=mu/mu_c-1",
+  "reproducible_cli": "python tools/bressloff_roll_curvature.py --source-root tools --out reports/bressloff-roll-curvature.json",
+  "rows": [
+    {
+      "n": 19,
+      "m": 48,
+      "coefficient_grid": 95,
+      "validation_grids": [
+        95,
+        133
+      ],
+      "crossing_excess": 0.0002491251070363301,
+      "crossing_X0": -0.012830417434026962,
+      "roll_residual_native": 2.0816681711721685e-16,
+      "roll_residual_5N": 2.3314683517128287e-15,
+      "stationary_residual_5N": 2.3314683517128287e-15,
+      "null_eigenvalue_5N": 1.1838371359187116e-14,
+      "X_of_v": -9.785877863661032e-15,
+      "Y_of_v": 1.0000000000000067,
+      "X_of_w": -90.57849693559253,
+      "Y_of_w": -1.2576335786870209e-12,
+      "X_of_z": -1.3189090324654128e-11,
+      "Y_of_z": 2.611969530578561e-12,
+      "Jv_residual_5N": 3.137775712208893e-12,
+      "left_null_residual_5N": 3.1329086970726852e-12,
+      "adjoint_identity_residual_5N": 4.918441678245814e-14,
+      "left_pairing_5N": 69323.2131740076,
+      "second_order_residual_5N": 2.1649780282942872e-09,
+      "second_order_relative_5N": 2.132563124686545e-10,
+      "third_order_residual_5N": 1.6466551712298592e-07,
+      "third_order_relative_5N": 1.711645000669549e-10,
+      "solvability_numerator": -13828.710334076408,
+      "solvability_denominator": 2146.522208794654,
+      "excess_curvature_c": 6.442379341531111,
+      "validation": [
+        {
+          "grid": 95,
+          "Jv_residual": 3.137775712208893e-12,
+          "Jv_relative": 1.1915968162373936e-14,
+          "left_null_residual": 3.1329086970726852e-12,
+          "left_null_relative": 1.1900400386355836e-14,
+          "adjoint_identity_residual": 4.918441678245814e-14,
+          "second_order_residual": 2.1649780282942872e-09,
+          "second_order_relative": 2.132563124686545e-10,
+          "third_order_residual": 1.6466551712298592e-07,
+          "third_order_relative": 1.711645000669549e-10,
+          "left_pairing": 69323.2131740076
+        },
+        {
+          "grid": 133,
+          "Jv_residual": 3.1764988995104834e-12,
+          "Jv_relative": 1.2063022735215462e-14,
+          "left_null_residual": 3.18540236645747e-12,
+          "left_null_relative": 1.2099798372007833e-14,
+          "adjoint_identity_residual": 2.5354740187893105e-13,
+          "second_order_residual": 2.1655152306659977e-09,
+          "second_order_relative": 2.133092283852796e-10,
+          "third_order_residual": 1.6466606107258843e-07,
+          "third_order_relative": 1.711650654850424e-10,
+          "left_pairing": 69323.21317400761
+        }
+      ],
+      "predictions": [
+        {
+          "Y": 0.001,
+          "predicted_excess": 0.0002555674863778612,
+          "actual_X": -0.012920995930962624,
+          "predicted_X": -0.012920995930962565,
+          "X_error": -5.898059818321144e-17,
+          "actual_Y": 0.0010000000000000013,
+          "Y_error": 1.3010426069826053e-18,
+          "residual_7N": 1.963128611059961e-09
+        },
+        {
+          "Y": -0.001,
+          "predicted_excess": 0.0002555674863778612,
+          "actual_X": -0.012920995930962584,
+          "predicted_X": -0.012920995930962544,
+          "X_error": -3.9898639947466563e-17,
+          "actual_Y": -0.001,
+          "Y_error": 0.0,
+          "residual_7N": 1.9317244540073553e-09
+        },
+        {
+          "Y": 0.0005,
+          "predicted_excess": 0.00025073570187171285,
+          "actual_X": -0.012853062058260926,
+          "predicted_X": -0.012853062058260865,
+          "X_error": -6.071532165918825e-17,
+          "actual_Y": 0.0004999999999999996,
+          "Y_error": -4.336808689942018e-19,
+          "residual_7N": 1.188369125326716e-10
+        },
+        {
+          "Y": -0.0005,
+          "predicted_excess": 0.00025073570187171285,
+          "actual_X": -0.012853062058260971,
+          "predicted_X": -0.012853062058260855,
+          "X_error": -1.1622647289044608e-16,
+          "actual_Y": -0.0005000000000000015,
+          "Y_error": -1.5178830414797062e-18,
+          "residual_7N": 1.1691091150733968e-10
+        },
+        {
+          "Y": 0.00025,
+          "predicted_excess": 0.0002495277557451758,
+          "actual_X": -0.012836078590085473,
+          "predicted_X": -0.012836078590085438,
+          "X_error": -3.469446951953614e-17,
+          "actual_Y": 0.00024999999999999946,
+          "Y_error": -5.421010862427522e-19,
+          "residual_7N": 7.307161820069297e-12
+        },
+        {
+          "Y": -0.00025,
+          "predicted_excess": 0.0002495277557451758,
+          "actual_X": -0.012836078590085448,
+          "predicted_X": -0.012836078590085434,
+          "X_error": -1.3877787807814457e-17,
+          "actual_Y": -0.00025000000000000087,
+          "Y_error": -8.673617379884035e-19,
+          "residual_7N": 7.187979378375786e-12
+        }
+      ],
+      "method": "analytic response derivatives, 5N bordered Lyapunov-Schmidt reduction"
+    },
+    {
+      "n": 25,
+      "m": 48,
+      "coefficient_grid": 125,
+      "validation_grids": [
+        125,
+        175
+      ],
+      "crossing_excess": 0.0002491251070441341,
+      "crossing_X0": -0.012830417434233748,
+      "roll_residual_native": 2.0816681711721685e-16,
+      "roll_residual_5N": 2.220446049250313e-16,
+      "stationary_residual_5N": 2.220446049250313e-16,
+      "null_eigenvalue_5N": 1.2470271729270567e-14,
+      "X_of_v": -1.6580055846778426e-14,
+      "Y_of_v": 1.0000000000000013,
+      "X_of_w": -90.57849693632872,
+      "Y_of_w": -1.791806880646618e-12,
+      "X_of_z": -1.1604523327453838e-11,
+      "Y_of_z": 3.1928247305283247e-12,
+      "Jv_residual_5N": 4.328618109450589e-12,
+      "left_null_residual_5N": 4.3107746999293186e-12,
+      "adjoint_identity_residual_5N": 3.123131686738803e-13,
+      "left_pairing_5N": 120019.41338990457,
+      "second_order_residual_5N": 2.848683008473454e-09,
+      "second_order_relative_5N": 2.132583867476765e-10,
+      "third_order_residual_5N": 2.2528033789676518e-07,
+      "third_order_relative_5N": 1.779704566192899e-10,
+      "solvability_numerator": -23941.673016994217,
+      "solvability_denominator": 3716.2780624167985,
+      "excess_curvature_c": 6.442379341610483,
+      "validation": [
+        {
+          "grid": 125,
+          "Jv_residual": 4.328618109450589e-12,
+          "Jv_relative": 1.2493102450800355e-14,
+          "left_null_residual": 4.3107746999293186e-12,
+          "left_null_relative": 1.244465188655941e-14,
+          "adjoint_identity_residual": 3.123131686738803e-13,
+          "second_order_residual": 2.848683008473454e-09,
+          "second_order_relative": 2.132583867476765e-10,
+          "third_order_residual": 2.2528033789676518e-07,
+          "third_order_relative": 1.779704566192899e-10,
+          "left_pairing": 120019.41338990457
+        },
+        {
+          "grid": 175,
+          "Jv_residual": 4.264715892017803e-12,
+          "Jv_relative": 1.2308670161086897e-14,
+          "left_null_residual": 4.249910999750653e-12,
+          "left_null_relative": 1.2268946215543056e-14,
+          "adjoint_identity_residual": 4.252429397801908e-14,
+          "second_order_residual": 2.8488560456975052e-09,
+          "second_order_relative": 2.1327134067731301e-10,
+          "third_order_residual": 2.2528180315086882e-07,
+          "third_order_relative": 1.7797161416346058e-10,
+          "left_pairing": 120019.41338990456
+        }
+      ],
+      "predictions": [
+        {
+          "Y": 0.001,
+          "predicted_excess": 0.00025556748638574456,
+          "actual_X": -0.01292099593116989,
+          "predicted_X": -0.012920995931170094,
+          "X_error": 2.0296264668928643e-16,
+          "actual_Y": 0.0009999999999999966,
+          "Y_error": -3.469446951953614e-18,
+          "residual_7N": 1.9631309772227823e-09
+        },
+        {
+          "Y": -0.001,
+          "predicted_excess": 0.00025556748638574456,
+          "actual_X": -0.012920995931169554,
+          "predicted_X": -0.012920995931170059,
+          "X_error": 5.048045315092509e-16,
+          "actual_Y": -0.001000000000000006,
+          "Y_error": -6.071532165918825e-18,
+          "residual_7N": 1.94493354060965e-09
+        },
+        {
+          "Y": 0.0005,
+          "predicted_excess": 0.0002507357018795367,
+          "actual_X": -0.01285306205846752,
+          "predicted_X": -0.012853062058467838,
+          "X_error": 3.191891195797325e-16,
+          "actual_Y": 0.0005000000000000011,
+          "Y_error": 1.0842021724855044e-18,
+          "residual_7N": 1.188392370621294e-10
+        },
+        {
+          "Y": -0.0005,
+          "predicted_excess": 0.0002507357018795367,
+          "actual_X": -0.012853062058467622,
+          "predicted_X": -0.012853062058467821,
+          "X_error": 1.9949319973733282e-16,
+          "actual_Y": -0.0004999999999999991,
+          "Y_error": 8.673617379884035e-19,
+          "residual_7N": 1.177230812832164e-10
+        },
+        {
+          "Y": 0.00025,
+          "predicted_excess": 0.00024952775575298475,
+          "actual_X": -0.012836078590291988,
+          "predicted_X": -0.012836078590292272,
+          "X_error": 2.8449465006019636e-16,
+          "actual_Y": 0.00025000000000000017,
+          "Y_error": 1.6263032587282567e-19,
+          "residual_7N": 7.309500227314913e-12
+        },
+        {
+          "Y": -0.00025,
+          "predicted_excess": 0.00024952775575298475,
+          "actual_X": -0.012836078590291898,
+          "predicted_X": -0.012836078590292265,
+          "X_error": 3.677613769070831e-16,
+          "actual_Y": -0.00024999999999999903,
+          "Y_error": 9.75781955236954e-19,
+          "residual_7N": 7.240395782925901e-12
+        }
+      ],
+      "method": "analytic response derivatives, 5N bordered Lyapunov-Schmidt reduction"
+    }
+  ]
+}

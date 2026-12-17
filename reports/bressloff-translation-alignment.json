@@ -1,0 +1,376 @@
+{
+  "assumptions": [
+    "same ordinary real H operator and inner product",
+    "rank report Z is normalized",
+    "reported residuals are conditional known errors",
+    "no exactness is inferred from decimal output"
+  ],
+  "calibration_claim_allowed": false,
+  "continuum_claim_allowed": false,
+  "format": "bressloff-translation-alignment-v1",
+  "implementation_status": "complete generated arithmetic alignment study",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "numeric_units": "dimensionless generated operator and residual norms",
+  "production_eigensolve_run": false,
+  "public_claim_level": "conditional finite-grid arithmetic diagnostic; no stability claim",
+  "reproducible_cli": "python tools/bressloff_translation_alignment.py --translation21 reports/bressloff-translation-weighted.json --translation27 reports/bressloff-translation-27.json --translation33 reports/bressloff-translation-33.json --rank-report reports/bressloff-translation-rank.json --relative-report reports/bressloff-translation-relative.json --out reports/bressloff-translation-alignment.json",
+  "rights_status": "generated summary metrics only",
+  "rows": [
+    {
+      "alignments": {
+        "B_5e-12": {
+          "E_ceiling_ok": true,
+          "E_prime": 7.072245067226801e-12,
+          "alpha": 0.0011829768245075593,
+          "beta": 5.00086858024688e-12,
+          "budget": 5e-12,
+          "budget_pass": true,
+          "conditional_input_uncertainty": "budget added before every derived bound",
+          "d_ceiling_ok": true,
+          "d_prime": 1.5859855488453622e-09,
+          "d_projector_change_bound": 1.580985520820783e-09,
+          "denominator": 0.0011829768141200184,
+          "e0_input": 5.000796309990377e-12,
+          "eta": 8.454658391083664e-09,
+          "lambda_max_old_A0": 3.8754098624029536e-13,
+          "old_defect_observed": 7.963099903774775e-16,
+          "original_g_valid_for_arithmetic_only": true,
+          "original_ritz_observed": 0.0011829768245075593,
+          "r_input": 5.000868537966855e-12,
+          "rank_E_observed": 8.640068754926652e-16,
+          "ritz_ceiling": 0.004141802260887932,
+          "ritz_gate": true,
+          "ritz_prime": 0.0011829768395092242
+        },
+        "B_5e-14": {
+          "E_ceiling_ok": true,
+          "E_prime": 7.188792154436031e-14,
+          "alpha": 0.0011829768245075593,
+          "beta": 5.086853797122127e-14,
+          "budget": 5e-14,
+          "budget_pass": true,
+          "conditional_input_uncertainty": "budget added before every derived bound",
+          "d_ceiling_ok": true,
+          "d_prime": 1.612041767336256e-11,
+          "d_projector_change_bound": 1.607038964878345e-11,
+          "denominator": 0.0011829768240200183,
+          "e0_input": 5.079630999037748e-14,
+          "eta": 8.593984758869033e-11,
+          "lambda_max_old_A0": 3.8754098624029536e-13,
+          "old_defect_observed": 7.963099903774775e-16,
+          "original_g_valid_for_arithmetic_only": true,
+          "original_ritz_observed": 0.0011829768245075593,
+          "r_input": 5.086853796685584e-14,
+          "rank_E_observed": 8.640068754926652e-16,
+          "ritz_ceiling": 0.004141802260887932,
+          "ritz_gate": true,
+          "ritz_prime": 0.0011829768246592242
+        }
+      },
+      "budget_transition": {
+        "boundary_lower_pass": 3.153053977856372e-11,
+        "boundary_upper_fail": 3.1530539778563726e-11,
+        "endpoint_signs_verified": true,
+        "high_fail_budget": 5e-10,
+        "low_pass_budget": 5e-12,
+        "width": 6.462348535570529e-27
+      },
+      "controls": {
+        "old_control_used": true,
+        "original_g_reused_only_for_arithmetic": true,
+        "rank_case_status": "complete",
+        "relative_row_present": true,
+        "same_operator": true
+      },
+      "n": 21,
+      "negative_control_B_5e-10": {
+        "E_ceiling_ok": true,
+        "E_prime": 7.071082572808215e-10,
+        "alpha": 0.0011829768245075593,
+        "beta": 5.000012912024288e-10,
+        "budget": 5e-10,
+        "budget_pass": false,
+        "conditional_input_uncertainty": "budget added before every derived bound",
+        "d_ceiling_ok": false,
+        "d_prime": 1.5857263177592108e-07,
+        "d_projector_change_bound": 1.580726317478965e-07,
+        "denominator": 0.0011829758241200185,
+        "e0_input": 5.000007963099904e-10,
+        "eta": 8.453272200992185e-07,
+        "lambda_max_old_A0": 3.8754098624029536e-13,
+        "old_defect_observed": 7.963099903774775e-16,
+        "original_g_valid_for_arithmetic_only": true,
+        "original_ritz_observed": 0.0011829768245075593,
+        "r_input": 5.000008685379669e-10,
+        "rank_E_observed": 8.640068754926652e-16,
+        "ritz_ceiling": 0.004141802260887932,
+        "ritz_gate": true,
+        "ritz_prime": 0.001182978324509647
+      },
+      "observed_controls": {
+        "new_alpha": 0.0011829768245075593,
+        "new_ritz_max": 0.0011829768245075593,
+        "old_basis_defect": 7.963099903774775e-16,
+        "old_l1": 0.09349789474661412,
+        "rank_E": 8.640068754926652e-16,
+        "rank_T_star_H0_Z_max_abs": 3.2039654290737902e-18,
+        "rank_d": 2.8024579112079907e-17
+      },
+      "translation_report": {
+        "field_sha256": "6e07fe178c6fac89faf689cf6b87624a2e9a9a60b086a9d2b0a1847a77b66b63",
+        "lf_normalized_sha256": "5069D3A221F9C696DD0E8AFF44F443AB661919E44F5808642462545473B68E97",
+        "shape": [
+          21,
+          21,
+          96
+        ]
+      }
+    },
+    {
+      "alignments": {
+        "B_5e-12": {
+          "E_ceiling_ok": true,
+          "E_prime": 7.072543665420346e-12,
+          "alpha": 0.0019041683142441573,
+          "beta": 5.001064842660703e-12,
+          "budget": 5e-12,
+          "budget_pass": true,
+          "conditional_input_uncertainty": "budget added before every derived bound",
+          "d_ceiling_ok": true,
+          "d_prime": 9.872389411702925e-10,
+          "d_projector_change_bound": 9.822389010631328e-10,
+          "denominator": 0.0019041683041746177,
+          "e0_input": 5.001022329362322e-12,
+          "eta": 5.252732714763627e-09,
+          "lambda_max_old_A0": 6.953962221515498e-14,
+          "old_defect_observed": 1.0223293623226458e-15,
+          "original_g_valid_for_arithmetic_only": true,
+          "original_ritz_observed": 0.001904168314244157,
+          "r_input": 5.00106481639167e-12,
+          "rank_E_observed": 1.042996987411677e-15,
+          "ritz_ceiling": 0.004254905988490143,
+          "ritz_gate": true,
+          "ritz_prime": 0.0019041683292462446
+        },
+        "B_5e-14": {
+          "E_ceiling_ok": true,
+          "E_prime": 7.2186519288242e-14,
+          "alpha": 0.0019041683142441573,
+          "beta": 5.106481639440606e-14,
+          "budget": 5e-14,
+          "budget_pass": true,
+          "conditional_input_uncertainty": "budget added before every derived bound",
+          "d_ceiling_ok": true,
+          "d_prime": 1.0075344213212775e-11,
+          "d_projector_change_bound": 1.0025304106053167e-11,
+          "denominator": 0.0019041683140746176,
+          "e0_input": 5.102232936232265e-14,
+          "eta": 5.3612459045462745e-11,
+          "lambda_max_old_A0": 6.953962221515498e-14,
+          "old_defect_observed": 1.0223293623226458e-15,
+          "original_g_valid_for_arithmetic_only": true,
+          "original_ritz_observed": 0.001904168314244157,
+          "r_input": 5.106481639167062e-14,
+          "rank_E_observed": 1.042996987411677e-15,
+          "ritz_ceiling": 0.004254905988490143,
+          "ritz_gate": true,
+          "ritz_prime": 0.0019041683143962444
+        }
+      },
+      "budget_transition": {
+        "boundary_lower_pass": 5.065577861968496e-11,
+        "boundary_upper_fail": 5.065577861968497e-11,
+        "endpoint_signs_verified": true,
+        "high_fail_budget": 5e-10,
+        "low_pass_budget": 5e-12,
+        "width": 6.462348535570529e-27
+      },
+      "controls": {
+        "old_control_used": true,
+        "original_g_reused_only_for_arithmetic": true,
+        "rank_case_status": "complete",
+        "relative_row_present": true,
+        "same_operator": true
+      },
+      "n": 27,
+      "negative_control_B_5e-10": {
+        "E_ceiling_ok": true,
+        "E_prime": 7.071084426958022e-10,
+        "alpha": 0.0019041683142441573,
+        "beta": 5.000013273995132e-10,
+        "budget": 5e-10,
+        "budget_pass": false,
+        "conditional_input_uncertainty": "budget added before every derived bound",
+        "d_ceiling_ok": false,
+        "d_prime": 9.870365020878471e-08,
+        "d_projector_change_bound": 9.820365016867756e-08,
+        "denominator": 0.0019041673141746178,
+        "e0_input": 5.000010223293623e-10,
+        "eta": 5.251650312983216e-07,
+        "lambda_max_old_A0": 6.953962221515498e-14,
+        "old_defect_observed": 1.0223293623226458e-15,
+        "original_g_valid_for_arithmetic_only": true,
+        "original_ritz_observed": 0.001904168314244157,
+        "r_input": 5.000010648163917e-10,
+        "rank_E_observed": 1.042996987411677e-15,
+        "ritz_ceiling": 0.004254905988490143,
+        "ritz_gate": true,
+        "ritz_prime": 0.001904169814246507
+      },
+      "observed_controls": {
+        "new_alpha": 0.0019041683142441573,
+        "new_ritz_max": 0.001904168314244157,
+        "old_basis_defect": 1.0223293623226458e-15,
+        "old_l1": 0.09349789474818217,
+        "rank_E": 1.042996987411677e-15,
+        "rank_T_star_H0_Z_max_abs": 1.542864871294835e-17,
+        "rank_d": 4.010715960791161e-17
+      },
+      "translation_report": {
+        "field_sha256": "569ad5d6609f79449f643dd993d4419327634b4861c675e63600cfe0904f020d",
+        "lf_normalized_sha256": "18E9A0570178983A73188987CF11FC027AD9EF1D778E24E4710B5ADE64FD8C5F",
+        "shape": [
+          27,
+          27,
+          96
+        ]
+      }
+    },
+    {
+      "alignments": {
+        "B_5e-12": {
+          "E_ceiling_ok": true,
+          "E_prime": 7.0728556755577234e-12,
+          "alpha": 0.0014174235551137435,
+          "beta": 5.001280726995809e-12,
+          "budget": 5e-12,
+          "budget_pass": true,
+          "conditional_input_uncertainty": "budget added before every derived bound",
+          "d_ceiling_ok": true,
+          "d_prime": 1.3245990572139942e-09,
+          "d_projector_change_bound": 1.3195990001506062e-09,
+          "denominator": 0.0014174235448384186,
+          "e0_input": 5.001247694030898e-12,
+          "eta": 7.056838036984891e-09,
+          "lambda_max_old_A0": 2.7532496796292495e-13,
+          "old_defect_observed": 1.2476940308980109e-15,
+          "original_g_valid_for_arithmetic_only": true,
+          "original_ritz_observed": 0.0014174235551137433,
+          "r_input": 5.001280691702814e-12,
+          "rank_E_observed": 1.2610446857327386e-15,
+          "ritz_ceiling": 0.004014606928689291,
+          "ritz_gate": true,
+          "ritz_prime": 0.0014174235701162718
+        },
+        "B_5e-14": {
+          "E_ceiling_ok": true,
+          "E_prime": 7.24985205737592e-14,
+          "alpha": 0.0014174235551137435,
+          "beta": 5.1280691706520966e-14,
+          "budget": 5e-14,
+          "budget_pass": true,
+          "conditional_input_uncertainty": "budget added before every derived bound",
+          "d_ceiling_ok": true,
+          "d_prime": 1.3576272549273563e-11,
+          "d_projector_change_bound": 1.3526215485885562e-11,
+          "denominator": 0.0014174235547384185,
+          "e0_input": 5.124769403089801e-14,
+          "eta": 7.233433181702228e-11,
+          "lambda_max_old_A0": 2.7532496796292495e-13,
+          "old_defect_observed": 1.2476940308980109e-15,
+          "original_g_valid_for_arithmetic_only": true,
+          "original_ritz_observed": 0.0014174235551137433,
+          "r_input": 5.1280691702814e-14,
+          "rank_E_observed": 1.2610446857327386e-15,
+          "ritz_ceiling": 0.004014606928689291,
+          "ritz_gate": true,
+          "ritz_prime": 0.0014174235552662717
+        }
+      },
+      "budget_transition": {
+        "boundary_lower_pass": 3.775551948888682e-11,
+        "boundary_upper_fail": 3.7755519488886824e-11,
+        "endpoint_signs_verified": true,
+        "high_fail_budget": 5e-10,
+        "low_pass_budget": 5e-12,
+        "width": 6.462348535570529e-27
+      },
+      "controls": {
+        "old_control_used": true,
+        "original_g_reused_only_for_arithmetic": true,
+        "rank_case_status": "complete",
+        "relative_row_present": true,
+        "same_operator": true
+      },
+      "n": 33,
+      "negative_control_B_5e-10": {
+        "E_ceiling_ok": true,
+        "E_prime": 7.071088184606482e-10,
+        "alpha": 0.0014174235551137435,
+        "beta": 5.000016334465582e-10,
+        "budget": 5e-10,
+        "budget_pass": false,
+        "conditional_input_uncertainty": "budget added before every derived bound",
+        "d_ceiling_ok": false,
+        "d_prime": 1.3242697035706046e-07,
+        "d_projector_change_bound": 1.3192697029999708e-07,
+        "denominator": 0.0014174225548384187,
+        "e0_input": 5.000012476940309e-10,
+        "eta": 7.055077012653651e-07,
+        "lambda_max_old_A0": 2.7532496796292495e-13,
+        "old_defect_observed": 1.2476940308980109e-15,
+        "original_g_valid_for_arithmetic_only": true,
+        "original_ritz_observed": 0.0014174235551137433,
+        "r_input": 5.000012806917028e-10,
+        "rank_E_observed": 1.2610446857327386e-15,
+        "ritz_ceiling": 0.004014606928689291,
+        "ritz_gate": true,
+        "ritz_prime": 0.0014174250551166245
+      },
+      "observed_controls": {
+        "new_alpha": 0.0014174235551137435,
+        "new_ritz_max": 0.0014174235551137433,
+        "old_basis_defect": 1.2476940308980109e-15,
+        "old_l1": 0.09349789474861255,
+        "rank_E": 1.2610446857327386e-15,
+        "rank_T_star_H0_Z_max_abs": 1.3892539008249196e-17,
+        "rank_d": 5.706338800075596e-17
+      },
+      "translation_report": {
+        "field_sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+        "lf_normalized_sha256": "E1CAFF7232C6D4D5535E324A8FAF25503259F5EC4882DE7F13A6EC83AEA2F959",
+        "shape": [
+          33,
+          33,
+          96
+        ]
+      }
+    }
+  ],
+  "solves_run": false,
+  "source_controls": {
+    "expected_input_lf_normalized_sha256": {
+      "rank": "4052C1040FCE443AF0EA44EF4D72515BC5E4C1EA2C727143E3A99F3A04406D4B",
+      "relative": "E9C5645CE34EF6C24377B4B37F0F1EEB119A5C696756F1BE09F55D7363C13C87",
+      "translation21": "5069D3A221F9C696DD0E8AFF44F443AB661919E44F5808642462545473B68E97",
+      "translation27": "18E9A0570178983A73188987CF11FC027AD9EF1D778E24E4710B5ADE64FD8C5F",
+      "translation33": "E1CAFF7232C6D4D5535E324A8FAF25503259F5EC4882DE7F13A6EC83AEA2F959"
+    },
+    "rank_cases": [
+      21,
+      27,
+      33
+    ]
+  },
+  "source_key": "bressloff-2001",
+  "stability_claim_allowed": false,
+  "thresholds": {
+    "budgets": [
+      5e-14,
+      5e-12
+    ],
+    "ceiling": 1e-08,
+    "negative_control_budget": 5e-10,
+    "ritz_rule": "ritz_prime < g4 - 1e-8"
+  }
+}

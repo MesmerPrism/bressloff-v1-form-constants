@@ -1,0 +1,97 @@
+{
+  "format": "bressloff-constrained-gains-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "exploratory gain comparison",
+  "public_claim_level": "diagnostic only",
+  "rights_status": "generated data and code only",
+  "stability_claim_allowed": false,
+  "branch_claim_allowed": false,
+  "calibration_claim_allowed": false,
+  "comparison_reference": "reports/bressloff-constrained-path.json",
+  "forcing_convention": "F(u)=lambda*q; applied external input is -lambda*q",
+  "reproducible_cli": "python tools/bressloff_constrained_gains.py --root . --output reports/bressloff-constrained-gains.json --replay",
+  "rows": [
+    {
+      "gain": 0.025,
+      "source_file": "Figure38-connection/forward-45-4.npy",
+      "stored_file": "Figure38-125/constrained_gains/x0-e025.npy",
+      "sha256": "6b376380cf07fc39e1eb7acc09034444463e60ab07fd2fc0c25c971b71020275",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "amplitudes": [
+        -2.9394639443136218e-18,
+        0.1019901666989041,
+        0.10199016669504127
+      ],
+      "forcing_lambda": 0.0019798983532022035,
+      "forcing_lambda_x": 4.49050065548343e-06,
+      "full_x_wave_rms": 0.00024497680250350505,
+      "unforced_residual_5n": 1.3255966663711094e-05,
+      "forced_residual_5n": 6.122362613083555e-16,
+      "unforced_residual_7n": 1.3255966663905383e-05,
+      "forced_residual_7n": 5.903294746632972e-16,
+      "inversion_mismatch": 0.0,
+      "forced_to_anchor_motion": 0.010648263551427823,
+      "raw_sha256": "0d2a1c8ea49d00caddeffa693ff0684e11f0d314816979451d7c93b7eed6e704",
+      "raw_file": "Figure38-connection/forward-45-4.npy",
+      "registered_baseline_sha256": "0d2a1c8ea49d00caddeffa693ff0684e11f0d314816979451d7c93b7eed6e704",
+      "registered_baseline_file": "Figure38-connection/forward-45-4.npy",
+      "registered_to_corrected_motion": 0.0,
+      "anchor_amplitudes": [
+        0.0014321352309319946,
+        0.10198625631784657,
+        0.10198625631397641
+      ],
+      "baseline_unforced_residual_5n": 3.344546861683284e-15,
+      "baseline_unforced_residual_7n": 3.3306690738754696e-15
+    },
+    {
+      "gain": 0.1,
+      "source_file": "Figure38-connection/forward-45-13.npy",
+      "stored_file": "Figure38-125/constrained_gains/x0-e100.npy",
+      "sha256": "da84959e074c902836a0e5d1ba3b7ce950af4255bbcb5c7573c6a1daf797eb58",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "amplitudes": [
+        -1.7085098767842686e-17,
+        0.2109098057787909,
+        0.21088829336478443
+      ],
+      "forcing_lambda": 0.006004240441372995,
+      "forcing_lambda_x": 1.3617893865136198e-05,
+      "full_x_wave_rms": 0.0007095003498925882,
+      "unforced_residual_5n": 4.020004916038822e-05,
+      "forced_residual_5n": 8.051251451559466e-16,
+      "unforced_residual_7n": 4.020004916038822e-05,
+      "forced_residual_7n": 9.461019207651633e-16,
+      "inversion_mismatch": 0.0,
+      "forced_to_anchor_motion": 0.017923572302150203,
+      "raw_sha256": "af002c0dee92573ca477031a9e143d7d1be96a4e54ae7969bd6e418300a78fef",
+      "raw_file": "Figure38-connection/forward-45-13.npy",
+      "registered_baseline_sha256": "d217431162d052d62e138a078e65f124d601478ce1ce29d9d333d860ba3e41e1",
+      "registered_baseline_file": "Figure38-125/constrained_gains/baseline-e100-corrected.npy",
+      "registered_to_corrected_motion": 5.575513841938347e-11,
+      "anchor_amplitudes": [
+        0.00383394933240286,
+        0.21089324214393385,
+        0.21087207636010324
+      ],
+      "baseline_unforced_residual_5n": 3.783084956410221e-14,
+      "baseline_unforced_residual_7n": 3.7816971776294395e-14
+    }
+  ],
+  "limits": [
+    "only gains 0.025 and 0.10 are compared with gain 0.06",
+    "X=0 is a forced local diagnostic",
+    "no global obstruction or roll-family connection claim"
+  ]
+}

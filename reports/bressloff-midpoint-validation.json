@@ -1,0 +1,511 @@
+{
+  "calibration_claim_allowed": false,
+  "connection_claim_allowed": false,
+  "continuity_claim_allowed": false,
+  "coverage": {
+    "gaps": [],
+    "passing": 4,
+    "required": 4
+  },
+  "existence_claim_allowed": false,
+  "false_flags": {
+    "certified_solution": false,
+    "connection": false,
+    "continuity": false,
+    "existence": false,
+    "translation_equivariance_assumed": false
+  },
+  "format": "bressloff-midpoint-validation-v1",
+  "global_contraction": {
+    "C_max": 72.0473042001193,
+    "diagnostic": {
+      "clearance": 9.59079136409454e-05,
+      "conditions": {
+        "C_radius_lt_s_tau": true,
+        "radius_positive": true,
+        "residual_lt_s_tau_radius": true,
+        "s_tau_gt_threshold": true
+      },
+      "contraction_margin": 0.00015862339867437567,
+      "eta": 2.278938824340222e-10,
+      "q": 0.00027712126785674386,
+      "radius": 1.6447231509624194e-06,
+      "residual_bound": 3.253419768260008e-10,
+      "residual_clearance": 1.304457880420436e-10,
+      "s": 0.00027712126785674386,
+      "status": "pass",
+      "tau": 1.0,
+      "threshold": 0.00018121335421579846
+    },
+    "eta_max": 2.278938824340222e-10,
+    "min_s_tau": 0.00027712126785674386
+  },
+  "implementation_status": "conditional inverse and contraction estimates on the centered finite grid",
+  "inputs": {
+    "even_report_normalized_lf_sha256": "1a88dc02a55dcdc36e7561f72e2c3a8fea9a2b9462f0ca8bfb478712e7cab49e",
+    "parity_report_normalized_lf_sha256": "43db978bc7a2b21c6b52ce17c1def99c00ddf831feffd7c9d0834aab04acc63e",
+    "segment_report_normalized_lf_sha256": "dfa28ee750a58143253dba4c4c15b65a0782d21ccfe9172644fb61e6b7f39f99"
+  },
+  "intervals": [
+    {
+      "bound": {
+        "analytic_slope_cap": 1.000100010001,
+        "bias": 0.01,
+        "block_size": 3,
+        "blocks": 24,
+        "degree": 4,
+        "even_defect": 0.0,
+        "format": "bressloff-midpoint-interval-v1",
+        "interval": [
+          -2.0,
+          -1.0
+        ],
+        "lifted_grid": [
+          135,
+          135,
+          72
+        ],
+        "lower_min": 0.932222761152777,
+        "nonrigorous_outward_allowance": 1.4212275942796282e-14,
+        "upper_max": 1.000100010001
+      },
+      "coercivity": {
+        "critical_dimension": 6,
+        "diagnostics": {
+          "basis_orthogonality_error": 4.440892098500626e-15,
+          "dense_control": null,
+          "diagonalization_residual": 3.207639232352677e-15,
+          "off_axis_modes": 1012,
+          "representative_mode_count": 1013,
+          "residual_correction": {
+            "alpha": 0.015,
+            "improvement": 0.005137604282310069,
+            "requested_steps": 2,
+            "slope_applications_for_residual": 12,
+            "status": "applied",
+            "steps_used": 2
+          },
+          "residual_steps": 2
+        },
+        "dimension": 72936,
+        "inversion_defect": 0.0,
+        "min_eig_A": 0.0007313982921381911,
+        "mu_interval": [
+          0.9142413279010138,
+          0.914780136746862
+        ],
+        "trial": {
+          "H_lower": 0.00026071178292339225,
+          "J_inverse_upper": 3575.6832725381732,
+          "max_eig_A": 0.01942399413004402,
+          "min_eig_A": 0.0007313982921381911,
+          "passes": true,
+          "selected_residual_step": 2,
+          "smin": 0.932222761152777,
+          "tau": 0.0003
+        },
+        "upper_bound_defect": 0.0
+      },
+      "hi": -1.0,
+      "index": 0,
+      "lo": -2.0,
+      "slope_upper": 1.000100010001,
+      "smin": 0.932222761152777,
+      "status": "pass",
+      "upper_bound_defect": 0.0
+    },
+    {
+      "bound": {
+        "analytic_slope_cap": 1.000100010001,
+        "bias": 0.01,
+        "block_size": 3,
+        "blocks": 24,
+        "degree": 4,
+        "even_defect": 0.0,
+        "format": "bressloff-midpoint-interval-v1",
+        "interval": [
+          -1.0,
+          0.0
+        ],
+        "lifted_grid": [
+          135,
+          135,
+          72
+        ],
+        "lower_min": 0.9293572471664174,
+        "nonrigorous_outward_allowance": 1.4212275942796282e-14,
+        "upper_max": 1.000100010001
+      },
+      "coercivity": {
+        "critical_dimension": 6,
+        "diagnostics": {
+          "basis_orthogonality_error": 4.440892098500626e-15,
+          "dense_control": null,
+          "diagonalization_residual": 3.207639232352677e-15,
+          "off_axis_modes": 1012,
+          "representative_mode_count": 1013,
+          "residual_correction": {
+            "alpha": 0.015,
+            "improvement": 0.005974422027467194,
+            "requested_steps": 2,
+            "slope_applications_for_residual": 12,
+            "status": "applied",
+            "steps_used": 2
+          },
+          "residual_steps": 2
+        },
+        "dimension": 72936,
+        "inversion_defect": 0.0,
+        "min_eig_A": 0.000779695833589274,
+        "mu_interval": [
+          0.914780136746862,
+          0.9153189455927101
+        ],
+        "trial": {
+          "H_lower": 0.00025911146785822245,
+          "J_inverse_upper": 3586.708279831644,
+          "max_eig_A": 0.020252509113563338,
+          "min_eig_A": 0.000779695833589274,
+          "passes": true,
+          "selected_residual_step": 2,
+          "smin": 0.9293572471664174,
+          "tau": 0.0003
+        },
+        "upper_bound_defect": 0.0
+      },
+      "hi": 0.0,
+      "index": 1,
+      "lo": -1.0,
+      "slope_upper": 1.000100010001,
+      "smin": 0.9293572471664174,
+      "status": "pass",
+      "upper_bound_defect": 0.0
+    },
+    {
+      "bound": {
+        "analytic_slope_cap": 1.000100010001,
+        "bias": 0.01,
+        "block_size": 3,
+        "blocks": 24,
+        "degree": 4,
+        "even_defect": 0.0,
+        "format": "bressloff-midpoint-interval-v1",
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "lifted_grid": [
+          135,
+          135,
+          72
+        ],
+        "lower_min": 0.9265296357878984,
+        "nonrigorous_outward_allowance": 1.4212275942796282e-14,
+        "upper_max": 1.000100010001
+      },
+      "coercivity": {
+        "critical_dimension": 6,
+        "diagnostics": {
+          "basis_orthogonality_error": 4.440892098500626e-15,
+          "dense_control": null,
+          "diagonalization_residual": 3.207639232352677e-15,
+          "off_axis_modes": 1012,
+          "representative_mode_count": 1013,
+          "residual_correction": {
+            "alpha": 0.015,
+            "improvement": 0.006870375294940884,
+            "requested_steps": 2,
+            "slope_applications_for_residual": 12,
+            "status": "applied",
+            "steps_used": 2
+          },
+          "residual_steps": 2
+        },
+        "dimension": 72936,
+        "inversion_defect": 0.0,
+        "min_eig_A": 0.0008135496122691576,
+        "mu_interval": [
+          0.9153189455927101,
+          0.9158577544385583
+        ],
+        "trial": {
+          "H_lower": 0.00025753714979797666,
+          "J_inverse_upper": 3597.654305465089,
+          "max_eig_A": 0.02104564774642482,
+          "min_eig_A": 0.0008135496122691576,
+          "passes": true,
+          "selected_residual_step": 2,
+          "smin": 0.9265296357878984,
+          "tau": 0.0003
+        },
+        "upper_bound_defect": 0.0
+      },
+      "hi": 1.0,
+      "index": 2,
+      "lo": 0.0,
+      "slope_upper": 1.000100010001,
+      "smin": 0.9265296357878984,
+      "status": "pass",
+      "upper_bound_defect": 0.0
+    },
+    {
+      "bound": {
+        "analytic_slope_cap": 1.000100010001,
+        "bias": 0.01,
+        "block_size": 3,
+        "blocks": 24,
+        "degree": 4,
+        "even_defect": 0.0,
+        "format": "bressloff-midpoint-interval-v1",
+        "interval": [
+          1.0,
+          2.0
+        ],
+        "lifted_grid": [
+          135,
+          135,
+          72
+        ],
+        "lower_min": 0.9237375595224796,
+        "nonrigorous_outward_allowance": 1.4212275942796282e-14,
+        "upper_max": 1.000100010001
+      },
+      "coercivity": {
+        "critical_dimension": 6,
+        "diagnostics": {
+          "basis_orthogonality_error": 4.440892098500626e-15,
+          "dense_control": null,
+          "diagonalization_residual": 3.207639232352677e-15,
+          "off_axis_modes": 1012,
+          "representative_mode_count": 1013,
+          "residual_correction": {
+            "alpha": 0.015,
+            "improvement": 0.00780377227782482,
+            "requested_steps": 2,
+            "slope_applications_for_residual": 12,
+            "status": "applied",
+            "steps_used": 2
+          },
+          "residual_steps": 2
+        },
+        "dimension": 72936,
+        "inversion_defect": 0.0,
+        "min_eig_A": 0.0008263242033039909,
+        "mu_interval": [
+          0.9158577544385583,
+          0.9163965632844066
+        ],
+        "trial": {
+          "H_lower": 0.00025598732366176395,
+          "J_inverse_upper": 3608.5285251976543,
+          "max_eig_A": 0.02177494789446558,
+          "min_eig_A": 0.0008263242033039909,
+          "passes": true,
+          "selected_residual_step": 2,
+          "smin": 0.9237375595224796,
+          "tau": 0.0003
+        },
+        "upper_bound_defect": 0.0
+      },
+      "hi": 2.0,
+      "index": 3,
+      "lo": 1.0,
+      "slope_upper": 1.000100010001,
+      "smin": 0.9237375595224796,
+      "status": "pass",
+      "upper_bound_defect": 0.0
+    }
+  ],
+  "model_family": "bressloff_orientation_hypercolumn",
+  "parameters": {
+    "cut": 0.01,
+    "dimension": 72936,
+    "eta": 2.278938824340222e-10,
+    "interval": [
+      -2.0,
+      2.0
+    ],
+    "m": 72,
+    "max_rss_mib": 512.0,
+    "max_runtime_seconds": 420.0,
+    "maxcol": 0.2674446907201373,
+    "n": 45,
+    "residual_alpha": 0.015,
+    "residual_steps": 2,
+    "subdivisions": 4,
+    "tau": 0.0003,
+    "threads": 1
+  },
+  "public_claim_level": "finite-grid diagnostic only",
+  "radius": {
+    "format": "bressloff-midpoint-radius-v1",
+    "global": {
+      "C_max": 72.0473042001193,
+      "diagnostic": {
+        "clearance": 9.59079136409454e-05,
+        "conditions": {
+          "C_radius_lt_s_tau": true,
+          "radius_positive": true,
+          "residual_lt_s_tau_radius": true,
+          "s_tau_gt_threshold": true
+        },
+        "contraction_margin": 0.00015862339867437567,
+        "eta": 2.278938824340222e-10,
+        "q": 0.00027712126785674386,
+        "radius": 1.6447231509624194e-06,
+        "residual_bound": 3.253419768260008e-10,
+        "residual_clearance": 1.304457880420436e-10,
+        "s": 0.00027712126785674386,
+        "status": "pass",
+        "tau": 1.0,
+        "threshold": 0.00018121335421579846
+      },
+      "eta_max": 2.278938824340222e-10,
+      "min_s_tau": 0.00027712126785674386
+    },
+    "interval": [
+      -2.0,
+      2.0
+    ],
+    "rows": [
+      {
+        "diagnostic": {
+          "clearance": 9.861336525665961e-05,
+          "conditions": {
+            "C_radius_lt_s_tau": true,
+            "radius_positive": true,
+            "residual_lt_s_tau_radius": true,
+            "s_tau_gt_threshold": true
+          },
+          "constants": {
+            "C": 71.92022038167913,
+            "D2": 0.7698773466541663,
+            "M": 72.0,
+            "N": 45.0,
+            "bias": 0.01,
+            "maxcol": 0.2674446907201373,
+            "mu_max": 0.914780136746862
+          },
+          "contraction_margin": 0.0001624546559531643,
+          "eta": 2.278938824340222e-10,
+          "q": 0.0002796668283458331,
+          "radius": 1.6297526866662284e-06,
+          "residual_bound": 3.234073088674907e-10,
+          "residual_clearance": 1.3238045600055366e-10,
+          "s": 0.932222761152777,
+          "schur_margin": 0.0007313982921381911,
+          "status": "pass",
+          "tau": 0.0003,
+          "threshold": 0.00018105346308917348
+        },
+        "hi": -1.0,
+        "lo": -2.0
+      },
+      {
+        "diagnostic": {
+          "clearance": 9.770039833401247e-05,
+          "conditions": {
+            "C_radius_lt_s_tau": true,
+            "radius_positive": true,
+            "residual_lt_s_tau_radius": true,
+            "s_tau_gt_threshold": true
+          },
+          "constants": {
+            "C": 71.96258165449251,
+            "D2": 0.7698773466541663,
+            "M": 72.0,
+            "N": 45.0,
+            "bias": 0.01,
+            "maxcol": 0.2674446907201373,
+            "mu_max": 0.9153189455927101
+          },
+          "contraction_margin": 0.00016116434682153787,
+          "eta": 2.278938824340222e-10,
+          "q": 0.0002788071741499252,
+          "radius": 1.6347777500981734e-06,
+          "residual_bound": 3.240538207215667e-10,
+          "residual_clearance": 1.3173394414647768e-10,
+          "s": 0.9293572471664174,
+          "schur_margin": 0.000779695833589274,
+          "status": "pass",
+          "tau": 0.0003,
+          "threshold": 0.00018110677581591276
+        },
+        "hi": 0.0,
+        "lo": -1.0
+      },
+      {
+        "diagnostic": {
+          "clearance": 9.67988178828628e-05,
+          "conditions": {
+            "C_radius_lt_s_tau": true,
+            "radius_positive": true,
+            "residual_lt_s_tau_radius": true,
+            "s_tau_gt_threshold": true
+          },
+          "constants": {
+            "C": 72.0049429273059,
+            "D2": 0.7698773466541663,
+            "M": 72.0,
+            "N": 45.0,
+            "bias": 0.01,
+            "maxcol": 0.2674446907201373,
+            "mu_max": 0.9158577544385583
+          },
+          "contraction_margin": 0.0001598875748329863,
+          "eta": 2.278938824340222e-10,
+          "q": 0.0002779588907363695,
+          "radius": 1.6397668146558295e-06,
+          "residual_bound": 3.2469859522457863e-10,
+          "residual_clearance": 1.3108916964346575e-10,
+          "s": 0.9265296357878984,
+          "schur_margin": 0.0008135496122691576,
+          "status": "pass",
+          "tau": 0.0003,
+          "threshold": 0.0001811600728535067
+        },
+        "hi": 1.0,
+        "lo": 0.0
+      },
+      {
+        "diagnostic": {
+          "clearance": 9.59079136409454e-05,
+          "conditions": {
+            "C_radius_lt_s_tau": true,
+            "radius_positive": true,
+            "residual_lt_s_tau_radius": true,
+            "s_tau_gt_threshold": true
+          },
+          "constants": {
+            "C": 72.0473042001193,
+            "D2": 0.7698773466541663,
+            "M": 72.0,
+            "N": 45.0,
+            "bias": 0.01,
+            "maxcol": 0.2674446907201373,
+            "mu_max": 0.9163965632844066
+          },
+          "contraction_margin": 0.00015862339867437567,
+          "eta": 2.278938824340222e-10,
+          "q": 0.00027712126785674386,
+          "radius": 1.6447231509624194e-06,
+          "residual_bound": 3.253419768260008e-10,
+          "residual_clearance": 1.304457880420436e-10,
+          "s": 0.9237375595224796,
+          "schur_margin": 0.0008263242033039909,
+          "status": "pass",
+          "tau": 0.0003,
+          "threshold": 0.00018121335421579846
+        },
+        "hi": 2.0,
+        "lo": 1.0
+      }
+    ],
+    "status": "pass"
+  },
+  "reproducible_cli": "python tools/bressloff_midpoint_validation.py --root . --segment-report reports/bressloff-midpoint-segment.json --parity-report reports/bressloff-midpoint-parity.json --even-report reports/bressloff-midpoint-even-path.json --out reports/bressloff-midpoint-validation.json --subdivisions 4",
+  "rights_status": "generated code and study data only",
+  "source_key": "bressloff-2001",
+  "stability_claim_allowed": false,
+  "status": "pass"
+}

@@ -1,0 +1,336 @@
+{
+  "format": "bressloff-translation-polish-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "independent zero-shift Fourier-coordinate Newton polish",
+  "public_claim_level": "finite sampled diagnostic; no neutrality or stability claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "source": {
+    "path": "Figure38-121/gap_scan/corrected-n33-5n.npy",
+    "shape": [
+      33,
+      33,
+      96
+    ],
+    "sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a"
+  },
+  "reproducibility": {
+    "deterministic": true,
+    "threads": 1,
+    "input_arrays_saved": false
+  },
+  "source_validation": {
+    "expected_sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+    "validated": true
+  },
+  "method": {
+    "shift": [
+      0.0,
+      0.0
+    ],
+    "corrections_requested": 2,
+    "response_sampling": [
+      5,
+      7
+    ],
+    "margin": 5e-12,
+    "max_residual_target": 5e-15,
+    "normalization": "H=S(I-mu K S); RHS=S F(u); F=mu K f(u)-u",
+    "symmetry_constraint": "inversion-even Fourier block",
+    "translation_basis": "QR of Fourier coefficient derivative coordinates",
+    "vector_space": "Fourier coefficients throughout Krylov and projected diagnostics"
+  },
+  "gates": {
+    "cg_info": 0,
+    "relative_solve_residual": 2e-10,
+    "step_must_improve_5N_and_7N": true,
+    "initial_translation_reference": [
+      -1.085e-13,
+      2.754e-13
+    ],
+    "translation_eigenvalue_limit": 5e-12,
+    "translation_offspan_limit": 1e-08
+  },
+  "reproducible_cli": "python tools/bressloff_translation_polish.py --source Figure38-121/gap_scan/corrected-n33-5n.npy --study-root . --out reports/bressloff-translation-polish.json",
+  "original": {
+    "stationary_residuals": {
+      "5": {
+        "response_grid": 165,
+        "spatial_band": 33,
+        "aperture_nodes": 297,
+        "max": 9.397569528113436e-13,
+        "rms": 2.1364013516849142e-13,
+        "finite": true
+      },
+      "7": {
+        "response_grid": 231,
+        "spatial_band": 33,
+        "aperture_nodes": 297,
+        "max": 9.39656338849737e-13,
+        "rms": 2.1364358904033075e-13,
+        "finite": true
+      }
+    },
+    "translation": {
+      "coordinate_system": "Fourier coefficients; H acts on flattened Fourier coordinates",
+      "translation_sign_convention": {
+        "axis_0": "+k0 coefficient coordinate",
+        "axis_1": "+k1 coefficient coordinate"
+      },
+      "ordinary_translation_block": [
+        [
+          2.7447034665411384e-13,
+          -1.8547658656265497e-14
+        ],
+        [
+          -1.8547658656265497e-14,
+          -1.0759271183582586e-13
+        ]
+      ],
+      "ordinary_translation_eigenvalues": [
+        -1.0849101562183926e-13,
+        2.7536865044012723e-13
+      ],
+      "H_translation_norms": [
+        2.0545033277592904e-12,
+        1.5234243615746879e-12
+      ],
+      "offspan_spectral_norm": 2.781611579248206e-12,
+      "basis_orthonormality_error": 2.222613395836815e-16,
+      "translation_gate": {
+        "eigenvalues": [
+          -1.0849101562183926e-13,
+          2.7536865044012723e-13
+        ],
+        "max_absolute_eigenvalue": 2.7536865044012723e-13,
+        "offspan_spectral_norm": 2.781611579248206e-12,
+        "basis_orthonormality_error": 2.222613395836815e-16,
+        "eigenvalue_limit": 5e-12,
+        "offspan_limit": 1e-08,
+        "initial_reference_range": [
+          -1.085e-13,
+          2.754e-13
+        ],
+        "initial_reference_tolerance": 5e-15,
+        "initial_reference_pass": true,
+        "pass": true
+      },
+      "symmetry": {
+        "field_inversion_even_defect": 0.0,
+        "fourier_imaginary_defect": 2.1077629793734016e-17
+      },
+      "gauge": {
+        "zero_shift": [
+          0.0,
+          0.0
+        ],
+        "fourier_translation_basis_shape": [
+          104544,
+          2
+        ]
+      }
+    }
+  },
+  "corrections": [
+    {
+      "correction": 1,
+      "step_relative_l2": 1.5086500901547342e-10,
+      "step_max": 6.223294895066139e-10,
+      "krylov": {
+        "cg_info": 0,
+        "krylov_matvecs": 116,
+        "rhs_norm": 1.8775055991713706e-12,
+        "solve_residual_norm": 1.745781829571786e-22,
+        "solve_relative_residual": 9.298410776203702e-11,
+        "rtol": 1e-10,
+        "maxiter": 500,
+        "relative_residual_limit": 2e-10,
+        "rhs_definition": "P_even S F(u), F(u)=mu K f(u)-u, response_grid=5N",
+        "operator_definition": "P_even S(I-mu K S)P_even on Fourier coordinates"
+      },
+      "stationary_residuals": {
+        "5": {
+          "response_grid": 165,
+          "spatial_band": 33,
+          "aperture_nodes": 297,
+          "max": 1.2212453270876722e-15,
+          "rms": 2.1064600993801785e-16,
+          "finite": true
+        },
+        "7": {
+          "response_grid": 231,
+          "spatial_band": 33,
+          "aperture_nodes": 297,
+          "max": 1.1657341758564144e-15,
+          "rms": 2.265643493085363e-16,
+          "finite": true
+        }
+      },
+      "improvement_gate": {
+        "5N": true,
+        "7N": true
+      },
+      "translation": {
+        "coordinate_system": "Fourier coefficients; H acts on flattened Fourier coordinates",
+        "translation_sign_convention": {
+          "axis_0": "+k0 coefficient coordinate",
+          "axis_1": "+k1 coefficient coordinate"
+        },
+        "ordinary_translation_block": [
+          [
+            5.527581121534023e-18,
+            -4.9030725478321074e-17
+          ],
+          [
+            -4.9030725478321074e-17,
+            1.3198151348812175e-16
+          ]
+        ],
+        "ordinary_translation_eigenvalues": [
+          -1.1255835106918335e-17,
+          1.487649297165741e-16
+        ],
+        "H_translation_norms": [
+          2.047903880172937e-15,
+          1.2319072874832452e-15
+        ],
+        "offspan_spectral_norm": 2.9469218138925776e-15,
+        "basis_orthonormality_error": 1.13564914795852e-15,
+        "translation_gate": {
+          "eigenvalues": [
+            -1.1255835106918335e-17,
+            1.487649297165741e-16
+          ],
+          "max_absolute_eigenvalue": 1.487649297165741e-16,
+          "offspan_spectral_norm": 2.9469218138925776e-15,
+          "basis_orthonormality_error": 1.13564914795852e-15,
+          "eigenvalue_limit": 5e-12,
+          "offspan_limit": 1e-08,
+          "initial_reference_range": [
+            -1.085e-13,
+            2.754e-13
+          ],
+          "initial_reference_tolerance": 5e-15,
+          "initial_reference_pass": null,
+          "pass": true
+        },
+        "symmetry": {
+          "field_inversion_even_defect": 0.0,
+          "fourier_imaginary_defect": 2.1970147496711665e-17
+        },
+        "gauge": {
+          "zero_shift": [
+            0.0,
+            0.0
+          ],
+          "fourier_translation_basis_shape": [
+            104544,
+            2
+          ]
+        }
+      },
+      "verification": {
+        "inversion_even_defect": 0.0,
+        "finite": true
+      }
+    }
+  ],
+  "final": {
+    "stationary_residuals": {
+      "5": {
+        "response_grid": 165,
+        "spatial_band": 33,
+        "aperture_nodes": 297,
+        "max": 1.2212453270876722e-15,
+        "rms": 2.1064600993801785e-16,
+        "finite": true
+      },
+      "7": {
+        "response_grid": 231,
+        "spatial_band": 33,
+        "aperture_nodes": 297,
+        "max": 1.1657341758564144e-15,
+        "rms": 2.265643493085363e-16,
+        "finite": true
+      }
+    },
+    "translation": {
+      "coordinate_system": "Fourier coefficients; H acts on flattened Fourier coordinates",
+      "translation_sign_convention": {
+        "axis_0": "+k0 coefficient coordinate",
+        "axis_1": "+k1 coefficient coordinate"
+      },
+      "ordinary_translation_block": [
+        [
+          5.527581121534023e-18,
+          -4.9030725478321074e-17
+        ],
+        [
+          -4.9030725478321074e-17,
+          1.3198151348812175e-16
+        ]
+      ],
+      "ordinary_translation_eigenvalues": [
+        -1.1255835106918335e-17,
+        1.487649297165741e-16
+      ],
+      "H_translation_norms": [
+        2.047903880172937e-15,
+        1.2319072874832452e-15
+      ],
+      "offspan_spectral_norm": 2.9469218138925776e-15,
+      "basis_orthonormality_error": 1.13564914795852e-15,
+      "translation_gate": {
+        "eigenvalues": [
+          -1.1255835106918335e-17,
+          1.487649297165741e-16
+        ],
+        "max_absolute_eigenvalue": 1.487649297165741e-16,
+        "offspan_spectral_norm": 2.9469218138925776e-15,
+        "basis_orthonormality_error": 1.13564914795852e-15,
+        "eigenvalue_limit": 5e-12,
+        "offspan_limit": 1e-08,
+        "initial_reference_range": [
+          -1.085e-13,
+          2.754e-13
+        ],
+        "initial_reference_tolerance": 5e-15,
+        "initial_reference_pass": null,
+        "pass": true
+      },
+      "symmetry": {
+        "field_inversion_even_defect": 0.0,
+        "fourier_imaginary_defect": 2.1970147496711665e-17
+      },
+      "gauge": {
+        "zero_shift": [
+          0.0,
+          0.0
+        ],
+        "fourier_translation_basis_shape": [
+          104544,
+          2
+        ]
+      }
+    },
+    "verification": {
+      "source_unchanged": true,
+      "field_changed_from_source": true,
+      "cumulative_relative_change": 1.5086500898366176e-10,
+      "inversion_even_defect": 0.0,
+      "finite": true
+    }
+  },
+  "outcome": {
+    "max_final_residual_5N": 1.2212453270876722e-15,
+    "max_final_residual_7N": 1.1657341758564144e-15,
+    "target_met": true,
+    "neutrality_claim": false,
+    "transfer_old_annulus": false
+  }
+}

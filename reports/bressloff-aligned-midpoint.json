@@ -1,0 +1,1340 @@
+{
+  "format": "bressloff-aligned-midpoint-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded D6/continuum-translation aligned midpoint diagnostic",
+  "public_claim_level": "finite-grid diagnostic; no branch-connection inference",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "gain": 0.01032,
+  "grid": {
+    "spatial": 45,
+    "orientations": 72
+  },
+  "validated_seed_report": "reports/bressloff-branch-angular.json",
+  "input_seed_descriptors": {
+    "positive": {
+      "path": "positive-gain_0_01032-n45-m72.npy",
+      "sha256": "a98fb159a22591288b98139cf540cd4364cc6975355ea4273308c42bb25517c7",
+      "shape": [
+        45,
+        45,
+        72
+      ]
+    },
+    "switched": {
+      "path": "switched-gain_0_01032-n45-m72.npy",
+      "sha256": "1678ded4b88a53b60676e31d940c7535ef3857f99057fa0b0eb9e74989baf66e",
+      "shape": [
+        45,
+        45,
+        72
+      ]
+    }
+  },
+  "independent_translation_check": {
+    "refined_relative_gap": 0.42816650047210586,
+    "translation_correction": [
+      1.3336096046301273e-09,
+      -5.569546354662721e-10
+    ],
+    "hessian_eigenvalues": [
+      0.40859018586730966,
+      1.620372944835482
+    ],
+    "final_gradient_norm": 3.925231146709438e-17
+  },
+  "alignment": {
+    "handed": 1,
+    "turn": 0,
+    "bandwidth_preserved": true,
+    "dropped_max": 0.0,
+    "translation": [
+      2.870363008117154,
+      -1.4351815070107252
+    ],
+    "denominator_values": [
+      [
+        -0.07459448118198765,
+        -0.009493787873486934
+      ],
+      [
+        0.024070812940874122,
+        0.020345472524511334
+      ]
+    ],
+    "relative_gap": 0.42816650047210897,
+    "optimizer_success": false,
+    "optimizer_message": "Maximum number of iterations has been exceeded.",
+    "optimizer_success_reason": "The selected Nelder-Mead run reported non-success; its stopping message, independent direct Fourier distance, and tracked bracket guards are retained.",
+    "selected_optimizer_message": "Maximum number of iterations has been exceeded."
+  },
+  "all_action_diagnostics": [
+    {
+      "handed": 1,
+      "turn": 0,
+      "bandwidth_preserved": true,
+      "dropped_max": 0.0,
+      "translation": [
+        2.870363008117154,
+        -1.4351815070107252
+      ],
+      "denominator_values": [
+        [
+          -0.07459448118198765,
+          -0.009493787873486934
+        ],
+        [
+          0.024070812940874122,
+          0.020345472524511334
+        ]
+      ],
+      "relative_gap": 0.42816650047210897,
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of iterations has been exceeded."
+    },
+    {
+      "handed": 1,
+      "turn": 1,
+      "bandwidth_preserved": false,
+      "dropped_max": 1.4361227269701708e-10
+    },
+    {
+      "handed": 1,
+      "turn": 2,
+      "bandwidth_preserved": false,
+      "dropped_max": 1.4361227269701708e-10
+    },
+    {
+      "handed": 1,
+      "turn": 3,
+      "bandwidth_preserved": true,
+      "dropped_max": 0.0,
+      "translation": [
+        -2.870363009666867,
+        1.435181507256067
+      ],
+      "denominator_values": [
+        [
+          -0.07459448118198765,
+          0.009493787873486908
+        ],
+        [
+          0.024070812940874126,
+          -0.020345472524511337
+        ]
+      ],
+      "relative_gap": 0.42816650047210897,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully."
+    },
+    {
+      "handed": 1,
+      "turn": 4,
+      "bandwidth_preserved": false,
+      "dropped_max": 1.4361227269701708e-10
+    },
+    {
+      "handed": 1,
+      "turn": 5,
+      "bandwidth_preserved": false,
+      "dropped_max": 1.4361227269701708e-10
+    },
+    {
+      "handed": -1,
+      "turn": 0,
+      "bandwidth_preserved": false,
+      "dropped_max": 1.4361227269701708e-10
+    },
+    {
+      "handed": -1,
+      "turn": 1,
+      "bandwidth_preserved": false,
+      "dropped_max": 1.4361227269701708e-10
+    },
+    {
+      "handed": -1,
+      "turn": 2,
+      "bandwidth_preserved": true,
+      "dropped_max": 0.0,
+      "translation": [
+        -1.095565098481594,
+        2.7032835607706645
+      ],
+      "denominator_values": [
+        [
+          0.024070812940874174,
+          0.020345472524511396
+        ],
+        [
+          -0.07459448118198769,
+          -0.009493787873486944
+        ]
+      ],
+      "relative_gap": 0.7896912273634137,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully."
+    },
+    {
+      "handed": -1,
+      "turn": 3,
+      "bandwidth_preserved": false,
+      "dropped_max": 1.4361227269701708e-10
+    },
+    {
+      "handed": -1,
+      "turn": 4,
+      "bandwidth_preserved": false,
+      "dropped_max": 1.4361227269701708e-10
+    },
+    {
+      "handed": -1,
+      "turn": 5,
+      "bandwidth_preserved": true,
+      "dropped_max": 0.0,
+      "translation": [
+        1.0955651146149998,
+        -2.7032835600092238
+      ],
+      "denominator_values": [
+        [
+          0.024070812940874188,
+          -0.020345472524511386
+        ],
+        [
+          -0.07459448118198769,
+          0.009493787873486913
+        ]
+      ],
+      "relative_gap": 0.7896912273634136,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully."
+    }
+  ],
+  "aligned_endpoint": {
+    "signed_triad_amplitude": [
+      0.07441101058569626,
+      0.023413030580706228,
+      0.023413030585340014
+    ],
+    "amplitude_magnitudes": [
+      0.07519620090800251,
+      0.03151733313401053,
+      0.031517333134009805
+    ],
+    "invariant_phase": -1.6115598336225596,
+    "rms": 0.12471322831721453,
+    "residual_3n": 4.440892098500626e-16,
+    "residual_5n": 4.163336342344337e-16,
+    "residual_7n": 5.273559366969494e-16
+  },
+  "aligned_endpoint_relative_gap": {
+    "lower": 0.4281665004647942,
+    "upper": 0.428166500472368,
+    "correlations": [
+      {
+        "turn": 0,
+        "handed": 1,
+        "lower": 0.014394182732953521,
+        "upper": 0.014394182733006073,
+        "survivors": 4,
+        "level": 13
+      },
+      {
+        "turn": 1,
+        "handed": 1,
+        "lower": 0.01082655694508503,
+        "upper": 0.01082655694521978,
+        "survivors": 3,
+        "level": 13
+      },
+      {
+        "turn": 2,
+        "handed": 1,
+        "lower": 0.010826556945091836,
+        "upper": 0.01082655694517825,
+        "survivors": 4,
+        "level": 13
+      },
+      {
+        "turn": 3,
+        "handed": 1,
+        "lower": 0.014394182732953521,
+        "upper": 0.014394182733006073,
+        "survivors": 4,
+        "level": 13
+      },
+      {
+        "turn": 4,
+        "handed": 1,
+        "lower": 0.010826556945085029,
+        "upper": 0.010826556945219779,
+        "survivors": 3,
+        "level": 13
+      },
+      {
+        "turn": 5,
+        "handed": 1,
+        "lower": 0.010826556945091836,
+        "upper": 0.01082655694517825,
+        "survivors": 4,
+        "level": 13
+      },
+      {
+        "turn": 0,
+        "handed": -1,
+        "lower": 0.014394182732953521,
+        "upper": 0.014394182733006074,
+        "survivors": 4,
+        "level": 13
+      },
+      {
+        "turn": 1,
+        "handed": -1,
+        "lower": 0.010826556945084932,
+        "upper": 0.010826556945219681,
+        "survivors": 3,
+        "level": 13
+      },
+      {
+        "turn": 2,
+        "handed": -1,
+        "lower": 0.010826556945091933,
+        "upper": 0.010826556945178345,
+        "survivors": 4,
+        "level": 13
+      },
+      {
+        "turn": 3,
+        "handed": -1,
+        "lower": 0.014394182732953521,
+        "upper": 0.014394182733006074,
+        "survivors": 4,
+        "level": 13
+      },
+      {
+        "turn": 4,
+        "handed": -1,
+        "lower": 0.010826556945084932,
+        "upper": 0.010826556945219681,
+        "survivors": 3,
+        "level": 13
+      },
+      {
+        "turn": 5,
+        "handed": -1,
+        "lower": 0.010826556945091933,
+        "upper": 0.010826556945178343,
+        "survivors": 4,
+        "level": 13
+      }
+    ]
+  },
+  "tracked_branch_zero_bounds": {
+    "source": "reports/bressloff-branch-zero.json",
+    "lower": 0.4281665004572204,
+    "upper": 0.42816650047305077,
+    "tolerance": 1e-12,
+    "computed_orbit_bracket_guard_passed": true,
+    "direct_endpoint_relative_gap": 0.42816650047210897,
+    "direct_endpoint_bracket_guard_passed": true
+  },
+  "reference_branch_zero_gap": 0.42816650046,
+  "reference_gap_difference": 1.2367995516626706e-11,
+  "seed_triads": {
+    "positive": [
+      0.07218151223985121,
+      0.03670943270806172,
+      0.03670943270806264
+    ],
+    "switched": [
+      -0.07459448118198711,
+      0.024070812940874323,
+      0.024070813056529878
+    ],
+    "alignment_denominator_direction": "candidate triad amplitudes; phase seed is angle(reference/candidate) solved against first two reciprocal wave vectors",
+    "denominator_values": [
+      [
+        -0.07459448118198765,
+        -0.009493787873486934
+      ],
+      [
+        0.024070812940874122,
+        0.020345472524511334
+      ]
+    ]
+  },
+  "trials": {
+    "aligned_midpoint": {
+      "status": "converged",
+      "iterations": 11,
+      "residual_history": [
+        0.00042614271424598615,
+        0.0007429576816394556,
+        0.0005695926241559013,
+        0.013989983527382732,
+        0.003271604594293598,
+        0.0008779698511126588,
+        0.00018424052847201833,
+        3.281729744897266e-05,
+        8.009487081350741e-07,
+        8.168497267480035e-10,
+        8.878280868731409e-15
+      ],
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "residual_3n": 6.938893903907228e-16,
+      "residual_5n": 7.216449660063518e-16,
+      "independent_residual_3n": 6.661338147750939e-16,
+      "translation_gauge_residual": 8.878280868731409e-15,
+      "failure_reason": null,
+      "checks": {
+        "signed_triad_amplitude": [
+          0.07218151223985055,
+          0.03670943270806522,
+          0.0367094327080651
+        ],
+        "amplitude_magnitudes": [
+          0.0721815122398505,
+          0.03670943270806565,
+          0.0367094327080655
+        ],
+        "invariant_phase": 4.727591619877244e-13,
+        "rms": 0.1273026263543579,
+        "residual_3n": 6.938893903907228e-16,
+        "residual_5n": 7.216449660063518e-16,
+        "residual_7n": 6.938893903907228e-16
+      },
+      "original_5n_residual": 7.216449660063518e-16,
+      "original_7n_residual": 6.938893903907228e-16,
+      "translation_gauge": 8.878280868731409e-15,
+      "tight_stationary_and_gauged": true,
+      "direct_to_positive": {
+        "translation": [
+          6.559815443203496e-10,
+          -2.859011876996663e-10
+        ],
+        "denominator_values": [
+          [
+            0.0721815122398505,
+            -4.734972816211511e-11
+          ],
+          [
+            0.03670943270806565,
+            1.0495280791373785e-11
+          ]
+        ],
+        "relative_distance": 2.0881251680681273e-13,
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully."
+      },
+      "direct_to_switched_original": {
+        "translation": [
+          -2.8703630105956837,
+          1.435181506100522
+        ],
+        "denominator_values": [
+          [
+            0.0721815122398505,
+            -4.734972816211511e-11
+          ],
+          [
+            0.03670943270806565,
+            1.0495280791373785e-11
+          ]
+        ],
+        "relative_distance": 0.4370564435107883,
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully."
+      },
+      "orbit_to_positive": {
+        "lower": 0.0,
+        "upper": 4.7682061168416624e-07,
+        "correlations": [
+          {
+            "turn": 0,
+            "handed": 1,
+            "lower": 0.01620595867671501,
+            "upper": 0.01620595867671869,
+            "survivors": 3,
+            "level": 0
+          },
+          {
+            "turn": 1,
+            "handed": 1,
+            "lower": 0.01328129075306978,
+            "upper": 0.013281290753171589,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": 1,
+            "lower": 0.013281290753069748,
+            "upper": 0.013281290753121415,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": 1,
+            "lower": 0.01620595867671501,
+            "upper": 0.01620595867671869,
+            "survivors": 3,
+            "level": 0
+          },
+          {
+            "turn": 4,
+            "handed": 1,
+            "lower": 0.01328129075306978,
+            "upper": 0.013281290753171589,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": 1,
+            "lower": 0.013281290753069748,
+            "upper": 0.013281290753121415,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 0,
+            "handed": -1,
+            "lower": 0.01620595867671501,
+            "upper": 0.016205958676718694,
+            "survivors": 3,
+            "level": 0
+          },
+          {
+            "turn": 1,
+            "handed": -1,
+            "lower": 0.013281290753069736,
+            "upper": 0.013281290753171547,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": -1,
+            "lower": 0.01328129075306979,
+            "upper": 0.013281290753121457,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": -1,
+            "lower": 0.01620595867671501,
+            "upper": 0.016205958676718694,
+            "survivors": 3,
+            "level": 0
+          },
+          {
+            "turn": 4,
+            "handed": -1,
+            "lower": 0.013281290753069736,
+            "upper": 0.013281290753171547,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": -1,
+            "lower": 0.01328129075306979,
+            "upper": 0.013281290753121457,
+            "survivors": 4,
+            "level": 13
+          }
+        ]
+      },
+      "orbit_to_switched_original": {
+        "lower": 0.43705644349536765,
+        "upper": 0.43705644351152667,
+        "correlations": [
+          {
+            "turn": 0,
+            "handed": 1,
+            "lower": 0.014394182732948171,
+            "upper": 0.014394182733058015,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": 1,
+            "lower": 0.010826556945081486,
+            "upper": 0.010826556945203082,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": 1,
+            "lower": 0.010826556945096766,
+            "upper": 0.010826556945186121,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": 1,
+            "lower": 0.014394182732949717,
+            "upper": 0.014394182733059561,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": 1,
+            "lower": 0.010826556945079878,
+            "upper": 0.010826556945201474,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": 1,
+            "lower": 0.010826556945098393,
+            "upper": 0.010826556945187749,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 0,
+            "handed": -1,
+            "lower": 0.014394182732948173,
+            "upper": 0.014394182733058017,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": -1,
+            "lower": 0.010826556945081427,
+            "upper": 0.010826556945203023,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": -1,
+            "lower": 0.010826556945096825,
+            "upper": 0.01082655694518618,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": -1,
+            "lower": 0.014394182732949717,
+            "upper": 0.014394182733059561,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": -1,
+            "lower": 0.010826556945079821,
+            "upper": 0.010826556945201416,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": -1,
+            "lower": 0.01082655694509845,
+            "upper": 0.010826556945187806,
+            "survivors": 3,
+            "level": 13
+          }
+        ]
+      },
+      "classification": "converged_field_quotiented_to_both_endpoints",
+      "trial": "aligned_midpoint",
+      "switched_fraction": 0.5
+    },
+    "fraction_switched_025": {
+      "status": "converged",
+      "iterations": 8,
+      "residual_history": [
+        0.00037105124078146146,
+        0.0014622264888068115,
+        0.0002985618202767937,
+        6.429561473952905e-05,
+        2.8222146532252967e-06,
+        1.0397529226491287e-08,
+        9.492406860545088e-14,
+        2.130253133993728e-15
+      ],
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "residual_3n": 2.7755575615628914e-16,
+      "residual_5n": 3.0531133177191805e-16,
+      "independent_residual_3n": 3.885780586188048e-16,
+      "translation_gauge_residual": 2.130253133993728e-15,
+      "failure_reason": null,
+      "checks": {
+        "signed_triad_amplitude": [
+          0.07218151223985166,
+          0.036709432708061325,
+          0.0367094327080618
+        ],
+        "amplitude_magnitudes": [
+          0.07218151223985224,
+          0.03670943270806125,
+          0.036709432708061714
+        ],
+        "invariant_phase": -7.329867145773328e-14,
+        "rms": 0.1273026263543548,
+        "residual_3n": 2.7755575615628914e-16,
+        "residual_5n": 3.0531133177191805e-16,
+        "residual_7n": 3.0531133177191805e-16
+      },
+      "original_5n_residual": 3.0531133177191805e-16,
+      "original_7n_residual": 3.0531133177191805e-16,
+      "translation_gauge": 2.130253133993728e-15,
+      "tight_stationary_and_gauged": true,
+      "direct_to_positive": {
+        "translation": [
+          3.2539776313637315e-10,
+          -1.436781061161088e-10
+        ],
+        "denominator_values": [
+          [
+            0.07218151223985224,
+            -2.348769091428842e-11
+          ],
+          [
+            0.03670943270806125,
+            5.274352148447818e-12
+          ]
+        ],
+        "relative_distance": 3.806997554336628e-14,
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully."
+      },
+      "direct_to_switched_original": {
+        "translation": [
+          -2.8703630073936948,
+          1.4351814980160904
+        ],
+        "denominator_values": [
+          [
+            0.07218151223985224,
+            -2.348769091428842e-11
+          ],
+          [
+            0.03670943270806125,
+            5.274352148447818e-12
+          ]
+        ],
+        "relative_distance": 0.43705644351061906,
+        "optimizer_success": false,
+        "optimizer_message": "Maximum number of iterations has been exceeded."
+      },
+      "orbit_to_positive": {
+        "lower": 0.0,
+        "upper": 4.7682061168416624e-07,
+        "correlations": [
+          {
+            "turn": 0,
+            "handed": 1,
+            "lower": 0.016205958676714614,
+            "upper": 0.0162059586767183,
+            "survivors": 3,
+            "level": 0
+          },
+          {
+            "turn": 1,
+            "handed": 1,
+            "lower": 0.013281290753068964,
+            "upper": 0.013281290753170773,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": 1,
+            "lower": 0.013281290753068992,
+            "upper": 0.013281290753120649,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": 1,
+            "lower": 0.016205958676714614,
+            "upper": 0.0162059586767183,
+            "survivors": 3,
+            "level": 0
+          },
+          {
+            "turn": 4,
+            "handed": 1,
+            "lower": 0.013281290753068964,
+            "upper": 0.013281290753170773,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": 1,
+            "lower": 0.013281290753068992,
+            "upper": 0.013281290753120649,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 0,
+            "handed": -1,
+            "lower": 0.016205958676714614,
+            "upper": 0.0162059586767183,
+            "survivors": 3,
+            "level": 0
+          },
+          {
+            "turn": 1,
+            "handed": -1,
+            "lower": 0.013281290753068978,
+            "upper": 0.013281290753170787,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": -1,
+            "lower": 0.013281290753068976,
+            "upper": 0.013281290753120631,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": -1,
+            "lower": 0.016205958676714614,
+            "upper": 0.0162059586767183,
+            "survivors": 3,
+            "level": 0
+          },
+          {
+            "turn": 4,
+            "handed": -1,
+            "lower": 0.013281290753068978,
+            "upper": 0.013281290753170787,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": -1,
+            "lower": 0.013281290753068976,
+            "upper": 0.013281290753120631,
+            "survivors": 4,
+            "level": 13
+          }
+        ]
+      },
+      "orbit_to_switched_original": {
+        "lower": 0.4370564434954261,
+        "upper": 0.4370564435115851,
+        "correlations": [
+          {
+            "turn": 0,
+            "handed": 1,
+            "lower": 0.014394182732948924,
+            "upper": 0.014394182733058768,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": 1,
+            "lower": 0.010826556945079864,
+            "upper": 0.01082655694520146,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": 1,
+            "lower": 0.0108265569450971,
+            "upper": 0.010826556945186456,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": 1,
+            "lower": 0.014394182732948683,
+            "upper": 0.014394182733058527,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": 1,
+            "lower": 0.010826556945080132,
+            "upper": 0.010826556945201727,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": 1,
+            "lower": 0.010826556945096846,
+            "upper": 0.010826556945186201,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 0,
+            "handed": -1,
+            "lower": 0.014394182732948924,
+            "upper": 0.014394182733058768,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": -1,
+            "lower": 0.010826556945079883,
+            "upper": 0.010826556945201479,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": -1,
+            "lower": 0.01082655694509708,
+            "upper": 0.010826556945186435,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": -1,
+            "lower": 0.014394182732948683,
+            "upper": 0.014394182733058527,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": -1,
+            "lower": 0.010826556945080152,
+            "upper": 0.010826556945201748,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": -1,
+            "lower": 0.010826556945096821,
+            "upper": 0.010826556945186177,
+            "survivors": 3,
+            "level": 13
+          }
+        ]
+      },
+      "classification": "converged_field_quotiented_to_both_endpoints",
+      "trial": "fraction_switched_025",
+      "switched_fraction": 0.25
+    },
+    "fraction_switched_075": {
+      "status": "converged",
+      "iterations": 5,
+      "residual_history": [
+        0.0002702580400547744,
+        7.796125570425083e-05,
+        7.883797643465362e-07,
+        5.899491173355642e-10,
+        2.4965635434621644e-15
+      ],
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "residual_3n": 3.608224830031759e-16,
+      "residual_5n": 3.608224830031759e-16,
+      "independent_residual_3n": 3.885780586188048e-16,
+      "translation_gauge_residual": 2.4965635434621644e-15,
+      "failure_reason": null,
+      "checks": {
+        "signed_triad_amplitude": [
+          0.07441101058913717,
+          0.0234130305778707,
+          0.02341303058147485
+        ],
+        "amplitude_magnitudes": [
+          0.07519620090800176,
+          0.031517333134012955,
+          0.03151733313401373
+        ],
+        "invariant_phase": -1.6115598336228216,
+        "rms": 0.12471322831721701,
+        "residual_3n": 3.608224830031759e-16,
+        "residual_5n": 3.608224830031759e-16,
+        "residual_7n": 3.885780586188048e-16
+      },
+      "original_5n_residual": 3.608224830031759e-16,
+      "original_7n_residual": 3.885780586188048e-16,
+      "translation_gauge": 2.4965635434621644e-15,
+      "tight_stationary_and_gauged": true,
+      "direct_to_positive": {
+        "translation": [
+          2.023014092855098e-10,
+          -5.729457385788835e-09
+        ],
+        "denominator_values": [
+          [
+            0.07441101058913727,
+            -0.010838363995542282
+          ],
+          [
+            0.02341303057787074,
+            -0.021099106309036903
+          ]
+        ],
+        "relative_distance": 0.4281665004721819,
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully."
+      },
+      "direct_to_switched_original": {
+        "translation": [
+          -2.870363008434659,
+          1.4351815071451786
+        ],
+        "denominator_values": [
+          [
+            0.07441101058913727,
+            -0.010838363995542282
+          ],
+          [
+            0.02341303057787074,
+            -0.021099106309036903
+          ]
+        ],
+        "relative_distance": 1.1302265242616186e-13,
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully."
+      },
+      "orbit_to_positive": {
+        "lower": 0.428166500464868,
+        "upper": 0.42816650047244076,
+        "correlations": [
+          {
+            "turn": 0,
+            "handed": 1,
+            "lower": 0.014394182732953323,
+            "upper": 0.014394182733005871,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": 1,
+            "lower": 0.010826556945084994,
+            "upper": 0.010826556945219744,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": 1,
+            "lower": 0.01082655694509194,
+            "upper": 0.010826556945178357,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": 1,
+            "lower": 0.014394182732953323,
+            "upper": 0.014394182733005871,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": 1,
+            "lower": 0.010826556945084994,
+            "upper": 0.010826556945219744,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": 1,
+            "lower": 0.01082655694509194,
+            "upper": 0.010826556945178359,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 0,
+            "handed": -1,
+            "lower": 0.014394182732953325,
+            "upper": 0.014394182733005871,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": -1,
+            "lower": 0.010826556945085039,
+            "upper": 0.010826556945219789,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": -1,
+            "lower": 0.010826556945091893,
+            "upper": 0.010826556945178312,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": -1,
+            "lower": 0.014394182732953325,
+            "upper": 0.014394182733005871,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": -1,
+            "lower": 0.010826556945085037,
+            "upper": 0.010826556945219787,
+            "survivors": 3,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": -1,
+            "lower": 0.010826556945091893,
+            "upper": 0.010826556945178313,
+            "survivors": 4,
+            "level": 13
+          }
+        ]
+      },
+      "orbit_to_switched_original": {
+        "lower": 0.0,
+        "upper": 9.66542467826431e-07,
+        "correlations": [
+          {
+            "turn": 0,
+            "handed": 1,
+            "lower": 0.015553389317294724,
+            "upper": 0.015553389317303759,
+            "survivors": 2,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": 1,
+            "lower": 0.007645071091782946,
+            "upper": 0.007645071091902238,
+            "survivors": 8,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": 1,
+            "lower": 0.011373833847655711,
+            "upper": 0.011373833847736036,
+            "survivors": 2,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": 1,
+            "lower": 0.01168232558035245,
+            "upper": 0.011682325580456407,
+            "survivors": 7,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": 1,
+            "lower": 0.0113738338476497,
+            "upper": 0.011373833847769002,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": 1,
+            "lower": 0.007645071091772718,
+            "upper": 0.007645071091853032,
+            "survivors": 6,
+            "level": 13
+          },
+          {
+            "turn": 0,
+            "handed": -1,
+            "lower": 0.015553389317294726,
+            "upper": 0.015553389317303757,
+            "survivors": 2,
+            "level": 13
+          },
+          {
+            "turn": 1,
+            "handed": -1,
+            "lower": 0.0076450710917830445,
+            "upper": 0.007645071091902337,
+            "survivors": 8,
+            "level": 13
+          },
+          {
+            "turn": 2,
+            "handed": -1,
+            "lower": 0.011373833847655666,
+            "upper": 0.01137383384773599,
+            "survivors": 2,
+            "level": 13
+          },
+          {
+            "turn": 3,
+            "handed": -1,
+            "lower": 0.01168232558035245,
+            "upper": 0.011682325580456407,
+            "survivors": 7,
+            "level": 13
+          },
+          {
+            "turn": 4,
+            "handed": -1,
+            "lower": 0.011373833847649745,
+            "upper": 0.011373833847769048,
+            "survivors": 4,
+            "level": 13
+          },
+          {
+            "turn": 5,
+            "handed": -1,
+            "lower": 0.007645071091772619,
+            "upper": 0.007645071091852933,
+            "survivors": 6,
+            "level": 13
+          }
+        ]
+      },
+      "classification": "converged_field_quotiented_to_both_endpoints",
+      "trial": "fraction_switched_075",
+      "switched_fraction": 0.75
+    },
+    "unaligned_midpoint_control": {
+      "status": "inconclusive_failure",
+      "iterations": 12,
+      "residual_history": [
+        0.0014936011937046328,
+        0.004622384706378269,
+        0.0018229148443665855,
+        0.0020658007118947927,
+        0.3038739386455679,
+        0.07095247195058307,
+        0.019412073257216667,
+        0.005319602520613698,
+        0.001445518902819104,
+        0.00043274278596244775,
+        9.14643722854519e-05,
+        5.472337417392059e-06
+      ],
+      "gmres_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "residual_3n": 1.7204095745237957e-08,
+      "residual_5n": 1.720409571748238e-08,
+      "independent_residual_3n": 1.720409573136017e-08,
+      "translation_gauge_residual": 3.2082436750638377e-14,
+      "failure_reason": null,
+      "checks": {
+        "signed_triad_amplitude": [
+          0.0008811102004598626,
+          0.06098839806778433,
+          0.06098839811784049
+        ],
+        "amplitude_magnitudes": [
+          0.001081085149284005,
+          0.06402156861192997,
+          0.06402156861193256
+        ],
+        "invariant_phase": 7.582599154210524e-05,
+        "rms": 0.1301586266450731,
+        "residual_3n": 1.7204095745237957e-08,
+        "residual_5n": 1.720409571748238e-08,
+        "residual_7n": 1.7204095703604594e-08
+      },
+      "original_5n_residual": 1.720409571748238e-08,
+      "original_7n_residual": 1.7204095703604594e-08,
+      "translation_gauge": 3.2082436750638377e-14,
+      "tight_stationary_and_gauged": false,
+      "classification": "failed_newton_diagnostic_only",
+      "trial": "unaligned_midpoint_control",
+      "switched_fraction": 0.5
+    }
+  },
+  "newton_step_limit": 12,
+  "distance_table": [
+    {
+      "trial": "aligned_midpoint",
+      "switched_fraction": 0.5,
+      "direct_to_positive": 2.0881251680681273e-13,
+      "direct_to_switched": 0.4370564435107883
+    },
+    {
+      "trial": "fraction_switched_025",
+      "switched_fraction": 0.25,
+      "direct_to_positive": 3.806997554336628e-14,
+      "direct_to_switched": 0.43705644351061906
+    },
+    {
+      "trial": "fraction_switched_075",
+      "switched_fraction": 0.75,
+      "direct_to_positive": 0.4281665004721819,
+      "direct_to_switched": 1.1302265242616186e-13
+    }
+  ],
+  "limits": [
+    "No arrays are persisted by this diagnostic.",
+    "Failed Newton attempts are diagnostics, not evidence of absence.",
+    "No branch-connection, continuum, completeness, calibration, or stability claim follows."
+  ],
+  "reproducible_cli": "python tools/bressloff_aligned_midpoint.py --repo-root . --input-dir Figure38-119/branch_angular --validated-report reports/bressloff-branch-angular.json --out reports/bressloff-aligned-midpoint.json --pause Figure38-123/PAUSE Figure38-124/PAUSE Figure38-125/PAUSE"
+}

@@ -1,0 +1,411 @@
+{
+  "format": "bressloff-translation-origin-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "complete fixed-field streamed decomposition",
+  "public_claim_level": "finite conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "n": 33,
+  "m": 96,
+  "mu": 0.9953930048807454,
+  "source": {
+    "path": "Figure38-121/gap_scan/corrected-n33-5n.npy",
+    "sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+    "shape": [
+      33,
+      33,
+      96
+    ]
+  },
+  "margin_comparison": {
+    "assumed_margin": 5e-12,
+    "interpretation": "diagnostic comparison only; margin not changed"
+  },
+  "basis": "raw translation columns G=Q R, projections use Q, raw norms use G",
+  "records": [
+    {
+      "response_grid": 99,
+      "translation_convention": "signed k; common i suppressed; T=Q",
+      "fourier_imag_guard": 2.2717298098893975e-17,
+      "translation_gram": [
+        [
+          14.084814489591947,
+          12.025094792283037
+        ],
+        [
+          12.025094792283037,
+          24.307787621002152
+        ]
+      ],
+      "signed_translation_block_H": [
+        [
+          -8.533762066726453e-11,
+          -7.357959194666756e-11
+        ],
+        [
+          -7.357959194666756e-11,
+          -3.7583459059671634e-11
+        ]
+      ],
+      "ordinary_translated_block_H": [
+        [
+          -8.533762066726453e-11,
+          -7.357959194666756e-11
+        ],
+        [
+          -7.357959194666756e-11,
+          -3.7583459059671634e-11
+        ]
+      ],
+      "block_eigenvalues": [
+        -1.3881731939021113e-10,
+        1.589623966327495e-11
+      ],
+      "projected_minus_DF": [
+        [
+          1.0739468919394482e-11,
+          8.755593122303542e-12
+        ],
+        [
+          8.755598835962213e-12,
+          8.293327007283924e-12
+        ]
+      ],
+      "projected_nonlinear_defect": [
+        [
+          -9.607711719913018e-11,
+          -8.233541674250627e-11
+        ],
+        [
+          -8.233495993371366e-11,
+          -4.587680025116628e-11
+        ]
+      ],
+      "projected_nonlinear_defect_spectral_norm": 1.570530947568865e-10,
+      "raw_generator_norms": [
+        3.752974085920651,
+        4.930292853472515
+      ],
+      "raw_H_generator_norms": [
+        2.398798504299651e-09,
+        2.595975560886817e-09
+      ],
+      "stationary_residual_derivative_norms": [
+        1.5311414810445447e-10,
+        2.5044662704356894e-10
+      ],
+      "nonlinear_sampling_defect_norms": [
+        8.297516376403231e-10,
+        1.1576625676794347e-09
+      ],
+      "minus_J_translation_norms": [
+        7.156680068868757e-10,
+        9.299705575464283e-10
+      ],
+      "decomposition_closure_norms": [
+        3.9237956836808976e-16,
+        4.0694295974201923e-16
+      ],
+      "projected_residual_out_of_translation_span": [
+        6.29162365998505e-10,
+        8.084157310384826e-10
+      ],
+      "projected_residual_out_of_translation_span_spectral_norm": 9.082221465354386e-10,
+      "H_imag_norms": [
+        8.282154198358812e-17,
+        5.575711198597617e-17
+      ]
+    },
+    {
+      "response_grid": 165,
+      "translation_convention": "signed k; common i suppressed; T=Q",
+      "fourier_imag_guard": 2.2717298098893975e-17,
+      "translation_gram": [
+        [
+          14.084814489591947,
+          12.025094792283037
+        ],
+        [
+          12.025094792283037,
+          24.307787621002152
+        ]
+      ],
+      "signed_translation_block_H": [
+        [
+          2.745289849424314e-13,
+          -1.8768534318922915e-14
+        ],
+        [
+          -1.8768534318922915e-14,
+          -1.0755982346886056e-13
+        ]
+      ],
+      "ordinary_translated_block_H": [
+        [
+          2.745289849424314e-13,
+          -1.8768534318922915e-14
+        ],
+        [
+          -1.8768534318922915e-14,
+          -1.0755982346886056e-13
+        ]
+      ],
+      "block_eigenvalues": [
+        -1.0847953637568649e-13,
+        2.7544869784925736e-13
+      ],
+      "projected_minus_DF": [
+        [
+          2.7460367384975226e-13,
+          -1.8533464546922768e-14
+        ],
+        [
+          -1.8539183062332013e-14,
+          -1.0754855896582106e-13
+        ]
+      ],
+      "projected_nonlinear_defect": [
+        [
+          -6.116489343624278e-17,
+          -4.642962632196381e-16
+        ],
+        [
+          -5.778842329202368e-18,
+          -1.0316832809028045e-17
+        ]
+      ],
+      "projected_nonlinear_defect_spectral_norm": 4.684365549347306e-16,
+      "raw_generator_norms": [
+        3.752974085920651,
+        4.930292853472515
+      ],
+      "raw_H_generator_norms": [
+        7.710553659430667e-12,
+        7.511204111835398e-12
+      ],
+      "stationary_residual_derivative_norms": [
+        2.3769957626753013e-12,
+        2.766201394552984e-12
+      ],
+      "nonlinear_sampling_defect_norms": [
+        6.156046882911797e-16,
+        1.0429592818594714e-15
+      ],
+      "minus_J_translation_norms": [
+        2.3769896408556098e-12,
+        2.7662076560144242e-12
+      ],
+      "decomposition_closure_norms": [
+        1.589036948531079e-16,
+        1.6631118164398415e-16
+      ],
+      "projected_residual_out_of_translation_span": [
+        2.0360096136397116e-12,
+        2.371708627024779e-12
+      ],
+      "projected_residual_out_of_translation_span_spectral_norm": 2.7816032486717217e-12,
+      "H_imag_norms": [
+        8.748144658992028e-17,
+        7.110562600521013e-17
+      ],
+      "direct_N33FourierOperator_H_action_error": [
+        2.395163194534358e-16,
+        6.255212930839016e-16
+      ]
+    },
+    {
+      "response_grid": 231,
+      "translation_convention": "signed k; common i suppressed; T=Q",
+      "fourier_imag_guard": 2.2717298098893975e-17,
+      "translation_gram": [
+        [
+          14.084814489591947,
+          12.025094792283037
+        ],
+        [
+          12.025094792283037,
+          24.307787621002152
+        ]
+      ],
+      "signed_translation_block_H": [
+        [
+          2.7458433960957346e-13,
+          -1.8766977376029004e-14
+        ],
+        [
+          -1.8766977376029004e-14,
+          -1.0752677751271824e-13
+        ]
+      ],
+      "ordinary_translated_block_H": [
+        [
+          2.7458433960957346e-13,
+          -1.8766977376029004e-14
+        ],
+        [
+          -1.8766977376029004e-14,
+          -1.0752677751271824e-13
+        ]
+      ],
+      "block_eigenvalues": [
+        -1.0844628477248523e-13,
+        2.7550384686934043e-13
+      ],
+      "projected_minus_DF": [
+        [
+          2.7463940425916164e-13,
+          -1.853101516428429e-14
+        ],
+        [
+          -1.853422271638496e-14,
+          -1.0751014263337019e-13
+        ]
+      ],
+      "projected_nonlinear_defect": [
+        [
+          -5.55172062641296e-17,
+          -4.664731365155901e-16
+        ],
+        [
+          -6.990208535382109e-18,
+          -6.385380325382555e-18
+        ]
+      ],
+      "projected_nonlinear_defect_spectral_norm": 4.698198786307617e-16,
+      "raw_generator_norms": [
+        3.752974085920651,
+        4.930292853472515
+      ],
+      "raw_H_generator_norms": [
+        7.71058777920114e-12,
+        7.511199167597312e-12
+      ],
+      "stationary_residual_derivative_norms": [
+        2.3770073223136323e-12,
+        2.766209648807114e-12
+      ],
+      "nonlinear_sampling_defect_norms": [
+        6.459334605430711e-16,
+        1.1160163270806126e-15
+      ],
+      "minus_J_translation_norms": [
+        2.3769994009546724e-12,
+        2.7662035513995893e-12
+      ],
+      "decomposition_closure_norms": [
+        1.6187937849331355e-16,
+        1.7125385632498605e-16
+      ],
+      "projected_residual_out_of_translation_span": [
+        2.0360113352463508e-12,
+        2.37170712725853e-12
+      ],
+      "projected_residual_out_of_translation_span_spectral_norm": 2.781604999260039e-12,
+      "H_imag_norms": [
+        9.345215768200834e-17,
+        6.729735451982883e-17
+      ]
+    },
+    {
+      "response_grid": 297,
+      "translation_convention": "signed k; common i suppressed; T=Q",
+      "fourier_imag_guard": 2.2717298098893975e-17,
+      "translation_gram": [
+        [
+          14.084814489591947,
+          12.025094792283037
+        ],
+        [
+          12.025094792283037,
+          24.307787621002152
+        ]
+      ],
+      "signed_translation_block_H": [
+        [
+          2.7465629378516284e-13,
+          -1.8768330569404796e-14
+        ],
+        [
+          -1.8768330569404796e-14,
+          -1.0745704524552685e-13
+        ]
+      ],
+      "ordinary_translated_block_H": [
+        [
+          2.7465629378516284e-13,
+          -1.8768330569404796e-14
+        ],
+        [
+          -1.8768330569404796e-14,
+          -1.0745704524552685e-13
+        ]
+      ],
+      "block_eigenvalues": [
+        -1.0837667947274851e-13,
+        2.755759280123845e-13
+      ],
+      "projected_minus_DF": [
+        [
+          2.7470331609429876e-13,
+          -1.8531862522787077e-14
+        ],
+        [
+          -1.8538874454897496e-14,
+          -1.074325250376606e-13
+        ]
+      ],
+      "projected_nonlinear_defect": [
+        [
+          -4.6983849277835803e-17,
+          -4.647053240757745e-16
+        ],
+        [
+          -4.8804679817396995e-18,
+          -1.1826027306749157e-17
+        ]
+      ],
+      "projected_nonlinear_defect_spectral_norm": 4.672352331314581e-16,
+      "raw_generator_norms": [
+        3.752974085920651,
+        4.930292853472515
+      ],
+      "raw_H_generator_norms": [
+        7.710625092125787e-12,
+        7.511229631834919e-12
+      ],
+      "stationary_residual_derivative_norms": [
+        2.37702722784498e-12,
+        2.766210682505121e-12
+      ],
+      "nonlinear_sampling_defect_norms": [
+        5.768237258317229e-16,
+        9.964191451437572e-16
+      ],
+      "minus_J_translation_norms": [
+        2.377008970063479e-12,
+        2.766201990817922e-12
+      ],
+      "decomposition_closure_norms": [
+        1.6628833527202492e-16,
+        1.8291443724827364e-16
+      ],
+      "projected_residual_out_of_translation_span": [
+        2.0360116497722407e-12,
+        2.3717083624229996e-12
+      ],
+      "projected_residual_out_of_translation_span_spectral_norm": 2.7816050452246187e-12,
+      "H_imag_norms": [
+        1.0113975320664708e-16,
+        6.165604017696764e-17
+      ]
+    }
+  ],
+  "limits": [
+    "Same N33/M96 stationary field at every response grid; no new stationary solve.",
+    "Ordinary H blocks and residual decompositions are not eigenvalue sign proofs.",
+    "No continuum or global stability claim."
+  ],
+  "reproducible_cli": "python tools/bressloff_translation_origin.py --source Figure38-121/gap_scan/corrected-n33-5n.npy --work Figure38-125/translation_origin --repo-tools tools --out reports/bressloff-translation-origin.json"
+}

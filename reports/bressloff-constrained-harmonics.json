@@ -1,0 +1,604 @@
+{
+  "format": "bressloff-constrained-harmonics-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "public_claim_level": "measured endpoint and constrained-path diagnostic",
+  "rights_status": "generated numerical summary only",
+  "implementation_status": "portable NumPy replay; no constrained solve",
+  "calibration": {
+    "critical_kernel": "finite difference of Gaussians",
+    "orientation_count": 48,
+    "critical_q": 1.0036017573926368,
+    "x_definition": "Re(c)/sqrt(M), c=<v,z_(1,0)>",
+    "wave_definition": "2 Re(c exp(2 pi i x/n) v)",
+    "normalization": "unit-norm v; Parseval spatial FFT; conjugate pair included",
+    "critical_vector_definition": "bressloff_emergence.setup/star"
+  },
+  "branch_flag": false,
+  "stability_flag": false,
+  "branch_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "calibration_claim_allowed": false,
+  "reproducible_cli": "python tools/bressloff_constrained_harmonics.py --root <visualizations-parent> --output reports/bressloff-constrained-harmonics.json",
+  "input_scope": [
+    "Figure38-connection/forward-45-8.npy",
+    "Figure38-connection/forward-99-8.npy",
+    "Figure38-125/constrained_path/small-x-step-01.npy",
+    "Figure38-125/constrained_path/small-x-step-02.npy",
+    "Figure38-125/constrained_path/small-x-step-03.npy",
+    "Figure38-125/constrained_path/small-x-step-04.npy",
+    "Figure38-125/constrained_response/projected-99.npy"
+  ],
+  "critical_vector_norm": 1.0,
+  "rows": [
+    {
+      "path": "Figure38-connection/forward-45-8.npy",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "sha256": "af71a8148a555bd56afdac284a2f36f3aa0d949ea7c5a30f9fa699d7629ceb17",
+      "x": 0.0025139643775081654,
+      "critical_coefficient": {
+        "real": 0.01741725612104963,
+        "imag": -3.140779778509313e-20
+      },
+      "critical_projection_fraction": 0.9628403796773753,
+      "perpendicular_fraction_of_10": 0.037159620322624515,
+      "projected_wave_rms": 0.003555282517994883,
+      "perpendicular_wave_rms": 0.0006984456286512405,
+      "whole_wave_rms": 0.003623238893440793,
+      "projected_wave_energy_fraction": 0.00011141550914785673,
+      "perpendicular_wave_energy_fraction": 4.299942238996584e-06,
+      "whole_wave_energy_fraction": 0.00011571545138685332,
+      "wave_energy_fraction": 0.00011571545138685332,
+      "distance_to_wave_absent_relative_l2": 0.010757111665630942,
+      "perpendicular_spectrum_folded": [
+        3.648847579698844e-05,
+        0.0007757033374781432,
+        0.998100595478682,
+        0.001047392155079167,
+        3.947446435375814e-05,
+        3.3852967843602064e-07,
+        7.443032712834814e-09,
+        3.01663579894139e-11,
+        8.497308255993271e-11,
+        6.419296157366277e-13,
+        2.5495306572378167e-15,
+        3.8861112848795925e-14,
+        4.821953022317272e-14,
+        1.2253351955049738e-14,
+        5.985510954686361e-15,
+        5.542544791251866e-15,
+        3.666765916282346e-15,
+        1.8271491905623133e-16,
+        3.6287527089406775e-17,
+        7.017621381265851e-19,
+        2.810627574812555e-18,
+        7.998445219526849e-18,
+        5.005217517416183e-18,
+        1.4730742673798556e-17,
+        2.623935525378768e-19
+      ],
+      "translation_invariant_projection_norm": 0.01741725612104963,
+      "translation_phase_samples": [
+        {
+          "shift": 0,
+          "projection_norm": 0.01741725612104963
+        },
+        {
+          "shift": 1,
+          "projection_norm": 0.01741725612104963
+        },
+        {
+          "shift": 15,
+          "projection_norm": 0.01741725612104963
+        }
+      ],
+      "parseval_error": 5.421010862427522e-20,
+      "conjugate_pair_checked": true,
+      "translation_check": {
+        "shift": 1,
+        "projection_norm_error": 0.0,
+        "phase_predicted_norm": 0.01741725612104963
+      }
+    },
+    {
+      "path": "Figure38-connection/forward-99-8.npy",
+      "shape": [
+        99,
+        99,
+        48
+      ],
+      "dtype": "float64",
+      "sha256": "aa102bb0cfc09daa56da4249d367b0e9d48675a66ad5e050e9b4f68e949804b2",
+      "x": 0.0025096987815810485,
+      "critical_coefficient": {
+        "real": 0.017387703205568327,
+        "imag": -4.053654309247511e-19
+      },
+      "critical_projection_fraction": 0.9627148696235597,
+      "perpendicular_fraction_of_10": 0.03728513037644027,
+      "projected_wave_rms": 0.00354925005438315,
+      "perpendicular_wave_rms": 0.0006984825983697208,
+      "whole_wave_rms": 0.0036173268982446294,
+      "projected_wave_energy_fraction": 0.00011103638809668016,
+      "perpendicular_wave_energy_fraction": 4.300345135764407e-06,
+      "whole_wave_energy_fraction": 0.00011533673323244458,
+      "wave_energy_fraction": 0.00011533673323244458,
+      "distance_to_wave_absent_relative_l2": 0.010739494086429052,
+      "perpendicular_spectrum_folded": [
+        3.63858300181237e-05,
+        0.0007756454457511212,
+        0.9981022180850659,
+        0.0010459192995613358,
+        3.948651947191793e-05,
+        3.372590235581718e-07,
+        7.44425288061591e-09,
+        3.0860541941757974e-11,
+        8.52285144563733e-11,
+        6.489855004316118e-13,
+        2.441054071716763e-15,
+        3.886160640368075e-14,
+        4.816078908115059e-14,
+        1.2228568327336502e-14,
+        5.961662982932686e-15,
+        5.530633703225842e-15,
+        3.65911389650264e-15,
+        1.8279850743996789e-16,
+        3.6400864010670306e-17,
+        6.775340750129188e-19,
+        2.8204447266026723e-18,
+        7.983726573240337e-18,
+        5.042556766490134e-18,
+        1.4755749211838216e-17,
+        2.5685385714971195e-19
+      ],
+      "translation_invariant_projection_norm": 0.017387703205568327,
+      "translation_phase_samples": [
+        {
+          "shift": 0,
+          "projection_norm": 0.017387703205568327
+        },
+        {
+          "shift": 1,
+          "projection_norm": 0.017387703205568327
+        },
+        {
+          "shift": 33,
+          "projection_norm": 0.017387703205568327
+        }
+      ],
+      "parseval_error": 0.0,
+      "conjugate_pair_checked": true,
+      "translation_check": {
+        "shift": 1,
+        "projection_norm_error": 3.469446951953614e-18,
+        "phase_predicted_norm": 0.017387703205568327
+      }
+    },
+    {
+      "path": "Figure38-125/constrained_path/small-x-step-01.npy",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "sha256": "ab9fadd84993eb5456ccad4800cea62d381c93cd457e3ccb3e19a076dea4e9d5",
+      "x": 0.0018854732831311309,
+      "critical_coefficient": {
+        "real": 0.01306294209078727,
+        "imag": -3.171358819464515e-19
+      },
+      "critical_projection_fraction": 0.9357377543258247,
+      "perpendicular_fraction_of_10": 0.06426224567417535,
+      "projected_wave_rms": 0.0026664618884961718,
+      "perpendicular_wave_rms": 0.0006987732216199495,
+      "whole_wave_rms": 0.0027565019532109335,
+      "projected_wave_energy_fraction": 6.267138367097875e-05,
+      "perpendicular_wave_energy_fraction": 4.303987773910629e-06,
+      "whole_wave_energy_fraction": 6.697537144488937e-05,
+      "wave_energy_fraction": 6.697537144488937e-05,
+      "distance_to_wave_absent_relative_l2": 0.008183848205147098,
+      "perpendicular_spectrum_folded": [
+        2.5847745968399927e-05,
+        0.0007740279612263385,
+        0.9983271618064139,
+        0.00083130448301225,
+        4.1480308678466444e-05,
+        1.6947053204009165e-07,
+        7.870499186167855e-09,
+        2.213123813189478e-10,
+        1.3019709066003265e-10,
+        2.0462033541363936e-12,
+        3.421711483089396e-15,
+        5.462280146482955e-14,
+        3.7574467911704485e-14,
+        7.808111645376729e-15,
+        3.1446999731014607e-15,
+        4.418895874506275e-15,
+        2.515806459440251e-15,
+        1.2301351831653423e-16,
+        5.582354050106292e-17,
+        3.0525302475758975e-18,
+        1.447275824361102e-18,
+        9.128814727379089e-18,
+        5.570466234284752e-18,
+        8.656482772786944e-18,
+        7.901234062461616e-21
+      ],
+      "translation_invariant_projection_norm": 0.01306294209078727,
+      "translation_phase_samples": [
+        {
+          "shift": 0,
+          "projection_norm": 0.01306294209078727
+        },
+        {
+          "shift": 1,
+          "projection_norm": 0.013062942090787271
+        },
+        {
+          "shift": 15,
+          "projection_norm": 0.01306294209078727
+        }
+      ],
+      "parseval_error": 0.0,
+      "conjugate_pair_checked": true,
+      "translation_check": {
+        "shift": 1,
+        "projection_norm_error": 0.0,
+        "phase_predicted_norm": 0.01306294209078727
+      }
+    },
+    {
+      "path": "Figure38-125/constrained_path/small-x-step-02.npy",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "sha256": "ddd254dc428df27545121bd84e887390118c9a765f48b6080540c77f59128c64",
+      "x": 0.0012569821887540866,
+      "critical_coefficient": {
+        "real": 0.008708628060524842,
+        "imag": -1.5920840369159943e-19
+      },
+      "critical_projection_fraction": 0.8660551944487307,
+      "perpendicular_fraction_of_10": 0.13394480555126909,
+      "projected_wave_rms": 0.0017776412589974467,
+      "perpendicular_wave_rms": 0.0006990919065576915,
+      "whole_wave_rms": 0.0019101669925701513,
+      "projected_wave_energy_fraction": 2.7854020536973433e-05,
+      "perpendicular_wave_energy_fraction": 4.307925624787448e-06,
+      "whole_wave_energy_fraction": 3.216194616176089e-05,
+      "wave_energy_fraction": 3.216194616176089e-05,
+      "distance_to_wave_absent_relative_l2": 0.0056711503384904985,
+      "perpendicular_spectrum_folded": [
+        1.702846010973278e-05,
+        0.0007723380007324962,
+        0.9985268146823022,
+        0.0006402272238387681,
+        4.352421745195925e-05,
+        5.8338661213369186e-08,
+        8.299121193768949e-09,
+        5.884855122714738e-10,
+        1.8491426339994112e-10,
+        4.242487369777916e-12,
+        2.7954616318316425e-14,
+        7.332116021712275e-14,
+        2.825306809982487e-14,
+        4.354057882198356e-15,
+        1.207958885520501e-15,
+        3.4189607557998384e-15,
+        1.5785688869743935e-15,
+        7.46530914559203e-17,
+        7.975613810531494e-17,
+        7.080847880269528e-18,
+        5.216015937224728e-19,
+        1.028592458716962e-17,
+        6.12980610533093e-18,
+        4.1605706944524095e-18,
+        1.1429474163458676e-19
+      ],
+      "translation_invariant_projection_norm": 0.008708628060524842,
+      "translation_phase_samples": [
+        {
+          "shift": 0,
+          "projection_norm": 0.008708628060524842
+        },
+        {
+          "shift": 1,
+          "projection_norm": 0.008708628060524842
+        },
+        {
+          "shift": 15,
+          "projection_norm": 0.008708628060524842
+        }
+      ],
+      "parseval_error": 2.710505431213761e-20,
+      "conjugate_pair_checked": true,
+      "translation_check": {
+        "shift": 1,
+        "projection_norm_error": 0.0,
+        "phase_predicted_norm": 0.008708628060524842
+      }
+    },
+    {
+      "path": "Figure38-125/constrained_path/small-x-step-03.npy",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "sha256": "65d530f8a96a2b0767afd39cddeb6671326efba5dcadc771e044bd859bf6c2b0",
+      "x": 0.0006284910943770435,
+      "critical_coefficient": {
+        "real": 0.0043543140302624225,
+        "imag": -8.48140760781057e-20
+      },
+      "critical_projection_fraction": 0.6175918985213377,
+      "perpendicular_fraction_of_10": 0.38240810147866244,
+      "projected_wave_rms": 0.0008888206294987238,
+      "perpendicular_wave_rms": 0.0006994020050954046,
+      "whole_wave_rms": 0.0011310018904290035,
+      "projected_wave_energy_fraction": 6.9635234966248715e-06,
+      "perpendicular_wave_energy_fraction": 4.311759604233816e-06,
+      "whole_wave_energy_fraction": 1.1275283100858687e-05,
+      "wave_energy_fraction": 1.1275283100858687e-05,
+      "distance_to_wave_absent_relative_l2": 0.003357868833182542,
+      "perpendicular_spectrum_folded": [
+        1.0036871166942157e-05,
+        0.0007706355562814269,
+        0.9986995631994334,
+        0.0004741433385569123,
+        4.56058134427174e-05,
+        5.104919213121331e-09,
+        8.728257346127976e-09,
+        1.1314649912272093e-09,
+        2.4905099001380874e-10,
+        7.2290297568176365e-12,
+        7.591139734024898e-14,
+        9.498102959817808e-14,
+        2.0250675130089134e-14,
+        1.8992007815943254e-15,
+        1.8023395241761462e-16,
+        2.5455755977787884e-15,
+        8.577941641280236e-16,
+        3.810740862070666e-17,
+        1.0807609929725598e-16,
+        1.2792307016949797e-17,
+        5.636888289694485e-20,
+        1.1480661790385185e-17,
+        6.690880593383048e-18,
+        1.284253840895193e-18,
+        5.887423319897662e-19
+      ],
+      "translation_invariant_projection_norm": 0.0043543140302624225,
+      "translation_phase_samples": [
+        {
+          "shift": 0,
+          "projection_norm": 0.0043543140302624225
+        },
+        {
+          "shift": 1,
+          "projection_norm": 0.004354314030262423
+        },
+        {
+          "shift": 15,
+          "projection_norm": 0.0043543140302624225
+        }
+      ],
+      "parseval_error": 0.0,
+      "conjugate_pair_checked": true,
+      "translation_check": {
+        "shift": 1,
+        "projection_norm_error": 8.673617379884035e-19,
+        "phase_predicted_norm": 0.0043543140302624225
+      }
+    },
+    {
+      "path": "Figure38-125/constrained_path/small-x-step-04.npy",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "sha256": "d3e31cbf20a81f36bbf7f42f6e033179fdbce7ab97beb8a08293e69d6bf70135",
+      "x": -2.143849803317465e-18,
+      "critical_coefficient": {
+        "real": -1.4853027132569576e-17,
+        "imag": 1.9775375413504373e-20
+      },
+      "critical_projection_fraction": 1.8775476652883454e-29,
+      "perpendicular_fraction_of_10": 1.0,
+      "projected_wave_rms": 3.0318641547344043e-18,
+      "perpendicular_wave_rms": 0.0006997038327409266,
+      "whole_wave_rms": 0.0006997038327409266,
+      "projected_wave_energy_fraction": 8.102544674069302e-35,
+      "perpendicular_wave_energy_fraction": 4.315493461959567e-06,
+      "whole_wave_energy_fraction": 4.315493461959567e-06,
+      "wave_energy_fraction": 4.315493461959567e-06,
+      "distance_to_wave_absent_relative_l2": 0.002077376581643195,
+      "perpendicular_spectrum_folded": [
+        4.878705577290595e-06,
+        0.0007689219056253064,
+        0.9988454263742661,
+        0.0003330271960099384,
+        4.77247614846582e-05,
+        9.716009201298995e-09,
+        9.157306913253638e-09,
+        1.8499101750511923e-09,
+        3.2252485480336713e-10,
+        1.1002348948571032e-11,
+        1.469778445027544e-13,
+        1.195884252280456e-13,
+        1.3566759774082791e-14,
+        4.480333301960084e-16,
+        6.223985767800456e-17,
+        1.8006788194158076e-15,
+        3.5504750116938224e-16,
+        1.3680144473099962e-17,
+        1.4071186239564197e-16,
+        2.0173542992292028e-17,
+        6.150617782851604e-20,
+        1.2728455352334413e-17,
+        7.263771488561551e-18,
+        5.072295729922802e-20,
+        1.4337705131132805e-18
+      ],
+      "translation_invariant_projection_norm": 1.485304029706783e-17,
+      "translation_phase_samples": [
+        {
+          "shift": 0,
+          "projection_norm": 1.485304029706783e-17
+        },
+        {
+          "shift": 1,
+          "projection_norm": 1.485304029706783e-17
+        },
+        {
+          "shift": 15,
+          "projection_norm": 1.4853040297067827e-17
+        }
+      ],
+      "parseval_error": 0.0,
+      "conjugate_pair_checked": true,
+      "translation_check": {
+        "shift": 1,
+        "projection_norm_error": 4.8151041554176e-20,
+        "phase_predicted_norm": 1.485304029706783e-17
+      }
+    },
+    {
+      "path": "Figure38-125/constrained_response/projected-99.npy",
+      "shape": [
+        99,
+        99,
+        48
+      ],
+      "dtype": "float64",
+      "sha256": "0b3a2576d5482f2791e23b5f1f0462374e9989d973f797c584bf3c21da1aa93f",
+      "x": -1.508255606226774e-18,
+      "critical_coefficient": {
+        "real": -1.0449501363141481e-17,
+        "imag": 6.384725547494412e-20
+      },
+      "critical_projection_fraction": 9.292344513725183e-30,
+      "perpendicular_fraction_of_10": 1.0,
+      "projected_wave_rms": 2.133035349081282e-18,
+      "perpendicular_wave_rms": 0.0006997379064016834,
+      "whole_wave_rms": 0.0006997379064016834,
+      "projected_wave_energy_fraction": 4.010446545605556e-35,
+      "perpendicular_wave_energy_fraction": 4.315860803139571e-06,
+      "whole_wave_energy_fraction": 4.315860803139571e-06,
+      "wave_energy_fraction": 4.315860803139571e-06,
+      "distance_to_wave_absent_relative_l2": 0.0020774649944438465,
+      "perpendicular_spectrum_folded": [
+        4.870668567404144e-06,
+        0.0007689194652486083,
+        0.9988454396872186,
+        0.000333025822743181,
+        4.772329740616278e-05,
+        9.719337963440975e-09,
+        9.155753080007665e-09,
+        1.8499367182034168e-09,
+        3.2250372575529393e-10,
+        1.1001418131994889e-11,
+        1.4687031702783098e-13,
+        1.1958357218041973e-13,
+        1.3562861457796232e-14,
+        4.476932397813383e-16,
+        6.231050027474649e-17,
+        1.8009131640635004e-15,
+        3.5555470355787733e-16,
+        1.3742107956711507e-17,
+        1.4076347802913916e-16,
+        2.022510383899609e-17,
+        6.250922018319105e-20,
+        1.2747604223962718e-17,
+        7.278179555459888e-18,
+        5.093763954381226e-20,
+        1.4367827952138593e-18
+      ],
+      "translation_invariant_projection_norm": 1.0449696417137072e-17,
+      "translation_phase_samples": [
+        {
+          "shift": 0,
+          "projection_norm": 1.0449696417137072e-17
+        },
+        {
+          "shift": 1,
+          "projection_norm": 1.0449696417137074e-17
+        },
+        {
+          "shift": 33,
+          "projection_norm": 1.044969641713707e-17
+        }
+      ],
+      "parseval_error": 0.0,
+      "conjugate_pair_checked": true,
+      "translation_check": {
+        "shift": 1,
+        "projection_norm_error": 6.595719978511218e-20,
+        "phase_predicted_norm": 1.0449696417137072e-17
+      }
+    }
+  ],
+  "perpendicular_comparisons": {
+    "n45_constrained_to_unforced": [
+      {
+        "overlap": 0.9999932729603824,
+        "relative_difference_denominator_b": 0.003698699788571024
+      },
+      {
+        "overlap": 0.9999731028168464,
+        "relative_difference_denominator_b": 0.007395967762085321
+      },
+      {
+        "overlap": 0.9999395093880435,
+        "relative_difference_denominator_b": 0.011091521306238451
+      },
+      {
+        "overlap": 0.9998925171346162,
+        "relative_difference_denominator_b": 0.014785064893859903
+      }
+    ],
+    "n99_projected_to_unforced": {
+      "overlap": 0.9998928936190976,
+      "relative_difference_denominator_b": 0.01475898526781734
+    },
+    "unforced_endpoints_n45_to_n99_denominator_n99": {
+      "overlap": 0.9999999770133905,
+      "relative_difference_denominator_b": 0.00022084434437993268
+    },
+    "constrained_endpoints_n45_to_n99_denominator_n99": {
+      "overlap": 0.9999999996229607,
+      "relative_difference_denominator_b": 5.5903790424272275e-05
+    }
+  },
+  "assertions": {
+    "path_x_strictly_decreases": true,
+    "endpoint_x_zero": true,
+    "expected_x_fractions": [
+      0.75,
+      0.5,
+      0.25,
+      0.0
+    ],
+    "all_inputs_sha256": {
+      "Figure38-connection/forward-45-8.npy": "af71a8148a555bd56afdac284a2f36f3aa0d949ea7c5a30f9fa699d7629ceb17",
+      "Figure38-connection/forward-99-8.npy": "aa102bb0cfc09daa56da4249d367b0e9d48675a66ad5e050e9b4f68e949804b2",
+      "Figure38-125/constrained_path/small-x-step-01.npy": "ab9fadd84993eb5456ccad4800cea62d381c93cd457e3ccb3e19a076dea4e9d5",
+      "Figure38-125/constrained_path/small-x-step-02.npy": "ddd254dc428df27545121bd84e887390118c9a765f48b6080540c77f59128c64",
+      "Figure38-125/constrained_path/small-x-step-03.npy": "65d530f8a96a2b0767afd39cddeb6671326efba5dcadc771e044bd859bf6c2b0",
+      "Figure38-125/constrained_path/small-x-step-04.npy": "d3e31cbf20a81f36bbf7f42f6e033179fdbce7ab97beb8a08293e69d6bf70135",
+      "Figure38-125/constrained_response/projected-99.npy": "0b3a2576d5482f2791e23b5f1f0462374e9989d973f797c584bf3c21da1aa93f"
+    }
+  }
+}

@@ -1,6 +1,18 @@
 # Bressloff V1 Form Constants Lab
 
-The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_123.md) identify
+The [latest Figure 38 results](docs/BRESSLOFF_FIGURE38_125.md) follow
+a stationary pattern from 1.032% to 1.270173% above onset. A numerical
+contraction test supports a continuous segment on a fixed grid, conditional
+on the estimated bounds. Its connection to the figure at 10% remains open.
+
+The [1.24 results](docs/BRESSLOFF_FIGURE38_124.md) check the growth of
+shape perturbations, refine the long-wavelength damping estimates and
+compare stationary fields at 459 and 495 sites per axis. At one fixed
+shift the two tracked decay rates changed by 0.0363% and 0.0484%.
+Both changes fall below 0.1% for this step. The remaining distance
+to the continuum limit is unknown.
+
+The [1.23 results](docs/BRESSLOFF_FIGURE38_123.md) identify
 a growing shape perturbation at 10% above onset on the large-X arm.
 On a different solution, they test long-wavelength damping on a third
 grid and separate angular from spatial changes in two decay rates.

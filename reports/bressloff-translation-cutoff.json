@@ -1,0 +1,319 @@
+{
+  "format": "bressloff-translation-cutoff-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "finite N21/N27/N33 M96 retained-window geometry diagnostic",
+  "public_claim_level": "conditional finite-grid diagnostic; no minimality claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "eigenvalue_claim": false,
+  "continuum_inference": false,
+  "reproducible_cli": "python tools/bressloff_translation_cutoff.py --out reports/bressloff-translation-cutoff.json",
+  "status": "verified_geometry_only",
+  "angular_padding_clearance": {
+    "enumerated_grids": [
+      21,
+      27,
+      33
+    ],
+    "minimum_abs_radius_minus_cutoff": 0.03601757392636884,
+    "minimum_witness": {
+      "n": 21,
+      "i": 0,
+      "j": 10,
+      "radius": 10.036017573926369,
+      "clearance": 0.03601757392636884
+    },
+    "shift_radius_loss_upper": 4.5478775895590053e-05,
+    "clearance_after_shift_disk": 0.03597209515047325,
+    "angular_width_upper": 2.9722064853571646,
+    "less_than_pi": true,
+    "single_periodic_copy_guaranteed": true,
+    "argument": "width <= 2*(asin(10/(10+clearance_after_shift_disk))+1e-12) < pi; hence no duplicated periodic copy"
+  },
+  "rows": [
+    {
+      "format": "bressloff-translation-cutoff-v1",
+      "model_family": "bressloff_orientation_hypercolumn",
+      "source_key": "bressloff-2001",
+      "implementation_status": "finite N33/M96 retained-window geometry diagnostic",
+      "public_claim_level": "conditional finite-grid diagnostic; no minimality claim",
+      "rights_status": "generated summary metrics only",
+      "calibration_claim_allowed": false,
+      "stability_claim_allowed": false,
+      "eigenvalue_claim": false,
+      "continuum_inference": false,
+      "n": 33,
+      "m": 96,
+      "q": 1.0036017573926368,
+      "cutoff": 10.0,
+      "shift_disk_radius": 3.7e-05,
+      "schedule_nodes": 297,
+      "chunk_points": 64,
+      "witness": {
+        "distance": 1.2473053420632067e-06,
+        "i": 14,
+        "j": -2,
+        "channel": 0,
+        "node": 37,
+        "projection": 10.000001436804508,
+        "radius": 15.15405421452234,
+        "angle": -0.9650855464051775,
+        "du": [
+          0.5713971990480622,
+          -1.0002203250658188
+        ],
+        "du_norm": 1.151926845661105,
+        "nodes": 297,
+        "unpad_distance_formula": "abs(abs(projection)-10)/norm(du); du is the lattice-shift projection derivative"
+      },
+      "bracket": {
+        "direction": [
+          -0.496036012356436,
+          0.8683019488896278
+        ],
+        "crossing_shift": [
+          -6.187083680679135e-07,
+          1.083037659373926e-06
+        ],
+        "half_width_fraction": 0.1,
+        "before": {
+          "shift": [
+            -5.568375312611221e-07,
+            9.747338934365334e-07
+          ],
+          "retained_node_memberships": 20862060,
+          "full_copy_points": 361,
+          "witness_retained": false,
+          "inversion_interval_mismatch": 0
+        },
+        "after": {
+          "shift": [
+            -6.805792048747049e-07,
+            1.1913414253113187e-06
+          ],
+          "retained_node_memberships": 20862062,
+          "full_copy_points": 361,
+          "witness_retained": true,
+          "inversion_interval_mismatch": 0
+        },
+        "membership_changed": true,
+        "global_retained_count_changed": true
+      },
+      "inversion_pair": {
+        "tested_at": [
+          -6.805792048747049e-07,
+          1.1913414253113187e-06
+        ],
+        "exact_interval_mismatch_count": 0,
+        "retained_count": 20862062,
+        "pair_check_passed": true
+      },
+      "angular_padding": {
+        "rule": "searchsorted bounds padded by +/-1e-12 radians",
+        "estimated_shift_scale": 9.884474558622349e-12,
+        "separate_from_unpadded_distance": true
+      },
+      "tail_scale": {
+        "omitted_per_channel_conservative_bound": 3.857499695927836e-23,
+        "retained_symbol_absolute_bound": 0.2,
+        "kernel_at_cutoff": 1.9287498479639178e-22,
+        "note": "The omitted bound is the full 2-unit quadrature mass times 0.1 exp(-50); it is not a spectral error bound."
+      },
+      "scope": [
+        "N33/M96 production membership only",
+        "same-direction local bracket",
+        "un-padded distance is floating-point geometry, not rigorous minimality"
+      ]
+    },
+    {
+      "format": "bressloff-translation-cutoff-v1",
+      "model_family": "bressloff_orientation_hypercolumn",
+      "source_key": "bressloff-2001",
+      "implementation_status": "finite N21/M96 retained-window geometry diagnostic",
+      "public_claim_level": "conditional finite-grid diagnostic; no minimality claim",
+      "rights_status": "generated summary metrics only",
+      "calibration_claim_allowed": false,
+      "stability_claim_allowed": false,
+      "eigenvalue_claim": false,
+      "continuum_inference": false,
+      "n": 21,
+      "m": 96,
+      "q": 1.0036017573926368,
+      "cutoff": 10.0,
+      "shift_disk_radius": 3.7e-05,
+      "schedule_nodes": 188,
+      "chunk_points": 64,
+      "witness": {
+        "distance": 1.2496336655267406e-05,
+        "i": 10,
+        "j": 0,
+        "channel": 73,
+        "node": 135,
+        "projection": -9.999985593971374,
+        "radius": 10.036017573926369,
+        "angle": 3.0568292520435856,
+        "du": [
+          -0.9999985593971372,
+          0.5735827458029146
+        ],
+        "du_norm": 1.1528201442892818,
+        "nodes": 188,
+        "unpad_distance_formula": "abs(abs(projection)-10)/norm(du); du is the lattice-shift projection derivative"
+      },
+      "bracket": {
+        "direction": [
+          0.867436750087014,
+          -0.49754746969357533
+        ],
+        "crossing_shift": [
+          1.0839781656238387e-05,
+          -6.217520683267374e-06
+        ],
+        "half_width_fraction": 0.1,
+        "before": {
+          "shift": [
+            9.755803490614548e-06,
+            -5.5957686149406374e-06
+          ],
+          "retained_node_memberships": 7269820,
+          "full_copy_points": 337,
+          "witness_retained": true,
+          "inversion_interval_mismatch": 0
+        },
+        "after": {
+          "shift": [
+            1.1923759821862227e-05,
+            -6.839272751594112e-06
+          ],
+          "retained_node_memberships": 7269818,
+          "full_copy_points": 337,
+          "witness_retained": false,
+          "inversion_interval_mismatch": 0
+        },
+        "membership_changed": true,
+        "global_retained_count_changed": true
+      },
+      "inversion_pair": {
+        "tested_at": [
+          1.1923759821862227e-05,
+          -6.839272751594112e-06
+        ],
+        "exact_interval_mismatch_count": 0,
+        "retained_count": 7269818,
+        "pair_check_passed": true
+      },
+      "angular_padding": {
+        "rule": "searchsorted bounds padded by +/-1e-12 radians",
+        "estimated_shift_scale": 7.368878119431398e-13,
+        "separate_from_unpadded_distance": true
+      },
+      "tail_scale": {
+        "omitted_per_channel_conservative_bound": 3.857499695927836e-23,
+        "retained_symbol_absolute_bound": 0.2,
+        "kernel_at_cutoff": 1.9287498479639178e-22,
+        "note": "The omitted bound is the full 2-unit quadrature mass times 0.1 exp(-50); it is not a spectral error bound."
+      },
+      "scope": [
+        "N21/M96 production membership only",
+        "same-direction local bracket",
+        "un-padded distance is floating-point geometry, not rigorous minimality"
+      ]
+    },
+    {
+      "format": "bressloff-translation-cutoff-v1",
+      "model_family": "bressloff_orientation_hypercolumn",
+      "source_key": "bressloff-2001",
+      "implementation_status": "finite N27/M96 retained-window geometry diagnostic",
+      "public_claim_level": "conditional finite-grid diagnostic; no minimality claim",
+      "rights_status": "generated summary metrics only",
+      "calibration_claim_allowed": false,
+      "stability_claim_allowed": false,
+      "eigenvalue_claim": false,
+      "continuum_inference": false,
+      "n": 27,
+      "m": 96,
+      "q": 1.0036017573926368,
+      "cutoff": 10.0,
+      "shift_disk_radius": 3.7e-05,
+      "schedule_nodes": 242,
+      "chunk_points": 64,
+      "witness": {
+        "distance": 6.388287081734145e-06,
+        "i": 8,
+        "j": -9,
+        "channel": 39,
+        "node": 21,
+        "projection": 10.000006383752536,
+        "radius": 14.783977062171898,
+        "angle": 0.2703735628018667,
+        "du": [
+          0.967142098004754,
+          -0.25142995552383385
+        ],
+        "du_norm": 0.9992901782103907,
+        "nodes": 242,
+        "unpad_distance_formula": "abs(abs(projection)-10)/norm(du); du is the lattice-shift projection derivative"
+      },
+      "bracket": {
+        "direction": [
+          -0.9678290841773207,
+          0.25160855275703287
+        ],
+        "crossing_shift": [
+          -6.182770035776567e-06,
+          1.6073476672315772e-06
+        ],
+        "half_width_fraction": 0.1,
+        "before": {
+          "shift": [
+            -5.56449303219891e-06,
+            1.4466129005084195e-06
+          ],
+          "retained_node_memberships": 13380872,
+          "full_copy_points": 361,
+          "witness_retained": false,
+          "inversion_interval_mismatch": 0
+        },
+        "after": {
+          "shift": [
+            -6.801047039354224e-06,
+            1.768082433954735e-06
+          ],
+          "retained_node_memberships": 13380874,
+          "full_copy_points": 361,
+          "witness_retained": true,
+          "inversion_interval_mismatch": 0
+        },
+        "membership_changed": true,
+        "global_retained_count_changed": true
+      },
+      "inversion_pair": {
+        "tested_at": [
+          -6.801047039354224e-06,
+          1.768082433954735e-06
+        ],
+        "exact_interval_mismatch_count": 0,
+        "retained_count": 13380874,
+        "pair_check_passed": true
+      },
+      "angular_padding": {
+        "rule": "searchsorted bounds padded by +/-1e-12 radians",
+        "estimated_shift_scale": 1.0896535164490627e-11,
+        "separate_from_unpadded_distance": true
+      },
+      "tail_scale": {
+        "omitted_per_channel_conservative_bound": 3.857499695927836e-23,
+        "retained_symbol_absolute_bound": 0.2,
+        "kernel_at_cutoff": 1.9287498479639178e-22,
+        "note": "The omitted bound is the full 2-unit quadrature mass times 0.1 exp(-50); it is not a spectral error bound."
+      },
+      "scope": [
+        "N27/M96 production membership only",
+        "same-direction local bracket",
+        "un-padded distance is floating-point geometry, not rigorous minimality"
+      ]
+    }
+  ]
+}

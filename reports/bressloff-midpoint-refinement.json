@@ -1,0 +1,189 @@
+{
+  "format": "bressloff-midpoint-refinement-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "measured finite-grid refinement",
+  "public_claim_level": "finite-grid diagnostic; no branch-connection inference",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "gain": 0.01032,
+  "source_field": {
+    "path": "midpoint_extension/unaligned-24.npy",
+    "sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+    "shape": [
+      45,
+      45,
+      72
+    ],
+    "dtype": "float64"
+  },
+  "operator": {
+    "family": "bressloff_branch_angular",
+    "kernel": "finite even",
+    "critical_lookup": "critical('even', M, 'finite')",
+    "gain_lookup": "mu = critical_mu * (1 + excess_gain)",
+    "normalization": "exact angular_hexagon and fixed_gain_correct"
+  },
+  "translation": {
+    "method": "Fourier phase translation optimization",
+    "gauges": "two-column QR",
+    "relative_l2_denominator": "finer corrected field"
+  },
+  "cases": [
+    {
+      "id": "angular",
+      "n": 45,
+      "m": 96,
+      "changed": "angular resolution only",
+      "status": "accepted",
+      "grid": {
+        "spatial": 45,
+        "orientations": 96
+      },
+      "critical_q": 1.0036017379178828,
+      "critical_mu": 0.9049027317097688,
+      "array": {
+        "path": "accepted-angular-n45-m96.npy",
+        "sha256": "34dfabb189035b899563c7cec38465aebad100452fd8f6ab14a476211b12e2bc",
+        "shape": [
+          45,
+          45,
+          96
+        ],
+        "dtype": "float64",
+        "output_path": "Figure38-125/midpoint_refinement/accepted-angular-n45-m96.npy"
+      },
+      "acceptance_checks": {
+        "finite": true,
+        "residuals_lt_1e-13": true,
+        "gauge_lt_1e-13": true,
+        "translation_success": true,
+        "field_present": true,
+        "accepted": true
+      },
+      "metrics": {
+        "rms": 0.13015853788102363,
+        "residual_3n": 3.885780586188048e-16,
+        "independent_residual_3n": 3.885780586188048e-16,
+        "residual_5n": 4.163336342344337e-16,
+        "independent_residual_5n": 4.163336342344337e-16,
+        "residual_7n": 3.885780586188048e-16,
+        "independent_residual_7n": 4.718447854656915e-16,
+        "triad": {
+          "amplitudes_complex": [
+            [
+              0.0008813451386059913,
+              -0.0006266800110466319
+            ],
+            [
+              0.06098834304336477,
+              0.019472490092363445
+            ],
+            [
+              0.06098834309342095,
+              0.019472489935589674
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.0010814328872333322,
+            0.06402152651704215,
+            0.06402152651704322
+          ],
+          "invariant_phase": -1.117342563361145e-13
+        },
+        "translation": {
+          "dx": 0.0,
+          "dy": 0.0,
+          "objective": 1.2622800939798014e-08,
+          "success": true
+        },
+        "relative_correction_l2": 1.2622800939798014e-08,
+        "sensitivity_fraction": 1.2622800939798014e-08,
+        "sensitivity_le_0_1_percent": true,
+        "iterations": 2,
+        "translation_gauge_residual": 8.521188083120455e-16
+      }
+    },
+    {
+      "id": "spatial",
+      "n": 63,
+      "m": 72,
+      "changed": "retained spatial width only",
+      "status": "accepted",
+      "grid": {
+        "spatial": 63,
+        "orientations": 72
+      },
+      "critical_q": 1.0036018145617858,
+      "critical_mu": 0.9049027317097689,
+      "array": {
+        "path": "accepted-spatial-n63-m72.npy",
+        "sha256": "7d8ee97f2d8d90aa213cb2d2da3e24f02327eab172b38315a9bdd33b2a2a8ad5",
+        "shape": [
+          63,
+          63,
+          72
+        ],
+        "dtype": "float64",
+        "output_path": "Figure38-125/midpoint_refinement/accepted-spatial-n63-m72.npy"
+      },
+      "acceptance_checks": {
+        "finite": true,
+        "residuals_lt_1e-13": true,
+        "gauge_lt_1e-13": true,
+        "translation_success": true,
+        "field_present": true,
+        "accepted": true
+      },
+      "metrics": {
+        "rms": 0.13015853741088568,
+        "residual_3n": 3.885780586188048e-16,
+        "independent_residual_3n": 4.440892098500626e-16,
+        "residual_5n": 4.440892098500626e-16,
+        "independent_residual_5n": 4.163336342344337e-16,
+        "residual_7n": 3.885780586188048e-16,
+        "independent_residual_7n": 4.163336342344337e-16,
+        "triad": {
+          "amplitudes_complex": [
+            [
+              0.000881344868217823,
+              -0.0006266798187876076
+            ],
+            [
+              0.060988342884871566,
+              0.019472490041759393
+            ],
+            [
+              0.060988342934924146,
+              0.019472489884984484
+            ]
+          ],
+          "amplitude_magnitudes": [
+            0.0010814325554603765,
+            0.06402152635066648,
+            0.06402152635066377
+          ],
+          "invariant_phase": -3.713128078191012e-13
+        },
+        "translation": {
+          "dx": 0.0,
+          "dy": 0.0,
+          "objective": 5.110488177375266e-09,
+          "success": true
+        },
+        "relative_correction_l2": 5.110488177375266e-09,
+        "sensitivity_fraction": 5.110488177375266e-09,
+        "sensitivity_le_0_1_percent": true,
+        "iterations": 2,
+        "translation_gauge_residual": 1.4095590527054515e-17
+      }
+    }
+  ],
+  "limits": [
+    "No reverse-branch comparison",
+    "No continuum claim"
+  ],
+  "reproducible_cli": "python tools/bressloff_midpoint_refinement.py --repo-root . --study-root Figure38-125 --source-report reports/bressloff-midpoint-extension.json --out reports/bressloff-midpoint-refinement.json --data Figure38-125/midpoint_refinement --pause Figure38-123/PAUSE Figure38-124/PAUSE Figure38-125/PAUSE",
+  "status": "complete"
+}

@@ -7,7 +7,7 @@ import re
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 ROOT=Path(__file__).resolve().parents[1]
-NAME="Bressloff-reproduction-1.23"
+NAME="Bressloff-reproduction-1.25"
 ATLAS=("emergence","late","registration","domains","sidebands","relaxation","bridge","transients","match",
        "period","episode-grid","detuning","competition","oblique","alignment","third","retinal","editions","exchange","hexagon","rectangle",
        "center","basin","multicell","bias","continuation","angular","periodic","first","curvature","beyond","roll-limit")
@@ -51,7 +51,27 @@ NEW_123_STUDIES=(
     "translation-weighted","translation-inner","schur-27",
     "translation-27","angular-459","angular-modes-459",
     "angular-budget-459","even-cluster")
-STUDIES += NEW_114_STUDIES + NEW_115_STUDIES + NEW_116_STUDIES + NEW_117_STUDIES + NEW_118_STUDIES + NEW_119_STUDIES + NEW_120_STUDIES + NEW_121_STUDIES + NEW_122_STUDIES + NEW_123_STUDIES
+NEW_124_STUDIES=(
+    "positive-even-bridge","even-low-cluster","positive-odd-bandwidth",
+    "even-bandwidth","schur-fft","schur-33",
+    "translation-33","spatial-495","spatial-modes-495","spatial-step-495",
+)
+NEW_125_STUDIES=(
+    "constrained-path","constrained-response","constrained-gains",
+    "constrained-refinement","constrained-harmonics","constrained-wave",
+    "spatial-forecast-495","spatial-score-495","constrained-wave-99","wave-origin",
+    "translation-origin","translation-polish","roll-bend",
+    "roll-curvature","translation-outer","roll-prediction",
+    "roll-anchor","translation-edge","translation-increment",
+    "translation-cutoff","midpoint-extension","aligned-midpoint",
+    "midpoint-match","midpoint-refinement","translation-moment",
+    "translation-rank","translation-relative","midpoint-segment",
+    "translation-alignment","midpoint-geometry","translation-transfer",
+    "midpoint-tube","spatial-field-shell","translation-inner-transfer",
+    "midpoint-parity","midpoint-damping","midpoint-even-path",
+    "midpoint-validation",
+)
+STUDIES += NEW_114_STUDIES + NEW_115_STUDIES + NEW_116_STUDIES + NEW_117_STUDIES + NEW_118_STUDIES + NEW_119_STUDIES + NEW_120_STUDIES + NEW_121_STUDIES + NEW_122_STUDIES + NEW_123_STUDIES + NEW_124_STUDIES + NEW_125_STUDIES
 
 
 def study_files(studies):
@@ -108,10 +128,44 @@ def required_123_files():
     return ("docs/BRESSLOFF_FIGURE38_123.md",) + study_files(NEW_123_STUDIES)
 
 
+def required_124_files():
+    return (
+        "docs/BRESSLOFF_FIGURE38_124.md",
+        "tools/bressloff_spatial_newton.py",
+        "tools/test_bressloff_spatial_newton.py",
+        "docs/BRESSLOFF_SPATIAL_NEWTON.md",
+        "tools/bressloff_spatial_stream.py",
+        "tools/test_bressloff_spatial_stream.py",
+        "docs/BRESSLOFF_SPATIAL_STREAM.md",
+        "tools/bressloff_spatial_verify.py",
+        "tools/test_bressloff_spatial_verify.py",
+        "docs/BRESSLOFF_SPATIAL_VERIFY.md",
+    ) + study_files(NEW_124_STUDIES)
+
+
+def required_125_files():
+    return (
+        "docs/BRESSLOFF_FIGURE38_125.md",
+        "tools/test_bressloff_figure38_125.py",
+        "tools/bressloff_midpoint_bernstein.py",
+        "tools/test_bressloff_midpoint_bernstein.py",
+        "docs/BRESSLOFF_MIDPOINT_BERNSTEIN.md",
+        "tools/bressloff_midpoint_interval.py",
+        "tools/test_bressloff_midpoint_interval.py",
+        "docs/BRESSLOFF_MIDPOINT_INTERVAL.md",
+        "tools/bressloff_midpoint_coercivity.py",
+        "tools/test_bressloff_midpoint_coercivity.py",
+        "docs/BRESSLOFF_MIDPOINT_COERCIVITY.md",
+        "tools/bressloff_midpoint_radius.py",
+        "tools/test_bressloff_midpoint_radius.py",
+        "docs/BRESSLOFF_MIDPOINT_RADIUS.md",
+    ) + study_files(NEW_125_STUDIES)
+
+
 def missing_required_files():
     required = (required_114_files()+required_115_files()+required_116_files()+
                 required_117_files()+required_118_files()+required_119_files()+required_120_files()+required_121_files()+required_122_files()+
-                required_123_files())
+                required_123_files()+required_124_files()+required_125_files())
     return tuple(name for name in required if not (ROOT/name).is_file())
 
 
@@ -178,6 +232,8 @@ def sources():
     files.extend(required_121_files())
     files.extend(required_122_files())
     files.extend(required_123_files())
+    files.extend(required_124_files())
+    files.extend(required_125_files())
     files.extend(f"reports/bressloff-{s}.json" for s in STUDIES)
     files.extend("viewer/orientation-gpu/"+name for name in (
         "index.html","style.css","app.js","gpu.js","model.js","README.md",
@@ -205,11 +261,25 @@ def release(out):
     files=sources()
     html=bundle()
     files[NAME+".html"]=html
-    lab_name="Bressloff-orientation-lab-1.23.html"
+    lab_name="Bressloff-orientation-lab-1.25.html"
     files[lab_name]=orientation_lab()
-    files["README.md"]=("""# Bressloff reproduction package 1.23
+    files["README.md"]=("""# Bressloff reproduction package 1.25
 
-Start with [the Figure 38 results](docs/BRESSLOFF_FIGURE38_123.md).
+Start with [the Figure 38 results](docs/BRESSLOFF_FIGURE38_125.md) for the
+conditional branch segment and the test of fourteen forecasts.
+See [1.24](docs/BRESSLOFF_FIGURE38_124.md) for the refined damping estimates,
+the stationary field and two tracked decay rates at 495 sites.
+
+The numerical reports and tests are included here. For calculations
+that read saved fields, extract Figure38-124.zip and Figure38-125.zip
+into separate directories named Figure38-124 and Figure38-125 in the
+package root. Follow each study's instructions for earlier data archives.
+For example, the 495-site calculations also use starting vectors from
+Figure38-122. Use a separate working copy when regenerating reports
+so that the original manifest remains verifiable.
+
+See [1.23](docs/BRESSLOFF_FIGURE38_123.md) for the upper positive arm,
+long-wavelength damping and angular refinement.
 See [1.22](docs/BRESSLOFF_FIGURE38_122.md) for the hexagon junction,
 translation tests and preceding spatial refinement.
 See [1.21](docs/BRESSLOFF_FIGURE38_121.md) for the preceding fold, gap and
@@ -273,7 +343,7 @@ The [previous Figure 38 study](docs/BRESSLOFF_FIGURE38_FOLLOWUP.md) covers the
 and [tail trial](docs/BRESSLOFF_TAIL_TRIAL.md). The global branch connection
 and stability in the continuum remain open questions.
 The interactive atlas remains at version 1.6.
-Open **Bressloff-reproduction-1.23.html** in a browser. It works offline.
+Open **Bressloff-reproduction-1.25.html** in a browser. It works offline.
 See Robustness for the domain and branch tests. Human images compares
 fixed model patterns with aggregate measurements of archived recreations.
 The [reproduction report](docs/BRESSLOFF_REPRODUCTION.md) describes the

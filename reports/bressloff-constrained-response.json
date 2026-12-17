@@ -1,0 +1,241 @@
+{
+  "format": "bressloff-constrained-response-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "reproducible_cli": "python tools/bressloff_constrained_response.py --study-root . --repo-tools tools --out reports/bressloff-constrained-response.json --replay",
+  "excess_gain": 0.06,
+  "bias": 0.01,
+  "orientations": 48,
+  "critical_q": 1.0036017573926368,
+  "mu": 0.9591968956123547,
+  "rights_status": "generated summary metrics only",
+  "implementation_status": "online solve or replay through one measurement pipeline",
+  "public_claim_level": "finite-grid local constrained diagnostic; no global inference",
+  "stability_claim_allowed": false,
+  "calibration_claim_allowed": false,
+  "branch_claim_allowed": false,
+  "signed_convention": {
+    "F": "ov.Padded.rhs",
+    "J": "DF=ov.Padded.derivative",
+    "forcing": "F=lambda*q",
+    "external_input": "-lambda*q",
+    "lambda_X": "lambda*X(q)"
+  },
+  "online": false,
+  "sources": {
+    "45": {
+      "path": "Figure38-connection/forward-45-8.npy",
+      "sha256": "af71a8148a555bd56afdac284a2f36f3aa0d949ea7c5a30f9fa699d7629ceb17",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "99": {
+      "path": "Figure38-connection/forward-99-8.npy",
+      "sha256": "aa102bb0cfc09daa56da4249d367b0e9d48675a66ad5e050e9b4f68e949804b2",
+      "shape": [
+        99,
+        99,
+        48
+      ],
+      "dtype": "float64",
+      "finite": true
+    }
+  },
+  "vectors": {
+    "45": {
+      "path": "Figure38-125/constrained_response/linear-45.npy",
+      "sha256": "041c2dcfa120751d84199eed59bb5dbcc3c97e026181294460f19049718356a3",
+      "shape": [
+        97200
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "99": {
+      "path": "Figure38-125/constrained_response/linear-99.npy",
+      "sha256": "2bb844fa9155fb783ba9743782819f7c4a284e37cb66dad265d0c7f90662fff0",
+      "shape": [
+        470448
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "projected": {
+      "path": "Figure38-125/constrained_response/projected-99.npy",
+      "sha256": "0b3a2576d5482f2791e23b5f1f0462374e9989d973f797c584bf3c21da1aa93f",
+      "shape": [
+        99,
+        99,
+        48
+      ],
+      "dtype": "float64",
+      "finite": true
+    }
+  },
+  "linear": {
+    "45": {
+      "source": {
+        "path": "Figure38-connection/forward-45-8.npy",
+        "sha256": "af71a8148a555bd56afdac284a2f36f3aa0d949ea7c5a30f9fa699d7629ceb17",
+        "shape": [
+          45,
+          45,
+          48
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "source_branch": {
+        "X": 0.0025139643775081667,
+        "Y": 0.161366582142501,
+        "Z": 0.16136574915615443,
+        "X_over_Y": 0.015579213143946455
+      },
+      "vector": {
+        "path": "Figure38-125/constrained_response/linear-45.npy",
+        "sha256": "041c2dcfa120751d84199eed59bb5dbcc3c97e026181294460f19049718356a3",
+        "shape": [
+          97200
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "X_of_q": 0.0022680460581325722,
+      "normalization_error": 1.5488287930736997e-14,
+      "dX_dlambda": -0.6157156632137633,
+      "inversion_error": 0.0,
+      "action_checks": [
+        {
+          "grid": 225,
+          "baseline_residual_max": 4.9532860452172756e-15,
+          "relative_DF_action_residual": 7.0839975747634086e-09,
+          "fd_1e-06": 1.4950850460354143e-07,
+          "fd_dot_q_1e-06": 1.0000000003141702,
+          "fd_5e-07": 3.021109560597089e-07,
+          "fd_dot_q_5e-07": 1.0000000015965553
+        },
+        {
+          "grid": 315,
+          "baseline_residual_max": 5.02549390990481e-15,
+          "relative_DF_action_residual": 7.083993859218234e-09,
+          "fd_1e-06": 1.4915327547875846e-07,
+          "fd_dot_q_1e-06": 1.0000000003406249,
+          "fd_5e-07": 2.889477317809849e-07,
+          "fd_dot_q_5e-07": 1.0000000017163084
+        }
+      ],
+      "d_lambda_X_dX": -0.003683593245450953,
+      "dY_dlambda": 0.004566808493785107,
+      "dZ_dlambda": 0.004566218915831815
+    },
+    "99": {
+      "source": {
+        "path": "Figure38-connection/forward-99-8.npy",
+        "sha256": "aa102bb0cfc09daa56da4249d367b0e9d48675a66ad5e050e9b4f68e949804b2",
+        "shape": [
+          99,
+          99,
+          48
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "source_branch": {
+        "X": 0.0025096987815810723,
+        "Y": 0.16136673372060228,
+        "Z": 0.1613667328002544,
+        "X_over_Y": 0.015552764338196738
+      },
+      "vector": {
+        "path": "Figure38-125/constrained_response/linear-99.npy",
+        "sha256": "2bb844fa9155fb783ba9743782819f7c4a284e37cb66dad265d0c7f90662fff0",
+        "shape": [
+          470448
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "X_of_q": 0.0010309300264238965,
+      "normalization_error": 1.3251090785186099e-14,
+      "dX_dlambda": -0.27940094421383027,
+      "inversion_error": 0.0,
+      "action_checks": [
+        {
+          "grid": 495,
+          "baseline_residual_max": 1.0769163338864018e-14,
+          "relative_DF_action_residual": 1.0478132109728167e-09,
+          "fd_1e-06": 1.9603894549754176e-07,
+          "fd_dot_q_1e-06": 1.000000000010434,
+          "fd_5e-07": 3.749947476546909e-07,
+          "fd_dot_q_5e-07": 1.0000000001362919
+        },
+        {
+          "grid": 693,
+          "baseline_residual_max": 1.0720591081536668e-14,
+          "relative_DF_action_residual": 1.0478131583355783e-09,
+          "fd_1e-06": 1.842407171393325e-07,
+          "fd_dot_q_1e-06": 0.9999999996384517,
+          "fd_5e-07": 3.820089785538248e-07,
+          "fd_dot_q_5e-07": 1.000000000840411
+        }
+      ],
+      "d_lambda_X_dX": -0.0036897871956900344,
+      "dY_dlambda": 0.002069120661516009,
+      "dZ_dlambda": 0.002069121664742317
+    }
+  },
+  "nonlinear_N99": {
+    "checks": [
+      {
+        "grid": 495,
+        "lambda": 0.008967800443176414,
+        "lambda_X": 9.245174747848091e-06,
+        "forced_residual_max": 4.062828259856089e-14,
+        "unforced_full_residual_max": 2.7291773841434108e-05
+      },
+      {
+        "grid": 693,
+        "lambda": 0.008967800443181906,
+        "lambda_X": 9.245174747853752e-06,
+        "forced_residual_max": 4.066383426542305e-14,
+        "unforced_full_residual_max": 2.729177384142023e-05
+      }
+    ],
+    "field": {
+      "X": -3.192981482157086e-18,
+      "Y": 0.16137537851898504,
+      "Z": 0.1613753776041254,
+      "abs_X": 3.192981482157086e-18,
+      "inversion_error": 0.0,
+      "relative_motion": 0.013408466837510966,
+      "mode_rms_10_orientation": 0.0004947894186699082
+    },
+    "history": []
+  },
+  "forecasts_by_grid": {
+    "45": 9.260422200293392e-06,
+    "99": 9.26025442931672e-06
+  },
+  "cross_grid": {
+    "signed_change_N99_minus_N45": -6.193950239081255e-06,
+    "absolute_change_magnitude_N99_vs_N45": 6.193950239081255e-06,
+    "relative_change_on_N99": -0.001678674110614369,
+    "absolute_forecast_change": 1.6777097667154304e-10,
+    "relative_forecast_change_on_N99": 1.811731826075995e-05
+  },
+  "forecast": {
+    "lambda_X_at_X_zero_N99": 9.26025442931667e-06,
+    "realized_lambda_X_5N": 9.245174747848091e-06,
+    "signed_prediction_error": -1.5079681468579005e-08,
+    "absolute_prediction_error": 1.5079681468579005e-08,
+    "relative_prediction_error_on_actual": -0.0016310866889875668
+  },
+  "limitations": [
+    "Local +6% finite-grid diagnostic only; no stability or global branch inference."
+  ]
+}

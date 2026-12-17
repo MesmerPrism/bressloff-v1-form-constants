@@ -1,0 +1,204 @@
+{
+  "assumptions": [
+    "The polished and original H use the same finite Fourier K, clipping, retained modes, and radius terms.",
+    "The positive angular weights sum to two. The finite cutoff only removes nonnegative terms.",
+    "The response-slope sup norm is bounded by 1/(1-bias^2) for both fields.",
+    "The one-step maximum bounds the N-grid change after inversion averaging.",
+    "Roundoff is assumed negligible in the transfer computation. No interval arithmetic is used.",
+    "The N33 aperture-averaged coefficients and d=E=1e-8 ceilings are conditional finite-grid inputs."
+  ],
+  "calibration_claim_allowed": false,
+  "continuum_claim_allowed": false,
+  "format": "bressloff-translation-transfer-v1",
+  "implementation_status": "conditional scalar transfer bound",
+  "interpolation": {
+    "cardinal_constant_at_zero": 1.0000000000000013,
+    "delta_u_inf_bound": 5.924464034339708e-09,
+    "fractional_shifts": [
+      0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "n": 33,
+    "one_dimensional_max_abs_row_sum": 3.085420376052293,
+    "two_dimensional_constant": 9.519818896958673
+  },
+  "missing_fixed_radii": [],
+  "model_family": "bressloff_orientation_hypercolumn",
+  "negative_controls": {
+    "transfer_cost_exceeds_margin": {
+      "lower_bound": -0.0001,
+      "rejected": true
+    },
+    "weighted_E_substituted_for_w": {
+      "correct_h": 0.04690979651942942,
+      "rejected": true,
+      "wrong_h": 0.01715870049446021
+    }
+  },
+  "operator_change": {
+    "delta_h_bound": 1.8962644797244355e-08,
+    "delta_s_bound": 4.561110651105492e-09,
+    "formula": "delta_h <= delta_S*(1+mu*kappa*(s_original+s_polished))",
+    "kappa_bound": 1.5858793296256353,
+    "physical_local_row_l1": 1.3858793296256353,
+    "response_slope_sup_bound": 1.000100010001,
+    "slope_lipschitz": 0.7698773466541663,
+    "wider_positive_weight_mass": 0.2
+  },
+  "production_eigensolve_run": false,
+  "public_claim_level": "conditional finite-grid arithmetic diagnostic; no stability claim",
+  "release_claim_allowed": false,
+  "reproducible_cli": "python tools/bressloff_translation_transfer.py --study-root . --repo-tools tools --relative-tools tools --field Figure38-121/gap_scan/corrected-n33-5n.npy --translation-report reports/bressloff-translation-33.json --relative-report reports/bressloff-translation-relative.json --alignment-report reports/bressloff-translation-alignment.json --polished-report reports/bressloff-translation-polish.json --out reports/bressloff-translation-transfer.json",
+  "rights_status": "generated summary metrics only",
+  "rows": [
+    {
+      "a": 0.0105,
+      "available": true,
+      "b": 0.0105,
+      "coefficient": 0.002467931297574719,
+      "graph_lift_h": 0.021794717804145592,
+      "ordinary_lower_after_transfer": 2.4164332332474584e-07,
+      "ordinary_lower_before_transfer": 2.606059681219902e-07,
+      "radius": 0.0105,
+      "rho": 0.5026187615976795,
+      "transfer_passes": true,
+      "w": 1.8661176165516913,
+      "weighted_E": 0.0037676232605986805
+    },
+    {
+      "a": 0.0105,
+      "available": true,
+      "b": 0.012,
+      "coefficient": 0.002018832053918795,
+      "graph_lift_h": 0.025995806466349605,
+      "ordinary_lower_after_transfer": 1.924775831662504e-07,
+      "ordinary_lower_before_transfer": 2.1144022796349476e-07,
+      "radius": 0.012,
+      "rho": 0.5867743579818553,
+      "transfer_passes": true,
+      "w": 1.8661176165516913,
+      "weighted_E": 0.004483805252162014
+    },
+    {
+      "a": 0.0105,
+      "available": true,
+      "b": 0.014,
+      "coefficient": 0.0013025554912250732,
+      "graph_lift_h": 0.03335378883502882,
+      "ordinary_lower_after_transfer": 1.1552325712751752e-07,
+      "ordinary_lower_before_transfer": 1.3448590192476187e-07,
+      "radius": 0.014,
+      "rho": 0.7039125673792642,
+      "transfer_passes": true,
+      "w": 1.8661176165516913,
+      "weighted_E": 0.005525454558582803
+    },
+    {
+      "a": 0.0105,
+      "available": true,
+      "b": 0.015,
+      "coefficient": 0.000878825301679261,
+      "graph_lift_h": 0.038721298995761835,
+      "ordinary_lower_after_transfer": 7.08387487612175e-08,
+      "ordinary_lower_before_transfer": 8.980139355846185e-08,
+      "radius": 0.015,
+      "rho": 0.7646123218668314,
+      "transfer_passes": true,
+      "w": 1.8661176165516913,
+      "weighted_E": 0.00608587098572535
+    },
+    {
+      "a": 0.0105,
+      "available": true,
+      "b": 0.016,
+      "coefficient": 0.0003838037427317555,
+      "graph_lift_h": 0.04690979651942942,
+      "ordinary_lower_after_transfer": 1.964464149700241e-08,
+      "ordinary_lower_before_transfer": 3.860728629424677e-08,
+      "radius": 0.016,
+      "rho": 0.8267428634827632,
+      "transfer_passes": true,
+      "w": 1.8661176165516913,
+      "weighted_E": 0.006674114991115664
+    },
+    {
+      "a": 0.012,
+      "available": true,
+      "b": 0.014,
+      "coefficient": 0.0013025663512186642,
+      "graph_lift_h": 0.03335378883449125,
+      "ordinary_lower_after_transfer": 1.5669387529369227e-07,
+      "ordinary_lower_before_transfer": 1.7565652009093664e-07,
+      "radius": 0.014,
+      "rho": 0.7039125673792642,
+      "transfer_passes": true,
+      "w": 1.8661176165516913,
+      "weighted_E": 0.005525454558171862
+    },
+    {
+      "a": 0.014,
+      "available": true,
+      "b": 0.015,
+      "coefficient": 0.00087884557368122,
+      "graph_lift_h": 0.038721298994312835,
+      "ordinary_lower_after_transfer": 1.4068795968565886e-07,
+      "ordinary_lower_before_transfer": 1.5965060448290322e-07,
+      "radius": 0.015,
+      "rho": 0.7646123218668314,
+      "transfer_passes": true,
+      "w": 1.8661176165516913,
+      "weighted_E": 0.006085870984903467
+    },
+    {
+      "a": 0.015,
+      "available": true,
+      "b": 0.016,
+      "coefficient": 0.0003838273741205087,
+      "graph_lift_h": 0.0469097965169096,
+      "ordinary_lower_after_transfer": 5.983258664077862e-08,
+      "ordinary_lower_before_transfer": 7.879523143802297e-08,
+      "radius": 0.016,
+      "rho": 0.8267428634827632,
+      "transfer_passes": true,
+      "w": 1.8661176165516913,
+      "weighted_E": 0.006674114990129406
+    }
+  ],
+  "solves_run": false,
+  "source_key": "bressloff-2001",
+  "source_validation": {
+    "field": {
+      "exact_inversion_even": true,
+      "expected_sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+      "path": "Figure38-121/gap_scan/corrected-n33-5n.npy",
+      "sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+      "shape": [
+        33,
+        33,
+        96
+      ]
+    },
+    "polish_step_max": 6.223294895066139e-10,
+    "polished_report": "generated polished stationary report"
+  },
+  "stability_claim_allowed": false,
+  "threads": 1,
+  "upstream_identity_checks": {
+    "alignment_production_eigensolve_run": false,
+    "alignment_solves_run": false,
+    "lf_normalized_input_sha256": {
+      "alignment_report": "30C68C4AF9811BDFAFCCFD24895A2F204F992125F08B2E13CD22D7AA23664AFA",
+      "polished_report": "86B366579AD84CD6A607DC864289DC944446446655E0C380DE1488A19FC65044",
+      "relative_report": "E9C5645CE34EF6C24377B4B37F0F1EEB119A5C696756F1BE09F55D7363C13C87",
+      "translation_report": "E1CAFF7232C6D4D5535E324A8FAF25503259F5EC4882DE7F13A6EC83AEA2F959"
+    },
+    "repo_reports_normalized_sha256": {
+      "bressloff-schur-33.json": "85876C1CCC15E4A23C1F2A69F28EBBE7A8509BA4EB275CE59C43FD40AD5858C7",
+      "bressloff-translation-33.json": "E1CAFF7232C6D4D5535E324A8FAF25503259F5EC4882DE7F13A6EC83AEA2F959",
+      "bressloff-translation-weighted.json": "5069D3A221F9C696DD0E8AFF44F443AB661919E44F5808642462545473B68E97"
+    }
+  }
+}

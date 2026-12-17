@@ -1,0 +1,233 @@
+{
+  "format": "bressloff-midpoint-match-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "independent reverse-45 seed match",
+  "public_claim_level": "finite-grid numerical agreement only; no continuous-path claim",
+  "rights_status": "generated data and code only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "branch_claim_allowed": false,
+  "parameters": {
+    "source_gain": 0.012701731547346086,
+    "target_gain": 0.01032,
+    "source_grid": [
+      45,
+      48
+    ],
+    "target_grid": [
+      45,
+      45,
+      72
+    ],
+    "max_newton": 12,
+    "distance_tolerance": 1e-10
+  },
+  "source": {
+    "path": "Figure38-connection/reverse-45-13.npy",
+    "sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505",
+    "shape": [
+      45,
+      45,
+      48
+    ],
+    "dtype": "float64",
+    "reference": {
+      "observed": {
+        "excess": 0.012701731547346086,
+        "x": 0.001115901056304309,
+        "y": 0.07143150320820718,
+        "z": 0.07143150320820735,
+        "yz_sign": -1,
+        "ratio": 0.015621973585683905,
+        "residual": 2.4980018054066022e-15,
+        "independent": 2.4424906541753444e-15,
+        "mirror_error": 4.950465217609319e-10,
+        "rms": 0.14560468286797795
+      },
+      "reference": {
+        "excess": 0.012701731547346086,
+        "x": 0.001115901056304309,
+        "y": 0.07143150320820718,
+        "z": 0.07143150320820735,
+        "yz_sign": -1,
+        "ratio": 0.015621973585683905,
+        "residual": 2.4980018054066022e-15,
+        "independent": 2.4424906541753444e-15,
+        "mirror_error": 4.950465217609319e-10,
+        "rms": 0.14560468286797795
+      },
+      "deltas": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "rms": 0.0
+      }
+    },
+    "metrics": {
+      "amplitudes_complex": [
+        [
+          0.0011159010563043057,
+          1.8503717077085942e-18
+        ],
+        [
+          -0.07143150320820726,
+          -1.5296406117057712e-17
+        ],
+        [
+          -0.07143150320820679,
+          2.2862370433021742e-17
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.0011159010563043057,
+        0.07143150320820726,
+        0.07143150320820679
+      ],
+      "invariant_phase": 1.5522670251348978e-15,
+      "rms": 0.14560468286797795,
+      "residual_3n": 2.4980018054066022e-15,
+      "independent_residual_3n": 2.4424906541753444e-15,
+      "residual_5n": 2.4980018054066022e-15,
+      "independent_residual_5n": 2.4424906541753444e-15,
+      "residual_7n": 2.525757381022231e-15,
+      "independent_residual_7n": 2.4702462297909733e-15
+    }
+  },
+  "construction": {
+    "angular_convention": "bressloff_branch_angular.angular_hexagon; real periodic FFT resample M48->M72",
+    "gain_predictor": "transferred_field * sqrt(target_gain/source_gain)",
+    "corrector": "bressloff_odd_compare.fixed_gain_correct with two translation gauges",
+    "target_used_in_seed": false,
+    "seed_target_separated": true,
+    "critical_q": {
+      "M48": 1.0036017573926368,
+      "M72": 1.0036018145617858,
+      "difference_M72_minus_M48": 5.716914897035963e-08
+    },
+    "residual_evaluation_multipliers": [
+      3,
+      5,
+      7
+    ],
+    "newton_residual_evaluations": 4,
+    "newton_updates": 3
+  },
+  "independent_corrected": {
+    "status": "converged",
+    "iterations": 4,
+    "residual_history": [
+      0.0003468388359445518,
+      3.6322459006921104e-06,
+      2.2037784375150693e-09,
+      6.439293542825908e-15
+    ],
+    "gmres_codes": [
+      0,
+      0,
+      0
+    ],
+    "residual_3n": 6.439293542825908e-15,
+    "residual_5n": 6.439293542825908e-15,
+    "independent_residual_3n": 6.439293542825908e-15,
+    "translation_gauge_residual": 5.952820498361135e-16,
+    "failure_reason": null
+  },
+  "independent_metrics": {
+    "amplitudes_complex": [
+      [
+        0.0010814325552922926,
+        2.565848768022584e-17
+      ],
+      [
+        -0.06402152635068738,
+        -6.73748513160726e-18
+      ],
+      [
+        -0.06402152635068849,
+        2.7827153780453853e-17
+      ]
+    ],
+    "amplitude_magnitudes": [
+      0.0010814325552922926,
+      0.06402152635068738,
+      0.06402152635068849
+    ],
+    "invariant_phase": 2.3396972057867333e-14,
+    "rms": 0.13015853741093406,
+    "residual_3n": 6.439293542825908e-15,
+    "independent_residual_3n": 6.439293542825908e-15,
+    "residual_5n": 6.439293542825908e-15,
+    "independent_residual_5n": 6.439293542825908e-15,
+    "residual_7n": 6.439293542825908e-15,
+    "independent_residual_7n": 6.439293542825908e-15,
+    "translation_gauge_residual": 5.952820498361135e-16
+  },
+  "target": {
+    "path": "Figure38-125/midpoint_extension/unaligned-24.npy",
+    "sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+    "shape": [
+      45,
+      45,
+      72
+    ],
+    "dtype": "float64",
+    "metrics": {
+      "amplitudes_complex": [
+        [
+          0.0008813448682178776,
+          -0.0006266798187873539
+        ],
+        [
+          0.06098834288486909,
+          0.019472490041758633
+        ],
+        [
+          0.06098834293492715,
+          0.019472489884985428
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.0010814325554602741,
+        0.0640215263506639,
+        0.06402152635066691
+      ],
+      "invariant_phase": -1.5060560384325277e-13,
+      "rms": 0.13015853741088626,
+      "residual_3n": 3.3306690738754696e-16,
+      "independent_residual_3n": 3.608224830031759e-16,
+      "residual_5n": 3.608224830031759e-16,
+      "independent_residual_5n": 3.885780586188048e-16,
+      "residual_7n": 4.718447854656915e-16,
+      "independent_residual_7n": 3.885780586188048e-16
+    }
+  },
+  "comparison": {
+    "translation_minimization": {
+      "shift": [
+        0.6181032987430018,
+        2.8325410029331004
+      ],
+      "relative_distance": 1.9332528187377202e-12,
+      "success": true
+    },
+    "wrapped_invariant_phase_delta": 1.740025759011201e-13,
+    "relative_l2_distance": 1.9332528187377202e-12,
+    "passed": true
+  },
+  "output_field": {
+    "path": "Figure38-125/midpoint_match/reverse-match.npy",
+    "sha256": "5188e3c1f38440f32695d749dab9126ffd6ecdb1b88cde53e63c040dbe083a73",
+    "shape": [
+      45,
+      45,
+      72
+    ],
+    "dtype": "float64"
+  },
+  "reproducible_cli": "python tools/bressloff_midpoint_match.py --study-root . --repo-root . --target Figure38-125/midpoint_extension/unaligned-24.npy --out reports/bressloff-midpoint-match.json --field-out Figure38-125/midpoint_match/reverse-match.npy --pause Figure38-123/PAUSE Figure38-124/PAUSE Figure38-125/PAUSE",
+  "limits": [
+    "No raw paper material used.",
+    "Agreement is a finite-grid phase-aligned comparison, not a continuous or global connection claim."
+  ]
+}

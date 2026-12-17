@@ -1,0 +1,182 @@
+{
+  "format": "bressloff-schur-fft-124-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "pilot FFT zero-shift N33/M96 Schur columns",
+  "public_claim_level": "finite numerical implementation diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "sources": {
+    "N27": {
+      "path": "Figure38-121/gap_scan/corrected-n27-5n.npy",
+      "shape": [
+        27,
+        27,
+        96
+      ],
+      "sha256": "569ad5d6609f79449f643dd993d4419327634b4861c675e63600cfe0904f020d"
+    },
+    "N33": {
+      "path": "Figure38-121/gap_scan/corrected-n33-5n.npy",
+      "shape": [
+        33,
+        33,
+        96
+      ],
+      "sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a"
+    }
+  },
+  "method": {
+    "slope_blocks": "not formed",
+    "circulant_grid": "2N",
+    "oracle": "direct 5N physical multiplication",
+    "negative_index_wrap": "retained indices modulo 2N",
+    "threads": 1,
+    "inversion_symmetry": "tested only for N33 columns 2/64 and 3/65; no mirroring used"
+  },
+  "diagnostics": {
+    "N27": {
+      "installed_dense_H_vs_fft_relative_errors": [
+        5.947354222079555e-16,
+        6.007860278503451e-16,
+        5.969093318514438e-16
+      ],
+      "installed_dense_schur_column_relative_errors": [
+        1.5535375014564818e-15,
+        1.5028364620069278e-15,
+        3.074726291394469e-15,
+        2.8573453513167672e-15
+      ],
+      "columns": [
+        {
+          "column": 0,
+          "relative_residual": 3.972470927655342e-12,
+          "schur_norm": 0.1408665977956012
+        },
+        {
+          "column": 1,
+          "relative_residual": 2.558825159717861e-12,
+          "schur_norm": 0.1466457100475093
+        },
+        {
+          "column": 2,
+          "relative_residual": 4.2158145340568896e-12,
+          "schur_norm": 0.08610153597248153
+        },
+        {
+          "column": 3,
+          "relative_residual": 3.0698239915886966e-12,
+          "schur_norm": 0.09129326517625651
+        }
+      ],
+      "slope_range": [
+        0.6408592418309089,
+        1.0001000099986683
+      ],
+      "aperture_nodes": 242,
+      "slope_fourier_symmetry_error": 0.0
+    },
+    "N33": {
+      "columns": [
+        {
+          "column": 0,
+          "relative_residual": 4.00500837702588e-12,
+          "schur_norm": 0.1408901021249668
+        },
+        {
+          "column": 1,
+          "relative_residual": 2.588606926472949e-12,
+          "schur_norm": 0.14667477232224743
+        },
+        {
+          "column": 2,
+          "relative_residual": 4.230131521581286e-12,
+          "schur_norm": 0.08610236870216242
+        },
+        {
+          "column": 3,
+          "relative_residual": 3.0749146886064314e-12,
+          "schur_norm": 0.09129358430886975
+        }
+      ],
+      "slope_range": [
+        0.6430444431138661,
+        1.0001000100009534
+      ],
+      "aperture_nodes": 297,
+      "slope_fourier_symmetry_error": 0.0,
+      "direct_5n_checks": [
+        {
+          "column": 0,
+          "direct_schur_norm": 0.1408901021249668,
+          "expected_schur_norm": 0.14089010212496683,
+          "absolute_norm_error": 2.7755575615628914e-17,
+          "direct_vs_fft_H_relative_error": 6.607697410177455e-16,
+          "projected_residual_relative_error": 3.0157041774220427e-16
+        },
+        {
+          "column": 1,
+          "direct_schur_norm": 0.1466747723222474,
+          "expected_schur_norm": 0.1466747723222474,
+          "absolute_norm_error": 0.0,
+          "direct_vs_fft_H_relative_error": 7.6581132318032e-16,
+          "projected_residual_relative_error": 4.068463815607218e-16
+        },
+        {
+          "column": 2,
+          "direct_schur_norm": 0.08610236870216241,
+          "expected_schur_norm": 0.08610236870216227,
+          "absolute_norm_error": 1.3877787807814457e-16,
+          "direct_vs_fft_H_relative_error": 1.6571644368419378e-15,
+          "projected_residual_relative_error": 1.0796020310618857e-15
+        },
+        {
+          "column": 3,
+          "direct_schur_norm": 0.09129358430886975,
+          "expected_schur_norm": 0.09129358430886975,
+          "absolute_norm_error": 0.0,
+          "direct_vs_fft_H_relative_error": 1.4145699283700292e-15,
+          "projected_residual_relative_error": 9.768618487776615e-16
+        }
+      ],
+      "fft_vs_direct_5n_relative_errors": [
+        3.3524397168383073e-16,
+        3.5468650080578324e-16,
+        3.5029072256754877e-16
+      ],
+      "inversion_partner_checks": [
+        {
+          "left": 2,
+          "right": 64,
+          "best_sign": 1.0,
+          "relative_errors_for_sign_plus_minus": [
+            2.319349270066794e-16,
+            2.0
+          ],
+          "verified": true
+        },
+        {
+          "left": 3,
+          "right": 65,
+          "best_sign": 1.0,
+          "relative_errors_for_sign_plus_minus": [
+            2.7728743566120076e-16,
+            2.0
+          ],
+          "verified": true
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Pilot only: no full N33 solve was run.",
+    "Zero shift and finite N27/N33 grids only.",
+    "No calibration or stability claim is made.",
+    "N27 dense blocks are diagnostic-only; N33 never forms them."
+  ],
+  "reproducible_cli": "python tools/bressloff_schur_fft.py --source27 Figure38-121/gap_scan/corrected-n27-5n.npy --source33 Figure38-121/gap_scan/corrected-n33-5n.npy --work Figure38-124/schur_fft --out reports/bressloff-schur-fft.json --columns 4"
+}

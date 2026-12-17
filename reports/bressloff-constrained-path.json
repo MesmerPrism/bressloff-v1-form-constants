@@ -1,0 +1,183 @@
+{
+  "format": "bressloff-constrained-path-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "exploratory round 1.25 constrained-path replay",
+  "public_claim_level": "diagnostic only",
+  "rights_status": "generated data and code only",
+  "stability_claim_allowed": false,
+  "branch_claim_allowed": false,
+  "calibration_claim_allowed": false,
+  "reproducible_cli": "python tools/bressloff_constrained_path.py --study-root . --out reports/bressloff-constrained-path.json --replay",
+  "gain": 0.06,
+  "excess_gain": 0.06,
+  "critical_q": 1.0036017573926368,
+  "mu": 0.9591968956123547,
+  "orientations": 48,
+  "bias": 0.01,
+  "oversampling": [
+    5,
+    7
+  ],
+  "q_normalization": "q=waves.real[0]/norm(waves.real[0]); lambda=dot(F,q)",
+  "qscale": 440.90815370097175,
+  "baseline_unforced_residual_5n": 4.9532860452172756e-15,
+  "baseline_unforced_residual_7n": 4.971500641715032e-15,
+  "rows": [
+    {
+      "fraction": 1.0,
+      "target_x": 0.0025139643775081667,
+      "actual_x": 0.0025139643775081667,
+      "x_error": 0.0,
+      "input_file": "Figure38-connection/forward-45-8.npy",
+      "sha256": "af71a8148a555bd56afdac284a2f36f3aa0d949ea7c5a30f9fa699d7629ceb17",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "amplitudes": [
+        0.0025139643775081667,
+        0.161366582142501,
+        0.16136574915615443
+      ],
+      "forcing_lambda": 4.350117990303325e-14,
+      "forcing_lambda_x": 9.866267960319051e-17,
+      "full_x_wave_rms": 0.002562016791410828,
+      "critical_projection_rms": 0.228220066711871,
+      "unforced_residual_5n": 4.9532860452172756e-15,
+      "forced_residual_5n": 4.9489832066296624e-15,
+      "unforced_residual_7n": 4.971500641715032e-15,
+      "forced_residual_7n": 4.967197803127419e-15,
+      "inversion_mismatch": 0.0,
+      "neighbor_relative_change": null,
+      "phase": "centered physical inversion"
+    },
+    {
+      "fraction": 0.75,
+      "target_x": 0.001885473283131125,
+      "actual_x": 0.0018854732831311467,
+      "x_error": 2.168404344971009e-17,
+      "input_file": "Figure38-125/constrained_path/small-x-step-01.npy",
+      "sha256": "ab9fadd84993eb5456ccad4800cea62d381c93cd457e3ccb3e19a076dea4e9d5",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "amplitudes": [
+        0.0018854732831311467,
+        0.1613706204418112,
+        0.16136978685191936
+      ],
+      "forcing_lambda": 0.0010201314241379137,
+      "forcing_lambda_x": 2.313705055293164e-06,
+      "full_x_wave_rms": 0.0019491412234694148,
+      "critical_projection_rms": 0.22821971926174647,
+      "unforced_residual_5n": 6.830061821692934e-06,
+      "forced_residual_5n": 2.1544494771649943e-15,
+      "unforced_residual_7n": 6.8300618216166065e-06,
+      "forced_residual_7n": 2.112816113741551e-15,
+      "inversion_mismatch": 0.0,
+      "neighbor_relative_change": 0.0033572069443715572,
+      "phase": "centered physical inversion"
+    },
+    {
+      "fraction": 0.5,
+      "target_x": 0.0012569821887540833,
+      "actual_x": 0.0012569821887540892,
+      "x_error": 5.854691731421724e-18,
+      "input_file": "Figure38-125/constrained_path/small-x-step-02.npy",
+      "sha256": "ddd254dc428df27545121bd84e887390118c9a765f48b6080540c77f59128c64",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "amplitudes": [
+        0.0012569821887540892,
+        0.16137341226269025,
+        0.16137257811988992
+      ],
+      "forcing_lambda": 0.002039204729808314,
+      "forcing_lambda_x": 4.625010249167047e-06,
+      "full_x_wave_rms": 0.0013506920336450678,
+      "critical_projection_rms": 0.22821934001873506,
+      "unforced_residual_5n": 1.3653039247135679e-05,
+      "forced_residual_5n": 3.1758551680399066e-15,
+      "unforced_residual_7n": 1.3653039247135679e-05,
+      "forced_residual_7n": 3.1272837577455033e-15,
+      "inversion_mismatch": 0.0,
+      "neighbor_relative_change": 0.003357180334648475,
+      "phase": "centered physical inversion"
+    },
+    {
+      "fraction": 0.25,
+      "target_x": 0.0006284910943770417,
+      "actual_x": 0.0006284910943770397,
+      "x_error": 1.951563910473908e-18,
+      "input_file": "Figure38-125/constrained_path/small-x-step-03.npy",
+      "sha256": "65d530f8a96a2b0767afd39cddeb6671326efba5dcadc771e044bd859bf6c2b0",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "amplitudes": [
+        0.0006284910943770397,
+        0.16137495766486645,
+        0.16137412308307983
+      ],
+      "forcing_lambda": 0.003057489032100957,
+      "forcing_lambda_x": 6.934525947040154e-06,
+      "full_x_wave_rms": 0.0007997391062571531,
+      "critical_projection_rms": 0.22821892902041702,
+      "unforced_residual_5n": 2.047073407702299e-05,
+      "forced_residual_5n": 3.7371703496581754e-15,
+      "unforced_residual_7n": 2.04707340769536e-05,
+      "forced_residual_7n": 3.778803713081619e-15,
+      "inversion_mismatch": 0.0,
+      "neighbor_relative_change": 0.003357156667339661,
+      "phase": "centered physical inversion"
+    },
+    {
+      "fraction": 0.0,
+      "target_x": 0.0,
+      "actual_x": -6.2924060109670654e-18,
+      "x_error": 6.2924060109670654e-18,
+      "input_file": "Figure38-125/constrained_path/small-x-step-04.npy",
+      "sha256": "d3e31cbf20a81f36bbf7f42f6e033179fdbce7ab97beb8a08293e69d6bf70135",
+      "shape": [
+        45,
+        45,
+        48
+      ],
+      "dtype": "float64",
+      "amplitudes": [
+        -6.2924060109670654e-18,
+        0.16137525668371833,
+        0.1613744218136592
+      ],
+      "forcing_lambda": 0.004075256804929754,
+      "forcing_lambda_x": 9.242870132298876e-06,
+      "full_x_wave_rms": 0.0004947653249533271,
+      "critical_projection_rms": 0.22821848629203723,
+      "unforced_residual_5n": 2.7284970597549196e-05,
+      "forced_residual_5n": 2.893667835728031e-15,
+      "unforced_residual_7n": 2.7284970597493685e-05,
+      "forced_residual_7n": 2.9462109835121097e-15,
+      "inversion_mismatch": 0.0,
+      "neighbor_relative_change": 0.0033571351870803055,
+      "phase": "centered physical inversion"
+    }
+  ],
+  "limits": [
+    "zero critical projection does not remove the whole X wave",
+    "unforced residual is nonzero for constrained states",
+    "local feasibility is not a global obstruction or connection proof"
+  ]
+}

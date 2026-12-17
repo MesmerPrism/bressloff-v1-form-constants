@@ -1,0 +1,318 @@
+{
+  "format": "bressloff-spatial-modes-495-v1",
+  "aggregate_version": "bressloff-spatial-modes-495-aggregate-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "assembled verified N495 spatial modes",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "status": "assembled",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "n": 495,
+  "m": 96,
+  "p": 1485,
+  "q": 1.0036017573926368,
+  "mu": 0.9953930048807454,
+  "bias": 0.01,
+  "shift": [
+    0.009003755154396532,
+    0.004017676080134898
+  ],
+  "aperture_nodes": 4698,
+  "response_grid": "3N",
+  "field_provenance_grid": "5N",
+  "first": {
+    "format": "bressloff-spatial-modes-495-v1",
+    "aggregate_version": "bressloff-spatial-modes-495-aggregate-v1",
+    "mode_schema": "step124-first-neighbor-v1",
+    "model_family": "bressloff_orientation_hypercolumn",
+    "source_key": "bressloff-2001",
+    "phase": "first",
+    "kind": "first",
+    "false_claim_flags": {
+      "calibration_claim_allowed": false,
+      "stability_claim_allowed": false
+    },
+    "implementation_status": "N495 M96 first spatial mode refinement",
+    "public_claim_level": "conditional numerical diagnostic",
+    "rights_status": "generated summary metrics only",
+    "calibration_claim_allowed": false,
+    "stability_claim_allowed": false,
+    "status": "converged",
+    "input": {
+      "file": "m96-495.npy",
+      "sha256": "18b68ec0e51dd866de900945119effd4de1d0566ec26d4424ed3f68390817927",
+      "shape": [
+        495,
+        495,
+        96
+      ],
+      "dtype": "float64"
+    },
+    "warm_start": {
+      "file": "first-459.npy",
+      "sha256": "989521546b7db7f317fff85e051bb0d876286356854b0d9fd565e53ccfd4847e",
+      "shape": [
+        459,
+        459,
+        96
+      ],
+      "source_n": 459
+    },
+    "n": 495,
+    "m": 96,
+    "p": 1485,
+    "q": 1.0036017573926368,
+    "mu": 0.9953930048807454,
+    "bias": 0.01,
+    "shift": [
+      0.009003755154396532,
+      0.004017676080134898
+    ],
+    "aperture_nodes": 4698,
+    "response_grid": "3N",
+    "field_provenance_grid": "5N",
+    "operator": "StreamedKrylov S.multiply/kernel; kernel includes mu; Newton called with mu=1.0",
+    "target_residual": 1e-11,
+    "eigenpair": {
+      "eigenvalue_two_I_plus_J": [
+        1.9999996136169103,
+        0.0
+      ],
+      "shifted_rate": -3.863830897898795e-07,
+      "eigen_residual": 1.4621040456889824e-12,
+      "vector_norm": 1.000000000000002,
+      "warm_overlap": 0.9999456618953714,
+      "newton": {
+        "status": "converged",
+        "tol": 4e-12,
+        "max_newton": 20,
+        "max_cg": 600,
+        "cg_tol": 1e-11,
+        "kernel_includes_mu": true,
+        "mu_argument": 1.0,
+        "lean": true,
+        "newton_iterations": 1.0,
+        "cg_iterations": 235.0,
+        "curvature_breakdowns": 0.0,
+        "actions": 6.0,
+        "initial_decay_cap": 3.865233288991021e-07,
+        "initial_decay_cap_source": "reports/bressloff-spatial-modes-459.json#/first/eigenpair/shifted_rate",
+        "independent_verifier": "bressloff_spatial_verify.verify_vector",
+        "startup_memory": {
+          "vector_bytes_each": 188179200,
+          "operator_bytes": 807403520,
+          "live_vector_slots": 6,
+          "setup_peak_bytes": 1157385728,
+          "solve_peak_bytes": 1936478720,
+          "overlap_projection_peak_bytes": 1560120320,
+          "verify_peak_bytes": 2148032409,
+          "explicit_margin_bytes": 167772160,
+          "estimated_peak_bytes": 2315804569,
+          "estimated_peak_gib": 2.1567610735073686,
+          "free_floor_bytes": 3221225472,
+          "ownership": "take_ownership=True; seed may be overwritten",
+          "phases": "max(solve, independent verification), excluding optional checkpoint I/O"
+        },
+        "checkpoint": {
+          "schema": "bressloff-spatial-modes-495-newton-checkpoint-v1",
+          "every": 32,
+          "resume_requested": true,
+          "restarted": true,
+          "state": "restarted"
+        }
+      },
+      "independent_check": {
+        "physical_residual": 1.4621044476442978e-12,
+        "metric_residual": 1.478965291125595e-12,
+        "metric_quotient": [
+          -3.863830901704944e-07,
+          -1.8908095742015457e-17
+        ]
+      },
+      "vector_sha256": "b81571b7a5b83e30e83db7a9affa4b542ee43633186b5b4068b2017a8ae7058c"
+    },
+    "output_written": true,
+    "cross_budget": {
+      "status": "solver_only",
+      "schema": "relative_rate_differences",
+      "denominator": "finer_rate_magnitude",
+      "integration_included": false,
+      "solver_residuals_separate": true,
+      "integration_uncertainty_separate": true
+    },
+    "unresolved_limits": [
+      "Targeted warm-start modes are not a full spectral certificate.",
+      "No stability, continuum, or calibration claim follows."
+    ],
+    "reproducible_cli": "python tools/bressloff_spatial_modes_495.py --first --newton --lean --initial-decay-cap-from-warm --checkpoint-dir Figure38-124/spatial_modes_495/checkpoints/first --checkpoint-every 32 --input Figure38-124/spatial_495/m96-495.npy --warm Figure38-122/spatial_modes_459/first-459.npy --out Figure38-124/spatial_modes_495/first-495.npy --report Figure38-124/spatial_modes_495/first-495.json --max-seconds 1800"
+  },
+  "neighbor": {
+    "format": "bressloff-spatial-modes-495-v1",
+    "aggregate_version": "bressloff-spatial-modes-495-aggregate-v1",
+    "mode_schema": "step124-first-neighbor-v1",
+    "model_family": "bressloff_orientation_hypercolumn",
+    "source_key": "bressloff-2001",
+    "phase": "neighbor",
+    "kind": "neighbor",
+    "false_claim_flags": {
+      "calibration_claim_allowed": false,
+      "stability_claim_allowed": false
+    },
+    "implementation_status": "N495 M96 deflated neighbor spatial mode refinement",
+    "public_claim_level": "conditional numerical diagnostic",
+    "rights_status": "generated summary metrics only",
+    "calibration_claim_allowed": false,
+    "stability_claim_allowed": false,
+    "status": "converged",
+    "input": {
+      "file": "m96-495.npy",
+      "sha256": "18b68ec0e51dd866de900945119effd4de1d0566ec26d4424ed3f68390817927",
+      "shape": [
+        495,
+        495,
+        96
+      ],
+      "dtype": "float64"
+    },
+    "warm_start": {
+      "file": "neighbor-459.npy",
+      "sha256": "b2e4a041f8046c4f4a7cafb0f54d902e005f26eb196ce5e5419158694c84af72",
+      "shape": [
+        459,
+        459,
+        96
+      ],
+      "source_n": 459
+    },
+    "n": 495,
+    "m": 96,
+    "p": 1485,
+    "q": 1.0036017573926368,
+    "mu": 0.9953930048807454,
+    "bias": 0.01,
+    "shift": [
+      0.009003755154396532,
+      0.004017676080134898
+    ],
+    "aperture_nodes": 4698,
+    "response_grid": "3N",
+    "field_provenance_grid": "5N",
+    "operator": "StreamedKrylov S.multiply/kernel; kernel includes mu; Newton called with mu=1.0",
+    "target_residual": 1e-11,
+    "eigenpair": {
+      "eigenvalue_two_I_plus_J": [
+        1.9999978809186678,
+        0.0
+      ],
+      "shifted_rate": -2.119081332213699e-06,
+      "eigen_residual": 3.3239925543153758e-15,
+      "vector_norm": 0.9999999999999998,
+      "warm_overlap": 0.9999414244271113,
+      "newton": {
+        "status": "converged",
+        "tol": 4e-12,
+        "max_newton": 20,
+        "max_cg": 600,
+        "cg_tol": 1e-11,
+        "kernel_includes_mu": true,
+        "mu_argument": 1.0,
+        "lean": true,
+        "newton_iterations": 2.0,
+        "cg_iterations": 348.0,
+        "curvature_breakdowns": 0.0,
+        "actions": 1409.0,
+        "initial_decay_cap": 2.1201060302900032e-06,
+        "initial_decay_cap_source": "reports/bressloff-spatial-modes-459.json#/neighbor/eigenpair/shifted_rate",
+        "independent_verifier": "bressloff_spatial_verify.verify_vector",
+        "startup_memory": {
+          "vector_bytes_each": 188179200,
+          "operator_bytes": 807403520,
+          "live_vector_slots": 8,
+          "setup_peak_bytes": 1345564928,
+          "solve_peak_bytes": 2312837120,
+          "overlap_projection_peak_bytes": 2312837120,
+          "verify_peak_bytes": 2148032409,
+          "explicit_margin_bytes": 167772160,
+          "estimated_peak_bytes": 2480609280,
+          "estimated_peak_gib": 2.3102474212646484,
+          "free_floor_bytes": 3221225472,
+          "ownership": "take_ownership=True; seed may be overwritten",
+          "phases": "max(solve, independent verification), excluding optional checkpoint I/O"
+        },
+        "checkpoint": {
+          "schema": "bressloff-spatial-modes-495-newton-checkpoint-v1",
+          "every": 32,
+          "resume_requested": false,
+          "restarted": false,
+          "state": "fresh"
+        }
+      },
+      "projected_residual": 5.547964266298706e-16,
+      "deflation_residual": 5.547964266298706e-16,
+      "original_full_unprojected_residual": 3.324079139178224e-15,
+      "original_physical_residual": 3.324079139178224e-15,
+      "d_weighted_orthogonality": 1.1360970915766383e-17,
+      "saved_mode_d_norm": 0.936332874769898,
+      "independent_check": {
+        "physical_residual": 3.3993787051383144e-15,
+        "metric_residual": 3.391565789973516e-15,
+        "metric_quotient": [
+          -2.1190813326847302e-06,
+          -2.8362230945720275e-17
+        ]
+      },
+      "vector_sha256": "178132e43ca0b825be518252fb83a61b55c52f2702c604829d13b2086d78e43f"
+    },
+    "output_written": true,
+    "cross_budget": {
+      "status": "solver_only",
+      "schema": "relative_rate_differences",
+      "denominator": "finer_rate_magnitude",
+      "integration_included": false,
+      "solver_residuals_separate": true,
+      "integration_uncertainty_separate": true
+    },
+    "unresolved_limits": [
+      "Targeted warm-start modes are not a full spectral certificate.",
+      "No stability, continuum, or calibration claim follows."
+    ],
+    "reproducible_cli": "python tools/bressloff_spatial_modes_495.py --neighbor --newton --lean --initial-decay-cap-from-warm --checkpoint-dir Figure38-124/spatial_modes_495/checkpoints/neighbor --checkpoint-every 32 --input Figure38-124/spatial_495/m96-495.npy --saved Figure38-124/spatial_modes_495/first-495.npy --warm Figure38-122/spatial_modes_459/neighbor-459.npy --out Figure38-124/spatial_modes_495/neighbor-495.npy --report Figure38-124/spatial_modes_495/neighbor-495.json --max-seconds 7200",
+    "saved_mode": {
+      "file": "first-495.npy",
+      "sha256": "b81571b7a5b83e30e83db7a9affa4b542ee43633186b5b4068b2017a8ae7058c"
+    }
+  },
+  "relative_rate_differences": {
+    "first_459_to_495": {
+      "relative": 0.0003629535373789417,
+      "relative_interval": [
+        0.00035116660359417175,
+        0.00037474056139816107
+      ],
+      "classification": "below"
+    },
+    "neighbor_459_to_495": {
+      "relative": 0.00048355769112163244,
+      "relative_interval": [
+        0.00048220184644262,
+        0.0004849135358049849
+      ],
+      "classification": "below"
+    }
+  },
+  "cross_budget": {
+    "status": "solver_only",
+    "schema": "relative_rate_differences",
+    "denominator": "finer_rate_magnitude",
+    "integration_included": false,
+    "solver_residuals_separate": true,
+    "integration_uncertainty_separate": true
+  },
+  "unresolved_limits": [
+    "Targeted modes are not a full spectral certificate.",
+    "No integration, stability, continuum, or calibration claim follows."
+  ],
+  "reproducible_cli": "python tools/bressloff_spatial_modes_495.py --assemble Figure38-124/spatial_modes_495 --report reports/bressloff-spatial-modes-495.json"
+}

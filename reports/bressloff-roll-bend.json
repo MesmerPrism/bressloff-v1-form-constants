@@ -1,0 +1,1727 @@
+{
+  "format": "bressloff-roll-bend-signed-x-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded real negative-roll X/Y obstruction diagnostic",
+  "public_claim_level": "finite-grid local diagnostic; no global branch claim",
+  "rights_status": "generated data and code only",
+  "stability_claim_allowed": false,
+  "calibration_claim_allowed": false,
+  "bias": 0.01,
+  "kernel": "finite",
+  "orientation_grid": 48,
+  "response_grids": {
+    "corrector": "5N",
+    "independent": "7N",
+    "diagnostic": "3N"
+  },
+  "coordinates": "signed real X and Y=(A2+A3)/2 under centered inversion",
+  "thresholds": {
+    "residual_5N_7N": 1e-12,
+    "gauge": 1e-10,
+    "overlap": 0.9,
+    "nontrivial_amplitude": 1e-05
+  },
+  "grids": [
+    {
+      "n": 19,
+      "m": 48,
+      "roll_anchor": {
+        "excess": 0.0002491251070363301,
+        "x": -0.012830417434037376,
+        "stationary_residual": 2.0816681711721685e-16,
+        "paired_rate": 1.2212453270876722e-14
+      },
+      "y_controls": [
+        {
+          "component": "Y",
+          "target": 0.0002,
+          "excess": 0.0002493828286713226,
+          "amplitudes_complex": [
+            [
+              -0.012834040804986164,
+              -2.152787028359029e-18
+            ],
+            [
+              0.0002000000001193601,
+              1.057172201426309e-19
+            ],
+            [
+              0.00019999999988063992,
+              1.601776062767135e-20
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012834040804986164,
+            0.0002000000001193601,
+            0.00019999999988063992
+          ],
+          "projection": 0.0002,
+          "X": -0.012834040804986164,
+          "Y": 0.0002,
+          "Z": 0.00019999999988063992,
+          "triad_product": [
+            -5.133616321994467e-10,
+            -3.9858182311700613e-25
+          ],
+          "triad_product_abs": 5.133616321994467e-10,
+          "triad_phase": -3.1415926535897927,
+          "full_field_rms": 0.01815449983513602,
+          "critical_wave_rms": [
+            0.01815007456646115,
+            0.0002828427126434197,
+            0.0002828427123058182
+          ],
+          "residuals": {
+            "3N": 5.551115123125783e-17,
+            "5N": 5.551115123125783e-17,
+            "7N": 6.245004513516506e-17,
+            "independent_5N": 6.245004513516506e-17,
+            "independent_7N": 5.898059818321144e-17
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 0.0,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 4,
+          "residual_history": [
+            6.757757373132556e-07,
+            5.4862461795757156e-11,
+            2.4494919981243868e-12,
+            5.551115123125783e-17
+          ],
+          "seed": "stationary_roll",
+          "overlap_previous": null,
+          "overlap_to_anchor": 0.9997571428090558,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "Y",
+          "target": 0.0001,
+          "excess": 0.0002491895333324046,
+          "amplitudes_complex": [
+            [
+              -0.012831323255259588,
+              -1.2301640162051596e-18
+            ],
+            [
+              0.00010000000008693578,
+              -1.9461579162620689e-19
+            ],
+            [
+              9.999999991306255e-05,
+              -1.6017760627671348e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012831323255259588,
+            0.00010000000008693578,
+            9.999999991306255e-05
+          ],
+          "projection": 9.999999999999916e-05,
+          "X": -0.012831323255259588,
+          "Y": 9.999999999999916e-05,
+          "Z": 9.999999991306255e-05,
+          "triad_product": [
+            -1.2831323255259374e-10,
+            4.429452375319596e-25
+          ],
+          "triad_product_abs": 1.2831323255259374e-10,
+          "triad_phase": 3.14159265358979,
+          "full_field_rms": 0.0181473502439176,
+          "critical_wave_rms": [
+            0.018146231370781404,
+            0.00014142135636025527,
+            0.00014142135611436128
+          ],
+          "residuals": {
+            "3N": 9.020562075079397e-17,
+            "5N": 8.326672684688674e-17,
+            "7N": 9.71445146547012e-17,
+            "independent_5N": 7.28583859910259e-17,
+            "independent_7N": 7.28583859910259e-17
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 8.402566836762659e-19,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 4,
+          "residual_history": [
+            3.3521874233388704e-07,
+            9.3299326597851e-12,
+            1.5855372570428017e-13,
+            8.326672684688674e-17
+          ],
+          "seed": "stationary_roll",
+          "overlap_previous": null,
+          "overlap_to_anchor": 0.9999392433985765,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "Y",
+          "target": 5e-05,
+          "excess": 0.0002491412129829593,
+          "amplitudes_complex": [
+            [
+              -0.012830643878388597,
+              -2.0502733603419326e-19
+            ],
+            [
+              5.000000003452546e-05,
+              -1.922131275320562e-20
+            ],
+            [
+              4.9999999965386875e-05,
+              -8.649590738942528e-20
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012830643878388597,
+            5.000000003452546e-05,
+            4.9999999965386875e-05
+          ],
+          "projection": 4.999999999995617e-05,
+          "X": -0.012830643878388597,
+          "Y": 4.999999999995617e-05,
+          "Z": 4.9999999965386875e-05,
+          "triad_product": [
+            -3.207660969591525e-11,
+            6.73084318628607e-26
+          ],
+          "triad_product_abs": 3.207660969591525e-11,
+          "triad_phase": 3.1415926535897913,
+          "full_field_rms": 0.018145562548292977,
+          "critical_wave_rms": [
+            0.018145270586796484,
+            7.071067816748112e-05,
+            7.071067806970437e-05
+          ],
+          "residuals": {
+            "3N": 6.245004513516506e-17,
+            "5N": 6.938893903907228e-17,
+            "7N": 5.551115123125783e-17,
+            "independent_5N": 6.245004513516506e-17,
+            "independent_7N": 6.245004513516506e-17
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 4.383564908630455e-17,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 4,
+          "residual_history": [
+            1.6694427550784097e-07,
+            1.8420195924129246e-12,
+            9.96425164601078e-15,
+            6.938893903907228e-17
+          ],
+          "seed": "stationary_roll",
+          "overlap_previous": null,
+          "overlap_to_anchor": 0.9999848082035584,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "Y",
+          "target": 2.5e-05,
+          "excess": 0.000249129133226401,
+          "amplitudes_complex": [
+            [
+              -0.012830474037879798,
+              -8.713661781453213e-19
+            ],
+            [
+              2.5000000040835714e-05,
+              -2.7550548279594717e-19
+            ],
+            [
+              2.4999999959164e-05,
+              4.484972975747977e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012830474037879798,
+            2.5000000040835714e-05,
+            2.4999999959164e-05
+          ],
+          "projection": 2.4999999999999856e-05,
+          "X": -0.012830474037879798,
+          "Y": 2.4999999999999856e-05,
+          "Z": 2.4999999959164e-05,
+          "triad_product": [
+            -8.019046273674782e-12,
+            -5.603377894782078e-26
+          ],
+          "triad_product_abs": 8.019046273674782e-12,
+          "triad_phase": -3.1415926535897865,
+          "full_field_rms": 0.018145115610074994,
+          "critical_wave_rms": [
+            0.0181450303960455,
+            3.53553391170778e-05,
+            3.535533900157653e-05
+          ],
+          "residuals": {
+            "3N": 6.314393452555578e-16,
+            "5N": 6.314393452555578e-16,
+            "7N": 6.314393452555578e-16,
+            "independent_5N": 6.38378239159465e-16,
+            "independent_7N": 6.453171330633722e-16
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 1.4568966692773966e-19,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 3,
+          "residual_history": [
+            8.330613641277518e-08,
+            4.0456527017340704e-13,
+            6.314393452555578e-16
+          ],
+          "seed": "stationary_roll",
+          "overlap_previous": null,
+          "overlap_to_anchor": 0.9999962018854783,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "Y",
+          "target": 1.25e-05,
+          "excess": 0.00024912611407370134,
+          "amplitudes_complex": [
+            [
+              -0.012830431597561937,
+              -7.688525101282247e-19
+            ],
+            [
+              1.2500000025018772e-05,
+              -2.1944332059909746e-19
+            ],
+            [
+              1.2499999974981456e-05,
+              2.210450966618646e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012830431597561937,
+            1.2500000025018772e-05,
+            1.2499999974981456e-05
+          ],
+          "projection": 1.2500000000000114e-05,
+          "X": -0.012830431597561937,
+          "Y": 1.2500000000000114e-05,
+          "Z": 1.2499999974981456e-05,
+          "triad_product": [
+            -2.0047549371190893e-12,
+            -3.7702682370372836e-28
+          ],
+          "triad_product_abs": 2.0047549371190893e-12,
+          "triad_phase": -3.141592653589793,
+          "full_field_rms": 0.01814500390231277,
+          "critical_wave_rms": [
+            0.01814497037637239,
+            1.7677669565045573e-05,
+            1.7677669494282113e-05
+          ],
+          "residuals": {
+            "3N": 9.020562075079397e-17,
+            "5N": 8.326672684688674e-17,
+            "7N": 7.632783294297951e-17,
+            "independent_5N": 8.326672684688674e-17,
+            "independent_7N": 8.326672684688674e-17
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 1.1350241493207625e-19,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 3,
+          "residual_history": [
+            4.1611601234170514e-08,
+            9.40705846552703e-14,
+            8.326672684688674e-17
+          ],
+          "seed": "stationary_roll",
+          "overlap_previous": null,
+          "overlap_to_anchor": 0.9999990504610341,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        }
+      ],
+      "x_controls": [
+        {
+          "component": "X",
+          "target": -0.012832417434037376,
+          "excess": 0.0002492673610456075,
+          "amplitudes_complex": [
+            [
+              -0.012832417434037376,
+              -9.73879846162418e-19
+            ],
+            [
+              0.00014859335836267485,
+              2.923241314550021e-19
+            ],
+            [
+              0.00014859335837804507,
+              1.986202317831247e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012832417434037376,
+            0.00014859335836267485,
+            0.00014859335837804507
+          ],
+          "projection": -0.012832417434037376,
+          "X": -0.012832417434037376,
+          "Y": 0.00014859335837035995,
+          "Z": 0.00014859335837804507,
+          "triad_product": [
+            -2.8333959923743403e-10,
+            -9.576418579248648e-25
+          ],
+          "triad_product_abs": 2.8333959923743403e-10,
+          "triad_phase": -3.14159265358979,
+          "full_field_rms": 0.018150229260805038,
+          "critical_wave_rms": [
+            0.01814777877324861,
+            0.00021014274267506033,
+            0.000210142742696797
+          ],
+          "residuals": {
+            "3N": 4.884981308350689e-15,
+            "5N": 4.891920202254596e-15,
+            "7N": 4.871103520542874e-15,
+            "independent_5N": 4.898859096158503e-15,
+            "independent_7N": 4.871103520542874e-15
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 0.0,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 5,
+          "residual_history": [
+            5.551115123125783e-17,
+            5.137791650455803e-10,
+            2.185140957067233e-12,
+            2.9293789616247068e-12,
+            4.891920202254596e-15
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.9999839732237433,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "X",
+          "target": -0.012831417434037375,
+          "excess": 0.0002491962330902911,
+          "amplitudes_complex": [
+            [
+              -0.012831417434037375,
+              -1.640218688273546e-18
+            ],
+            [
+              0.00010507196222640713,
+              -8.008880313835674e-22
+            ],
+            [
+              0.00010507196223826784,
+              8.649590738942528e-20
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012831417434037375,
+            0.00010507196222640713,
+            0.00010507196223826784
+          ],
+          "projection": -0.012831417434037375,
+          "X": -0.012831417434037375,
+          "Y": 0.00010507196223233748,
+          "Z": 0.00010507196223826784,
+          "triad_product": [
+            -1.4166035292151167e-10,
+            -1.336441348381163e-25
+          ],
+          "triad_product_abs": 1.4166035292151167e-10,
+          "triad_phase": -3.1415926535897922,
+          "full_field_rms": 0.01814759810095227,
+          "critical_wave_rms": [
+            0.018146364559686236,
+            0.0001485941940057385,
+            0.000148594194022512
+          ],
+          "residuals": {
+            "3N": 1.0755285551056204e-15,
+            "5N": 1.0824674490095276e-15,
+            "7N": 1.061650767297806e-15,
+            "independent_5N": 1.096345236817342e-15,
+            "independent_7N": 1.0755285551056204e-15
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 0.0,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            4.410759903150652e-09,
+            1.2616591799075039e-12,
+            2.245924696220314e-10,
+            1.134994181972715e-11,
+            1.0767393920918522e-11,
+            2.2890717099599556e-13,
+            1.0824674490095276e-15
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.9999885018216002,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "X",
+          "target": -0.012830917434037376,
+          "excess": 0.00024916067044652567,
+          "amplitudes_complex": [
+            [
+              -0.012830917434037374,
+              -6.150820081025798e-19
+            ],
+            [
+              7.42987333934995e-05,
+              -2.7710725885871434e-19
+            ],
+            [
+              7.429873338700106e-05,
+              7.304098846218135e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012830917434037374,
+            7.42987333934995e-05,
+            7.429873338700106e-05
+          ],
+          "projection": -0.012830917434037374,
+          "X": -0.012830917434037374,
+          "Y": 7.429873339025028e-05,
+          "Z": 7.429873338700106e-05,
+          "triad_product": [
+            -7.083053639371682e-11,
+            -4.35538311670706e-25
+          ],
+          "triad_product_abs": 7.083053639371682e-11,
+          "triad_phase": -3.141592653589787,
+          "full_field_rms": 0.01814628243248192,
+          "critical_wave_rms": [
+            0.018145657452905053,
+            0.00010507427643222976,
+            0.00010507427642303952
+          ],
+          "residuals": {
+            "3N": 3.7470027081099033e-16,
+            "5N": 3.885780586188048e-16,
+            "7N": 3.7470027081099033e-16,
+            "independent_5N": 3.7470027081099033e-16,
+            "independent_7N": 3.8163916471489756e-16
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 1.734723475976807e-18,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            7.105501069470943e-09,
+            3.7836400679225335e-13,
+            1.085927667232589e-10,
+            5.362321697788275e-12,
+            4.880859605371768e-12,
+            9.46465128492946e-14,
+            3.885780586188048e-16
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.999994248184027,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "X",
+          "target": -0.012830667434037376,
+          "excess": 0.00024914288944639793,
+          "amplitudes_complex": [
+            [
+              -0.012830667434037376,
+              -1.0251366801709664e-18
+            ],
+            [
+              5.253969165425334e-05,
+              1.5617316611979565e-19
+            ],
+            [
+              5.253969164550714e-05,
+              2.1784154453633034e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012830667434037376,
+            5.253969165425334e-05,
+            5.253969164550714e-05
+          ],
+          "projection": -0.012830667434037376,
+          "X": -0.012830667434037376,
+          "Y": 5.253969164988024e-05,
+          "Z": 5.253969164550714e-05,
+          "triad_product": [
+            -3.541802071659609e-11,
+            -2.5496034589581106e-25
+          ],
+          "triad_product_abs": 3.541802071659609e-11,
+          "triad_phase": -3.141592653589786,
+          "full_field_rms": 0.018145624575597943,
+          "critical_wave_rms": [
+            0.018145303899514457,
+            7.430234450034559e-05,
+            7.430234448797655e-05
+          ],
+          "residuals": {
+            "3N": 1.5265566588595902e-16,
+            "5N": 1.6653345369377348e-16,
+            "7N": 1.457167719820518e-16,
+            "independent_5N": 1.5265566588595902e-16,
+            "independent_7N": 1.5265566588595902e-16
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 0.0,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            8.441084962951262e-09,
+            1.9802215422970448e-13,
+            5.3858854875965534e-11,
+            2.6405266861928567e-12,
+            2.3800891812975067e-12,
+            4.503342143635791e-14,
+            1.6653345369377348e-16
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.9999971235547255,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "X",
+          "target": -0.012830542434037376,
+          "excess": 0.0002491340023027483,
+          "amplitudes_complex": [
+            [
+              -0.012830542434037369,
+              -2.3578143643932224e-18
+            ],
+            [
+              3.716990749062133e-05,
+              -2.79509922952865e-19
+            ],
+            [
+              3.7169907504221526e-05,
+              -2.5628417004274157e-20
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012830542434037369,
+            3.716990749062133e-05,
+            3.7169907504221526e-05
+          ],
+          "projection": -0.012830542434037369,
+          "X": -0.012830542434037369,
+          "Y": 3.716990749742143e-05,
+          "Z": 3.7169907504221526e-05,
+          "triad_product": [
+            -1.7726703387760457e-11,
+            1.4226598764652127e-25
+          ],
+          "triad_product_abs": 1.7726703387760457e-11,
+          "triad_phase": 3.141592653589785,
+          "full_field_rms": 0.018145295764751965,
+          "critical_wave_rms": [
+            0.01814512712281915,
+            5.256618728538998e-05,
+            5.256618730462353e-05
+          ],
+          "residuals": {
+            "3N": 4.5102810375396984e-17,
+            "5N": 4.163336342344337e-17,
+            "7N": 5.551115123125783e-17,
+            "independent_5N": 5.204170427930421e-17,
+            "independent_7N": 5.551115123125783e-17
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 6.938893903907228e-18,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            9.102532790017381e-09,
+            1.0388218063539512e-13,
+            2.6854671264509022e-11,
+            1.3121170816532413e-12,
+            1.1788001130774717e-12,
+            2.1899149160731213e-14,
+            4.163336342344337e-17
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.9999985646065556,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "X",
+          "target": -0.012829917434037375,
+          "excess": 0.0002491057183991144,
+          "amplitudes_complex": [
+            [
+              -0.012829917434037379,
+              -1.947759692324836e-18
+            ],
+            [
+              1.3616501661105927e-09,
+              3.9243513537794803e-20
+            ],
+            [
+              1.3616511680471484e-09,
+              3.0113389980022133e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012829917434037379,
+            1.3616501661105927e-09,
+            1.3616511680471484e-09
+          ],
+          "projection": -0.012829917434037379,
+          "X": -0.012829917434037379,
+          "Y": 1.3616506670788704e-09,
+          "Z": 1.3616511680471484e-09,
+          "triad_product": [
+            -2.3787854192437248e-20,
+            -5.946349603452456e-30
+          ],
+          "triad_product_abs": 2.3787854192437248e-20,
+          "triad_phase": -3.141592653339819,
+          "full_field_rms": 0.018144259532731268,
+          "critical_wave_rms": [
+            0.018144243239342682,
+            1.925664132121178e-09,
+            1.9256655490734426e-09
+          ],
+          "residuals": {
+            "3N": 1.7416623698807143e-15,
+            "5N": 1.7486012637846216e-15,
+            "7N": 1.734723475976807e-15,
+            "independent_5N": 1.7555401576885288e-15,
+            "independent_7N": 1.7486012637846216e-15
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": false,
+          "target_error": 3.469446951953614e-18,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": true,
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            9.429350432410555e-09,
+            4.450537161027057e-13,
+            1.7401373397785136e-10,
+            1.289621187616774e-12,
+            1.4366834111267934e-11,
+            2.095545958979983e-14,
+            1.7486012637846216e-15
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.9999916047901825,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": false
+        },
+        {
+          "component": "X",
+          "target": -0.012829417434037376,
+          "excess": 0.00024908633054294185,
+          "amplitudes_complex": [
+            [
+              -0.012829417434037376,
+              -1.127650348188063e-18
+            ],
+            [
+              3.1529689043244566e-09,
+              4.1646177631945507e-20
+            ],
+            [
+              3.152966828877584e-09,
+              2.0823088815972752e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012829417434037376,
+            3.1529689043244566e-09,
+            3.152966828877584e-09
+          ],
+          "projection": -0.012829417434037376,
+          "X": -0.012829417434037376,
+          "Y": 3.15296786660102e-09,
+          "Z": 3.152966828877584e-09,
+          "triad_product": [
+            -1.2753988629064138e-19,
+            -1.0107725877383418e-29
+          ],
+          "triad_product_abs": 1.2753988629064138e-19,
+          "triad_phase": -3.141592653510542,
+          "full_field_rms": 0.01814355242287122,
+          "critical_wave_rms": [
+            0.018143536132561495,
+            4.458971386236284e-09,
+            4.458968451111166e-09
+          ],
+          "residuals": {
+            "3N": 7.077671781985373e-16,
+            "5N": 7.28583859910259e-16,
+            "7N": 6.938893903907228e-16,
+            "independent_5N": 7.216449660063518e-16,
+            "independent_7N": 7.077671781985373e-16
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": false,
+          "target_error": 0.0,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": true,
+          "status": "converged",
+          "iterations": 6,
+          "residual_history": [
+            9.429350432410555e-09,
+            7.313871730474375e-13,
+            2.2972561353196141e-10,
+            9.220332830572886e-13,
+            4.85021051099821e-12,
+            7.28583859910259e-16
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.9999916055994481,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": false
+        }
+      ],
+      "quadratic_fit": {
+        "slope_dX_dY2": -90.58441314762392,
+        "intercept": 9.374763118588587e-12,
+        "max_abs_fit_error": 1.9084770319165417e-11,
+        "x0": -0.012830417434037376,
+        "e0": 0.0002491251070363301
+      }
+    },
+    {
+      "n": 25,
+      "m": 48,
+      "roll_anchor": {
+        "excess": 0.0002491251070441341,
+        "x": -0.012830417434242089,
+        "stationary_residual": 2.0816681711721685e-16,
+        "paired_rate": 1.176836406102666e-14
+      },
+      "y_controls": [
+        {
+          "component": "Y",
+          "target": 0.0002,
+          "excess": 0.00024938282864185704,
+          "amplitudes_complex": [
+            [
+              -0.012834040804227873,
+              -2.55351295663786e-18
+            ],
+            [
+              0.00019999999999891052,
+              7.401486830834378e-20
+            ],
+            [
+              0.00020000000000108912,
+              -6.809367884367627e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012834040804227873,
+            0.00019999999999891052,
+            0.00020000000000108912
+          ],
+          "projection": 0.00019999999999999982,
+          "X": -0.012834040804227873,
+          "Y": 0.00019999999999999982,
+          "Z": 0.00020000000000108912,
+          "triad_product": [
+            -5.13361632169114e-10,
+            1.4557116193056217e-24
+          ],
+          "triad_product_abs": 5.13361632169114e-10,
+          "triad_phase": 3.1415926535897905,
+          "full_field_rms": 0.018154499834063892,
+          "critical_wave_rms": [
+            0.018150074565388762,
+            0.00028284271247307826,
+            0.00028284271247615907
+          ],
+          "residuals": {
+            "3N": 4.5102810375396984e-17,
+            "5N": 4.163336342344337e-17,
+            "7N": 5.204170427930421e-17,
+            "independent_5N": 4.85722573273506e-17,
+            "independent_7N": 5.551115123125783e-17
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 1.8973538018496328e-19,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 4,
+          "residual_history": [
+            6.757757396863573e-07,
+            5.526022001101083e-11,
+            2.4495058759121946e-12,
+            4.163336342344337e-17
+          ],
+          "seed": "stationary_roll",
+          "overlap_previous": null,
+          "overlap_to_anchor": 0.9997571428090269,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "Y",
+          "target": 0.0001,
+          "excess": 0.0002491895326833779,
+          "amplitudes_complex": [
+            [
+              -0.01283132323852606,
+              -2.7385501274087195e-18
+            ],
+            [
+              0.00010000000000164211,
+              -1.1842378929335004e-19
+            ],
+            [
+              9.999999999835687e-05,
+              1.4802973661668755e-20
+            ]
+          ],
+          "amplitudes_abs": [
+            0.01283132323852606,
+            0.00010000000000164211,
+            9.999999999835687e-05
+          ],
+          "projection": 9.999999999999949e-05,
+          "X": -0.01283132323852606,
+          "Y": 9.999999999999949e-05,
+          "Z": 9.999999999835687e-05,
+          "triad_product": [
+            -1.283132323852593e-10,
+            1.0557371668408604e-25
+          ],
+          "triad_product_abs": 1.283132323852593e-10,
+          "triad_phase": 3.1415926535897922,
+          "full_field_rms": 0.01814735022025415,
+          "critical_wave_rms": [
+            0.01814623134711662,
+            0.0001414213562396318,
+            0.00014142135623498568
+          ],
+          "residuals": {
+            "3N": 6.245004513516506e-17,
+            "5N": 5.551115123125783e-17,
+            "7N": 6.245004513516506e-17,
+            "independent_5N": 5.551115123125783e-17,
+            "independent_7N": 6.938893903907228e-17
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 5.149960319306146e-19,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 4,
+          "residual_history": [
+            3.352187446653554e-07,
+            9.412540191711116e-12,
+            1.5850515344695282e-13,
+            5.551115123125783e-17
+          ],
+          "seed": "stationary_roll",
+          "overlap_previous": null,
+          "overlap_to_anchor": 0.9999392433984181,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "Y",
+          "target": 5e-05,
+          "excess": 0.0002491412128961881,
+          "amplitudes_complex": [
+            [
+              -0.012830643876153203,
+              -1.509903313490213e-18
+            ],
+            [
+              5.000000000126855e-05,
+              -1.332267629550188e-19
+            ],
+            [
+              4.999999999864784e-05,
+              8.881784197001253e-20
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012830643876153203,
+            5.000000000126855e-05,
+            4.999999999864784e-05
+          ],
+          "projection": 4.99999999999582e-05,
+          "X": -0.012830643876153203,
+          "Y": 4.99999999999582e-05,
+          "Z": 4.999999999864784e-05,
+          "triad_product": [
+            -3.207660969032937e-11,
+            2.4714994216665897e-26
+          ],
+          "triad_product_abs": 3.207660969032937e-11,
+          "triad_phase": 3.1415926535897927,
+          "full_field_rms": 0.018145562545131683,
+          "critical_wave_rms": [
+            0.01814527058363516,
+            7.071067812044876e-05,
+            7.071067811674247e-05
+          ],
+          "residuals": {
+            "3N": 4.85722573273506e-17,
+            "5N": 4.85722573273506e-17,
+            "7N": 5.551115123125783e-17,
+            "independent_5N": 5.204170427930421e-17,
+            "independent_7N": 6.245004513516506e-17
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 4.180277001289423e-17,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 4,
+          "residual_history": [
+            1.6694427783930932e-07,
+            1.859928877578909e-12,
+            9.985068327722502e-15,
+            4.85722573273506e-17
+          ],
+          "seed": "stationary_roll",
+          "overlap_previous": null,
+          "overlap_to_anchor": 0.9999848082035533,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "Y",
+          "target": 2.5e-05,
+          "excess": 0.0002491291330654386,
+          "amplitudes_complex": [
+            [
+              -0.012830474033732999,
+              -4.056014783297239e-18
+            ],
+            [
+              2.5000000000256374e-05,
+              2.0724163126336255e-19
+            ],
+            [
+              2.4999999999744333e-05,
+              1.4802973661668755e-20
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012830474033732999,
+            2.5000000000256374e-05,
+            2.4999999999744333e-05
+          ],
+          "projection": 2.5000000000000354e-05,
+          "X": -0.012830474033732999,
+          "Y": 2.5000000000000354e-05,
+          "Z": 2.4999999999744333e-05,
+          "triad_product": [
+            -8.019046271083351e-12,
+            -7.375844768445764e-26
+          ],
+          "triad_product_abs": 8.019046271083351e-12,
+          "triad_phase": -3.1415926535897842,
+          "full_field_rms": 0.018145115604210536,
+          "critical_wave_rms": [
+            0.018145030390181043,
+            3.535533905968995e-05,
+            3.535533905896579e-05
+          ],
+          "residuals": {
+            "3N": 6.591949208711867e-16,
+            "5N": 6.522560269672795e-16,
+            "7N": 6.591949208711867e-16,
+            "independent_5N": 6.453171330633722e-16,
+            "independent_7N": 6.661338147750939e-16
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 3.5236570605778894e-19,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 3,
+          "residual_history": [
+            8.330613870954906e-08,
+            4.093184124975835e-13,
+            6.522560269672795e-16
+          ],
+          "seed": "stationary_roll",
+          "overlap_previous": null,
+          "overlap_to_anchor": 0.9999962018854762,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "Y",
+          "target": 1.25e-05,
+          "excess": 0.00024912611319509844,
+          "amplitudes_complex": [
+            [
+              -0.012830431574904716,
+              -1.4062824978585318e-18
+            ],
+            [
+              1.249999999949154e-05,
+              -7.401486830834378e-20
+            ],
+            [
+              1.2500000000508749e-05,
+              -6.365278674517564e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012830431574904716,
+            1.249999999949154e-05,
+            1.2500000000508749e-05
+          ],
+          "projection": 1.2500000000000145e-05,
+          "X": -0.012830431574904716,
+          "Y": 1.2500000000000145e-05,
+          "Z": 1.2500000000508749e-05,
+          "triad_product": [
+            -2.004754933578908e-12,
+            1.1373739275873476e-25
+          ],
+          "triad_product_abs": 2.004754933578908e-12,
+          "triad_phase": 3.1415926535897367,
+          "full_field_rms": 0.018145003870270508,
+          "critical_wave_rms": [
+            0.018144970344330238,
+            1.767766952894462e-05,
+            1.7677669530383158e-05
+          ],
+          "residuals": {
+            "3N": 6.938893903907228e-17,
+            "5N": 6.245004513516506e-17,
+            "7N": 6.245004513516506e-17,
+            "independent_5N": 6.245004513516506e-17,
+            "independent_7N": 7.632783294297951e-17
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 1.4399560103323106e-19,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 3,
+          "residual_history": [
+            4.161160357257776e-08,
+            9.511835763476029e-14,
+            6.245004513516506e-17
+          ],
+          "seed": "stationary_roll",
+          "overlap_previous": null,
+          "overlap_to_anchor": 0.9999990504610305,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        }
+      ],
+      "x_controls": [
+        {
+          "component": "X",
+          "target": -0.012832417434242089,
+          "excess": 0.0002492673610909092,
+          "amplitudes_complex": [
+            [
+              -0.01283241743424209,
+              -9.103828801926284e-19
+            ],
+            [
+              0.00014859340156058424,
+              -5.921189464667502e-20
+            ],
+            [
+              0.0001485934015590875,
+              0.0
+            ]
+          ],
+          "amplitudes_abs": [
+            0.01283241743424209,
+            0.00014859340156058424,
+            0.0001485934015590875
+          ],
+          "projection": -0.01283241743424209,
+          "X": -0.01283241743424209,
+          "Y": 0.00014859340155983587,
+          "Z": 0.0001485934015590875,
+          "triad_product": [
+            -2.833397639504002e-10,
+            9.280473115047745e-26
+          ],
+          "triad_product_abs": 2.833397639504002e-10,
+          "triad_phase": 3.141592653589793,
+          "full_field_rms": 0.01815022926250943,
+          "critical_wave_rms": [
+            0.018147778773538122,
+            0.00021014280376612966,
+            0.00021014280376401283
+          ],
+          "residuals": {
+            "3N": 4.9057979900624105e-15,
+            "5N": 4.898859096158503e-15,
+            "7N": 4.9057979900624105e-15,
+            "independent_5N": 4.8780424144467815e-15,
+            "independent_7N": 4.9057979900624105e-15
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 1.734723475976807e-18,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 5,
+          "residual_history": [
+            4.163336342344337e-17,
+            5.137773262386958e-10,
+            2.1851687126428487e-12,
+            2.9293859005186107e-12,
+            4.898859096158503e-15
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.9999839732506799,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "X",
+          "target": -0.012831417434242088,
+          "excess": 0.00024919623313471545,
+          "amplitudes_complex": [
+            [
+              -0.012831417434242086,
+              -1.783758326231085e-18
+            ],
+            [
+              0.00010507202178143326,
+              4.440892098500626e-19
+            ],
+            [
+              0.00010507202178201772,
+              -3.256654205567126e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012831417434242086,
+            0.00010507202178143326,
+            0.00010507202178201772
+          ],
+          "projection": -0.012831417434242086,
+          "X": -0.012831417434242086,
+          "Y": 0.00010507202178172548,
+          "Z": 0.00010507202178201772,
+          "triad_product": [
+            -1.4166051349543198e-10,
+            -1.7935459656056714e-25
+          ],
+          "triad_product_abs": 1.4166051349543198e-10,
+          "triad_phase": -3.141592653589792,
+          "full_field_rms": 0.018147598102621443,
+          "critical_wave_rms": [
+            0.01814636455997574,
+            0.00014859427822926417,
+            0.00014859427823009063
+          ],
+          "residuals": {
+            "3N": 1.0894063429134349e-15,
+            "5N": 1.0894063429134349e-15,
+            "7N": 1.0894063429134349e-15,
+            "independent_5N": 1.0685896612017132e-15,
+            "independent_7N": 1.0824674490095276e-15
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 1.734723475976807e-18,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            4.410757051265257e-09,
+            1.2580457509070442e-12,
+            2.2459244880534968e-10,
+            1.1349927941939342e-11,
+            1.0767324531979483e-11,
+            2.2888635431428384e-13,
+            1.0894063429134349e-15
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.999988501830252,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "X",
+          "target": -0.01283091743424209,
+          "excess": 0.0002491606701970412,
+          "amplitudes_complex": [
+            [
+              -0.012830917434242084,
+              -2.6201263381153694e-18
+            ],
+            [
+              7.429814268764406e-05,
+              4.4408920985006264e-20
+            ],
+            [
+              7.429814268720953e-05,
+              -5.329070518200752e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012830917434242084,
+            7.429814268764406e-05,
+            7.429814268720953e-05
+          ],
+          "projection": -0.012830917434242084,
+          "X": -0.012830917434242084,
+          "Y": 7.42981426874268e-05,
+          "Z": 7.429814268720953e-05,
+          "triad_product": [
+            -7.082941014061327e-11,
+            4.512281238155496e-25
+          ],
+          "triad_product_abs": 7.082941014061327e-11,
+          "triad_phase": 3.141592653589787,
+          "full_field_rms": 0.018146282423093154,
+          "critical_wave_rms": [
+            0.01814565745319455,
+            0.00010507344104799763,
+            0.00010507344104738305
+          ],
+          "residuals": {
+            "3N": 3.677613769070831e-16,
+            "5N": 3.608224830031759e-16,
+            "7N": 3.677613769070831e-16,
+            "independent_5N": 3.5735303605122226e-16,
+            "independent_7N": 3.8163916471489756e-16
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 5.204170427930421e-18,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            7.1054982730967e-09,
+            3.790856517582597e-13,
+            1.0859261406759302e-10,
+            5.362335575576083e-12,
+            4.880783277538825e-12,
+            9.463957395539069e-14,
+            3.608224830031759e-16
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.9999942479409105,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "X",
+          "target": -0.012830667434242089,
+          "excess": 0.00024914288934362716,
+          "amplitudes_complex": [
+            [
+              -0.012830667434242087,
+              -2.6941412064237135e-18
+            ],
+            [
+              5.2539332992222995e-05,
+              -1.4802973661668756e-19
+            ],
+            [
+              5.253933299329695e-05,
+              -5.329070518200752e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012830667434242087,
+            5.2539332992222995e-05,
+            5.253933299329695e-05
+          ],
+          "projection": -0.012830667434242087,
+          "X": -0.012830667434242087,
+          "Y": 5.253933299275997e-05,
+          "Z": 5.253933299329695e-05,
+          "triad_product": [
+            -3.54175371634303e-11,
+            4.515926473025036e-25
+          ],
+          "triad_product_abs": 3.54175371634303e-11,
+          "triad_phase": 3.1415926535897807,
+          "full_field_rms": 0.01814562457173188,
+          "critical_wave_rms": [
+            0.018145303899803962,
+            7.430183727563796e-05,
+            7.430183727715672e-05
+          ],
+          "residuals": {
+            "3N": 1.734723475976807e-16,
+            "5N": 1.734723475976807e-16,
+            "7N": 1.8041124150158794e-16,
+            "independent_5N": 1.5959455978986625e-16,
+            "independent_7N": 1.8735013540549517e-16
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 1.734723475976807e-18,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            8.441093005129297e-09,
+            1.9827195441024514e-13,
+            5.385597523499541e-11,
+            2.6403115804818356e-12,
+            2.3797838699657348e-12,
+            4.501260475464619e-14,
+            1.734723475976807e-16
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.999997123616073,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "X",
+          "target": -0.012830542434242089,
+          "excess": 0.0002491340022397109,
+          "amplitudes_complex": [
+            [
+              -0.01283054243424209,
+              -2.5239070093145227e-18
+            ],
+            [
+              3.716958273260829e-05,
+              4.4408920985006264e-20
+            ],
+            [
+              3.716958273094471e-05,
+              -3.552713678800501e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.01283054243424209,
+            3.716958273260829e-05,
+            3.716958273094471e-05
+          ],
+          "projection": -0.01283054243424209,
+          "X": -0.01283054243424209,
+          "Y": 3.71695827317765e-05,
+          "Z": 3.716958273094471e-05,
+          "triad_product": [
+            -1.7726393621380143e-11,
+            1.4476516356385983e-25
+          ],
+          "triad_product_abs": 1.7726393621380143e-11,
+          "triad_phase": 3.141592653589785,
+          "full_field_rms": 0.018145295762379332,
+          "critical_wave_rms": [
+            0.018145127123108673,
+            5.2565728008203454e-05,
+            5.256572800585076e-05
+          ],
+          "residuals": {
+            "3N": 4.85722573273506e-17,
+            "5N": 5.551115123125783e-17,
+            "7N": 5.551115123125783e-17,
+            "independent_5N": 4.85722573273506e-17,
+            "independent_7N": 5.551115123125783e-17
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": true,
+          "target_error": 1.734723475976807e-18,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": false,
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            9.10253532965255e-09,
+            1.0397238625614591e-13,
+            2.6852811640942775e-11,
+            1.3118950370483162e-12,
+            1.1787168463506248e-12,
+            2.195466031196247e-14,
+            5.551115123125783e-17
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.9999985646128844,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": true
+        },
+        {
+          "component": "X",
+          "target": -0.012829917434242088,
+          "excess": 0.0002491057184063902,
+          "amplitudes_complex": [
+            [
+              -0.012829917434242093,
+              -1.0658141036401504e-18
+            ],
+            [
+              8.939044936558579e-10,
+              -6.217248937900877e-19
+            ],
+            [
+              8.939049442213687e-10,
+              -4.144832625267251e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.012829917434242093,
+            8.939044936558579e-10,
+            8.939049442213687e-10
+          ],
+          "projection": -0.012829917434242093,
+          "X": -0.012829917434242093,
+          "Y": 8.939047189386132e-10,
+          "Z": 8.939049442213687e-10,
+          "triad_product": [
+            -1.0251946269656079e-20,
+            1.1883984827271185e-29
+          ],
+          "triad_product_abs": 1.0251946269656079e-20,
+          "triad_phase": 3.1415926524306004,
+          "full_field_rms": 0.01814425953302066,
+          "critical_wave_rms": [
+            0.01814424323963219,
+            1.2641718583943686e-09,
+            1.2641724955902238e-09
+          ],
+          "residuals": {
+            "3N": 1.7763568394002505e-15,
+            "5N": 1.7832957333041577e-15,
+            "7N": 1.7763568394002505e-15,
+            "independent_5N": 1.7486012637846216e-15,
+            "independent_7N": 1.7694179454963432e-15
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": false,
+          "target_error": 5.204170427930421e-18,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": true,
+          "status": "converged",
+          "iterations": 7,
+          "residual_history": [
+            9.429351459366853e-09,
+            4.453937219039972e-13,
+            1.7401040330877748e-10,
+            1.2895379208899271e-12,
+            1.4365945932848234e-11,
+            2.095545958979983e-14,
+            1.7832957333041577e-15
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.9999916047255798,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": false
+        },
+        {
+          "component": "X",
+          "target": -0.01282941743424209,
+          "excess": 0.00024908633055063654,
+          "amplitudes_complex": [
+            [
+              -0.01282941743424209,
+              -1.8281672472160912e-18
+            ],
+            [
+              3.0618879450402166e-09,
+              -2.960594732333751e-20
+            ],
+            [
+              3.0619205864039027e-09,
+              -2.3684757858670007e-19
+            ]
+          ],
+          "amplitudes_abs": [
+            0.01282941743424209,
+            3.0618879450402166e-09,
+            3.0619205864039027e-09
+          ],
+          "projection": -0.01282941743424209,
+          "X": -0.01282941743424209,
+          "Y": 3.0619042657220594e-09,
+          "Z": 3.0619205864039027e-09,
+          "triad_product": [
+            -1.202790949997505e-19,
+            1.0466886234825379e-29
+          ],
+          "triad_product_abs": 1.202790949997505e-19,
+          "triad_phase": 3.1415926535027716,
+          "full_field_rms": 0.018143552423160663,
+          "critical_wave_rms": [
+            0.018143536132851,
+            4.33016345834256e-09,
+            4.3302096202017775e-09
+          ],
+          "residuals": {
+            "3N": 7.28583859910259e-16,
+            "5N": 7.28583859910259e-16,
+            "7N": 7.355227538141662e-16,
+            "independent_5N": 7.147060721024445e-16,
+            "independent_7N": 7.355227538141662e-16
+          },
+          "gauge_defect": 0.0,
+          "nontrivial_three_wave": false,
+          "target_error": 0.0,
+          "accepted_residuals": true,
+          "accepted_gauge": true,
+          "trivial_roll_rejected": true,
+          "status": "converged",
+          "iterations": 6,
+          "residual_history": [
+            9.429351459366853e-09,
+            7.317896288938641e-13,
+            2.2972182489588988e-10,
+            9.219847107999612e-13,
+            4.849835810727399e-12,
+            7.28583859910259e-16
+          ],
+          "seed": "last accepted field with the first Y-control gain",
+          "overlap_previous": 0.9999916057050096,
+          "accepted_sign": true,
+          "accepted_target": true,
+          "accepted_overlap": true,
+          "accepted": false
+        }
+      ],
+      "quadratic_fit": {
+        "slope_dX_dY2": -90.5846646749368,
+        "intercept": 2.156606077462448e-11,
+        "max_abs_fit_error": 2.079671687611606e-11,
+        "x0": -0.012830417434242089,
+        "e0": 0.0002491251070441341
+      }
+    }
+  ],
+  "limits": [
+    "Y-controlled X(Y)-X(0) fits are local finite-grid curvature checks only",
+    "Controls sample both sides of the negative roll amplitude X(0), far from X=0",
+    "trivial roll convergence is rejected and reported separately",
+    "A failed solve does not determine the rank or rule out a connection",
+    "the switched branch is a distinct nonzero-complex-product family and is not used as this bridge"
+  ],
+  "reproducible_cli": "python tools/bressloff_roll_bend.py --repo-tools tools --out reports/bressloff-roll-bend.json --grids 19 25 --pause Figure38-123/PAUSE --pause Figure38-124/PAUSE --pause Figure38-125/PAUSE"
+}

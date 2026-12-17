@@ -1,0 +1,372 @@
+{
+  "format": "bressloff-translation-rank-three-125-v3",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "external-only completed guarded rank measurements",
+  "public_claim_level": "internal finite-grid measurement; no release claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "continuum_claim_allowed": false,
+  "release_claim_allowed": false,
+  "production_eigensolve_run": true,
+  "generalized_eigensolve": false,
+  "eigensolve": {
+    "k": 4,
+    "which": "SA",
+    "ncv": 48,
+    "tol": "ref.EIGEN_TOL",
+    "maxiter": 1200,
+    "seed": "normalized np.linspace(1,2,size)",
+    "matrix_kind": "ordinary real H",
+    "generalized": false
+  },
+  "basis": "T=first two ordinary Ritz vectors; Z=normalized third projected off T; e0=T residual; E=V residual",
+  "derivative": "weighted.diag_tensor(ref,1) and weighted._hd with centered smooth-aperture check",
+  "resource_guards": {
+    "startup_min_free_gib": 4.5,
+    "during_min_free_gib": 3.0,
+    "case_timeout_seconds": 300.0,
+    "total_timeout_seconds": 900
+  },
+  "cases": [
+    {
+      "n": 21,
+      "m": 96,
+      "status": "complete",
+      "source": {
+        "field": "Figure38-120/schur_refinement/corrected-n21-5n.npy",
+        "report": "reports/bressloff-translation-weighted.json",
+        "field_sha256": "6e07fe178c6fac89faf689cf6b87624a2e9a9a60b086a9d2b0a1847a77b66b63",
+        "report_sha256": "c7e78ddbd734e2041a5198bafe4a0705fbb6ce4401b9922873424c1d040f1560",
+        "shape": [
+          21,
+          21,
+          96
+        ]
+      },
+      "ritz_values_first_four": [
+        -3.20294734856159e-13,
+        3.874585630504038e-13,
+        0.0011829768245076267,
+        0.004495005208001782
+      ],
+      "metrics": {
+        "e0": 7.953491126989684e-16,
+        "t_residual": 7.953491126989684e-16,
+        "E": 8.640068754926652e-16,
+        "ritz_max": 0.0011829768245075593,
+        "projected_block": [
+          [
+            -3.2014722948558374e-13,
+            -1.4408012612156962e-17,
+            -8.140565183934472e-19
+          ],
+          [
+            -1.4408012612156962e-17,
+            3.8751346801113976e-13,
+            -3.2039654290737902e-18
+          ],
+          [
+            -8.140565183934472e-19,
+            -3.2039654290737902e-18,
+            0.0011829768245075593
+          ]
+        ],
+        "two_mode_block": [
+          [
+            -3.2014722948558374e-13,
+            -1.4408012612156962e-17
+          ],
+          [
+            -1.4408012612156962e-17,
+            3.8751346801113976e-13
+          ]
+        ],
+        "V_orthonormality_error": 2.2840726821742136e-16,
+        "T_Z_cross_residual": 4.515037989586278e-17,
+        "V_star_H0_V_max_abs": 0.0011829768245075593,
+        "T_star_H0_Z_max_abs": 3.2039654290737902e-18
+      },
+      "d": 2.8024579112079907e-17,
+      "projected_derivative_ZZ": [
+        2.4148962265779306e-17,
+        -1.421986835013576e-17
+      ],
+      "aperture_derivative_check": {
+        "relative_error": 1.2813100122440347e-09,
+        "analytic_norm": 0.020111732143677456,
+        "centered_norm": 0.02011173213174486,
+        "step": 2e-05,
+        "projected_shape": [
+          42336
+        ],
+        "diagonal_shape": [
+          441,
+          96
+        ]
+      },
+      "adjoint_residual": 7.36550993890059e-17,
+      "source_report_control": {
+        "ritz": [
+          -3.20294734856159e-13,
+          3.874585630504038e-13,
+          0.0011829768245076267,
+          0.004495005208001782
+        ],
+        "two_mode_block": [
+          [
+            -3.20161892908696e-13,
+            -1.4316247446411198e-17
+          ],
+          [
+            -1.3985418130030756e-17,
+            3.875409859573432e-13
+          ]
+        ],
+        "basis_defect": 7.963099903774775e-16
+      },
+      "eigensolve": {
+        "k": 4,
+        "which": "SA",
+        "ncv": 48,
+        "tol": "ref.EIGEN_TOL",
+        "maxiter": 1200,
+        "seed": "normalized np.linspace(1,2,size)",
+        "matrix_kind": "ordinary real H",
+        "generalized": false
+      },
+      "ordinal": 1
+    },
+    {
+      "n": 27,
+      "m": 96,
+      "status": "complete",
+      "source": {
+        "field": "Figure38-121/gap_scan/corrected-n27-5n.npy",
+        "report": "reports/bressloff-translation-27.json",
+        "field_sha256": "569ad5d6609f79449f643dd993d4419327634b4861c675e63600cfe0904f020d",
+        "report_sha256": "f96e22da5f774a7d0c72d4219816938e89c59852fd078d8c0a5bd75b095f8d04",
+        "shape": [
+          27,
+          27,
+          96
+        ]
+      },
+      "ritz_values_first_four": [
+        -1.235080310899764e-13,
+        6.95636887471416e-14,
+        0.0019041683142442414,
+        0.004617527087296089
+      ],
+      "metrics": {
+        "e0": 1.024984273981962e-15,
+        "t_residual": 1.024984273981962e-15,
+        "E": 1.042996987411677e-15,
+        "ritz_max": 0.001904168314244157,
+        "projected_block": [
+          [
+            -1.2326680286039357e-13,
+            2.739585159157927e-17,
+            6.1886657349622105e-18
+          ],
+          [
+            2.739585159157927e-17,
+            6.954380850953515e-14,
+            -1.542864871294835e-17
+          ],
+          [
+            6.1886657349622105e-18,
+            -1.542864871294835e-17,
+            0.0019041683142441573
+          ]
+        ],
+        "two_mode_block": [
+          [
+            -1.2326680286039357e-13,
+            2.739585159157927e-17
+          ],
+          [
+            2.739585159157927e-17,
+            6.954380850953515e-14
+          ]
+        ],
+        "V_orthonormality_error": 1.4444686880038589e-15,
+        "T_Z_cross_residual": 3.163621910599243e-17,
+        "V_star_H0_V_max_abs": 0.0019041683142441573,
+        "T_star_H0_Z_max_abs": 1.542864871294835e-17
+      },
+      "d": 4.010715960791161e-17,
+      "projected_derivative_ZZ": [
+        -3.0809867235587064e-17,
+        2.5677545302072692e-17
+      ],
+      "aperture_derivative_check": {
+        "relative_error": 1.2650220252982828e-09,
+        "analytic_norm": 0.020165163850372186,
+        "centered_norm": 0.02016516383867517,
+        "step": 2e-05,
+        "projected_shape": [
+          69984
+        ],
+        "diagonal_shape": [
+          729,
+          96
+        ]
+      },
+      "adjoint_residual": 0.0,
+      "source_report_control": {
+        "ritz": [
+          -1.235080310899764e-13,
+          6.95636887471416e-14,
+          0.0019041683142442414,
+          0.004617527087296089
+        ],
+        "two_mode_block": [
+          [
+            -1.2326170169900007e-13,
+            3.3625163012366304e-17
+          ],
+          [
+            3.095437714906176e-17,
+            6.953961680736404e-14
+          ]
+        ],
+        "basis_defect": 1.0223293623226458e-15
+      },
+      "eigensolve": {
+        "k": 4,
+        "which": "SA",
+        "ncv": 48,
+        "tol": "ref.EIGEN_TOL",
+        "maxiter": 1200,
+        "seed": "normalized np.linspace(1,2,size)",
+        "matrix_kind": "ordinary real H",
+        "generalized": false
+      },
+      "ordinal": 2
+    },
+    {
+      "n": 33,
+      "m": 96,
+      "status": "complete",
+      "source": {
+        "field": "Figure38-121/gap_scan/corrected-n33-5n.npy",
+        "report": "reports/bressloff-translation-33.json",
+        "field_sha256": "b669eca76121b7f040fb23489553a571900d0b25243d2ed6285930f1387a9b6a",
+        "report_sha256": "8a8e03689e442c777616109d133a27e4115aa78bd3f1e96f8d2b19020a2cd074",
+        "shape": [
+          33,
+          33,
+          96
+        ]
+      },
+      "ritz_values_first_four": [
+        -1.0842471155716628e-13,
+        2.7562795050022837e-13,
+        0.001417423555113811,
+        0.00435687680359079
+      ],
+      "metrics": {
+        "e0": 1.2504563176530847e-15,
+        "t_residual": 1.2504563176530847e-15,
+        "E": 1.2610446857327386e-15,
+        "ritz_max": 0.0014174235551137433,
+        "projected_block": [
+          [
+            -1.0849901718435346e-13,
+            1.989409453070079e-17,
+            1.2034265012440793e-17
+          ],
+          [
+            1.989409453070079e-17,
+            2.7532638758091283e-13,
+            1.3892539008249196e-17
+          ],
+          [
+            1.2034265012440793e-17,
+            1.3892539008249196e-17,
+            0.0014174235551137435
+          ]
+        ],
+        "two_mode_block": [
+          [
+            -1.0849901718435346e-13,
+            1.989409453070079e-17
+          ],
+          [
+            1.989409453070079e-17,
+            2.7532638758091283e-13
+          ]
+        ],
+        "V_orthonormality_error": 6.386030488951289e-16,
+        "T_Z_cross_residual": 4.3025696052772477e-17,
+        "V_star_H0_V_max_abs": 0.0014174235551137435,
+        "T_star_H0_Z_max_abs": 1.3892539008249196e-17
+      },
+      "d": 5.706338800075596e-17,
+      "projected_derivative_ZZ": [
+        3.455923541555107e-17,
+        -4.540803340398415e-17
+      ],
+      "aperture_derivative_check": {
+        "relative_error": 1.2725041206898e-09,
+        "analytic_norm": 0.019699473674757703,
+        "centered_norm": 0.01969947366312333,
+        "step": 2e-05,
+        "projected_shape": [
+          104544
+        ],
+        "diagonal_shape": [
+          1089,
+          96
+        ]
+      },
+      "adjoint_residual": 3.5792761919121125e-16,
+      "source_report_control": {
+        "ritz": [
+          -1.0842471155716628e-13,
+          2.7562795050022837e-13,
+          0.001417423555113811,
+          0.00435687680359079
+        ],
+        "two_mode_block": [
+          [
+            -1.0853358223978663e-13,
+            2.0978179806044937e-17
+          ],
+          [
+            1.941961247246543e-17,
+            2.7532496690004537e-13
+          ]
+        ],
+        "basis_defect": 1.2476940308980109e-15
+      },
+      "eigensolve": {
+        "k": 4,
+        "which": "SA",
+        "ncv": 48,
+        "tol": "ref.EIGEN_TOL",
+        "maxiter": 1200,
+        "seed": "normalized np.linspace(1,2,size)",
+        "matrix_kind": "ordinary real H",
+        "generalized": false
+      },
+      "ordinal": 3
+    }
+  ],
+  "resume": {
+    "ordered_prefix_only": true,
+    "checkpoint_after_each_case": true,
+    "next_case": 4
+  },
+  "false_flags": [
+    "no parity shortcut",
+    "no generalized eigensolve",
+    "no release claim",
+    "no stability claim",
+    "no private sources"
+  ],
+  "reproducible_cli": "python tools/bressloff_translation_rank.py --execute --study-root . --repo-root . --pause Figure38-124/PAUSE --out reports/bressloff-translation-rank.json --timeout-seconds 300",
+  "status": "complete"
+}

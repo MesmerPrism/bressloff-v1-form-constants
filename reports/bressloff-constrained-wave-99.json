@@ -1,0 +1,127 @@
+{
+  "M": 48,
+  "N": 99,
+  "branch_claim_allowed": false,
+  "calibration_claim_allowed": false,
+  "canonical_field": "Figure38-125/constrained_wave/absent-99.npy",
+  "constraint": "ov.b.even spatial inversion; only z[1,0,:] and z[-1,0,:] zeroed",
+  "data_paths": {
+    "canonical_field": "Figure38-125/constrained_wave/absent-99.npy",
+    "seed": "Figure38-125/constrained_response/projected-99.npy",
+    "source": "Figure38-connection/forward-99-8.npy"
+  },
+  "field_sha256": "ccbdd399dad21ddb21980512b7d63698148fa1a50c74587d41a9c00dacb77123",
+  "forcing_convention": "F is model residual; compensating external forcing is -F",
+  "format": "bressloff-constrained-wave-99-v1",
+  "gain": 0.06,
+  "implementation_status": "N99 projected first-wave diagnostic",
+  "limits": [
+    "no global branch inference",
+    "no stability inference",
+    "resolution comparison only"
+  ],
+  "model_family": "bressloff_orientation_hypercolumn",
+  "public_claim_level": "diagnostic only",
+  "reproducible_cli": {
+    "replay": "python tools/bressloff_constrained_wave_99.py --root <bundle-root> --data-root <run-data-root> --output <replay.json> --replay",
+    "solve": "python tools/bressloff_constrained_wave_99.py --root <bundle-root> --data-root <run-data-root> --output <solve.json> --solve"
+  },
+  "response_grids": [
+    "5N via ov.Padded.rhs",
+    "7N via ov.independent_rhs"
+  ],
+  "rights_status": "generated data and code only",
+  "row": {
+    "Y": 0.16136983704646932,
+    "Z": 0.16136983612526667,
+    "amplitudes": [
+      1.2581715797466584e-17,
+      0.16136983704646932,
+      0.16136983612526667
+    ],
+    "angular_power_spectrum": {
+      "fractions": [
+        0.00012273214714976093,
+        0.0008304165039436102,
+        0.9987391266708335,
+        0.00026751904249185934,
+        4.0064747767336306e-05,
+        8.030776789058052e-08,
+        5.868192278899713e-08,
+        8.685037517226618e-10,
+        9.830271298857865e-10,
+        4.5952314215330376e-11,
+        3.8495115061653035e-14,
+        5.674075420790964e-13,
+        1.6099193512357366e-14,
+        4.560140299302766e-16,
+        5.56598215865413e-16,
+        1.1639959119022579e-14,
+        3.757171288489119e-15,
+        1.822060280406821e-16,
+        8.595830797848481e-16,
+        1.1803612119240632e-16,
+        2.285182827116981e-18,
+        1.1764473498927727e-16,
+        6.297572229861262e-17,
+        8.749469294222715e-20,
+        1.1766075938227578e-17
+      ],
+      "mean_c_squared": 2.753059973877426e-08,
+      "power": [
+        3.3788896182604124e-12,
+        2.286186438654379e-11,
+        2.7495887139827683e-08,
+        7.364959681343522e-12,
+        1.1030065344174856e-12,
+        2.21092101370996e-15,
+        1.6155485282055358e-15,
+        2.391042916030038e-17,
+        2.7063326445241646e-17,
+        1.2650947697326472e-18,
+        1.0597936046604301e-21,
+        1.5621069929741314e-20,
+        4.432204527057819e-22,
+        1.2554339733275869e-23,
+        1.532348269630656e-23,
+        3.2045505548150605e-22,
+        1.0343717889340869e-22,
+        5.016241227979898e-24,
+        2.3664837711779513e-23,
+        3.2496052072655884e-24,
+        6.291245374327818e-26,
+        3.2388301103639636e-24,
+        1.733759403863305e-24,
+        2.4087813706594127e-27,
+        3.2392712715136626e-25
+      ],
+      "sum_power": 2.7530599738774253e-08
+    },
+    "critical_signed_projection": 9.338210759973528e-06,
+    "f5_minus_g_max_abs": 6.431975178161631e-15,
+    "f7_minus_g_max_abs": 6.404219602546002e-15,
+    "forcing_max_abs": 0.0004894785051841019,
+    "forcing_rms": 0.0002346512294396697,
+    "gain": 0.06,
+    "inversion_max_abs": 3.3306690738754696e-16,
+    "inversion_rms": 6.760374382346752e-17,
+    "motion_relative_to_unforced_baseline": 0.01353593359707157,
+    "signs": {
+      "F": "model residual F(u)",
+      "external_compensation": "-F(u)"
+    },
+    "thresholds": {
+      "Y_Z_lower": 0.15,
+      "forcing_match": 1e-12,
+      "motion": 0.025,
+      "wave_and_inversion": 1e-12
+    },
+    "wave_rms": 3.23467741282192e-18
+  },
+  "seed_file": "Figure38-125/constrained_response/projected-99.npy",
+  "seed_sha256": "0b3a2576d5482f2791e23b5f1f0462374e9989d973f797c584bf3c21da1aa93f",
+  "source_file": "Figure38-connection/forward-99-8.npy",
+  "source_key": "bressloff-2001",
+  "source_sha256": "aa102bb0cfc09daa56da4249d367b0e9d48675a66ad5e050e9b4f68e949804b2",
+  "stability_claim_allowed": false
+}

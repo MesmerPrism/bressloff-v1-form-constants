@@ -1,0 +1,1043 @@
+{
+  "format": "bressloff-midpoint-segment-v2",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "five-point midpoint segment consistency",
+  "public_claim_level": "finite sampled consistency only",
+  "rights_status": "generated code and study data only",
+  "stability_claim_allowed": false,
+  "calibration_claim_allowed": false,
+  "parameters": {
+    "n": 45,
+    "m": 72,
+    "gains": [
+      0.01032,
+      0.01091543288683652,
+      0.011510865773673043,
+      0.012106298660509565,
+      0.012701731547346086
+    ],
+    "max_newton": 10,
+    "residual_tolerance": 1e-13,
+    "gauge_tolerance": 1e-13,
+    "distance_tolerance": 1e-10,
+    "threads": 1
+  },
+  "inputs": {
+    "end_a": {
+      "path": "Figure38-125/midpoint_extension/unaligned-24.npy",
+      "sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3"
+    },
+    "end_b": {
+      "path": "Figure38-connection/reverse-45-13.npy",
+      "sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505"
+    }
+  },
+  "source_row": {
+    "excess": 0.012701731547346086,
+    "x": 0.001115901056304309,
+    "y": 0.07143150320820718,
+    "z": 0.07143150320820735,
+    "yz_sign": -1,
+    "ratio": 0.015621973585683905,
+    "residual": 2.4980018054066022e-15,
+    "independent": 2.4424906541753444e-15,
+    "mirror_error": 4.950465217609319e-10,
+    "rms": 0.14560468286797795
+  },
+  "initial_corrected_source": {
+    "gain": 0.012701731547346086,
+    "metrics": {
+      "gain": 0.012701731547346086,
+      "amplitudes_complex": [
+        [
+          0.0011159007780319828,
+          3.6721121494872117e-17
+        ],
+        [
+          -0.07143150307756614,
+          -1.5533984706689433e-17
+        ],
+        [
+          -0.07143150307756456,
+          2.769313508886673e-17
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.0011159007780319828,
+        0.07143150307756614,
+        0.07143150307756456
+      ],
+      "invariant_phase": 3.273693533956008e-14,
+      "rms": 0.14560468248001224,
+      "translation_gauge_residual": 1.878749487650946e-17,
+      "residual_3n": 4.718447854656915e-16,
+      "independent_residual_3n": 4.440892098500626e-16,
+      "residual_5n": 4.440892098500626e-16,
+      "independent_residual_5n": 4.996003610813204e-16,
+      "residual_7n": 4.440892098500626e-16,
+      "independent_residual_7n": 4.163336342344337e-16
+    },
+    "translation_gauge_residual": 1.878749487650946e-17
+  },
+  "end_a_trace": [
+    {
+      "study_format": "bressloff-midpoint-segment-v2",
+      "source_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "seed_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "target_gain": 0.01032,
+      "direction": "ascending",
+      "index": 0,
+      "gain": 0.01032,
+      "parent_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "status": "converged",
+      "iteration_count": 1,
+      "successful_gmres_steps": 0,
+      "gmres_codes": [],
+      "predictor_relative_l2": 0.0,
+      "step_relative_l2": 0.0,
+      "translation_gauge_residual": 0.0,
+      "metrics": {
+        "gain": 0.01032,
+        "amplitudes_complex": [
+          [
+            0.0008813448682178776,
+            -0.0006266798187873539
+          ],
+          [
+            0.06098834288486909,
+            0.019472490041758633
+          ],
+          [
+            0.06098834293492715,
+            0.019472489884985428
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0010814325554602741,
+          0.0640215263506639,
+          0.06402152635066691
+        ],
+        "invariant_phase": -1.5060560384325277e-13,
+        "rms": 0.13015853741088626,
+        "translation_gauge_residual": 0.0,
+        "residual_3n": 3.3306690738754696e-16,
+        "independent_residual_3n": 3.608224830031759e-16,
+        "residual_5n": 3.608224830031759e-16,
+        "independent_residual_5n": 3.885780586188048e-16,
+        "residual_7n": 4.718447854656915e-16,
+        "independent_residual_7n": 3.885780586188048e-16
+      },
+      "field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "field_shape": [
+        45,
+        45,
+        72
+      ],
+      "field_dtype": "float64"
+    },
+    {
+      "study_format": "bressloff-midpoint-segment-v2",
+      "source_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "seed_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "target_gain": 0.01032,
+      "direction": "ascending",
+      "index": 1,
+      "gain": 0.01091543288683652,
+      "parent_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "status": "converged",
+      "iteration_count": 4,
+      "successful_gmres_steps": 3,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "predictor_relative_l2": 0.004690912836656813,
+      "step_relative_l2": 0.031044108499349143,
+      "translation_gauge_residual": 2.5729261047559814e-16,
+      "metrics": {
+        "gain": 0.01091543288683652,
+        "amplitudes_complex": [
+          [
+            0.0008867957923128514,
+            -0.0006305556955833655
+          ],
+          [
+            0.06282078435829774,
+            0.020057555919196914
+          ],
+          [
+            0.06282078440985683,
+            0.02005755575771242
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0010881209778771843,
+          0.06594510214446148,
+          0.06594510214446145
+        ],
+        "invariant_phase": -1.0677577918378576e-13,
+        "rms": 0.13416254316613505,
+        "translation_gauge_residual": 2.5729261047559814e-16,
+        "residual_3n": 3.885780586188048e-16,
+        "independent_residual_3n": 3.3306690738754696e-16,
+        "residual_5n": 3.3306690738754696e-16,
+        "independent_residual_5n": 3.885780586188048e-16,
+        "residual_7n": 3.885780586188048e-16,
+        "independent_residual_7n": 3.885780586188048e-16
+      },
+      "field_sha256": "0b096898490b4338d9939cbcc0da603c275945c1f2380615558ef8c3fbd67546",
+      "field_shape": [
+        45,
+        45,
+        72
+      ],
+      "field_dtype": "float64"
+    },
+    {
+      "study_format": "bressloff-midpoint-segment-v2",
+      "source_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "seed_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "target_gain": 0.01032,
+      "direction": "ascending",
+      "index": 2,
+      "gain": 0.011510865773673043,
+      "parent_field_sha256": "0b096898490b4338d9939cbcc0da603c275945c1f2380615558ef8c3fbd67546",
+      "status": "converged",
+      "iteration_count": 4,
+      "successful_gmres_steps": 3,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "predictor_relative_l2": 0.004440654107310406,
+      "step_relative_l2": 0.029367028366722916,
+      "translation_gauge_residual": 7.533222512282089e-17,
+      "metrics": {
+        "gain": 0.011510865773673043,
+        "amplitudes_complex": [
+          [
+            0.0008934086181576687,
+            -0.0006352577420257372
+          ],
+          [
+            0.06460575176920104,
+            0.020627464175259742
+          ],
+          [
+            0.06460575182222525,
+            0.020627464009186903
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0010962350832745835,
+          0.06781884280909876,
+          0.06781884280909888
+        ],
+        "invariant_phase": -1.1098783239719342e-13,
+        "rms": 0.13806672605617812,
+        "translation_gauge_residual": 7.533222512282089e-17,
+        "residual_3n": 3.3306690738754696e-16,
+        "independent_residual_3n": 3.0531133177191805e-16,
+        "residual_5n": 3.608224830031759e-16,
+        "independent_residual_5n": 3.3306690738754696e-16,
+        "residual_7n": 3.3306690738754696e-16,
+        "independent_residual_7n": 3.3306690738754696e-16
+      },
+      "field_sha256": "14ed5884fdf51ac0ed6033811d7f569a0230b844c9d112bbd2f23f849df25540",
+      "field_shape": [
+        45,
+        45,
+        72
+      ],
+      "field_dtype": "float64"
+    },
+    {
+      "study_format": "bressloff-midpoint-segment-v2",
+      "source_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "seed_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "target_gain": 0.01032,
+      "direction": "ascending",
+      "index": 3,
+      "gain": 0.012106298660509565,
+      "parent_field_sha256": "14ed5884fdf51ac0ed6033811d7f569a0230b844c9d112bbd2f23f849df25540",
+      "status": "converged",
+      "iteration_count": 4,
+      "successful_gmres_steps": 3,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "predictor_relative_l2": 0.004217614386461782,
+      "step_relative_l2": 0.027862213380254457,
+      "translation_gauge_residual": 4.481318069397318e-16,
+      "metrics": {
+        "gain": 0.012106298660509565,
+        "amplitudes_complex": [
+          [
+            0.0009010035004069783,
+            -0.0006406580791733431
+          ],
+          [
+            0.06634685092038871,
+            0.021183366078467984
+          ],
+          [
+            0.06634685097484284,
+            0.021183365907919895
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0011055541968423373,
+          0.06964653347774512,
+          0.06964653347774624
+        ],
+        "invariant_phase": -9.452468252559645e-14,
+        "rms": 0.14187857338612136,
+        "translation_gauge_residual": 4.481318069397318e-16,
+        "residual_3n": 4.440892098500626e-16,
+        "independent_residual_3n": 3.608224830031759e-16,
+        "residual_5n": 3.885780586188048e-16,
+        "independent_residual_5n": 3.885780586188048e-16,
+        "residual_7n": 4.440892098500626e-16,
+        "independent_residual_7n": 3.885780586188048e-16
+      },
+      "field_sha256": "7691ce2c7c5096bbb1d1c7b5f988d3c592ee749ce61ef0100df0a280e901bdca",
+      "field_shape": [
+        45,
+        45,
+        72
+      ],
+      "field_dtype": "float64"
+    },
+    {
+      "study_format": "bressloff-midpoint-segment-v2",
+      "source_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "seed_field_sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+      "target_gain": 0.01032,
+      "direction": "ascending",
+      "index": 4,
+      "gain": 0.012701731547346086,
+      "parent_field_sha256": "7691ce2c7c5096bbb1d1c7b5f988d3c592ee749ce61ef0100df0a280e901bdca",
+      "status": "converged",
+      "iteration_count": 4,
+      "successful_gmres_steps": 3,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "predictor_relative_l2": 0.004017755472393499,
+      "step_relative_l2": 0.026504502902909035,
+      "translation_gauge_residual": 6.455467054618578e-17,
+      "metrics": {
+        "gain": 0.012701731547346086,
+        "amplitudes_complex": [
+          [
+            0.000909435747234436,
+            -0.000646653823976927
+          ],
+          [
+            0.06804725302259074,
+            0.021726274139843255
+          ],
+          [
+            0.06804725307844056,
+            0.021726273964924256
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0011159007780317386,
+          0.0714315030775645,
+          0.07143150307756574
+        ],
+        "invariant_phase": -7.891018939763799e-14,
+        "rms": 0.1456046824800118,
+        "translation_gauge_residual": 6.455467054618578e-17,
+        "residual_3n": 3.885780586188048e-16,
+        "independent_residual_3n": 3.885780586188048e-16,
+        "residual_5n": 3.885780586188048e-16,
+        "independent_residual_5n": 3.885780586188048e-16,
+        "residual_7n": 4.163336342344337e-16,
+        "independent_residual_7n": 3.885780586188048e-16
+      },
+      "field_sha256": "9e2d0eba7beb434f3c5272f0203df0f8c0cbe369ca2726028b025eabde01d482",
+      "field_shape": [
+        45,
+        45,
+        72
+      ],
+      "field_dtype": "float64"
+    }
+  ],
+  "end_b_trace": [
+    {
+      "study_format": "bressloff-midpoint-segment-v2",
+      "source_sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505",
+      "seed_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+      "target_gain": 0.012701731547346086,
+      "direction": "descending",
+      "index": 4,
+      "gain": 0.01032,
+      "parent_field_sha256": "786a05cf02007c3ff229372e00f8779f7e4812c0bfb802aabaa5d54ce303b2bf",
+      "status": "converged",
+      "iteration_count": 4,
+      "successful_gmres_steps": 3,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "predictor_relative_l2": 0.004680361240661966,
+      "step_relative_l2": 0.030117614515521692,
+      "translation_gauge_residual": 5.361276510800373e-17,
+      "metrics": {
+        "gain": 0.01032,
+        "amplitudes_complex": [
+          [
+            0.0010814325554612432,
+            3.611194562402155e-17
+          ],
+          [
+            -0.06402152635066598,
+            -9.807731520694112e-18
+          ],
+          [
+            -0.064021526350665,
+            2.7559116397279607e-17
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0010814325554612432,
+          0.06402152635066598,
+          0.064021526350665
+        ],
+        "invariant_phase": 3.311542114833141e-14,
+        "rms": 0.13015853741088648,
+        "translation_gauge_residual": 5.361276510800373e-17,
+        "residual_3n": 3.3306690738754696e-16,
+        "independent_residual_3n": 3.3306690738754696e-16,
+        "residual_5n": 3.885780586188048e-16,
+        "independent_residual_5n": 3.3306690738754696e-16,
+        "residual_7n": 3.608224830031759e-16,
+        "independent_residual_7n": 3.3306690738754696e-16
+      },
+      "field_sha256": "3bdcb4bad935ae1e00b72082090fd6bbc6580268d767504aa213f77d4030271f",
+      "field_shape": [
+        45,
+        45,
+        72
+      ],
+      "field_dtype": "float64"
+    },
+    {
+      "study_format": "bressloff-midpoint-segment-v2",
+      "source_sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505",
+      "seed_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+      "target_gain": 0.012701731547346086,
+      "direction": "descending",
+      "index": 3,
+      "gain": 0.01091543288683652,
+      "parent_field_sha256": "160ebc943333eb6923e0230e1fe272b795a73326c4ce2512d735624941af7628",
+      "status": "converged",
+      "iteration_count": 4,
+      "successful_gmres_steps": 3,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "predictor_relative_l2": 0.004431213902912757,
+      "step_relative_l2": 0.028536602000024384,
+      "translation_gauge_residual": 2.895287786239655e-16,
+      "metrics": {
+        "gain": 0.01091543288683652,
+        "amplitudes_complex": [
+          [
+            0.001088120977877759,
+            3.9431954120157135e-17
+          ],
+          [
+            -0.06594510214446102,
+            -1.1513423959075697e-17
+          ],
+          [
+            -0.06594510214446171,
+            3.041005947286025e-17
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.001088120977877759,
+          0.06594510214446102,
+          0.06594510214446171
+        ],
+        "invariant_phase": 3.5952024409144604e-14,
+        "rms": 0.13416254316613482,
+        "translation_gauge_residual": 2.895287786239655e-16,
+        "residual_3n": 3.3306690738754696e-16,
+        "independent_residual_3n": 3.3306690738754696e-16,
+        "residual_5n": 3.608224830031759e-16,
+        "independent_residual_5n": 3.3306690738754696e-16,
+        "residual_7n": 3.885780586188048e-16,
+        "independent_residual_7n": 3.608224830031759e-16
+      },
+      "field_sha256": "786a05cf02007c3ff229372e00f8779f7e4812c0bfb802aabaa5d54ce303b2bf",
+      "field_shape": [
+        45,
+        45,
+        72
+      ],
+      "field_dtype": "float64"
+    },
+    {
+      "study_format": "bressloff-midpoint-segment-v2",
+      "source_sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505",
+      "seed_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+      "target_gain": 0.012701731547346086,
+      "direction": "descending",
+      "index": 2,
+      "gain": 0.011510865773673043,
+      "parent_field_sha256": "22df5198073aa9aae6f0c70d3c5616b74c0343c42ede6efab6647a465ef8140b",
+      "status": "converged",
+      "iteration_count": 4,
+      "successful_gmres_steps": 3,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "predictor_relative_l2": 0.00420911489479687,
+      "step_relative_l2": 0.0271136401380467,
+      "translation_gauge_residual": 9.522990255655126e-17,
+      "metrics": {
+        "gain": 0.011510865773673043,
+        "amplitudes_complex": [
+          [
+            0.0010962350832751818,
+            2.2375029736341288e-17
+          ],
+          [
+            -0.06781884280909897,
+            -5.275463041565901e-18
+          ],
+          [
+            -0.06781884280909836,
+            1.9067204757622717e-17
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0010962350832751818,
+          0.06781884280909897,
+          0.06781884280909836
+        ],
+        "invariant_phase": 2.0207433662336295e-14,
+        "rms": 0.13806672605617787,
+        "translation_gauge_residual": 9.522990255655126e-17,
+        "residual_3n": 4.440892098500626e-16,
+        "independent_residual_3n": 4.163336342344337e-16,
+        "residual_5n": 4.163336342344337e-16,
+        "independent_residual_5n": 3.608224830031759e-16,
+        "residual_7n": 4.996003610813204e-16,
+        "independent_residual_7n": 4.163336342344337e-16
+      },
+      "field_sha256": "160ebc943333eb6923e0230e1fe272b795a73326c4ce2512d735624941af7628",
+      "field_shape": [
+        45,
+        45,
+        72
+      ],
+      "field_dtype": "float64"
+    },
+    {
+      "study_format": "bressloff-midpoint-segment-v2",
+      "source_sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505",
+      "seed_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+      "target_gain": 0.012701731547346086,
+      "direction": "descending",
+      "index": 1,
+      "gain": 0.012106298660509565,
+      "parent_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+      "status": "converged",
+      "iteration_count": 4,
+      "successful_gmres_steps": 3,
+      "gmres_codes": [
+        0,
+        0,
+        0
+      ],
+      "predictor_relative_l2": 0.004010058844210171,
+      "step_relative_l2": 0.025826237152020374,
+      "translation_gauge_residual": 1.5862432325345585e-16,
+      "metrics": {
+        "gain": 0.012106298660509565,
+        "amplitudes_complex": [
+          [
+            0.0011055541968427655,
+            3.2042650806739775e-17
+          ],
+          [
+            -0.0696465334777464,
+            -6.347612574262898e-18
+          ],
+          [
+            -0.06964653347774502,
+            2.848506372097247e-17
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0011055541968427655,
+          0.0696465334777464,
+          0.06964653347774502
+        ],
+        "invariant_phase": 2.866548354301288e-14,
+        "rms": 0.14187857338612145,
+        "translation_gauge_residual": 1.5862432325345585e-16,
+        "residual_3n": 3.608224830031759e-16,
+        "independent_residual_3n": 4.440892098500626e-16,
+        "residual_5n": 3.885780586188048e-16,
+        "independent_residual_5n": 3.885780586188048e-16,
+        "residual_7n": 4.440892098500626e-16,
+        "independent_residual_7n": 3.885780586188048e-16
+      },
+      "field_sha256": "22df5198073aa9aae6f0c70d3c5616b74c0343c42ede6efab6647a465ef8140b",
+      "field_shape": [
+        45,
+        45,
+        72
+      ],
+      "field_dtype": "float64"
+    },
+    {
+      "study_format": "bressloff-midpoint-segment-v2",
+      "source_sha256": "6319ce011319dc0d64b7b64a550d35de75198d7fd0a9cb0a4d19bbec5dd62505",
+      "seed_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+      "target_gain": 0.012701731547346086,
+      "direction": "descending",
+      "index": 0,
+      "gain": 0.012701731547346086,
+      "parent_field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+      "status": "converged",
+      "iteration_count": 1,
+      "successful_gmres_steps": 0,
+      "gmres_codes": [],
+      "predictor_relative_l2": 0.0,
+      "step_relative_l2": 0.0,
+      "translation_gauge_residual": 0.0,
+      "metrics": {
+        "gain": 0.012701731547346086,
+        "amplitudes_complex": [
+          [
+            0.0011159007780319828,
+            3.6721121494872117e-17
+          ],
+          [
+            -0.07143150307756614,
+            -1.5533984706689433e-17
+          ],
+          [
+            -0.07143150307756456,
+            2.769313508886673e-17
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0011159007780319828,
+          0.07143150307756614,
+          0.07143150307756456
+        ],
+        "invariant_phase": 3.273693533956008e-14,
+        "rms": 0.14560468248001224,
+        "translation_gauge_residual": 0.0,
+        "residual_3n": 4.718447854656915e-16,
+        "independent_residual_3n": 4.440892098500626e-16,
+        "residual_5n": 4.440892098500626e-16,
+        "independent_residual_5n": 4.996003610813204e-16,
+        "residual_7n": 4.440892098500626e-16,
+        "independent_residual_7n": 4.163336342344337e-16
+      },
+      "field_sha256": "12f20707f11d4b1037f68acd8829d70981b3de9636587c9cf124ec1f0d2b8674",
+      "field_shape": [
+        45,
+        45,
+        72
+      ],
+      "field_dtype": "float64"
+    }
+  ],
+  "matched_gain_comparisons": [
+    {
+      "index": 0,
+      "gain": 0.01032,
+      "end_a_metrics": {
+        "gain": 0.01032,
+        "amplitudes_complex": [
+          [
+            0.0008813448682178776,
+            -0.0006266798187873539
+          ],
+          [
+            0.06098834288486909,
+            0.019472490041758633
+          ],
+          [
+            0.06098834293492715,
+            0.019472489884985428
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0010814325554602741,
+          0.0640215263506639,
+          0.06402152635066691
+        ],
+        "invariant_phase": -1.5060560384325277e-13,
+        "rms": 0.13015853741088626,
+        "translation_gauge_residual": 0.0,
+        "residual_3n": 3.3306690738754696e-16,
+        "independent_residual_3n": 3.608224830031759e-16,
+        "residual_5n": 3.608224830031759e-16,
+        "independent_residual_5n": 3.885780586188048e-16,
+        "residual_7n": 4.718447854656915e-16,
+        "independent_residual_7n": 3.885780586188048e-16
+      },
+      "end_b_metrics": {
+        "gain": 0.01032,
+        "amplitudes_complex": [
+          [
+            0.0010814325554612432,
+            3.611194562402155e-17
+          ],
+          [
+            -0.06402152635066598,
+            -9.807731520694112e-18
+          ],
+          [
+            -0.064021526350665,
+            2.7559116397279607e-17
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0010814325554612432,
+          0.06402152635066598,
+          0.064021526350665
+        ],
+        "invariant_phase": 3.311542114833141e-14,
+        "rms": 0.13015853741088648,
+        "translation_gauge_residual": 5.361276510800373e-17,
+        "residual_3n": 3.3306690738754696e-16,
+        "independent_residual_3n": 3.3306690738754696e-16,
+        "residual_5n": 3.885780586188048e-16,
+        "independent_residual_5n": 3.3306690738754696e-16,
+        "residual_7n": 3.608224830031759e-16,
+        "independent_residual_7n": 3.3306690738754696e-16
+      },
+      "assignment_aligned": true,
+      "shift": [
+        -0.6181032987430113,
+        -2.8325410029331004
+      ],
+      "relative_distance": 1.3569775337959476e-13,
+      "success": true
+    },
+    {
+      "index": 1,
+      "gain": 0.01091543288683652,
+      "end_a_metrics": {
+        "gain": 0.01091543288683652,
+        "amplitudes_complex": [
+          [
+            0.0008867957923128514,
+            -0.0006305556955833655
+          ],
+          [
+            0.06282078435829774,
+            0.020057555919196914
+          ],
+          [
+            0.06282078440985683,
+            0.02005755575771242
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0010881209778771843,
+          0.06594510214446148,
+          0.06594510214446145
+        ],
+        "invariant_phase": -1.0677577918378576e-13,
+        "rms": 0.13416254316613505,
+        "translation_gauge_residual": 2.5729261047559814e-16,
+        "residual_3n": 3.885780586188048e-16,
+        "independent_residual_3n": 3.3306690738754696e-16,
+        "residual_5n": 3.3306690738754696e-16,
+        "independent_residual_5n": 3.885780586188048e-16,
+        "residual_7n": 3.885780586188048e-16,
+        "independent_residual_7n": 3.885780586188048e-16
+      },
+      "end_b_metrics": {
+        "gain": 0.01091543288683652,
+        "amplitudes_complex": [
+          [
+            0.001088120977877759,
+            3.9431954120157135e-17
+          ],
+          [
+            -0.06594510214446102,
+            -1.1513423959075697e-17
+          ],
+          [
+            -0.06594510214446171,
+            3.041005947286025e-17
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.001088120977877759,
+          0.06594510214446102,
+          0.06594510214446171
+        ],
+        "invariant_phase": 3.5952024409144604e-14,
+        "rms": 0.13416254316613482,
+        "translation_gauge_residual": 2.895287786239655e-16,
+        "residual_3n": 3.3306690738754696e-16,
+        "independent_residual_3n": 3.3306690738754696e-16,
+        "residual_5n": 3.608224830031759e-16,
+        "independent_residual_5n": 3.3306690738754696e-16,
+        "residual_7n": 3.885780586188048e-16,
+        "independent_residual_7n": 3.608224830031759e-16
+      },
+      "assignment_aligned": true,
+      "shift": [
+        -0.6181032987429699,
+        -2.832541002933101
+      ],
+      "relative_distance": 1.0299097025516504e-13,
+      "success": true
+    },
+    {
+      "index": 2,
+      "gain": 0.011510865773673043,
+      "end_a_metrics": {
+        "gain": 0.011510865773673043,
+        "amplitudes_complex": [
+          [
+            0.0008934086181576687,
+            -0.0006352577420257372
+          ],
+          [
+            0.06460575176920104,
+            0.020627464175259742
+          ],
+          [
+            0.06460575182222525,
+            0.020627464009186903
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0010962350832745835,
+          0.06781884280909876,
+          0.06781884280909888
+        ],
+        "invariant_phase": -1.1098783239719342e-13,
+        "rms": 0.13806672605617812,
+        "translation_gauge_residual": 7.533222512282089e-17,
+        "residual_3n": 3.3306690738754696e-16,
+        "independent_residual_3n": 3.0531133177191805e-16,
+        "residual_5n": 3.608224830031759e-16,
+        "independent_residual_5n": 3.3306690738754696e-16,
+        "residual_7n": 3.3306690738754696e-16,
+        "independent_residual_7n": 3.3306690738754696e-16
+      },
+      "end_b_metrics": {
+        "gain": 0.011510865773673043,
+        "amplitudes_complex": [
+          [
+            0.0010962350832751818,
+            2.2375029736341288e-17
+          ],
+          [
+            -0.06781884280909897,
+            -5.275463041565901e-18
+          ],
+          [
+            -0.06781884280909836,
+            1.9067204757622717e-17
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0010962350832751818,
+          0.06781884280909897,
+          0.06781884280909836
+        ],
+        "invariant_phase": 2.0207433662336295e-14,
+        "rms": 0.13806672605617787,
+        "translation_gauge_residual": 9.522990255655126e-17,
+        "residual_3n": 4.440892098500626e-16,
+        "independent_residual_3n": 4.163336342344337e-16,
+        "residual_5n": 4.163336342344337e-16,
+        "independent_residual_5n": 3.608224830031759e-16,
+        "residual_7n": 4.996003610813204e-16,
+        "independent_residual_7n": 4.163336342344337e-16
+      },
+      "assignment_aligned": true,
+      "shift": [
+        -0.6181032987429578,
+        -2.832541002933101
+      ],
+      "relative_distance": 9.438171603812158e-14,
+      "success": true
+    },
+    {
+      "index": 3,
+      "gain": 0.012106298660509565,
+      "end_a_metrics": {
+        "gain": 0.012106298660509565,
+        "amplitudes_complex": [
+          [
+            0.0009010035004069783,
+            -0.0006406580791733431
+          ],
+          [
+            0.06634685092038871,
+            0.021183366078467984
+          ],
+          [
+            0.06634685097484284,
+            0.021183365907919895
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0011055541968423373,
+          0.06964653347774512,
+          0.06964653347774624
+        ],
+        "invariant_phase": -9.452468252559645e-14,
+        "rms": 0.14187857338612136,
+        "translation_gauge_residual": 4.481318069397318e-16,
+        "residual_3n": 4.440892098500626e-16,
+        "independent_residual_3n": 3.608224830031759e-16,
+        "residual_5n": 3.885780586188048e-16,
+        "independent_residual_5n": 3.885780586188048e-16,
+        "residual_7n": 4.440892098500626e-16,
+        "independent_residual_7n": 3.885780586188048e-16
+      },
+      "end_b_metrics": {
+        "gain": 0.012106298660509565,
+        "amplitudes_complex": [
+          [
+            0.0011055541968427655,
+            3.2042650806739775e-17
+          ],
+          [
+            -0.0696465334777464,
+            -6.347612574262898e-18
+          ],
+          [
+            -0.06964653347774502,
+            2.848506372097247e-17
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0011055541968427655,
+          0.0696465334777464,
+          0.06964653347774502
+        ],
+        "invariant_phase": 2.866548354301288e-14,
+        "rms": 0.14187857338612145,
+        "translation_gauge_residual": 1.5862432325345585e-16,
+        "residual_3n": 3.608224830031759e-16,
+        "independent_residual_3n": 4.440892098500626e-16,
+        "residual_5n": 3.885780586188048e-16,
+        "independent_residual_5n": 3.885780586188048e-16,
+        "residual_7n": 4.440892098500626e-16,
+        "independent_residual_7n": 3.885780586188048e-16
+      },
+      "assignment_aligned": true,
+      "shift": [
+        -0.6181032987429502,
+        -2.832541002933101
+      ],
+      "relative_distance": 9.029974160730054e-14,
+      "success": true
+    },
+    {
+      "index": 4,
+      "gain": 0.012701731547346086,
+      "end_a_metrics": {
+        "gain": 0.012701731547346086,
+        "amplitudes_complex": [
+          [
+            0.000909435747234436,
+            -0.000646653823976927
+          ],
+          [
+            0.06804725302259074,
+            0.021726274139843255
+          ],
+          [
+            0.06804725307844056,
+            0.021726273964924256
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0011159007780317386,
+          0.0714315030775645,
+          0.07143150307756574
+        ],
+        "invariant_phase": -7.891018939763799e-14,
+        "rms": 0.1456046824800118,
+        "translation_gauge_residual": 6.455467054618578e-17,
+        "residual_3n": 3.885780586188048e-16,
+        "independent_residual_3n": 3.885780586188048e-16,
+        "residual_5n": 3.885780586188048e-16,
+        "independent_residual_5n": 3.885780586188048e-16,
+        "residual_7n": 4.163336342344337e-16,
+        "independent_residual_7n": 3.885780586188048e-16
+      },
+      "end_b_metrics": {
+        "gain": 0.012701731547346086,
+        "amplitudes_complex": [
+          [
+            0.0011159007780319828,
+            3.6721121494872117e-17
+          ],
+          [
+            -0.07143150307756614,
+            -1.5533984706689433e-17
+          ],
+          [
+            -0.07143150307756456,
+            2.769313508886673e-17
+          ]
+        ],
+        "amplitude_magnitudes": [
+          0.0011159007780319828,
+          0.07143150307756614,
+          0.07143150307756456
+        ],
+        "invariant_phase": 3.273693533956008e-14,
+        "rms": 0.14560468248001224,
+        "translation_gauge_residual": 0.0,
+        "residual_3n": 4.718447854656915e-16,
+        "independent_residual_3n": 4.440892098500626e-16,
+        "residual_5n": 4.440892098500626e-16,
+        "independent_residual_5n": 4.996003610813204e-16,
+        "residual_7n": 4.440892098500626e-16,
+        "independent_residual_7n": 4.163336342344337e-16
+      },
+      "assignment_aligned": true,
+      "shift": [
+        -0.618103298742939,
+        -2.832541002933101
+      ],
+      "relative_distance": 8.300743683377298e-14,
+      "success": true
+    }
+  ],
+  "claims": {
+    "consistency": true,
+    "continuity": false,
+    "crossing": false,
+    "stability": false
+  },
+  "reproducible_cli": "python tools/bressloff_midpoint_segment.py --repo-root . --study-root . --out reports/bressloff-midpoint-segment.json --checkpoint-dir Figure38-125/midpoint_segment --pause Figure38-123/PAUSE Figure38-124/PAUSE Figure38-125/PAUSE"
+}

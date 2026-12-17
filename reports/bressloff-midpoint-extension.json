@@ -1,0 +1,438 @@
+{
+  "format": "bressloff-midpoint-extension-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "fresh unaligned midpoint extension diagnostic",
+  "public_claim_level": "finite-grid solver diagnostic; no branch-connection inference",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "gain": 0.01032,
+  "grid": {
+    "spatial": 45,
+    "orientations": 72
+  },
+  "max_newton": 24,
+  "seed_construction": "raw arithmetic midpoint of verified positive and switched fields; no D6 or translation alignment",
+  "translation_gauges": "odd_compare.fixed_gain_correct two-column QR gauge, unchanged",
+  "validated_seed_report": "reports/bressloff-branch-angular.json",
+  "input_seed_descriptors": {
+    "positive": {
+      "path": "positive-gain_0_01032-n45-m72.npy",
+      "sha256": "a98fb159a22591288b98139cf540cd4364cc6975355ea4273308c42bb25517c7",
+      "shape": [
+        45,
+        45,
+        72
+      ]
+    },
+    "switched": {
+      "path": "switched-gain_0_01032-n45-m72.npy",
+      "sha256": "1678ded4b88a53b60676e31d940c7535ef3857f99057fa0b0eb9e74989baf66e",
+      "shape": [
+        45,
+        45,
+        72
+      ]
+    }
+  },
+  "initial": {
+    "triad": {
+      "amplitudes_complex": [
+        [
+          -0.0012064844710681008,
+          -0.004746893936743463
+        ],
+        [
+          0.03039012282446808,
+          0.01017273626225567
+        ],
+        [
+          0.030390122882296155,
+          0.010172736193838613
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.004897816536541597,
+        0.032047529208156865,
+        0.032047529241276844
+      ],
+      "invariant_phase": -1.1736603140961073
+    },
+    "residual_3n": 0.0014936011937046328,
+    "independent_residual_3n": 0.001493601193704605,
+    "residual_5n": 0.0014936011937046467,
+    "independent_residual_5n": 0.001493601193704612,
+    "residual_7n": 0.0014936011937046398,
+    "independent_residual_7n": 0.001493601193704605,
+    "rms": 0.06650129560492725,
+    "translation_gauge_residual": 0.0
+  },
+  "result": {
+    "status": "converged",
+    "iterations": 15,
+    "residual_history": [
+      0.0014936011937046328,
+      0.004622384706378269,
+      0.0018229148443665855,
+      0.0020658007118947927,
+      0.3038739386455679,
+      0.07095247195058307,
+      0.019412073257216667,
+      0.005319602520613698,
+      0.001445518902819104,
+      0.00043274278596244775,
+      9.14643722854519e-05,
+      5.472337417392059e-06,
+      1.7204095745237957e-08,
+      2.3178681196611706e-13,
+      1.2175210926251845e-14
+    ],
+    "gmres_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "residual_3n": 3.3306690738754696e-16,
+    "residual_5n": 3.608224830031759e-16,
+    "independent_residual_3n": 3.608224830031759e-16,
+    "translation_gauge_residual": 1.2175210926251845e-14,
+    "failure_reason": null,
+    "triad": {
+      "amplitudes_complex": [
+        [
+          0.0008813448682178776,
+          -0.0006266798187873539
+        ],
+        [
+          0.06098834288486909,
+          0.019472490041758633
+        ],
+        [
+          0.06098834293492715,
+          0.019472489884985428
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.0010814325554602741,
+        0.0640215263506639,
+        0.06402152635066691
+      ],
+      "invariant_phase": -1.5060560384325277e-13
+    },
+    "independent_residual_5n": 3.885780586188048e-16,
+    "residual_7n": 4.718447854656915e-16,
+    "independent_residual_7n": 3.885780586188048e-16,
+    "rms": 0.13015853741088626,
+    "acceptance": true,
+    "tight_acceptance": true,
+    "failure": null
+  },
+  "first_12_step_comparison": {
+    "starting_merits_first_12": [
+      0.0014936011937046328,
+      0.004622384706378269,
+      0.0018229148443665855,
+      0.0020658007118947927,
+      0.3038739386455679,
+      0.07095247195058307,
+      0.019412073257216667,
+      0.005319602520613698,
+      0.001445518902819104,
+      0.00043274278596244775,
+      9.14643722854519e-05,
+      5.472337417392059e-06
+    ],
+    "merit_after_12_updates": 1.7204095745237957e-08,
+    "gmres_codes_first_12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "new_history_metric": "max(3N residual infinity norm, translation-gauge infinity norm)",
+    "historical_iterations": 12,
+    "historical_terminal": {
+      "iterations": 12,
+      "residuals": {
+        "residual_3n": 1.7204095745237957e-08,
+        "residual_5n": 1.720409571748238e-08,
+        "residual_7n": 1.7204095703604594e-08,
+        "independent_residual_3n": 1.720409573136017e-08,
+        "independent_residual_5n": 1.7204095745237957e-08,
+        "independent_residual_7n": 1.720409571748238e-08
+      },
+      "gauge": 3.2082436750638377e-14,
+      "terminal_max": 1.7204095745237957e-08,
+      "all_checks_max": 1.7204095745237957e-08
+    },
+    "historical_history_available": false,
+    "comparison_note": "The old report retains a terminal summary only; the new first twelve starting merits and GMRES codes are retained.",
+    "historical_terminal_max": 1.7204095745237957e-08,
+    "assertion_tolerance": 1e-12,
+    "applicable": true,
+    "passed": true,
+    "mismatch": null,
+    "twelve_successful_gmres_codes": true,
+    "comparison_passed": true
+  },
+  "converged_comparison": {
+    "positive": {
+      "lower": 0.5339629568213743,
+      "upper": 0.5339629568353229,
+      "correlations": [
+        {
+          "turn": 0,
+          "handed": 1,
+          "lower": 0.009305939347021288,
+          "upper": 0.00930593934712901,
+          "survivors": 5,
+          "level": 13
+        },
+        {
+          "turn": 1,
+          "handed": 1,
+          "lower": 0.01426330915237862,
+          "upper": 0.014263309152449787,
+          "survivors": 1,
+          "level": 13
+        },
+        {
+          "turn": 2,
+          "handed": 1,
+          "lower": 0.014263309152364548,
+          "upper": 0.01426330915249958,
+          "survivors": 2,
+          "level": 13
+        },
+        {
+          "turn": 3,
+          "handed": 1,
+          "lower": 0.009305939347021286,
+          "upper": 0.009305939347129009,
+          "survivors": 5,
+          "level": 13
+        },
+        {
+          "turn": 4,
+          "handed": 1,
+          "lower": 0.01426330915237862,
+          "upper": 0.014263309152449787,
+          "survivors": 1,
+          "level": 13
+        },
+        {
+          "turn": 5,
+          "handed": 1,
+          "lower": 0.014263309152364548,
+          "upper": 0.01426330915249958,
+          "survivors": 2,
+          "level": 13
+        },
+        {
+          "turn": 0,
+          "handed": -1,
+          "lower": 0.009305939347021255,
+          "upper": 0.009305939347128978,
+          "survivors": 5,
+          "level": 13
+        },
+        {
+          "turn": 1,
+          "handed": -1,
+          "lower": 0.014263309152378877,
+          "upper": 0.014263309152450044,
+          "survivors": 1,
+          "level": 13
+        },
+        {
+          "turn": 2,
+          "handed": -1,
+          "lower": 0.014263309152364331,
+          "upper": 0.014263309152499364,
+          "survivors": 2,
+          "level": 13
+        },
+        {
+          "turn": 3,
+          "handed": -1,
+          "lower": 0.009305939347021255,
+          "upper": 0.009305939347128978,
+          "survivors": 5,
+          "level": 13
+        },
+        {
+          "turn": 4,
+          "handed": -1,
+          "lower": 0.014263309152378879,
+          "upper": 0.014263309152450046,
+          "survivors": 1,
+          "level": 13
+        },
+        {
+          "turn": 5,
+          "handed": -1,
+          "lower": 0.014263309152364333,
+          "upper": 0.014263309152499366,
+          "survivors": 2,
+          "level": 13
+        }
+      ]
+    },
+    "switched": {
+      "lower": 0.5546348626830998,
+      "upper": 0.5546348626947597,
+      "correlations": [
+        {
+          "turn": 0,
+          "handed": 1,
+          "lower": 0.007742462002063573,
+          "upper": 0.007742462002155165,
+          "survivors": 6,
+          "level": 13
+        },
+        {
+          "turn": 1,
+          "handed": 1,
+          "lower": 0.013855051593133322,
+          "upper": 0.01385505159317433,
+          "survivors": 2,
+          "level": 13
+        },
+        {
+          "turn": 2,
+          "handed": 1,
+          "lower": 0.013855051593100177,
+          "upper": 0.013855051593223908,
+          "survivors": 6,
+          "level": 13
+        },
+        {
+          "turn": 3,
+          "handed": 1,
+          "lower": 0.00774246200206855,
+          "upper": 0.007742462002160142,
+          "survivors": 4,
+          "level": 13
+        },
+        {
+          "turn": 4,
+          "handed": 1,
+          "lower": 0.01385505159313816,
+          "upper": 0.013855051593152359,
+          "survivors": 3,
+          "level": 13
+        },
+        {
+          "turn": 5,
+          "handed": 1,
+          "lower": 0.01385505159311532,
+          "upper": 0.01385505159323905,
+          "survivors": 5,
+          "level": 13
+        },
+        {
+          "turn": 0,
+          "handed": -1,
+          "lower": 0.007742462002063604,
+          "upper": 0.0077424620021551965,
+          "survivors": 6,
+          "level": 13
+        },
+        {
+          "turn": 1,
+          "handed": -1,
+          "lower": 0.013855051593133624,
+          "upper": 0.013855051593174674,
+          "survivors": 2,
+          "level": 13
+        },
+        {
+          "turn": 2,
+          "handed": -1,
+          "lower": 0.01385505159309979,
+          "upper": 0.01385505159322352,
+          "survivors": 6,
+          "level": 13
+        },
+        {
+          "turn": 3,
+          "handed": -1,
+          "lower": 0.007742462002068518,
+          "upper": 0.007742462002160111,
+          "survivors": 4,
+          "level": 13
+        },
+        {
+          "turn": 4,
+          "handed": -1,
+          "lower": 0.013855051593138467,
+          "upper": 0.013855051593152711,
+          "survivors": 3,
+          "level": 13
+        },
+        {
+          "turn": 5,
+          "handed": -1,
+          "lower": 0.013855051593114944,
+          "upper": 0.013855051593238675,
+          "survivors": 5,
+          "level": 13
+        }
+      ]
+    },
+    "triad_and_phase": {
+      "amplitudes_complex": [
+        [
+          0.0008813448682178776,
+          -0.0006266798187873539
+        ],
+        [
+          0.06098834288486909,
+          0.019472490041758633
+        ],
+        [
+          0.06098834293492715,
+          0.019472489884985428
+        ]
+      ],
+      "amplitude_magnitudes": [
+        0.0010814325554602741,
+        0.0640215263506639,
+        0.06402152635066691
+      ],
+      "invariant_phase": -1.5060560384325277e-13
+    },
+    "orbit_scope": "full D6 plus translation intervals from orbit_bounds.distances"
+  },
+  "limits": [
+    "No raw arrays are written to JSON unless an explicit field output is requested.",
+    "A converged Newton solve does not establish a continuous branch or branch membership.",
+    "Field persistence is opt-in through --field-out and never overwrites an existing file."
+  ],
+  "reproducible_cli": "python tools/bressloff_midpoint_extension.py --repo-root <repo> --input-dir <branch_angular> --validated-report reports/bressloff-branch-angular.json --historical-report reports/bressloff-branch-zero.json --out reports/bressloff-midpoint-extension.json --pause <pause-123> <pause-124> <pause-125>",
+  "field_output": {
+    "written": true,
+    "basename": "unaligned-24.npy",
+    "sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3"
+  }
+}

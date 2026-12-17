@@ -1,0 +1,475 @@
+{
+  "format": "bressloff-even-low-cluster-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded N45/M48 zero-shift four-mode inversion-even diagnostic",
+  "public_claim_level": "finite-grid sampled evidence only; no exact crossing, sign-flip, branch, or global stability claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "branch_claim_allowed": false,
+  "false_claim_flags": {
+    "finite_grid_only": true,
+    "no_exact_crossing": true,
+    "no_sign_flip_claim": true,
+    "unresolved_matches_preserved": true
+  },
+  "grid": {
+    "n": 45,
+    "m": 48,
+    "shift": [
+      0.0,
+      0.0
+    ],
+    "gains": [
+      0.02,
+      0.03,
+      0.04
+    ]
+  },
+  "method": "four leading inversion-even eigenpairs from independent 3N action; full retained 5N analytic and independent checks; absolute overlap matrices with best full permutation",
+  "thresholds": {
+    "stationary_residual_3N_and_5N": 1e-12,
+    "full_retained_action_5N": 1e-10,
+    "mode_eigen_residual_3N": 1e-08,
+    "overlap_per_mode": 0.9
+  },
+  "states": [
+    {
+      "gain": 0.02,
+      "x": 0.10211815442735588,
+      "y": 0.052686922768852104,
+      "z": 0.05268692276949349,
+      "ratio_2x_over_y_plus_z": 1.9382068464075375,
+      "product_magnitude": 0.000283470993023016,
+      "product_phase": -1.4955244876332114e-16,
+      "source": {
+        "path": "Figure38-123/positive_odd_extension/positive-odd-n45-gain-0.020000.npy",
+        "sha256": "3854409e9ab17c6989310aab1abd088852625a489ee2186b028d4013ec0d7bcb",
+        "shape": [
+          45,
+          45,
+          48
+        ]
+      },
+      "residuals": {
+        "3N": {
+          "stationary": 2.4424906541753444e-15,
+          "independent": 2.4424906541753444e-15
+        },
+        "5N": {
+          "stationary": 2.3869795029440866e-15,
+          "independent": 2.4424906541753444e-15
+        }
+      },
+      "bridge_reference": {
+        "source_sha256": "3854409e9ab17c6989310aab1abd088852625a489ee2186b028d4013ec0d7bcb",
+        "source_hash_match": true,
+        "first_two_rates": [
+          0.002876412607589529,
+          -0.0056341757851186
+        ],
+        "rate_differences": [
+          7.993605777301127e-15,
+          3.552713678800501e-15
+        ]
+      },
+      "modes": [
+        {
+          "rank": 1,
+          "rate": 0.0028764126075975227,
+          "eigen_residual_3N": 2.5715293346947088e-15,
+          "physical_observed_rate_5N": 0.002876412607597717,
+          "full_retained_action_residual_5N": 2.4448457832456647e-15,
+          "independent_action_residual_5N": 1.2786876159125428e-12,
+          "exchange_correlation": -0.9999999999968755,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        },
+        {
+          "rank": 2,
+          "rate": -0.005634175785115048,
+          "eigen_residual_3N": 4.3063675244229335e-15,
+          "physical_observed_rate_5N": -0.0056341757851305066,
+          "full_retained_action_residual_5N": 4.20697136098362e-15,
+          "independent_action_residual_5N": 1.1848153289275815e-12,
+          "exchange_correlation": 0.9999999999795557,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        },
+        {
+          "rank": 3,
+          "rate": -0.00719159948137571,
+          "eigen_residual_3N": 5.752698289808531e-15,
+          "physical_observed_rate_5N": -0.007191599481380141,
+          "full_retained_action_residual_5N": 5.846715685804717e-15,
+          "independent_action_residual_5N": 7.733604725431145e-13,
+          "exchange_correlation": -0.9999999999994382,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        },
+        {
+          "rank": 4,
+          "rate": -0.01423453736520941,
+          "eigen_residual_3N": 5.514507630743672e-12,
+          "physical_observed_rate_5N": -0.014234537365231135,
+          "full_retained_action_residual_5N": 5.5145128832744215e-12,
+          "independent_action_residual_5N": 5.634573666749074e-12,
+          "exchange_correlation": 0.9999999999015915,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        }
+      ],
+      "threshold_failures": [],
+      "accepted_controls": true
+    },
+    {
+      "gain": 0.03,
+      "x": 0.12599753730799781,
+      "y": 0.06574591703815179,
+      "z": 0.06574591732563463,
+      "ratio_2x_over_y_plus_z": 1.916431357393828,
+      "product_magnitude": 0.0005446275838378448,
+      "product_phase": 2.8998261940002553e-16,
+      "source": {
+        "path": "Figure38-123/positive_odd_extension/positive-odd-n45-gain-0.030000.npy",
+        "sha256": "8451d6e9629d711f911585bb2d7f3ea79159fc65f7ba20ac4c9e28ee9e134615",
+        "shape": [
+          45,
+          45,
+          48
+        ]
+      },
+      "residuals": {
+        "3N": {
+          "stationary": 3.3861802251067274e-15,
+          "independent": 3.2751579226442118e-15
+        },
+        "5N": {
+          "stationary": 3.3861802251067274e-15,
+          "independent": 3.219646771412954e-15
+        }
+      },
+      "bridge_reference": {
+        "source_sha256": "8451d6e9629d711f911585bb2d7f3ea79159fc65f7ba20ac4c9e28ee9e134615",
+        "source_hash_match": true,
+        "first_two_rates": [
+          0.0033460699398686344,
+          -0.007126168435468316
+        ],
+        "rate_differences": [
+          6.661338147750939e-16,
+          4.551914400963142e-15
+        ]
+      },
+      "modes": [
+        {
+          "rank": 1,
+          "rate": 0.0033460699398693006,
+          "eigen_residual_3N": 2.275757106260425e-15,
+          "physical_observed_rate_5N": 0.0033460699398753973,
+          "full_retained_action_residual_5N": 2.1122026333584757e-15,
+          "independent_action_residual_5N": 1.803425706375069e-12,
+          "exchange_correlation": -0.9999999970237062,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        },
+        {
+          "rank": 2,
+          "rate": -0.0071261684354637644,
+          "eigen_residual_3N": 3.552815331379857e-15,
+          "physical_observed_rate_5N": -0.007126168435464263,
+          "full_retained_action_residual_5N": 3.532139486119672e-15,
+          "independent_action_residual_5N": 9.621814304086913e-13,
+          "exchange_correlation": -0.999999999432422,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        },
+        {
+          "rank": 3,
+          "rate": -0.007511392110077009,
+          "eigen_residual_3N": 3.2211126774829834e-15,
+          "physical_observed_rate_5N": -0.007511392110017333,
+          "full_retained_action_residual_5N": 3.069780419658289e-15,
+          "independent_action_residual_5N": 2.0354713064119624e-12,
+          "exchange_correlation": 0.9999999680825029,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        },
+        {
+          "rank": 4,
+          "rate": -0.0157718169448543,
+          "eigen_residual_3N": 1.7429120726602223e-11,
+          "physical_observed_rate_5N": -0.015771816944876893,
+          "full_retained_action_residual_5N": 1.7429130265340196e-11,
+          "independent_action_residual_5N": 1.7519793427089818e-11,
+          "exchange_correlation": 0.9999999274920245,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        }
+      ],
+      "threshold_failures": [],
+      "accepted_controls": true
+    },
+    {
+      "gain": 0.04,
+      "x": 0.14614947512163343,
+      "y": 0.07686165807808523,
+      "z": 0.07686167179633915,
+      "ratio_2x_over_y_plus_z": 1.9014612192049445,
+      "product_magnitude": 0.00086340952488881,
+      "product_phase": 5.646857348584816e-16,
+      "source": {
+        "path": "Figure38-123/positive_odd_extension/positive-odd-n45-gain-0.040000.npy",
+        "sha256": "e9127ebbf912f37bdcaa8d2bac8d51474533b7ccad0260d68666822814ad0ac8",
+        "shape": [
+          45,
+          45,
+          48
+        ]
+      },
+      "residuals": {
+        "3N": {
+          "stationary": 6.661338147750939e-16,
+          "independent": 6.106226635438361e-16
+        },
+        "5N": {
+          "stationary": 6.661338147750939e-16,
+          "independent": 6.106226635438361e-16
+        }
+      },
+      "bridge_reference": {
+        "source_sha256": "e9127ebbf912f37bdcaa8d2bac8d51474533b7ccad0260d68666822814ad0ac8",
+        "source_hash_match": true,
+        "first_two_rates": [
+          0.0035470098818970452,
+          -0.007062725444470952
+        ],
+        "rate_differences": [
+          -4.884981308350689e-15,
+          -3.3306690738754696e-15
+        ]
+      },
+      "modes": [
+        {
+          "rank": 1,
+          "rate": 0.0035470098818921603,
+          "eigen_residual_3N": 4.919787296711522e-15,
+          "physical_observed_rate_5N": 0.0035470098819012216,
+          "full_retained_action_residual_5N": 5.135853739711366e-15,
+          "independent_action_residual_5N": 2.4032622336147206e-12,
+          "exchange_correlation": -0.9999997501768293,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        },
+        {
+          "rank": 2,
+          "rate": -0.007062725444474283,
+          "eigen_residual_3N": 3.88185014621401e-15,
+          "physical_observed_rate_5N": -0.007062725444476264,
+          "full_retained_action_residual_5N": 3.795404067890974e-15,
+          "independent_action_residual_5N": 1.0852005432031593e-12,
+          "exchange_correlation": -0.9999999500871188,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        },
+        {
+          "rank": 3,
+          "rate": -0.008280836479730547,
+          "eigen_residual_3N": 6.1361318734812726e-15,
+          "physical_observed_rate_5N": -0.008280836479735215,
+          "full_retained_action_residual_5N": 6.3390694453867674e-15,
+          "independent_action_residual_5N": 3.0148419394676567e-12,
+          "exchange_correlation": 0.9999969047127517,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        },
+        {
+          "rank": 4,
+          "rate": -0.016818911477552878,
+          "eigen_residual_3N": 3.2752468649360336e-12,
+          "physical_observed_rate_5N": -0.016818911477534875,
+          "full_retained_action_residual_5N": 3.2752504508680704e-12,
+          "independent_action_residual_5N": 4.129391120030893e-12,
+          "exchange_correlation": 0.9999954738744338,
+          "inversion_even_residual": 0.0,
+          "accepted": true
+        }
+      ],
+      "threshold_failures": [],
+      "accepted_controls": true
+    }
+  ],
+  "tracking": [
+    {
+      "permutation": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "overlaps": [
+        0.996979396115163,
+        0.9790533629837594,
+        0.9988831021767333,
+        0.9756344854975392
+      ],
+      "overlap_matrix": [
+        [
+          0.996979396115163,
+          0.005529156874167239,
+          1.904447171523823e-11,
+          2.3269265542842296e-08
+        ],
+        [
+          2.2744163272853894e-09,
+          2.8492740182430726e-08,
+          0.9790533629837594,
+          0.16677159731784824
+        ],
+        [
+          0.0034862327561877623,
+          0.9988831021767333,
+          3.0694468319044516e-08,
+          1.4480202291576269e-08
+        ],
+        [
+          1.2319232097109112e-09,
+          7.792288645919513e-09,
+          0.15102811367865074,
+          0.9756344854975392
+        ]
+      ],
+      "assignment_margins": [
+        0.9914502392409957,
+        0.8122817656659111,
+        0.9953968694205455,
+        0.8246063718188884
+      ],
+      "signed_mode_correlations": [
+        0.996979396115163,
+        0.9790533629837594,
+        -0.9988831021767333,
+        0.9756344854975392
+      ],
+      "signed_exchange_correlations": [
+        [
+          -0.9999999999968755,
+          -0.9999999970237062
+        ],
+        [
+          0.9999999999795557,
+          0.9999999680825029
+        ],
+        [
+          -0.9999999999994382,
+          -0.999999999432422
+        ],
+        [
+          0.9999999999015915,
+          0.9999999274920245
+        ]
+      ],
+      "threshold": 0.9,
+      "threshold_failures": [],
+      "accepted": true,
+      "left_gain": 0.02,
+      "right_gain": 0.03,
+      "decaying_subspace_qr_cosines": [
+        0.9988831021767359,
+        0.9934183004507425,
+        0.9869078216128686
+      ],
+      "bridge_leading_overlap": 0.996979396115161,
+      "bridge_leading_overlap_difference": 1.9984014443252818e-15,
+      "bridge_leading_margin": 0.9914502392415566,
+      "bridge_classification_preserved": "no_sign_change"
+    },
+    {
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "overlaps": [
+        0.9975601843422324,
+        0.9992805509381351,
+        0.9849811611969306,
+        0.9822763620455925
+      ],
+      "overlap_matrix": [
+        [
+          0.9975601843422324,
+          0.00407020611022945,
+          2.0650605175203448e-07,
+          1.478394142917375e-06
+        ],
+        [
+          0.0014445811937300497,
+          0.9992805509381351,
+          3.6290915471001977e-07,
+          9.852451151367973e-07
+        ],
+        [
+          3.043074310791452e-08,
+          2.8988004842605674e-07,
+          0.9849811611969306,
+          0.14391384386706044
+        ],
+        [
+          6.552448455782872e-09,
+          1.838000557514611e-07,
+          0.12855197826060039,
+          0.9822763620455925
+        ]
+      ],
+      "assignment_margins": [
+        0.9934899782320029,
+        0.997835969744405,
+        0.8410673173298702,
+        0.8537243837849922
+      ],
+      "signed_mode_correlations": [
+        0.9975601843422324,
+        0.9992805509381351,
+        0.9849811611969306,
+        0.9822763620455925
+      ],
+      "signed_exchange_correlations": [
+        [
+          -0.9999999970237062,
+          -0.9999997501768293
+        ],
+        [
+          -0.999999999432422,
+          -0.9999999500871188
+        ],
+        [
+          0.9999999680825029,
+          0.9999969047127517
+        ],
+        [
+          0.9999999274920245,
+          0.9999954738744338
+        ]
+      ],
+      "threshold": 0.9,
+      "threshold_failures": [],
+      "accepted": true,
+      "left_gain": 0.03,
+      "right_gain": 0.04,
+      "decaying_subspace_qr_cosines": [
+        0.9992805509549361,
+        0.9946318004575093,
+        0.9913919295899448
+      ],
+      "bridge_leading_overlap": 0.9975601843422335,
+      "bridge_leading_overlap_difference": -1.1102230246251565e-15,
+      "bridge_leading_margin": 0.9934899782319383,
+      "bridge_classification_preserved": "no_sign_change"
+    }
+  ],
+  "conclusion": "The four-mode calculation tests whether a decaying mode changes order across 2%, 3%, and 4%. It quantifies rank assignment and retains any weak or rejected match; the sampled result does not establish an exact crossing, sign flip, or global stability statement.",
+  "reproducible_cli": "python tools/bressloff_even_low_cluster.py --study-root . --project-tools tools --odd-report reports/bressloff-positive-odd-extension.json --bridge-report reports/bressloff-positive-even-bridge.json --work-dir Figure38-124/even_low_cluster --status Figure38-124/even_low_cluster/status.txt --out reports/bressloff-even-low-cluster.json --pause-marker Figure38-123/PAUSE --pause-marker Figure38-124/PAUSE"
+}

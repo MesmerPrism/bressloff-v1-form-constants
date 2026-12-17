@@ -1,0 +1,1086 @@
+{
+  "format": "bressloff-spatial-forecast-495-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "blinded conditional M96 scalar forecast prepared before N495 modal results",
+  "public_claim_level": "conditional numerical diagnostic",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "target_n": 495,
+  "m": 96,
+  "models": [
+    "constant",
+    "power_p0.25",
+    "power_p0.5",
+    "power_p0.75",
+    "inverse",
+    "power_p1.5",
+    "power_p2"
+  ],
+  "primary_model": "inverse",
+  "weighting": "row scaling by 1/radius in least squares; this is inverse-variance weighted squared residual under radius-as-standard-error convention",
+  "uncertainty": {
+    "integration": "fixed-weight influence sum abs(coefficient)*radius",
+    "model_spread": "assumed model spread, reported separately and not folded into integration errors",
+    "sensitivity": "exactly +/-0.1% simultaneous uniform rate scaling; not a bound for individual input perturbations"
+  },
+  "provenance": {
+    "inputs": {
+      "bressloff-cross-budget.json": {
+        "path": "reports/bressloff-cross-budget.json",
+        "lf_bytes": 15983,
+        "lf_sha256": "d18af00c5c0f58199ce0fdd15cbab6d68111c007db078a2a0fc2bd83afa9bd21"
+      },
+      "bressloff-refinement-budget.json": {
+        "path": "reports/bressloff-refinement-budget.json",
+        "lf_bytes": 10913,
+        "lf_sha256": "88fdad54e0aad3f648d405452773359a88ea6435d3775fba25cbdeb9ca4bcacb"
+      },
+      "bressloff-spatial-holdout.json": {
+        "path": "reports/bressloff-spatial-holdout.json",
+        "lf_bytes": 15991,
+        "lf_sha256": "7575cb28dc0a5767d39141ff2b2ba469102c473ece2c0cc1975dcf400d03c9da"
+      },
+      "bressloff-spatial-step-459.json": {
+        "path": "reports/bressloff-spatial-step-459.json",
+        "lf_bytes": 8299,
+        "lf_sha256": "9f2054428819301cddddc8cf93544472714c19ed4a387cff92e00873b7b10624"
+      }
+    },
+    "n_values": [
+      243,
+      279,
+      315,
+      351,
+      387,
+      423,
+      459
+    ],
+    "all_m96_only": true,
+    "field_arrays_loaded": false,
+    "future_data_read": false,
+    "forbidden_n495_or_newer_read": false,
+    "lf_normalized_sizes_and_hashes": true
+  },
+  "frozen_n459_control": {
+    "first": {
+      "fit_ns": [
+        243,
+        279,
+        315,
+        351,
+        387
+      ],
+      "max_abs_error": 0.0,
+      "tolerance": 2e-18,
+      "errors": {
+        "constant": 0.0,
+        "power_p0.25": 0.0,
+        "power_p0.5": 0.0,
+        "power_p0.75": 0.0,
+        "inverse": 0.0,
+        "power_p1.5": 0.0,
+        "power_p2": 0.0
+      }
+    },
+    "neighbor": {
+      "fit_ns": [
+        243,
+        279,
+        315,
+        351,
+        387
+      ],
+      "max_abs_error": 0.0,
+      "tolerance": 2e-18,
+      "errors": {
+        "constant": 0.0,
+        "power_p0.25": 0.0,
+        "power_p0.5": 0.0,
+        "power_p0.75": 0.0,
+        "inverse": 0.0,
+        "power_p1.5": 0.0,
+        "power_p2": 0.0
+      }
+    }
+  },
+  "modes": {
+    "first": {
+      "points": [
+        {
+          "n": 243,
+          "m": 96,
+          "rate": -3.8847411731879333e-07,
+          "radius": 4.040517709596343e-12,
+          "field_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0"
+        },
+        {
+          "n": 279,
+          "m": 96,
+          "rate": -3.879125745065437e-07,
+          "radius": 3.383397437029598e-12,
+          "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd"
+        },
+        {
+          "n": 315,
+          "m": 96,
+          "rate": -3.874884098031828e-07,
+          "radius": 5.740281065523511e-12,
+          "field_sha256": "c995a7a2c041a803d6498fbff36e0e34d2d3e3a69b54a22bd2bf6b1440d5a537"
+        },
+        {
+          "n": 351,
+          "m": 96,
+          "rate": -3.8716025430041157e-07,
+          "radius": 5.3206171488571175e-12,
+          "field_sha256": "8896c1f880241fce40660ef619a7ef0d3a30a6344cccb8c1f83b421e3100de91"
+        },
+        {
+          "n": 387,
+          "m": 96,
+          "rate": -3.86901081617097e-07,
+          "radius": 5.3490451441208955e-12,
+          "field_sha256": "ec2df3a6572a7ff1e6ffbc1ae3412fd5d7f2ae358d08579cee8605b9ab1f3a23"
+        },
+        {
+          "n": 423,
+          "m": 96,
+          "rate": -3.866930582407946e-07,
+          "radius": 4.885746317568311e-12,
+          "field_sha256": "d56e9810cf6cea5538de27798be7059cac5f7eaf6725975fd1da39581bbc569a"
+        },
+        {
+          "n": 459,
+          "m": 96,
+          "rate": -3.865233288991021e-07,
+          "radius": 4.337509030169556e-12,
+          "field_sha256": "6dfe90ff6f97613deb3012dccc2f3e7c71f9770a9bc7082f0a1efa4d0de58e2a"
+        }
+      ],
+      "models": {
+        "constant": {
+          "model": "constant",
+          "exponent": null,
+          "coefficients": [
+            -3.874323396874541e-07
+          ],
+          "estimate": -3.874323396874541e-07,
+          "model_limit": -3.874323396874541e-07,
+          "numerical_uncertainty": 4.4365011653367616e-12,
+          "model_limit_numerical_uncertainty": 4.4365011653367616e-12,
+          "influence_coefficients": [
+            0.177917490931189,
+            0.2537386603412313,
+            0.08815082057371372,
+            0.10260503073490784,
+            0.10151732094721652,
+            0.12168326322740673,
+            0.15438741324433441
+          ],
+          "fit_rmse": 6.598888692564078e-10,
+          "tail_from_N459": -9.090107883519687e-10,
+          "tail_to_model_limit": 0.0,
+          "absolute_fractional_N459_to_N495": -0.002346243963746748,
+          "absolute_fractional_N495_to_model_limit": 0.0,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 3.8743233968744345e-10,
+            "max_abs_model_limit_delta": 3.8743233968744345e-10,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 3.874323396873905e-10,
+                "model_limit_delta": 3.874323396873905e-10
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -3.8743233968744345e-10,
+                "model_limit_delta": -3.8743233968744345e-10
+              }
+            ]
+          }
+        },
+        "power_p0.25": {
+          "model": "power_p0.25",
+          "exponent": 0.25,
+          "coefficients": [
+            -3.7516876877359426e-07,
+            -5.221841756193721e-08
+          ],
+          "estimate": -3.862394005803698e-07,
+          "model_limit": -3.7516876877359426e-07,
+          "numerical_uncertainty": 7.620649728851558e-12,
+          "model_limit_numerical_uncertainty": 6.884118153514215e-11,
+          "influence_coefficients": [
+            -0.2486588788360109,
+            -0.07075701966857872,
+            0.0592858385743909,
+            0.15358791450019094,
+            0.22554747433475103,
+            0.3488529119207988,
+            0.532141759174459
+          ],
+          "fit_rmse": 6.032372398723847e-11,
+          "tail_from_N459": 2.8392831873231204e-10,
+          "tail_to_model_limit": 1.1070631806775554e-08,
+          "absolute_fractional_N459_to_N495": 0.0007351096711150561,
+          "absolute_fractional_N495_to_model_limit": 0.029508404558739872,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 3.862394005803908e-10,
+            "max_abs_model_limit_delta": 3.7516876877409327e-10,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 3.862394005802849e-10,
+                "model_limit_delta": 3.7516876877409327e-10
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -3.862394005803908e-10,
+                "model_limit_delta": -3.7516876877314036e-10
+              }
+            ]
+          }
+        },
+        "power_p0.5": {
+          "model": "power_p0.5",
+          "exponent": 0.5,
+          "coefficients": [
+            -3.8126375350932125e-07,
+            -1.1148561443914684e-07
+          ],
+          "estimate": -3.862746592374214e-07,
+          "model_limit": -3.8126375350932125e-07,
+          "numerical_uncertainty": 7.467220929086087e-12,
+          "model_limit_numerical_uncertainty": 3.4696158168581036e-11,
+          "influence_coefficients": [
+            -0.24375385904628533,
+            -0.05567661387224554,
+            0.06415756818494509,
+            0.15650386481322984,
+            0.22422626285127706,
+            0.34107493398422073,
+            0.5134678430848584
+          ],
+          "fit_rmse": 4.525699336907535e-11,
+          "tail_from_N459": 2.4866966168070596e-10,
+          "tail_to_model_limit": 5.010905728100168e-09,
+          "absolute_fractional_N459_to_N495": 0.0006437638497219219,
+          "absolute_fractional_N495_to_model_limit": 0.013142885160148485,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 3.862746592374336e-10,
+            "max_abs_model_limit_delta": 3.812637535095875e-10,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 3.862746592374336e-10,
+                "model_limit_delta": 3.812637535095875e-10
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -3.8627465923738066e-10,
+                "model_limit_delta": -3.812637535090581e-10
+              }
+            ]
+          }
+        },
+        "power_p0.75": {
+          "model": "power_p0.75",
+          "exponent": 0.75,
+          "coefficients": [
+            -3.832928465807126e-07,
+            -3.1655090369562645e-07
+          ],
+          "estimate": -3.8630925162576836e-07,
+          "model_limit": -3.832928465807126e-07,
+          "numerical_uncertainty": 7.314026361077405e-12,
+          "model_limit_numerical_uncertainty": 2.3515605803280488e-11,
+          "influence_coefficients": [
+            -0.23876931428705928,
+            -0.04082075648987493,
+            0.06879368913109561,
+            0.15908244369900781,
+            0.22268464299438454,
+            0.33339163337398514,
+            0.4956376615784615
+          ],
+          "fit_rmse": 3.023282348877718e-11,
+          "tail_from_N459": 2.1407727333376595e-10,
+          "tail_to_model_limit": 3.0164050450557657e-09,
+          "absolute_fractional_N459_to_N495": 0.00055416035839895,
+          "absolute_fractional_N495_to_model_limit": 0.007869713906650174,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 3.8630925162577164e-10,
+            "max_abs_model_limit_delta": 3.832928465807752e-10,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 3.8630925162566576e-10,
+                "model_limit_delta": 3.832928465807752e-10
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -3.8630925162577164e-10,
+                "model_limit_delta": -3.8329284658056346e-10
+              }
+            ]
+          }
+        },
+        "inverse": {
+          "model": "inverse",
+          "exponent": 1.0,
+          "coefficients": [
+            -3.843055806706269e-07,
+            -1.0085876358972039e-06
+          ],
+          "estimate": -3.863431314502172e-07,
+          "model_limit": -3.843055806706269e-07,
+          "numerical_uncertainty": 7.161426529074163e-12,
+          "model_limit_numerical_uncertainty": 1.8160376889412747e-11,
+          "influence_coefficients": [
+            -0.2337123072530629,
+            -0.026223399508633838,
+            0.07318936831849239,
+            0.1613345637436962,
+            0.220945107727881,
+            0.32582579533050515,
+            0.47864087164112207
+          ],
+          "fit_rmse": 1.5315980311996573e-11,
+          "tail_from_N459": 1.801974488849174e-10,
+          "tail_to_model_limit": 2.0375507795903215e-09,
+          "absolute_fractional_N459_to_N495": 0.00046641815064372896,
+          "absolute_fractional_N495_to_model_limit": 0.00530190265786597,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 3.8634313145023685e-10,
+            "max_abs_model_limit_delta": 3.8430558067073806e-10,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 3.8634313145023685e-10,
+                "model_limit_delta": 3.8430558067073806e-10
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -3.8634313145013097e-10,
+                "model_limit_delta": -3.8430558067047336e-10
+              }
+            ]
+          }
+        },
+        "power_p1.5": {
+          "model": "power_p1.5",
+          "exponent": 1.5,
+          "coefficients": [
+            -3.8531504204725107e-07,
+            -1.204323759625081e-05
+          ],
+          "estimate": -3.864085840177567e-07,
+          "model_limit": -3.8531504204725107e-07,
+          "numerical_uncertainty": 6.873457082015938e-12,
+          "model_limit_numerical_uncertainty": 1.2817350716357037e-11,
+          "influence_coefficients": [
+            -0.22341601655213267,
+            0.002071272346723385,
+            0.08124949337444956,
+            0.16491213502633567,
+            0.21696294181448325,
+            0.31112821568046906,
+            0.447091958309672
+          ],
+          "fit_rmse": 1.44979564823796e-11,
+          "tail_from_N459": 1.1474488134542724e-10,
+          "tail_to_model_limit": 1.0935419705056272e-09,
+          "absolute_fractional_N459_to_N495": 0.000296952205751605,
+          "absolute_fractional_N495_to_model_limit": 0.0028380464066376275,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 3.8640858401774113e-10,
+            "max_abs_model_limit_delta": 3.8531504204731534e-10,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 3.8640858401774113e-10,
+                "model_limit_delta": 3.8531504204731534e-10
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -3.864085840176882e-10,
+                "model_limit_delta": -3.853150420471036e-10
+              }
+            ]
+          }
+        },
+        "power_p2": {
+          "model": "power_p2",
+          "exponent": 2.0,
+          "coefficients": [
+            -3.858169956257397e-07,
+            -0.00016017826190823625
+          ],
+          "estimate": -3.864707177435164e-07,
+          "model_limit": -3.858169956257397e-07,
+          "numerical_uncertainty": 6.760169300378255e-12,
+          "model_limit_numerical_uncertainty": 1.0154985255887165e-11,
+          "influence_coefficients": [
+            -0.21294594428098057,
+            0.02898595769663362,
+            0.08833624956525968,
+            0.16735641939355198,
+            0.21245842483908967,
+            0.29712471636329374,
+            0.41868417642315175
+          ],
+          "fit_rmse": 4.3299755643570546e-11,
+          "tail_from_N459": 5.261115558571063e-11,
+          "tail_to_model_limit": 6.537221177766998e-10,
+          "absolute_fractional_N459_to_N495": 0.0001361323204326863,
+          "absolute_fractional_N495_to_model_limit": 0.0016943839312118859,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 3.864707177435573e-10,
+            "max_abs_model_limit_delta": 3.858169956258016e-10,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 3.864707177435573e-10,
+                "model_limit_delta": 3.858169956258016e-10
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -3.8647071774339847e-10,
+                "model_limit_delta": -3.8581699562558984e-10
+              }
+            ]
+          }
+        }
+      },
+      "rolling_one_step_holdouts": {
+        "N423": {
+          "constant": {
+            "estimate": -3.8775046190686565e-07,
+            "observed": -3.866930582407946e-07,
+            "signed_error": 1.0574036660710684e-09,
+            "relative_abs_error": 0.0027344780143754763
+          },
+          "power_p0.25": {
+            "estimate": -3.8656861520448265e-07,
+            "observed": -3.866930582407946e-07,
+            "signed_error": -1.2444303631193245e-10,
+            "relative_abs_error": 0.00032181347365806996
+          },
+          "power_p0.5": {
+            "estimate": -3.8660056990712944e-07,
+            "observed": -3.866930582407946e-07,
+            "signed_error": -9.248833366514606e-11,
+            "relative_abs_error": 0.0002391776415276464
+          },
+          "power_p0.75": {
+            "estimate": -3.8663190672949113e-07,
+            "observed": -3.866930582407946e-07,
+            "signed_error": -6.115151130345285e-11,
+            "relative_abs_error": 0.00015813966659151578
+          },
+          "inverse": {
+            "estimate": -3.8666260864614196e-07,
+            "observed": -3.866930582407946e-07,
+            "signed_error": -3.044959465262011e-11,
+            "relative_abs_error": 7.874357711810561e-05
+          },
+          "power_p1.5": {
+            "estimate": -3.867220419893234e-07,
+            "observed": -3.866930582407946e-07,
+            "signed_error": 2.8983748528836526e-11,
+            "relative_abs_error": 7.495285449574398e-05
+          },
+          "power_p2": {
+            "estimate": -3.867787469006384e-07,
+            "observed": -3.866930582407946e-07,
+            "signed_error": 8.568865984382558e-11,
+            "relative_abs_error": 0.00022159347838736498
+          }
+        },
+        "N459": {
+          "constant": {
+            "estimate": -3.8759830200450445e-07,
+            "observed": -3.865233288991021e-07,
+            "signed_error": 1.0749731054023276e-09,
+            "relative_abs_error": 0.0027811338282324946
+          },
+          "power_p0.25": {
+            "estimate": -3.86386860695934e-07,
+            "observed": -3.865233288991021e-07,
+            "signed_error": -1.3646820316810411e-10,
+            "relative_abs_error": 0.0003530658901153356
+          },
+          "power_p0.5": {
+            "estimate": -3.864210605200558e-07,
+            "observed": -3.865233288991021e-07,
+            "signed_error": -1.0226837904632002e-10,
+            "relative_abs_error": 0.00026458526924520026
+          },
+          "power_p0.75": {
+            "estimate": -3.864546138556001e-07,
+            "observed": -3.865233288991021e-07,
+            "signed_error": -6.871504350204777e-11,
+            "relative_abs_error": 0.0001777772216175472
+          },
+          "inverse": {
+            "estimate": -3.8648749070546273e-07,
+            "observed": -3.865233288991021e-07,
+            "signed_error": -3.583819363939054e-11,
+            "relative_abs_error": 9.271935471906723e-05
+          },
+          "power_p1.5": {
+            "estimate": -3.8655110255969285e-07,
+            "observed": -3.865233288991021e-07,
+            "signed_error": 2.777366059072769e-11,
+            "relative_abs_error": 7.185506931711673e-05
+          },
+          "power_p2": {
+            "estimate": -3.866116918423276e-07,
+            "observed": -3.865233288991021e-07,
+            "signed_error": 8.836294322548633e-11,
+            "relative_abs_error": 0.00022860959900444338
+          }
+        }
+      },
+      "model_spread_N495": 1.1929391070842808e-09,
+      "model_spread_limit": 1.2263570913859835e-08,
+      "spread_interpretation": "assumed model spread; separate from fixed-weight integration uncertainty",
+      "primary_model": "inverse"
+    },
+    "neighbor": {
+      "points": [
+        {
+          "n": 243,
+          "m": 96,
+          "rate": -2.133955872674065e-06,
+          "radius": 3.923639037563606e-12,
+          "field_sha256": "db3c70b01e8d393399619cb401d32633c3b8e1c051c51702ea368990a3476ab0"
+        },
+        {
+          "n": 279,
+          "m": 96,
+          "rate": -2.1300200636620303e-06,
+          "radius": 4.043178649290411e-12,
+          "field_sha256": "67497e91750395a8a914a72879aed2fd7eb057da5d6413bdcdbbbf14636a00dd"
+        },
+        {
+          "n": 315,
+          "m": 96,
+          "rate": -2.1270292569486315e-06,
+          "radius": 3.5843662834965738e-12,
+          "field_sha256": "c995a7a2c041a803d6498fbff36e0e34d2d3e3a69b54a22bd2bf6b1440d5a537"
+        },
+        {
+          "n": 351,
+          "m": 96,
+          "rate": -2.124697243255369e-06,
+          "radius": 4.199061287730567e-12,
+          "field_sha256": "8896c1f880241fce40660ef619a7ef0d3a30a6344cccb8c1f83b421e3100de91"
+        },
+        {
+          "n": 387,
+          "m": 96,
+          "rate": -2.122841184615254e-06,
+          "radius": 2.0172954807865288e-12,
+          "field_sha256": "ec2df3a6572a7ff1e6ffbc1ae3412fd5d7f2ae358d08579cee8605b9ab1f3a23"
+        },
+        {
+          "n": 423,
+          "m": 96,
+          "rate": -2.121339094607322e-06,
+          "radius": 3.2994856605016326e-12,
+          "field_sha256": "d56e9810cf6cea5538de27798be7059cac5f7eaf6725975fd1da39581bbc569a"
+        },
+        {
+          "n": 459,
+          "m": 96,
+          "rate": -2.1201060302900032e-06,
+          "radius": 3.442953878325678e-12,
+          "field_sha256": "6dfe90ff6f97613deb3012dccc2f3e7c71f9770a9bc7082f0a1efa4d0de58e2a"
+        }
+      ],
+      "models": {
+        "constant": {
+          "model": "constant",
+          "exponent": null,
+          "coefficients": [
+            -2.1246337448265525e-06
+          ],
+          "estimate": -2.1246337448265525e-06,
+          "model_limit": -2.1246337448265525e-06,
+          "numerical_uncertainty": 3.0889126113237313e-12,
+          "model_limit_numerical_uncertainty": 3.0889126113237313e-12,
+          "influence_coefficients": [
+            0.09515661985969147,
+            0.08961304567088374,
+            0.11402296589411903,
+            0.0830830963319617,
+            0.35997974843364766,
+            0.1345626743264105,
+            0.12358184948328625
+          ],
+          "fit_rmse": 4.724180952185787e-09,
+          "tail_from_N459": -4.527714536549282e-09,
+          "tail_to_model_limit": 0.0,
+          "absolute_fractional_N459_to_N495": -0.002131056492712775,
+          "absolute_fractional_N495_to_model_limit": 0.0,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 2.1246337448268214e-09,
+            "max_abs_model_limit_delta": 2.1246337448268214e-09,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 2.124633744826398e-09,
+                "model_limit_delta": 2.124633744826398e-09
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -2.1246337448268214e-09,
+                "model_limit_delta": -2.1246337448268214e-09
+              }
+            ]
+          }
+        },
+        "power_p0.25": {
+          "model": "power_p0.25",
+          "exponent": 0.25,
+          "coefficients": [
+            -2.039547897727825e-06,
+            -3.7022749373348136e-07
+          ],
+          "estimate": -2.118038446833554e-06,
+          "model_limit": -2.039547897727825e-06,
+          "numerical_uncertainty": 5.2216603730338914e-12,
+          "model_limit_numerical_uncertainty": 5.875414418714927e-11,
+          "influence_coefficients": [
+            -0.2341935654213354,
+            -0.1068634795990655,
+            -0.012955598809068158,
+            0.06822414001895026,
+            0.5915016223312322,
+            0.3195481205598853,
+            0.37473876091940117
+          ],
+          "fit_rmse": 3.981830517713152e-10,
+          "tail_from_N459": 2.0675834564493116e-09,
+          "tail_to_model_limit": 7.849054910572887e-08,
+          "absolute_fractional_N459_to_N495": 0.0009761784350705852,
+          "absolute_fractional_N495_to_model_limit": 0.038484288205818507,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 2.1180384468339656e-09,
+            "max_abs_model_limit_delta": 2.0395478977271627e-09,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 2.1180384468331185e-09,
+                "model_limit_delta": 2.039547897726739e-09
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -2.1180384468339656e-09,
+                "model_limit_delta": -2.0395478977271627e-09
+              }
+            ]
+          }
+        },
+        "power_p0.5": {
+          "model": "power_p0.5",
+          "exponent": 0.5,
+          "coefficients": [
+            -2.0827676652775656e-06,
+            -7.908485837764057e-07
+          ],
+          "estimate": -2.118313665704986e-06,
+          "model_limit": -2.0827676652775656e-06,
+          "numerical_uncertainty": 5.0274683844794624e-12,
+          "model_limit_numerical_uncertainty": 2.880316760004658e-11,
+          "influence_coefficients": [
+            -0.22593764554649165,
+            -0.09729879451984691,
+            -0.0028413779274780726,
+            0.0721339168634888,
+            0.5880725226628654,
+            0.3093755209230838,
+            0.35649585754437807
+          ],
+          "fit_rmse": 2.916924998569061e-10,
+          "tail_from_N459": 1.7923645850172453e-09,
+          "tail_to_model_limit": 3.554600042742036e-08,
+          "absolute_fractional_N459_to_N495": 0.0008461280376155894,
+          "absolute_fractional_N495_to_model_limit": 0.01706671417077297,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 2.118313665705418e-09,
+            "max_abs_model_limit_delta": 2.082767665277684e-09,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 2.118313665704571e-09,
+                "model_limit_delta": 2.082767665276837e-09
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -2.118313665705418e-09,
+                "model_limit_delta": -2.082767665277684e-09
+              }
+            ]
+          }
+        },
+        "power_p0.75": {
+          "model": "power_p0.75",
+          "exponent": 0.75,
+          "coefficients": [
+            -2.0971754759012347e-06,
+            -2.2464647177801608e-06
+          ],
+          "estimate": -2.1185819777596764e-06,
+          "model_limit": -2.0971754759012347e-06,
+          "numerical_uncertainty": 4.8868285234019105e-12,
+          "model_limit_numerical_uncertainty": 1.9120617803829176e-11,
+          "influence_coefficients": [
+            -0.21762179767093337,
+            -0.08790964104504118,
+            0.0068173695845201165,
+            0.0757059951862047,
+            0.5840006663428655,
+            0.29958023000596085,
+            0.33942717759642305
+          ],
+          "fit_rmse": 1.8551915808716877e-10,
+          "tail_from_N459": 1.5240525303268098e-09,
+          "tail_to_model_limit": 2.140650185844173e-08,
+          "absolute_fractional_N459_to_N495": 0.0007193738766429232,
+          "absolute_fractional_N495_to_model_limit": 0.010207301250861021,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 2.1185819777596806e-09,
+            "max_abs_model_limit_delta": 2.097175475901195e-09,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 2.1185819777596806e-09,
+                "model_limit_delta": 2.097175475901195e-09
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -2.1185819777596806e-09,
+                "model_limit_delta": -2.0971754759007714e-09
+              }
+            ]
+          }
+        },
+        "inverse": {
+          "model": "inverse",
+          "exponent": 1.0,
+          "coefficients": [
+            -2.1043780959842014e-06,
+            -7.159995057131871e-06
+          ],
+          "estimate": -2.118842732463256e-06,
+          "model_limit": -2.1043780959842014e-06,
+          "numerical_uncertainty": 4.768371603430125e-12,
+          "model_limit_numerical_uncertainty": 1.427881152264742e-11,
+          "influence_coefficients": [
+            -0.20928334549035732,
+            -0.07872978393286945,
+            0.016003487788899956,
+            0.07894994179014542,
+            0.5793778075952635,
+            0.290182544502533,
+            0.32349934774638484
+          ],
+          "fit_rmse": 8.016249619058322e-11,
+          "tail_from_N459": 1.263297826747403e-09,
+          "tail_to_model_limit": 1.446463647905438e-08,
+          "absolute_fractional_N459_to_N495": 0.0005962206667782082,
+          "absolute_fractional_N495_to_model_limit": 0.006873592015929714,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 2.118842732463168e-09,
+            "max_abs_model_limit_delta": 2.104378095984025e-09,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 2.1188427324627446e-09,
+                "model_limit_delta": 2.1043780959836013e-09
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -2.118842732463168e-09,
+                "model_limit_delta": -2.104378095984025e-09
+              }
+            ]
+          }
+        },
+        "power_p1.5": {
+          "model": "power_p1.5",
+          "exponent": 1.5,
+          "coefficients": [
+            -2.1115725688493448e-06,
+            -8.553627070907556e-05
+          ],
+          "estimate": -2.119339375845665e-06,
+          "model_limit": -2.1115725688493448e-06,
+          "numerical_uncertainty": 4.538367759014001e-12,
+          "model_limit_numerical_uncertainty": 9.44017432283093e-12,
+          "influence_coefficients": [
+            -0.19268432444997108,
+            -0.06111524247522421,
+            0.03291662267712085,
+            0.08450345724871633,
+            0.5688344953371847,
+            0.2726369496287732,
+            0.2949080420334003
+          ],
+          "fit_rmse": 1.301670951411146e-10,
+          "tail_from_N459": 7.666544443382492e-10,
+          "tail_to_model_limit": 7.766806996320205e-09,
+          "absolute_fractional_N459_to_N495": 0.0003617421792261735,
+          "absolute_fractional_N495_to_model_limit": 0.003678209837965719,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 2.1193393758453596e-09,
+            "max_abs_model_limit_delta": 2.1115725688491114e-09,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 2.1193393758453596e-09,
+                "model_limit_delta": 2.1115725688491114e-09
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -2.1193393758453596e-09,
+                "model_limit_delta": -2.1115725688491114e-09
+              }
+            ]
+          }
+        },
+        "power_p2": {
+          "model": "power_p2",
+          "exponent": 2.0,
+          "coefficients": [
+            -2.115155323995695e-06,
+            -0.0011380818160447574
+          ],
+          "estimate": -2.119800081943026e-06,
+          "model_limit": -2.115155323995695e-06,
+          "numerical_uncertainty": 4.319704500196315e-12,
+          "model_limit_numerical_uncertainty": 7.028825099756577e-12,
+          "influence_coefficients": [
+            -0.17641699884287998,
+            -0.04465047872678321,
+            0.047867420908780815,
+            0.0889127516297588,
+            0.5571138747041217,
+            0.2568064017044643,
+            0.27036702862253825
+          ],
+          "fit_rmse": 3.341736499755885e-10,
+          "tail_from_N459": 3.0594834697709374e-10,
+          "tail_to_model_limit": 4.644757947330931e-09,
+          "absolute_fractional_N459_to_N495": 0.00014432886836038755,
+          "absolute_fractional_N495_to_model_limit": 0.0021959417800847913,
+          "relative_tail_denominators": {
+            "N459_to_N495": "abs(predicted_N495)",
+            "N495_to_model_limit": "abs(model_limit)"
+          },
+          "sensitivity_0p1_percent": {
+            "input_rate_fraction": 0.001,
+            "interpretation": "simultaneous uniform scaling sensitivity only; not an individual-input bound",
+            "max_abs_estimate_delta": 2.1198000819430105e-09,
+            "max_abs_model_limit_delta": 2.1151553239955775e-09,
+            "signed": [
+              {
+                "sign": -1,
+                "estimate_delta": 2.119800081942587e-09,
+                "model_limit_delta": 2.115155323995154e-09
+              },
+              {
+                "sign": 1,
+                "estimate_delta": -2.1198000819430105e-09,
+                "model_limit_delta": -2.1151553239955775e-09
+              }
+            ]
+          }
+        }
+      },
+      "rolling_one_step_holdouts": {
+        "N423": {
+          "constant": {
+            "estimate": -2.125985598810267e-06,
+            "observed": -2.121339094607322e-06,
+            "signed_error": 4.646504202945338e-09,
+            "relative_abs_error": 0.002190363725798136
+          },
+          "power_p0.25": {
+            "estimate": -2.1207848466931423e-06,
+            "observed": -2.121339094607322e-06,
+            "signed_error": -5.542479141795673e-10,
+            "relative_abs_error": 0.0002612726629083142
+          },
+          "power_p0.5": {
+            "estimate": -2.1209356386464168e-06,
+            "observed": -2.121339094607322e-06,
+            "signed_error": -4.034559609050555e-10,
+            "relative_abs_error": 0.00019018928276515767
+          },
+          "power_p0.75": {
+            "estimate": -2.121083070198779e-06,
+            "observed": -2.121339094607322e-06,
+            "signed_error": -2.5602440854300253e-10,
+            "relative_abs_error": 0.00012068999680147546
+          },
+          "inverse": {
+            "estimate": -2.1212270808404846e-06,
+            "observed": -2.121339094607322e-06,
+            "signed_error": -1.1201376683720664e-10,
+            "relative_abs_error": 5.280332933191021e-05
+          },
+          "power_p1.5": {
+            "estimate": -2.1215045954893925e-06,
+            "observed": -2.121339094607322e-06,
+            "signed_error": 1.6550088207069249e-10,
+            "relative_abs_error": 7.801717438358347e-05
+          },
+          "power_p2": {
+            "estimate": -2.121767713854052e-06,
+            "observed": -2.121339094607322e-06,
+            "signed_error": 4.2861924673029926e-10,
+            "relative_abs_error": 0.00020205126460917856
+          }
+        },
+        "N459": {
+          "constant": {
+            "estimate": -2.1252721881723785e-06,
+            "observed": -2.1201060302900032e-06,
+            "signed_error": 5.166157882375313e-09,
+            "relative_abs_error": 0.00243674505358048
+          },
+          "power_p0.25": {
+            "estimate": -2.11926780682799e-06,
+            "observed": -2.1201060302900032e-06,
+            "signed_error": -8.382234620131803e-10,
+            "relative_abs_error": 0.000395368651396422
+          },
+          "power_p0.5": {
+            "estimate": -2.1194939672922323e-06,
+            "observed": -2.1201060302900032e-06,
+            "signed_error": -6.120629977708965e-10,
+            "relative_abs_error": 0.0002886945223617774
+          },
+          "power_p0.75": {
+            "estimate": -2.1197134309717107e-06,
+            "observed": -2.1201060302900032e-06,
+            "signed_error": -3.925993182925056e-10,
+            "relative_abs_error": 0.00018517909608454963
+          },
+          "inverse": {
+            "estimate": -2.119926034776012e-06,
+            "observed": -2.1201060302900032e-06,
+            "signed_error": -1.7999551399142507e-10,
+            "relative_abs_error": 8.48992981576511e-05
+          },
+          "power_p1.5": {
+            "estimate": -2.120330144906515e-06,
+            "observed": -2.1201060302900032e-06,
+            "signed_error": 2.2411461651169237e-10,
+            "relative_abs_error": 0.0001057091547827145
+          },
+          "power_p2": {
+            "estimate": -2.12070554894432e-06,
+            "observed": -2.1201060302900032e-06,
+            "signed_error": 5.995186543166371e-10,
+            "relative_abs_error": 0.00028277767514987476
+          }
+        }
+      },
+      "model_spread_N495": 6.595297992998594e-09,
+      "model_spread_limit": 8.508584709872746e-08,
+      "spread_interpretation": "assumed model spread; separate from fixed-weight integration uncertainty",
+      "primary_model": "inverse"
+    }
+  },
+  "limits": [
+    "This is a conditional extrapolation, not a continuum or convergence claim.",
+    "The forecast is blinded to N495 and newer modal results.",
+    "All seven fixed models are retained; rolling errors are diagnostics and do not select a model.",
+    "Fixed-weight integration uncertainty and assumed model spread are separate quantities.",
+    "No field arrays are loaded or run."
+  ],
+  "reproducible_cli": "python tools/bressloff_spatial_forecast_495.py --repo . --output reports/bressloff-spatial-forecast-495.json"
+}

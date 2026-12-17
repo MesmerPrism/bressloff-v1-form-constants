@@ -1,0 +1,358 @@
+{
+  "format": "bressloff-midpoint-damping-v2",
+  "status": "completed",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "bounded sampled damping diagnostic",
+  "public_claim_level": "finite sampled diagnostic; no stability claim",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "parameters": {
+    "gain": 0.01032,
+    "n": 45,
+    "m": 72,
+    "response_grid": 135,
+    "bias": 0.01,
+    "critical_q": 1.0036017573926368,
+    "mu": 0.9142413279010134,
+    "kernel": "finite angular_hexagon",
+    "bloch_shift": [
+      0.0,
+      0.0
+    ],
+    "k": 5,
+    "ncv": 36,
+    "tol": 1e-10,
+    "maxiter": 150,
+    "case_seconds": 280.0,
+    "startup_memory_guard_gib": 4.6,
+    "case_memory_guard_gib": 4.5,
+    "matvec_memory_guard_gib": 3.0
+  },
+  "cases": [
+    {
+      "case": "positive",
+      "input": {
+        "file": "positive-gain_0_01032-n45-m72.npy",
+        "sha256": "a98fb159a22591288b98139cf540cd4364cc6975355ea4273308c42bb25517c7",
+        "shape": [
+          45,
+          45,
+          72
+        ]
+      },
+      "stationary_residual": 2.1649348980190553e-15,
+      "slope_min": 0.9374635284271055,
+      "bilinear_adjoint_relative": 6.595720964190253e-18,
+      "independent_h_plus_sj_relative": 5.458907081333626e-16,
+      "translation_tangent_residuals": [
+        1.1438775885694725e-14,
+        1.15441867511896e-14
+      ],
+      "near_zero_modes": [
+        {
+          "value": -1.890045123933399e-16,
+          "residual": 1.1814632845492647e-15,
+          "independent_h_plus_sj_residual": 5.331048722996721e-16,
+          "translation_overlap": [
+            0.8083394295617718,
+            -0.5887167116837708
+          ],
+          "near_zero": true
+        },
+        {
+          "value": 8.456381485185368e-17,
+          "residual": 1.016099530038376e-15,
+          "independent_h_plus_sj_residual": 4.7908141519096225e-16,
+          "translation_overlap": [
+            -0.5887167116837658,
+            -0.8083394295617714
+          ],
+          "near_zero": true
+        }
+      ],
+      "eigenpairs": [
+        {
+          "value": -0.0018271628582617395,
+          "residual": 1.2433854182800928e-15,
+          "independent_h_plus_sj_residual": 5.283001991897295e-16,
+          "translation_overlap": [
+            -2.4477382172811074e-15,
+            -2.7252176442882024e-14
+          ],
+          "near_zero": false
+        },
+        {
+          "value": -1.890045123933399e-16,
+          "residual": 1.1814632845492647e-15,
+          "independent_h_plus_sj_residual": 5.331048722996721e-16,
+          "translation_overlap": [
+            0.8083394295617718,
+            -0.5887167116837708
+          ],
+          "near_zero": true
+        },
+        {
+          "value": 8.456381485185368e-17,
+          "residual": 1.016099530038376e-15,
+          "independent_h_plus_sj_residual": 4.7908141519096225e-16,
+          "translation_overlap": [
+            -0.5887167116837658,
+            -0.8083394295617714
+          ],
+          "near_zero": true
+        },
+        {
+          "value": 0.0020750823456295096,
+          "residual": 1.2375938813411804e-15,
+          "independent_h_plus_sj_residual": 5.282476133770839e-16,
+          "translation_overlap": [
+            -3.2009200634762725e-15,
+            1.4837370080012716e-14
+          ],
+          "near_zero": false
+        },
+        {
+          "value": 0.002526018381993488,
+          "residual": 1.1572382941478073e-15,
+          "independent_h_plus_sj_residual": 5.057469608710133e-16,
+          "translation_overlap": [
+            -1.7420810212345824e-14,
+            -2.1235540536235942e-14
+          ],
+          "near_zero": false
+        }
+      ],
+      "most_negative_witness": {
+        "value": -0.0018271628582617395,
+        "residual": 1.2433854182800928e-15,
+        "independent_h_plus_sj_residual": 5.283001991897295e-16,
+        "translation_overlap": [
+          -2.4477382172811074e-15,
+          -2.7252176442882024e-14
+        ],
+        "near_zero": false
+      },
+      "translation_basis_rank": 2
+    },
+    {
+      "case": "switched",
+      "input": {
+        "file": "switched-gain_0_01032-n45-m72.npy",
+        "sha256": "1678ded4b88a53b60676e31d940c7535ef3857f99057fa0b0eb9e74989baf66e",
+        "shape": [
+          45,
+          45,
+          72
+        ]
+      },
+      "stationary_residual": 3.885780586188048e-16,
+      "slope_min": 0.937139979702726,
+      "bilinear_adjoint_relative": 1.9753173788108116e-17,
+      "independent_h_plus_sj_relative": 5.474647253546015e-16,
+      "translation_tangent_residuals": [
+        4.0494001114086065e-15,
+        4.516798795871685e-15
+      ],
+      "near_zero_modes": [
+        {
+          "value": -8.363667866218423e-17,
+          "residual": 9.987224522694646e-16,
+          "independent_h_plus_sj_residual": 5.427010930550694e-16,
+          "translation_overlap": [
+            0.1841132775866674,
+            -0.9829050315347394
+          ],
+          "near_zero": true
+        },
+        {
+          "value": 2.8946944133709715e-16,
+          "residual": 1.3110823650355508e-15,
+          "independent_h_plus_sj_residual": 4.785952141636391e-16,
+          "translation_overlap": [
+            0.9829050315347442,
+            0.18411327758666704
+          ],
+          "near_zero": true
+        }
+      ],
+      "eigenpairs": [
+        {
+          "value": -0.002992518431163917,
+          "residual": 1.2836582535743973e-15,
+          "independent_h_plus_sj_residual": 5.29728215246687e-16,
+          "translation_overlap": [
+            -6.641822770660223e-15,
+            2.2096572907054054e-14
+          ],
+          "near_zero": false
+        },
+        {
+          "value": -0.0017785894721734493,
+          "residual": 1.3144034295163624e-15,
+          "independent_h_plus_sj_residual": 5.477257503892755e-16,
+          "translation_overlap": [
+            -1.8914139906072056e-14,
+            -2.5832056744453682e-14
+          ],
+          "near_zero": false
+        },
+        {
+          "value": -8.363667866218423e-17,
+          "residual": 9.987224522694646e-16,
+          "independent_h_plus_sj_residual": 5.427010930550694e-16,
+          "translation_overlap": [
+            0.1841132775866674,
+            -0.9829050315347394
+          ],
+          "near_zero": true
+        },
+        {
+          "value": 2.8946944133709715e-16,
+          "residual": 1.3110823650355508e-15,
+          "independent_h_plus_sj_residual": 4.785952141636391e-16,
+          "translation_overlap": [
+            0.9829050315347442,
+            0.18411327758666704
+          ],
+          "near_zero": true
+        },
+        {
+          "value": 0.0024091983375678395,
+          "residual": 1.220008508122852e-15,
+          "independent_h_plus_sj_residual": 5.283316767917408e-16,
+          "translation_overlap": [
+            -2.4874076533150753e-14,
+            -1.4198620614696167e-14
+          ],
+          "near_zero": false
+        }
+      ],
+      "most_negative_witness": {
+        "value": -0.002992518431163917,
+        "residual": 1.2836582535743973e-15,
+        "independent_h_plus_sj_residual": 5.29728215246687e-16,
+        "translation_overlap": [
+          -6.641822770660223e-15,
+          2.2096572907054054e-14
+        ],
+        "near_zero": false
+      },
+      "translation_basis_rank": 2
+    },
+    {
+      "case": "midpoint",
+      "input": {
+        "file": "unaligned-24.npy",
+        "sha256": "013ccb60008f768dbb519749cfd1f6fd279e258b45177514ff0f3a51bebb66c3",
+        "shape": [
+          45,
+          45,
+          72
+        ]
+      },
+      "stationary_residual": 3.3306690738754696e-16,
+      "slope_min": 0.9351232663009568,
+      "bilinear_adjoint_relative": 1.1388430614180246e-18,
+      "independent_h_plus_sj_relative": 5.462792646081577e-16,
+      "translation_tangent_residuals": [
+        5.174526707621477e-15,
+        2.836638892897806e-15
+      ],
+      "near_zero_modes": [
+        {
+          "value": -1.9486484222894862e-16,
+          "residual": 9.264924309946405e-16,
+          "independent_h_plus_sj_residual": 5.260302101983183e-16,
+          "translation_overlap": [
+            -0.20475911332976007,
+            0.9788123954611474
+          ],
+          "near_zero": true
+        },
+        {
+          "value": 1.1322407788330525e-16,
+          "residual": 9.773796776111773e-16,
+          "independent_h_plus_sj_residual": 5.864409276373829e-16,
+          "translation_overlap": [
+            -0.9788123954611558,
+            -0.20475911332975807
+          ],
+          "near_zero": true
+        }
+      ],
+      "eigenpairs": [
+        {
+          "value": -1.9486484222894862e-16,
+          "residual": 9.264924309946405e-16,
+          "independent_h_plus_sj_residual": 5.260302101983183e-16,
+          "translation_overlap": [
+            -0.20475911332976007,
+            0.9788123954611474
+          ],
+          "near_zero": true
+        },
+        {
+          "value": 1.1322407788330525e-16,
+          "residual": 9.773796776111773e-16,
+          "independent_h_plus_sj_residual": 5.864409276373829e-16,
+          "translation_overlap": [
+            -0.9788123954611558,
+            -0.20475911332975807
+          ],
+          "near_zero": true
+        },
+        {
+          "value": 0.0017785946248066462,
+          "residual": 1.3617078087793188e-15,
+          "independent_h_plus_sj_residual": 4.785769684879195e-16,
+          "translation_overlap": [
+            -4.576996667545222e-15,
+            -7.152593920143382e-15
+          ],
+          "near_zero": false
+        },
+        {
+          "value": 0.0023844043120243618,
+          "residual": 1.3263278241114742e-15,
+          "independent_h_plus_sj_residual": 5.196184936293437e-16,
+          "translation_overlap": [
+            -4.180409170711255e-15,
+            -2.5155791696181873e-14
+          ],
+          "near_zero": false
+        },
+        {
+          "value": 0.0037763709863966608,
+          "residual": 1.3849862567852093e-15,
+          "independent_h_plus_sj_residual": 4.69580922816854e-16,
+          "translation_overlap": [
+            2.8860576470115103e-15,
+            4.436116963882552e-15
+          ],
+          "near_zero": false
+        }
+      ],
+      "most_negative_witness": {
+        "value": -1.9486484222894862e-16,
+        "residual": 9.264924309946405e-16,
+        "independent_h_plus_sj_residual": 5.260302101983183e-16,
+        "translation_overlap": [
+          -0.20475911332976007,
+          0.9788123954611474
+        ],
+        "near_zero": true
+      },
+      "translation_basis_rank": 2
+    }
+  ],
+  "reproducible_cli": "python tools/bressloff_midpoint_damping.py --branch-tools tools --branch-dir Figure38-119/branch_angular --midpoint Figure38-125/midpoint_extension/unaligned-24.npy --report reports/bressloff-midpoint-damping.json --pause Figure38-123/PAUSE --pause Figure38-124/PAUSE --pause Figure38-125/PAUSE --k 5 --ncv 36 --max-seconds 280 --seed 125",
+  "completed_through": "midpoint",
+  "effective_guards": {
+    "startup_gib": 4.125,
+    "case_gib": 4.125,
+    "matvec_gib": 3.25,
+    "peak_working_set_mib": 512
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "format": "bressloff-translation-increment-v1",
+  "model_family": "bressloff_orientation_hypercolumn",
+  "source_key": "bressloff-2001",
+  "implementation_status": "arithmetic fixed-basis two-mode Schur increment audit",
+  "public_claim_level": "conditional finite all-direction bound only",
+  "rights_status": "generated summary metrics only",
+  "calibration_claim_allowed": false,
+  "stability_claim_allowed": false,
+  "n_values": [
+    21,
+    27,
+    33
+  ],
+  "m": 96,
+  "a": 1e-08,
+  "b": 3.7e-05,
+  "method": "V=U-rW with archived approximate W; H0 actual clipped; Taylor expansion of the fully unclipped quadrature plus arbitrary two-sided tau clipping defect; no support/parity or exact derivative assumption; arithmetic only.",
+  "representation_hypotheses": {
+    "real_symmetric": "Finite Fourier representation is real symmetric because the field and slopes are even; complexification uses adjoints and the same self-adjoint compression.",
+    "basis": "T is exact orthonormal and Q is the complementary inclusion, so QQ*=I-TT* and ||Q*H0T||=||QQ*H0T||<=e0 by the accepted _project control.",
+    "weyl": "The accepted controls provide a coercive complement RHS and basis defect; g is checked as Weyl RHS minus e0, with stored Weyl ordering required.",
+    "stored_inequalities": "Stored F and k are converted to upper/lower inequalities with explicit losses; they are not treated as exact displaced identities.",
+    "fixed_basis": "U=T+QX is exact algebraically, while W is archived approximate data and is not an exact derivative."
+  },
+  "derivation": {
+    "F": "F(T,W)=T*H'T-W*H0T-T*H0W; replacing T by U changes F by X*Q*(H'T-H0W)+adjoint+X*Q*H'QX, bounded by 2*x*e1+l1*x^2.",
+    "k": "The trial second coefficient changes by at most l2*(x+x^2/2)+2*w*l1*x; directional F,e1,w use contraction Cauchy-Schwarz on ordered block spectral norms, and k uses the _circle minimum eigenvalue minus pi/65536*hypot(||B||,||C||) grid-gap loss.",
+    "schur": "For a self-adjoint block matrix, exact Schur cancellation leaves the complement residual penalty with the displaced coercive denominator gamma, not fixed g; fixed absolute arithmetic allowance is only compared separately."
+  },
+  "cutoff_bound": {
+    "unclipped_first": "Taylor-expand the fully unclipped quadrature at every shift, then add the actual-minus-full difference at shift and zero.",
+    "omitted_sum_each": "<= 0.1*2*exp(-50) because the weights sum to 2",
+    "tau_formula": ".4*exp(-50)*mu*slope_max^2",
+    "usage": "tau is included in gamma, the graph residual, and the trial tail loss; analytic tau is doubled in both reported error cases."
+  },
+  "angular_clearance": {
+    "q": 1.0036017573926368,
+    "radius_target": 10.0,
+    "per_n_min_abs_clearance": {
+      "21": 0.03601757392636884,
+      "27": 0.03601757392636884,
+      "33": 0.03601757392636884
+    },
+    "minimum_abs_clearance": 0.03601757392636884,
+    "shift_subtraction": 4.5478775895590053e-05,
+    "residual_clearance": 0.03597209515047325,
+    "angular_window_upper": 2.9722064853571646,
+    "pi": 3.141592653589793,
+    "below_target_rule": "exact single copy below radius 10; above 10 use clearance window"
+  },
+  "error_assumptions": {
+    "new_coefficient_level": "All stored upper constants are inflated additively by 5e-12 (and comparison 1e-11); stored lower g and k are reduced additively by the same amount.",
+    "analytic_tau": "Stored analytic tau is multiplied by 2, not additively inflated.",
+    "old_absolute_annulus": "The original 5e-12 absolute annulus allowance is retained only as an explicit comparison; it is not subtracted again from this coefficient-level bound."
+  },
+  "formula": {
+    "gamma": "g-tau-b*l1-b^2*l2/2-b^3*l3/6",
+    "x": "e0/g",
+    "u": "sqrt(1+x^2)",
+    "v": "u+b*w",
+    "first": "linear_norm+2*x*e1+l1*x^2",
+    "second": "k-l2*(x+x^2/2)-2*w*l1*x",
+    "cubic_loss": "b*(l1*w^2+l2*u*w+b*l2*w^2/2+l3*v^2/6)",
+    "tail_loss": "tau*v^2/a^2",
+    "residual": "e1+l1*x+b*(l2*v/2+l1*w+b*l3*v/6)+tau*v/a",
+    "bound": "D(q)-D(0) >= r^2*(second-first/a-cubic_loss-tail_loss-residual^2/gamma), r in [a,b]"
+  },
+  "widths": [
+    {
+      "n": 21,
+      "source": "bressloff-translation-weighted.json",
+      "source_sha256": "5069d3a221f9c696dd0e8aff44f443ab661919e44f5808642462545473b68e97",
+      "control_audit": {
+        "basis_defect_e0": 7.963099903774775e-16,
+        "weyl_rhs": 0.0010903535960885091,
+        "weyl_ordering_satisfied": true,
+        "g_is_weyl_rhs_minus_e0": true
+      },
+      "nominal": {
+        "a": 1e-08,
+        "b": 3.7e-05,
+        "additive_inflation": 5e-12,
+        "tau_multiplier": 2.0,
+        "x": 4.586398715849635e-09,
+        "u": 1.0,
+        "v": 1.0000704764246338,
+        "gamma": 0.0010868929935085856,
+        "first_coeff_upper": 5.000055152160366e-12,
+        "second_coeff_lower": 0.004029836429118288,
+        "cubic_trial_loss": 0.00022169945595055618,
+        "tail_loss": 1.5364150489567006e-06,
+        "residual_over_r_upper": 3.836164084577205e-05,
+        "complement_penalty": 1.3539653831326148e-06,
+        "normalized_lower_coefficient": 0.0033052410775196057,
+        "lower_increment_at_a": 3.305241077519606e-19,
+        "positive": true
+      },
+      "additive_1e-11": {
+        "a": 1e-08,
+        "b": 3.7e-05,
+        "additive_inflation": 1e-11,
+        "tau_multiplier": 2.0,
+        "x": 9.172067151048528e-09,
+        "u": 1.0,
+        "v": 1.000070476424634,
+        "gamma": 0.0010868929885084007,
+        "first_coeff_upper": 1.0000061188922522e-11,
+        "second_coeff_lower": 0.004029826916736723,
+        "cubic_trial_loss": 0.00022169945595199424,
+        "tail_loss": 1.5364150489567012e-06,
+        "residual_over_r_upper": 3.836207459657901e-05,
+        "complement_penalty": 1.3539960078067228e-06,
+        "normalized_lower_coefficient": 0.0028052309308357133,
+        "lower_increment_at_a": 2.8052309308357134e-19,
+        "positive": true
+      },
+      "original_absolute_annulus": {
+        "stored_margin": 5e-12,
+        "at_a_divided_by_a2": 49999.99999999999
+      }
+    },
+    {
+      "n": 27,
+      "source": "bressloff-translation-27.json",
+      "source_sha256": "18e9a0570178983a73188987cf11fc027ad9ef1d778e24e4710b5ade64fd8c5f",
+      "control_audit": {
+        "basis_defect_e0": 1.0223293623226458e-15,
+        "weyl_rhs": 0.0017551852524551302,
+        "weyl_ordering_satisfied": true,
+        "g_is_weyl_rhs_minus_e0": true
+      },
+      "nominal": {
+        "a": 1e-08,
+        "b": 3.7e-05,
+        "additive_inflation": 5e-12,
+        "tau_multiplier": 2.0,
+        "x": 2.849284619166769e-09,
+        "u": 1.0,
+        "v": 1.0000693539887802,
+        "gamma": 0.0017517246498751486,
+        "first_coeff_upper": 5.000109706380846e-12,
+        "second_coeff_lower": 0.003940225674918228,
+        "cubic_trial_loss": 0.0002193751815292162,
+        "tail_loss": 1.5364116001727826e-06,
+        "residual_over_r_upper": 3.825649738198232e-05,
+        "complement_penalty": 8.35496373269585e-07,
+        "normalized_lower_coefficient": 0.0032184676147774855,
+        "lower_increment_at_a": 3.218467614777486e-19,
+        "positive": true
+      },
+      "additive_1e-11": {
+        "a": 1e-08,
+        "b": 3.7e-05,
+        "additive_inflation": 1e-11,
+        "tau_multiplier": 2.0,
+        "x": 5.697986792193525e-09,
+        "u": 1.0,
+        "v": 1.0000693539887804,
+        "gamma": 0.0017517246448749636,
+        "first_coeff_upper": 1.0000112068545122e-11,
+        "second_coeff_lower": 0.003940219779916607,
+        "cubic_trial_loss": 0.0002193751815306264,
+        "tail_loss": 1.536411600172783e-06,
+        "residual_over_r_upper": 3.825676873009489e-05,
+        "complement_penalty": 8.355082278199236e-07,
+        "normalized_lower_coefficient": 0.002718461471703476,
+        "lower_increment_at_a": 2.718461471703476e-19,
+        "positive": true
+      },
+      "original_absolute_annulus": {
+        "stored_margin": 5e-12,
+        "at_a_divided_by_a2": 49999.99999999999
+      }
+    },
+    {
+      "n": 33,
+      "source": "bressloff-translation-33.json",
+      "source_sha256": "e1caff7232c6d4d5535e324a8faf25503259f5ec4882de7f13a6ec83aea2f959",
+      "control_audit": {
+        "basis_defect_e0": 1.2476940308980109e-15,
+        "weyl_rhs": 0.0013064679794212782,
+        "weyl_ordering_satisfied": true,
+        "g_is_weyl_rhs_minus_e0": true
+      },
+      "nominal": {
+        "a": 1e-08,
+        "b": 3.7e-05,
+        "additive_inflation": 5e-12,
+        "tau_multiplier": 2.0,
+        "x": 3.828067577581673e-09,
+        "u": 1.0,
+        "v": 1.0000690463518127,
+        "gamma": 0.0013030073768412807,
+        "first_coeff_upper": 5.0000348338020956e-12,
+        "second_coeff_lower": 0.003893525988450127,
+        "cubic_trial_loss": 0.00021873925701722187,
+        "tail_loss": 1.5364106549314948e-06,
+        "residual_over_r_upper": 3.822781571301547e-05,
+        "complement_penalty": 1.1215330934893712e-06,
+        "normalized_lower_coefficient": 0.0031721253043042754,
+        "lower_increment_at_a": 3.1721253043042757e-19,
+        "positive": true
+      },
+      "additive_1e-11": {
+        "a": 1e-08,
+        "b": 3.7e-05,
+        "additive_inflation": 1e-11,
+        "tau_multiplier": 2.0,
+        "x": 7.655180171360126e-09,
+        "u": 1.0,
+        "v": 1.0000690463518127,
+        "gamma": 0.0013030073718410958,
+        "first_coeff_upper": 1.0000039057837056e-11,
+        "second_coeff_lower": 0.003893518076428833,
+        "cubic_trial_loss": 0.00021873925701862442,
+        "tail_loss": 1.5364106549314948e-06,
+        "residual_over_r_upper": 3.8228178540441045e-05,
+        "complement_penalty": 1.121554387259489e-06,
+        "normalized_lower_coefficient": 0.002672116948584312,
+        "lower_increment_at_a": 2.6721169485843124e-19,
+        "positive": true
+      },
+      "original_absolute_annulus": {
+        "stored_margin": 5e-12,
+        "at_a_divided_by_a2": 49999.99999999999
+      }
+    }
+  ],
+  "limitations": [
+    "Conditional on accepted finite M96 reports, their Weyl ordering, fixed basis, clipped H0, and stored constants.",
+    "The angular result guards duplicate-node padding; it does not assert that individual projected terms never cross.",
+    "No absolute sign claim, stability claim, neutrality claim, continuum claim, or exact all-angle theorem beyond the stated finite norm bound.",
+    "W is archived approximate data, not an exact derivative; measured constants remain hypotheses."
+  ],
+  "reproducible_cli": "$env:OPENBLAS_NUM_THREADS=\"1\"; $env:OMP_NUM_THREADS=\"1\"; $env:MKL_NUM_THREADS=\"1\"; python tools/bressloff_translation_increment.py --n21 <accepted-N21.json> --n27 <accepted-N27.json> --n33 <accepted-N33.json> --a 1e-8 --b 3.7e-5 --out reports/bressloff-translation-increment.json"
+}
