@@ -31,6 +31,26 @@ For d < 0 the larger rate stays positive throughout this truncation. For nonzero
 
 The sign inference assumes a nonzero leading correction and sufficiently small positive β. When d approaches zero, |η|/|d| need not remain in the small-amplitude regime. State explicitly how quadratic strength scales with detuning and β. The source weak-quadratic ordering and the [fixed-bias numerical test](../docs/BRESSLOFF_EXCHANGE.md) answer different questions. At fixed bias one must account for feedback from the modes generated at quadratic order. Competing critical modes also limit a single-sector calculation. A test of the raw overlap at finite β alone would miss both issues.
 
+## Edition check
+
+On 17 December 2026 we compared the typeset formulas in the [journal
+article](https://doi.org/10.1098/rstb.2000.0769) and [author manuscript](https://www.asc.ohio-state.edu/golubitsky.4/reprintweb-0.5/output/papers/final.pdf).
+Both versions distinguish the even and odd harmonics. In the even
+overlap, journal Eq. 54 and manuscript Eq. 6.9 use u₃⁺. In the statement
+about the even contoured gap following journal Eq. 60 and manuscript
+Eq. 6.15, both versions print a positive prefactor multiplying u₃⁻.
+The subsequent argument invokes positive u₃⁺. Changing that superscript
+alone cannot recover the sign obtained by subtracting the overlaps.
+We do not know which convention the authors intended. This review
+does not replace an independent human reading.
+
+A targeted search for the original title and DOI with correction terms
+and for hexagonal roll stability again found no verified correction.
+This is insufficient to establish priority. We added the
+[companion classification](https://doi.org/10.1088/0951-7715/14/4/305)
+to the manuscript to separate the known symmetry types from our
+coefficient calculation.
+
 ## Closest antecedents and scope
 
 | Prior work | Relevance to the proposed result |

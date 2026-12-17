@@ -1,10 +1,24 @@
 # Paper I claim and evidence checklist
 
-Working review, 13 December 2026. Each row refers to a particular calculation. Keep its assumptions with its numbers when revising the paper. The [literature review](novelty-review.md) records the source equations, nearby prior work and author questions.
+Working review, 17 December 2026. Each row refers to a particular calculation. Keep its assumptions with its numbers when revising the paper. The [literature review](novelty-review.md) records the source equations, nearby prior work and author questions.
 
 **Notation.** e = μ/μc − 1 denotes fractional excess gain. A value of 0.0002491251 means 0.02491251% above onset. Λ denotes the source amplitude-equation control variable. d denotes twice the cross overlap minus the self overlap, with any stated response and feedback corrections. Growth rates have the sign convention that positive means unstable.
 
-## New checks in the 1.12 draft
+## Current scope
+
+Paper I makes claims A–E. The full-field branch, larger-domain and retinal
+comparisons F–J below are background only. The previous draft included a
+selection of them in the main text. The present draft instead derives the
+unequal solution in the cubic equations and reports a separate numerical
+check of the roll calculation.
+
+| Added check | Evidence and scope |
+|---|---|
+| Signed branch | At positive η the unequal real triad (X,Y,Y) has X = η/d and e = aX² + (2a+d)Y². Its product has the sign of d. For negative d the phase-sum rate −η(Y²/X + 2X) is positive. See the [substitution test](../tools/test_bressloff_roll_replication.py). This calculation excludes zero and equal magnitudes before taking endpoint limits. |
+| Separate implementation | The [dense check](../tools/bressloff_roll_replication.py) locates the same crossing directions on the 17-site cells, using the same wave numbers and different quadrature, stationary and spectral calculations. All 15 relative differences in excess were below 1.01 × 10⁻⁷ on the recorded host. An external replication remains outstanding. |
+| Subsequent work outside Paper I | The [1.24 comparison](../docs/BRESSLOFF_FIGURE38_124.md) resolves two successive-grid changes below 0.1% at one shift. The [1.25 segment](../docs/BRESSLOFF_FIGURE38_125.md) passes a conditional contraction test on four intervals from 1.032% to 1.270173% above onset. Neither supplies a global branch or continuum proof. |
+
+## Other numerical checks
 
 - [Threshold scaling](../docs/BRESSLOFF_SCALING.md) compares 30 crossings.
   At b = 0.000625 the finite measured threshold reaches 98.1% of its cubic
@@ -29,7 +43,7 @@ Working review, 13 December 2026. Each row refers to a particular calculation. K
 | E. Schematic scale check | [Comparison](../docs/BRESSLOFF_FIGURE38.md) and [measurements](../reports/bressloff-figure38.json). For d > 0 the cubic ratio of hexagon and roll transition distances from onset is 3 + d/a > 3. The diagram gives 1.017 with a marker-size range of 0.904–1.144. | This tests proportional spacing under linear axes. The interval quantifies drawing dimensions only. Figure 38 has no calibrated numerical gain axis. The ratio for the smaller roll crossing in D compares a different event. |
 | F. Connection supported numerically | [Continuation](../docs/BRESSLOFF_CONNECTION.md) and [fields and junction metrics](../reports/bressloff-connection.json). The 10% pattern traces to a zero-phase hexagon through a sampled turn near 0.06405% and a junction near 0.07097%. At 6% the N = 99 solutions match within 3.37 × 10⁻¹³ relative L² after half-cell translation. | The trace joins calculations at several cutoffs. The low-gain turn and junction were followed on N = 19, with separate refinements. Agreement at equal gain tests the match within the discretization. The entire rectangular connection to the roll remains open. |
 
-## Stability and convergence
+## Historical stability and convergence checks outside the paper
 
 | Claim and status | Check against the evidence | Limit on the conclusion |
 |---|---|---|
@@ -40,10 +54,13 @@ Working review, 13 December 2026. Each row refers to a particular calculation. K
 
 ## Before submission
 
+- [x] Recheck the typeset even overlap and the following sign inference across both editions. See the [edition note](novelty-review.md#edition-check).
+- [x] Rerun the main numerical reports from the pinned archive and verify the figure measurements separately. See the [replay details](README.md#review-on-17-december-2026).
+
 - [ ] Have a second reader derive the transverse block from the source with explicit eigenvector, sign and gain conventions, then check the correspondence between editions. Resolve or disclose remaining [questions for the authors](novelty-review.md#questions-for-a-future-letter).
 - [ ] Record the selected model, alternative interpretations of kernel widths and ray weights, parity gap, response expansion, and regime where each claim applies. Keep continuum, discretization and solver errors separate.
-- [ ] Recompute every headline number in a clean environment from a pinned revision, recording commands, versions, seeds, solver tolerances and hashes. Separate transcribed comparison targets from generated results. Supply a regeneration route for all public numerical tables.
-- [ ] Match each displayed branch to a full field at equal gain with symmetry registration, retained grid, residual and phase invariant. If the full connection is claimed, resolve the different triad-product signs along the proposed path and validate the junctions independently.
+- [ ] Repeat the documented replay in a clean environment on a second machine and review any platform-dependent differences.
+- [ ] For a future continuation paper, match each displayed branch to a full field at equal gain with symmetry registration, retained grid, residual and phase invariant. If the full connection is claimed, resolve the different triad-product signs along the proposed path and validate the junctions independently.
 - [ ] For an unconditional spectral claim, bound missing modes, integration and root errors, interpolation and arithmetic throughout the stated domain. Otherwise keep G explicitly conditional. Report nonconvergence or incomplete runs alongside successful ones.
 - [ ] Audit citations, earlier corrections and dates once more. Check rights for each artifact and restrict figures to eligible material. Agree on contributions, authorship, disclosure of computational assistance and a usable data availability statement before circulation.
 
