@@ -4,6 +4,9 @@
 asks whether the roll gains stability at the crossing or picks up another
 growing mode. The [literature review](novelty-review.md) and
 [claim checklist](claim-evidence-checklist.md) explain the intended scope.
+The [search record](citations/README.md) includes the screening method and
+reference checks. The [journal comparison](journal-options.md) distinguishes
+venues by scientific fit, format and public deposit requirements.
 The [second paper outline](paper-II-outline.md) concerns empirical
 discrimination between models. The [branch and damping studies](../docs/BRESSLOFF_FIGURE38_125.md)
 and [spatial refinement](../docs/BRESSLOFF_FIGURE38_124.md) are separate
@@ -39,6 +42,7 @@ python tools/bressloff_crosscheck.py --out replay/crosscheck.json
 python tools/bressloff_aperture.py --out replay/aperture.json
 python tools/bressloff_aperture_runs.py --out replay/aperture-runs.json
 python -m unittest discover -s tools -p "test_bressloff_roll_replication.py" -v
+python -m unittest discover -s tools -p "test_bressloff_paper.py" -v
 ```
 
 The [dense check](../tools/bressloff_roll_replication.py) runs without
@@ -94,8 +98,12 @@ editions. The source figures and measurements used as inputs are excluded.
 The dense implementation found all 15 crossings with matching directions.
 The maximum relative discrepancy in excess was 1.008 × 10⁻⁷. The tests
 also exercise the signed cubic branch, harmonic overlap, Table 1 and
-aperture thresholds. The revised PDF has seven pages, two tables,
-two original vector figures and five references.
+aperture thresholds. The revised PDF has eight pages, two tables,
+two original vector figures and nine references. The literature revision
+attributes the threshold ratio to Matthews and distinguishes the two
+parameter regimes using the measured coefficients. The additional tests
+check the normalized thresholds, citation keys and presence of the review
+materials in the source package.
 
 Before submission, have an independent researcher reproduce the crossing
 and assess related work, and decide the authorship, disclosure, venue and

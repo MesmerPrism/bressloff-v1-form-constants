@@ -240,7 +240,8 @@ def sources():
         "app.test.cjs","model.test.cjs","check_reference.py"))
     files.extend("manuscript/"+name for name in (
         "paper-I.tex","paper-I.bib","README.md","novelty-review.md",
-        "claim-evidence-checklist.md","paper-II-outline.md"))
+        "claim-evidence-checklist.md","paper-II-outline.md","journal-options.md",
+        "citations/README.md","citations/screen.csv","citations/verified.jsonl"))
     files.extend(f"viewer/reproduction.{ext}" for ext in ("html","css","js"))
     for glob in ["rust-v1-sim/src/**/*.rs","rust-v1-sim/tests/*.rs",
                  "tools/bressloff_*.py","tools/test_bressloff_*.py","docs/BRESSLOFF_*.md"]:

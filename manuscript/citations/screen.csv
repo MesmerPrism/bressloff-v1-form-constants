@@ -1,0 +1,521 @@
+id,year,doi,sources,abstract_available,match,title
+0,,,s2,0,other,ALTERNATIVE THEORETICS (Arts & Culture)
+1,,,s2,0,other,Capture of fixation by rotational flow; a deterministic hypothesis Capture of fixation by rotational flow; a deterministic hypothesis regarding scaling and stochasticity in fixational eye movements regarding scaling and stochasticity in fixational eye movements
+2,,,s2,0,other,Cultures of chemically induced hallucinations
+3,,,s2,0,title,Symmetry and Bifurcation in Biology
+4,,,"s2,citedSym",0,other,Symmetry and Neuroscience
+5,2001,10.1162/08997660152469332,"oa,s2",1,other,Computational Design and Nonlinear Dynamics of a Recurrent Network Model of the Primary Visual Cortex*
+6,2001,10.1523/jneurosci.21-20-08286.2001,"oa,s2,ep",1,other,Functional Retinotopy of Monkey Visual Cortex
+7,2001,,s2,0,title,Image Retrieval via Isotropic and Anisotropic Mappings 1
+8,2001,10.1088/0951-7715/14/4/305,"oa,s2",1,title,Scalar and pseudoscalar bifurcations motivated by pattern formation on the visual cortex
+9,2001,10.1016/s0167-2789(01)00266-4,"oa,s2",0,other,Traveling fronts and wave propagation failure in an inhomogeneous neural network
+10,2002,10.1162/089976602317250870,"oa,s2,ep",1,broader,An Amplitude Equation Approach to Contextual Effects in Visual Cortex
+11,2002,10.1093/cercor/13.1.15,"oa,s2",1,other,Anatomical Substrates for Functional Columns in Macaque Monkey Primary Visual Cortex
+12,2002,10.1103/physrevlett.89.088101,"oa,s2,ep",1,title,"Bloch Waves, Periodic Feature Maps, and Cortical Pattern Formation"
+13,2002,10.1006/jtbi.2001.2480,"oa,s2,ep",0,title,Directionality of Stripes Formed by Anisotropic Reaction–Diffusion Models
+14,2002,,oa,1,other,Dynamics of synaptically interacting integrate-and-fire neurons
+15,2002,10.1016/s0031-3203(01)00246-1,"oa,s2",0,title,Image retrieval via isotropic and anisotropic mappings
+16,2002,,s2,0,other,PII: S0167-2789(02)00677-2
+17,2002,,"s2,citedSym",0,title,Pattern Formation for a Planar Layer of Nematic Liquid Crystal
+18,2002,10.1887/0750308621/b1112c11,"s2,citedSym",0,title,Spontaneous pattern formation in primary visual cortex
+19,2002,10.1016/s0167-2789(02)00677-2,"oa,s2,citedSym",0,title,The visual cortex as a crystal
+20,2002,10.1162/089976602317250861,"oa,s2,ep",1,title,What Geometric Visual Hallucinations Tell Us about the Visual Cortex
+21,2003,10.1016/j.physd.2003.08.003,"oa,s2",0,other,A mathematical model of motorneuron dynamics in the heartbeat of the leech
+22,2003,10.1007/s00422-002-0370-x,"oa,s2",0,other,A rotation and translation invariant discrete saliency network
+23,2003,10.1007/978-3-0348-7982-8_2,citedSym,0,title,Bifurcation and Planar Pattern Formation for a Liquid Crystal
+24,2003,10.1137/s1111111102409882,"oa,s2,citedSym",1,title,Bifurcation on the Visual Cortex with Weakly Anisotropic Lateral Coupling
+25,2003,10.48550/arxiv.math/0307394,"oa,s2",1,other,Classification of Steadily Rotating Spiral Waves for the Kinematic Model
+26,2003,10.1159/000074701,"oa,s2",0,other,Clinical Study Protocol
+27,2003,10.1016/j.jphysparis.2003.09.019,"oa,s2,ep",0,other,Large-scale modeling of the primary visual cortex: influence of cortical architecture upon neuronal response
+28,2003,10.1016/j.jphysparis.2003.09.005,"oa,s2,ep",0,other,Mathematical neuroscience: from neurons to circuits to systems
+29,2003,10.1016/j.jphysparis.2003.12.001,"oa,s2,ep",0,other,Neurogeometry and entoptic visions of the functional architecture of the brain
+30,2003,10.1137/030600040,oa,1,other,PDE Methods for Nonlocal Models
+31,2003,10.1016/j.jphysparis.2004.01.006,"oa,s2,ep",0,title,Pattern formation and cortical maps
+32,2003,10.1023/a:1023675519930,"oa,s2",0,other,Phase Transitions in Self-Driven Many-Particle Systems and Related Non-Equilibrium Models: A Network Approach
+33,2003,10.1023/b:phen.0000007366.42918.eb,"oa,s2",0,other,Phenomenal transparency and cognitive self-reference
+34,2003,,s2,0,other,Phenomenal transparency and cognitive self-reference1
+35,2003,10.3917/oj.bouve.2003.01.0053,"oa,s2",0,other,Philosophies de la perception
+36,2003,10.1016/s0925-2312(02)00734-8,"oa,s2",0,other,Second-order statistics of natural images
+37,2003,,"s2,citedSym",0,other,Spatially periodic modulation of cortical patterns by 3 long-range horizontal connections
+38,2003,10.1016/s0167-2789(03)00238-0,"oa,s2,citedSym",0,other,Spatially periodic modulation of cortical patterns by long-range horizontal connections
+39,2003,10.1063/1.1598620,"oa,s2,citedSym",1,title,Symmetry and pattern formation for a planar layer of nematic liquid crystal
+40,2003,10.1073/pnas.2531343100,"oa,s2,ep",1,other,Symmetry considerations and development of pinwheels in visual maps
+41,2003,10.1016/j.jphysparis.2003.09.017,"oa,s2,ep",0,other,The functional geometry of local and horizontal connections in a model of V1
+42,2003,10.1016/j.jphysparis.2003.10.010,"oa,s2,ep",0,other,The neurogeometry of pinwheels as a sub-Riemannian contact structure
+43,2003,10.1016/s0167-2789(03)00013-7,"oa,s2",0,title,Two-bump solutions of Amari-type models of neuronal pattern formation
+44,2003,,citedSym,0,other,Waves and Oscillations in Model Neuronal Networks
+45,2004,10.1016/s0079-6123(03)14421-4,"oa,s2,ep",0,other,Auras and other hallucinations: windows on the visual brain
+46,2004,10.14279/depositonce-755,oa,1,other,Computational Models of Primary Visual Cortex and the Structure of Natural Images
+47,2004,10.1023/b:jmiv.0000035179.47895.bc,"oa,s2",0,other,Euclidean Group Invariant Computation of Stochastic Completion Fields Using Shiftable-Twistable Functions
+48,2004,10.1137/s0036139903436017,"oa,s2,citedSym",1,other,Euclidean Shift-Twist Symmetry in Population Models of Self-Aligning Objects
+49,2004,,s2,0,other,Foreword Neurogeometry and entoptic visions of the functional architecture of the brain
+50,2004,10.1080/14689360512331318006,"oa,s2,citedSym",1,title,Interior symmetry and local bifurcation in coupled cell networks
+51,2004,10.1016/j.neucom.2004.01.155,"oa,s2",0,other,Irregular connectivity in neural layers yields temporally stable activity patterns
+52,2004,10.14195/978-989-26-0485-5_11,oa,0,other,Matemática da neurociência: de neurónios a circuitos e de circuitos a sistemas
+53,2004,10.1038/427601a,"oa,ep",0,other,Networking opportunity
+54,2004,10.1137/030600503,"oa,s2",1,title,Pattern Formation in a Network of Excitatory and Inhibitory Cells with Adaptation
+55,2004,10.1007/s00422-003-0461-3,"oa,s2",0,other,Rotations in a vertebrate setting: evaluation of the symmetry group of the disynaptic canal-neck projection
+56,2004,10.1103/physrevlett.92.188101,"oa,s2,citedSym,ep",1,other,Symmetry Induced Coupling of Cortical Feature Maps
+57,2004,10.1073/pnas.0407450101,"oa,s2,ep",1,other,The organization of orientation and spatial frequency in primary visual cortex
+58,2004,10.3233/inf-2004-15(4)01,"oa,s2",1,other,Visual Image Filtering at the Level of Cortical Input
+59,2005,10.1108/03684920510595418,"oa,s2",1,other,A new magical incubator?
+60,2005,,"oa,s2",0,other,Beauty in Art and Mathematics: A Common Neural Substrate or the Limits of Language?
+61,2005,10.1103/physrevlett.94.148102,"oa,s2,ep",1,other,"Bumps, Breathers, and Waves in a Neural Network with Spike Frequency Adaptation"
+62,2005,10.1016/s0924-8099(05)80017-4,"oa,s2,citedSym",0,title,Course 11 Pattern formation in visual cortex
+63,2005,10.1142/s021812740501217x,citedSym,0,title,Flower Patterns Appearing on a Honeycomb Structure and their bifurcation Mechanism
+64,2005,10.1162/leon.2005.38.1.55,s2,0,other,"Graphic Primitives and the Embedded Figure in 20th-Century Art: Insights from Neuroscience, Ethology and Perception"
+65,2005,10.1073/pnas.0509481102,"oa,s2,ep",1,other,Modeling the spatiotemporal cortical activity associated with the line-motion illusion in primary visual cortex
+66,2005,,"s2,citedSym",0,other,Primes Get Together
+67,2005,10.1007/s00422-005-0002-3,"oa,s2,citedSym",0,other,Spontaneous symmetry breaking in self–organizing neural fields
+68,2005,,"oa,s2",1,other,Una introducció a les matemàtiques de l'activitat neuronal
+69,2005,10.1007/s11920-005-0050-3,"oa,s2,ep",0,other,Visual hallucinations and the charles bonnet syndrome
+70,2005,10.1007/s00422-005-0574-y,"oa,s2,ep",0,other,"Waves, bumps, and patterns in neural field theories"
+71,2006,10.1103/revmodphys.78.1213,"oa,s2",1,other,Dynamical principles in neuroscience
+72,2006,10.1007/s10955-006-9107-x,"oa,s2",0,other,Patterns and Symmetries in the Visual Cortex and in Natural Images
+73,2006,10.1007/0-387-21791-6_8,"oa,s2",0,other,Patterns of Oscillation in Coupled Cell Systems
+74,2006,10.1093/imammb/dql006,"s2,citedSym",0,other,Simultaneous constraints on pre- and post-synaptic cells couple cortical feature maps in a 2D geometric model of orientation preference.
+75,2006,10.1007/s10816-006-9022-0,"oa,s2",0,other,"The Evolution of Theory, Method and Technique in Southern African Rock Art Research"
+76,2006,,oa,1,other,Understanding the Origins of Palaeoart: The Neurovisual Resonance Theory and Brain Functioning
+77,2006,,s2,0,other,Understanding the Origins of Paleoart: The Neurovisual Resonance Theory and Brain Functioning
+78,2006,10.1093/imamat/hxl007,"oa,s2",1,other,Wave-front solution behaviour for continuous neural networks with lateral inhibition
+79,2007,,s2,0,other,A Quantification of the Morphological Computations in Perception Systems
+80,2007,10.1088/1367-2630/9/10/378,"oa,s2",1,other,Bumps and rings in a two-dimensional neural field: splitting and rotational instabilities
+81,2007,,s2,0,other,Contemporary Mathematics Exotic dynamics in a firing rate model of neural tissue with threshold accommodation
+82,2007,10.1103/physreve.76.046224,"oa,s2,ep",1,title,"Energy approach to rivalry dynamics, soliton stability, and pattern formation in neuronal networks"
+83,2007,,s2,0,other,Entoptic vision and physicalist emergentism
+84,2007,10.1090/conm/440/08480,"oa,s2",1,other,Exotic dynamics in a firing rate model of neural tissue with threshold accommodation
+85,2007,10.1103/physreve.75.051919,"oa,s2,ep",1,other,Field-theoretic approach to fluctuation effects in neural networks
+86,2007,10.1007/s00285-006-0066-2,"oa,ep",0,other,Mathematical neuroscience
+87,2007,10.1109/ijcnn.2007.4371090,"oa,s2",1,other,Modeling and Analysis of Human Binocular Perception of Position and Velocity in the Visual Cortex
+88,2007,10.1073/pnas.0610813104,"oa,s2,ep",1,other,Neural interactions between flicker-induced self-organized visual hallucinations and physical stimuli
+89,2007,10.1109/tip.2007.891777,"oa,s2,ep",1,other,Perceptual Color Correction Through Variational Techniques
+90,2007,10.1140/epjst/e2007-00152-5,"oa,s2",0,other,Random waves in the brain: Symmetries and defect generation in the visual cortex
+91,2007,,"oa,s2",0,other,Relating Simple and Complex Visual Hallucinations in Charles Bonnet Syndrome
+92,2007,10.1137/060667773,"oa,s2",1,other,Spatiotemporal Symmetries in the Disynaptic Canal-Neck Projection
+93,2007,,"oa,s2",1,other,The current rock art controversy: A coda
+94,2007,10.1007/s00422-007-0194-9,"oa,s2,ep",0,other,The symplectic structure of the primary visual cortex
+95,2007,,s2,0,other,Traveling Waves in Primary Visual Cortex
+96,2007,10.1080/09540090701398017,"oa,s2",1,other,Variations of the two-spiral task
+97,2007,10.1167/iovs.06-0942,"oa,s2",1,other,Visual Loss and Visual Hallucinations in Patients with Age-Related Macular Degeneration (Charles Bonnet Syndrome)
+98,2007,10.1007/s00422-007-0177-x,"oa,s2,ep",0,other,"Visual gamma oscillations: waves, correlations, and other phenomena, including comparison with experimental data"
+99,2008,,"oa,s2",1,title,Bifurcations in neural masses
+100,2008,10.1142/s0218127408020161,"oa,s2",1,other,EXAMPLES OF FORCED SYMMETRY-BREAKING TO HOMOCLINIC CYCLES IN THREE-DIMENSIONAL EUCLIDEAN-INVARIANT SYSTEMS
+101,2008,10.1103/physreve.77.041915,"oa,s2,ep",1,other,Kinetic theory for neuronal networks with fast and slow excitatory conductances driven by the same spike train
+102,2008,10.1353/con.0.0057,"oa,s2",1,other,"Neurorhetorics: Cybernetics, Psychotropics, and the Materiality of Persuasion"
+103,2008,10.1103/physreve.78.041916,"oa,s2,citedSym,ep",1,title,Nonlocal Ginzburg-Landau equation for cortical pattern formation
+104,2008,10.1017/cbo9780511801556.005,"oa,s2",0,other,Primary visual cortex
+105,2008,,s2,0,other,Selective 5-HT 2 A agonist hallucinogens : A review of pharmacological interaction and corollary perceptual effects
+106,2008,10.3233/ves-2007-175-614,"oa,s2",1,other,Spatial symmetry groups as sensorimotor guidelines
+107,2008,10.1016/j.cortex.2008.04.005,"oa,s2",0,other,The hodology of hallucinations
+108,2008,10.1007/s00285-008-0209-8,"oa,s2,ep",0,other,Weakly nonlinear analysis of a hyperbolic model for animal group formation
+109,2009,10.1016/j.jphysparis.2009.05.003,"oa,s2,ep",0,other,Cortical feature maps via geometric models
+110,2009,10.1142/s0218127409023767,"oa,s2",1,other,EXAMPLES OF FORCED SYMMETRY-BREAKING TO HETEROCLINIC CYCLES AND NETWORKS IN THREE-DIMENSIONAL EUCLIDEAN-INVARIANT SYSTEMS
+111,2009,10.2493/jjspe.75.554,"oa,s2",1,other,Euclidean Symmetry Detection from Scanned Meshes of Mechanical Objects based on a Combination of ICP and Region Growing Algorithms
+112,2009,10.1103/physreve.80.021904,"oa,s2,ep",1,other,Fokker-Planck description of conductance-based integrate-and-fire neuronal networks
+113,2009,10.1371/journal.pcbi.1000625,"oa,s2,ep",1,title,Hyperbolic Planforms in Relation to Visual Edges and Textures Perception
+114,2009,10.1016/j.jphysparis.2009.05.001,"oa,s2,ep",0,other,Implementing the Retinex algorithm with Wilson–Cowan equations
+115,2009,10.1063/1.3097067,"oa,s2,ep",1,other,Inverse problems in dynamic cognitive modeling
+116,2009,10.1007/978-1-4419-0389-1_14,"oa,s2",0,other,Large-Scale Computational Modeling of the Primary Visual Cortex
+117,2009,10.1090/pcms/014/08,"oa,s2",0,other,Lectures in mathematical neuroscience
+118,2009,,s2,0,other,Number 09 / 31 Stochastic neural field theory and the system-size expansion by
+119,2009,10.1007/s00422-009-0315-8,"oa,s2,citedSym,ep",0,title,Spatiotemporal dynamics of pattern formation in the primary visual cortex and hallucinations
+120,2009,10.1016/j.jphysparis.2009.05.011,"oa,s2,ep",0,title,Spontaneous pattern formation and pinning in the primary visual cortex
+121,2009,10.1137/090756971,"oa,s2",1,other,Stochastic Neural Field Theory and the System-Size Expansion
+122,2009,10.1162/neco.2009.02-09-960,"oa,s2,ep",1,other,Systematic Fluctuation Expansion for Neural Network Activity Equations
+123,2010,10.48550/arxiv.1007.1395,"oa,s2",1,other,An uncertainty principle underlying the pinwheel structure in the primary visual cortex
+124,2010,,"oa,s2",1,title,Bifurcations with spherical symmetry
+125,2010,,s2,0,other,"City, University of London Institutional Repository"
+126,2010,,s2,0,other,Consciousness beyond life
+127,2010,10.1016/j.yebeh.2010.03.002,"oa,s2,ep",0,other,Epilepsy as a dynamic disease: A tutorial of the past with an eye to the future
+128,2010,10.1016/j.concog.2010.10.026,"oa,s2,ep",0,other,Flicker-light induced visual phenomena: Frequency dependence and specificity of whole percepts and percept features
+129,2010,,s2,0,other,Focussed Research Group on Spreading Cortical Depression and Related Phenomena (10frg116)
+130,2010,10.48550/arxiv.1007.2493,"oa,s2",1,broader,Illusions in the Ring Model of visual orientation selectivity
+131,2010,10.1016/j.neuroimage.2010.01.045,"oa,s2,ep",0,other,Large-scale neural dynamics: Simple and complex
+132,2010,10.1137/090773611,"oa,s2",1,broader,Local/Global Analysis of the Stationary Solutions of Some Neural Field Equations
+133,2010,10.1142/s0218127410025442,oa,1,other,MULTISCALE COMPUTATIONS ON NEURAL NETWORKS: FROM THE INDIVIDUAL NEURON INTERACTIONS TO THE MACROSCOPIC-LEVEL ANALYSIS
+134,2010,10.1103/physreve.82.051903,"oa,ep",1,other,Metastable states and quasicycles in a stochastic Wilson-Cowan model of neuronal population dynamics
+135,2010,10.1016/j.apm.2010.07.055,"oa,s2",0,other,Oscillation patterns in tori of modified FHN neurons
+136,2010,,s2,0,other,Other Times I Can Barely See: The Effects of Hallucinogens on Vision and Attention
+137,2010,10.1017/cbo9780511761454,oa,1,other,Prehistoric Rock Art: Polemics and Progress
+138,2010,10.2752/175169710x12549020810371,"oa,s2",1,other,Rock Art or Rorschach: Is there More to Entoptics than Meets the Eye?
+139,2010,10.1017/cbo9780511761454.011,oa,0,other,Select bibliography
+140,2010,10.1016/j.physd.2010.01.010,"oa,s2",0,other,Some theoretical and numerical results for delayed neural field equations
+141,2010,10.48550/arxiv.1005.0510,"oa,s2",1,broader,Some theoretical results for a class of neural mass equations
+142,2010,10.1016/j.physd.2010.01.003,"oa,s2",0,other,Special issue: Mathematical neuroscience
+143,2010,,"oa,s2",1,other,"Stochastic many-body problems in ecology, evolution, neuroscience, and systems biology"
+144,2010,10.3390/sym2031544,"oa,s2",1,other,Symmetries of the Central Vestibular System: Forming Movements for Gravity and a Three-Dimensional World
+145,2010,,s2,0,other,Technological Approaches to the Scientific Explorations of Epilepsy and Behavior Epilepsy as a dynamic disease: A tutorial of the past with an eye to the future
+146,2010,,oa,0,other,Touch and the Body
+147,2010,,s2,0,other,Touch and the body: The role of the somatosensory cortex in tactile awareness
+148,2010,10.1126/science.1194869,s2,0,other,Universality in the Evolution of Orientation Columns in the Visual Cortex
+149,2011,10.1371/journal.pcbi.1002158,"oa,s2,ep",1,broader,A Model for the Origin and Properties of Flicker-Induced Geometric Phosphenes
+150,2011,10.1016/j.neuroimage.2011.02.027,"oa,s2,ep",0,other,A data-driven framework for neural field modeling
+151,2011,,oa,1,other,A mathematical approach to unsupervised learning in recurrent neural networks
+152,2011,10.1590/s1516-05722011000300015,"oa,s2",1,other,"Alcaloides e o chá de ayahuasca: uma correlação dos ""estados alterados da consciência"" induzido por alucinógenos"
+153,2011,10.1016/j.crma.2011.06.014,"oa,s2",1,title,An analytical method for computing Hopf bifurcation curves in neural field networks with space-dependent delays
+154,2011,10.1186/2190-8567-1-4,"oa,s2,ep",1,broader,Analysis of a hyperbolic geometric model for visual texture perception
+155,2011,,s2,0,other,"Applications : sensibilité à l ’ orientation des contours visuels , formation de structures corticales et hallucinations visuelles"
+156,2011,10.1007/s00332-010-9089-3,"oa,s2",1,title,Bifurcation of Hyperbolic Planforms
+157,2011,,"oa,s2",1,other,Classes de dynamiques neuronales et correlations structurées par l'experience dans le cortex visuel.
+158,2011,10.1186/2042-1001-1-17,"oa,s2,ep",1,other,"Coverage, continuity, and visual cortical architecture"
+159,2011,10.1073/pnas.1118672109,"oa,s2,ep",1,title,Evolutionary constraints on visual cortex architecture from the dynamics of hallucinations
+160,2011,10.1007/s00285-011-0484-7,"oa,s2,citedSym,ep",0,other,Generalized spin models for coupled cortical feature maps obtained by coarse graining correlation based synaptic learning rules
+161,2011,10.1007/s10827-011-0335-y,"oa,s2,ep",0,other,Hallucinogen persisting perception disorder in neuronal networks with adaptation
+162,2011,,s2,0,other,Hallucinogenic persisting perception disorder in neuronal networks with adaptation
+163,2011,10.1007/978-0-8176-4944-9_12,"oa,s2",1,other,Locomotion and Perception as Communication over Principal Fiber Bundles
+164,2011,10.1515/ijdhd.2011.009,"oa,s2",1,other,Making music with images: interactive audiovisual performance systems for the deaf
+165,2011,10.1007/s10827-011-0351-y,"oa,s2,citedSym,ep",0,other,Neural field model of binocular rivalry waves
+166,2011,,s2,0,other,Neural field modelling
+167,2011,10.1109/iembs.2011.6090572,"oa,s2,ep",1,other,Non-linear Galilean vestibular receptive fields
+168,2011,10.70675/0198148bz13bdz4335zbab8z3679ddab0a24,"oa,s2",1,broader,Nonlinear analysis methods in neural field models
+169,2011,10.14704/nq.2011.9.3.419,"oa,s2",1,other,Psychedelic Experience as a Heuristic Tool for Exploring the Mind and the Brain
+170,2011,10.1088/1751-8113/45/3/033001,"oa,s2,citedSym",1,other,Spatiotemporal dynamics of continuum neural fields
+171,2011,10.1186/2190-8567-1-1,"oa,s2,ep",1,other,Stability of the stationary solutions of neural field equations with propagation delays
+172,2011,10.1007/s11571-011-9182-9,"oa,s2,ep",0,other,The population firing rate in the presence of GABAergic tonic inhibition in single neurons and application to general anaesthesia
+173,2011,10.1109/mcse.2011.119,"oa,s2",1,other,Three Applications of GPU Computing in Neuroscience
+174,2011,10.1201/b10518-13,oa,0,other,◾ 3D and Spatiotemporal Interpolation in Object and Surface Formation
+175,2011,10.1201/b10518-11,oa,1,other,"◾ Contour-, Surface-, and Object-Related Coding in the Visual Cortex"
+176,2012,,"oa,s2",1,other,Altered states of consciousness as an adaptive principle for composing electroacoustic music
+177,2012,10.1016/j.jphysparis.2012.03.001,"oa,s2,ep",0,other,An uncertainty principle underlying the functional architecture of V1
+178,2012,10.1007/s00332-011-9118-x,"oa,s2",0,title,Bifurcation Diagrams and Heteroclinic Networks of Octagonal H-Planforms
+179,2012,10.1007/s10827-012-0409-5,"oa,s2,ep",1,title,Bifurcation analysis applied to a model of motion integration with a multistable stimulus
+180,2012,10.1137/110860094,"oa,s2",1,title,Bifurcations of Stationary Solutions in an Interacting Pair of E-I Neural Fields
+181,2012,,s2,0,other,Cognitive Rhythm Generators for Modelling and Modulation of Neuronal Electrical Activity
+182,2012,10.1007/978-1-4614-4121-2_16,"oa,s2",0,title,Computational Models of Hallucinations
+183,2012,10.1371/journal.pcbi.1002466,"oa,s2,ep",1,other,Coordinated Optimization of Visual Cortical Maps (I) Symmetry-based Analysis
+184,2012,10.1162/neco_a_00383,"oa,s2,ep",1,other,Dynamics of Feature Categorization
+185,2012,10.1037/a0027580,"oa,s2",1,other,Elementary visual hallucinations and their relationships to neural pattern-forming mechanisms.
+186,2012,,citedSym,0,title,Engelse titel : Determination of the mechanism behind the formation of spatio-temporal hexagonal activity patterns in a model neuronal network )
+187,2012,10.1142/s0218127412500642,citedSym,0,other,Exotic Dynamics in Networks of Coupled Rings of Cells
+188,2012,10.1162/neco_a_00322,"oa,s2,ep",1,other,Hebbian Learning of Recurrent Connections: A Geometrical Perspective
+189,2012,10.1137/110843630,"oa,s2",1,other,Neural Activity Measures and Their Dynamics
+190,2012,10.1016/j.jphysparis.2012.08.006,"oa,s2",0,other,Neural dynamics of image representation in the primary visual cortex
+191,2012,10.5860/choice.50-7048,s2,0,other,Neuropsychedelia: The Revival of Hallucinogen Research since the Decade of the Brain
+192,2012,10.1103/physreve.85.021910,"oa,s2,ep",1,other,Response of traveling waves to transient inputs in neural fields
+193,2012,10.2752/175169712x13276628335168,"oa,s2",1,other,Rock Art and the Neurovisual Bases of Subjective Visual Phenomena
+194,2012,,"oa,s2,citedSym",1,other,Rupture de symétrie et formation de structures dans certaines équations de champs neuronaux
+195,2012,10.1007/978-1-4614-5879-1_3,"oa,s2",0,other,Somesthetic Mental Imagery
+196,2012,10.26053/0h-et4r-fqg0,"oa,s2",0,other,Spatially structured waves and oscillations in neuronal networks with synaptic depression and adaptation
+197,2012,10.1016/j.neuron.2012.04.014,"oa,s2,ep",0,other,Spontaneous High-Gamma Band Activity Reflects Functional Organization of Auditory Cortex in the Awake Macaque
+198,2012,10.5287/ora-kzrnba1yg,oa,1,other,Stochastic population oscillators in ecology and neuroscience
+199,2012,,"s2,citedSym",0,title,Symmetry breaking and pattern formation in some neural field equations
+200,2012,10.4310/cms.2012.v10.n1.a14,"oa,s2",1,other,The role of fluctuations in coarse-grained descriptions of neuronal networks
+201,2012,10.1103/physreve.85.036104,"oa,s2,ep",1,other,Topological effects on dynamics in complex pulse-coupled networks of integrate-and-fire type
+202,2012,10.3389/fncom.2012.00090,"oa,s2,ep",1,other,Traveling pulses in a stochastic neural field model of direction selectivity
+203,2013,10.1137/110856162,"oa,s2",1,other,A Center Manifold Result for Delayed Neural Fields Equations
+204,2013,,"s2,citedSym",0,other,A spatialized model of textures perception using structure tensor formalism
+205,2013,10.3934/nhm.2013.8.211,"oa,s2,citedSym",1,broader,A spatialized model of visual texture perception using the structure tensor formalism
+206,2013,10.1088/1742-5468/2013/03/p03003,"oa,s2,ep",1,other,Beyond mean field theory: statistical field theory for neural networks
+207,2013,,oa,1,title,Bifurcation Study of a Neural Fields Competition Model with an Application to Perceptual Switching in Motion Integration
+208,2013,10.1007/s10827-013-0465-5,s2,0,title,Bifurcation study of a neural field competition model with an application to perceptual switching in motion integration
+209,2013,10.1007/978-1-4614-8866-8_4,"oa,s2,citedSym",0,other,Calcium Waves and Sparks
+210,2013,10.1186/2190-8567-3-6,"oa,s2,ep",1,other,Derived Patterns in Binocular Rivalry Networks
+211,2013,,oa,1,other,Development of compartment models of epileptic spike-wave discharges
+212,2013,10.1371/journal.pcbi.1002872,"oa,s2,ep",1,other,Dynamic Finite Size Effects in Spiking Neural Networks
+213,2013,,oa,1,other,Explorer les codes neuronaux utilisant des machines parallèles
+214,2013,10.70675/a79100e0z6730z4dd4z868cz6829afb0409c,oa,1,other,Exploring the neural codes using parallel hardware
+215,2013,10.1137/120889253,s2,0,other,Interplay Between Synaptic Delays and Propagation Delays in Neural Field Equations
+216,2013,,s2,0,other,Interplay between constant delays and propagation delays in neural ﬁelds equations
+217,2013,,oa,1,other,Interplay between synaptic delays and propagation delays in neural fields equations
+218,2013,10.1088/0951-7715/26/2/437,"oa,s2,citedSym",1,broader,Localized radial bumps of a neural field equation on the Euclidean plane and the Poincaré disc
+219,2013,,citedSym,0,other,Modeling the origins of spatial and temporal variability in visual cortical representations
+220,2013,10.1007/s12559-013-9214-3,"oa,s2,citedSym,ep",1,other,Neural ‘Bubble’ Dynamics Revisited
+221,2013,10.1016/j.chaos.2013.01.005,"oa,s2",0,other,Neurogeometry of neural functional architectures
+222,2013,10.1007/978-1-4614-8866-8_6,"oa,s2,citedSym",0,other,Population Models and Neural Fields
+223,2013,,s2,0,other,Psychedelic drugs and motion vision : connectionist modeling using feedforward and recurrent networks
+224,2013,,s2,0,other,Reydon Symmetry and the Explanation of Organismal Form Commentary on
+225,2013,10.1007/978-1-4614-8866-8_1,"oa,s2,citedSym",0,other,Single Neuron Modeling
+226,2013,10.5287/ora-z6ga7kwbq,"oa,s2",1,other,Stochastic neural field models of binocular rivalry waves
+227,2013,10.1515/9783110313680.43,oa,0,other,Symmetry and the Explanation of Organismal Form
+228,2013,10.1007/978-1-4614-7320-6_51-1,oa,0,other,The Amari Model in Neural Field Theory
+229,2013,10.1016/b978-0-12-386980-7.50026-5,"oa,s2",0,other,The Chemical Basis of Morphogenesis
+230,2013,,s2,0,other,The Cognitive Symmetry Engine
+231,2013,10.1088/1742-5468/2013/03/p03001,"oa,s2",1,other,The effects of noise on binocular rivalry waves: a stochastic neural field model
+232,2013,10.1007/978-1-4614-8866-8_2,"oa,s2,citedSym",0,other,Traveling Waves in One-Dimensional Excitable Media
+233,2013,10.1177/1059712313483145,"oa,s2",1,other,"Turing instabilities in biology, culture, and consciousness? On the enactive origins of symbolic material culture"
+234,2013,10.1145/2544114.2544125,"oa,s2",1,other,Visual patterns of hallucination as a basis for sonic arts composition
+235,2013,10.1007/978-1-4614-8866-8_3,"oa,s2,citedSym",0,other,Wave Propagation Along Spiny Dendrites
+236,2013,10.1007/978-1-4614-8866-8_7,"oa,s2,citedSym",0,other,Waves in Excitable Neural Fields
+237,2013,10.1007/978-1-4614-8866-8_5,"oa,s2,citedSym",0,other,Waves in Synaptically Coupled Spiking Networks
+238,2013,10.1007/978-1-4614-8866-8_9,"oa,s2,citedSym",0,other,Waves in the Developing and the Diseased Brain
+239,2013,10.1007/978-1-4614-7320-6_80-1,"oa,s2",0,other,Wilson-Cowan Model
+240,2014,10.1016/j.physd.2014.07.002,"oa,s2",0,other,Binocular rivalry waves in a directionally selective neural field model
+241,2014,10.3389/fnsys.2014.00029,"oa,s2,ep",1,other,Capture of fixation by rotational flow; a deterministic hypothesis regarding scaling and stochasticity in fixational eye movements
+242,2014,10.1016/j.clinph.2014.01.006,"oa,s2,ep",0,other,Closed-loop cortical neuromodulation in Parkinson’s disease: An alternative to deep brain stimulation?
+243,2014,10.1137/130918721,"oa,s2",1,broader,Continuation of Localized Coherent Structures in Nonlocal Neural Field Equations
+244,2014,,s2,0,other,Digitized Direct Animation: Creating Materials for Electroacoustic Visual Music Using 8mm Film
+245,2014,10.14704/nq.2014.12.3.756,"oa,s2",1,other,Does the Nervous System Have an Intrinsic Archaic Language? Entoptic Images and Phosphenes
+246,2014,10.1007/s11071-014-1512-0,citedSym,0,other,Exciting dynamical behavior in a network of two coupled rings of Chen oscillators
+247,2014,10.1007/978-1-4614-7320-6_347-2,s2,0,other,"Facilitation, Biophysical Models"
+248,2014,10.1007/978-3-642-34444-2_4,"oa,s2",0,other,From Functional Architectures to Percepts: A Neuromathematical Approach
+249,2014,10.1002/9781118892794.ch10,"oa,s2",1,title,Geometric visual hallucinations and the structure of the visual cortex
+250,2014,10.1080/00048402.2014.984312,"oa,s2",1,other,Hallucination And Imagination
+251,2014,10.1137/130924731,"oa,s2",1,other,Hypoelliptic Diffusion and Human Vision: A Semidiscrete New Twist
+252,2014,10.1007/978-3-642-34444-2_1,"oa,s2",0,other,Landmarks for Neurogeometry
+253,2014,10.1137/140965077,s2,0,other,Lattice Symmetry-Breaking Perturbations for Spiral Waves
+254,2014,10.1016/j.jfo.2014.08.001,"oa,s2",0,other,Le phénomène de neige visuelle
+255,2014,10.1137/140955458,"oa,s2",1,other,Pulsatile Localized Dynamics in Delayed Neural Field Equations in Arbitrary Dimension
+256,2014,10.1137/140951369,"oa,s2",1,title,Pulse Bifurcations in Stochastic Neural Fields
+257,2014,10.1016/j.bbr.2014.07.016,"oa,s2,ep",0,other,Recent advances in the neuropsychopharmacology of serotonergic hallucinogens
+258,2014,10.1007/978-3-319-08488-6_9,"oa,s2",0,other,Self-Organization in Cells II: Reaction-Diffusion Models
+259,2014,10.1016/j.physd.2014.11.007,citedSym,0,other,Snakes and ladders in an inhomogeneous neural field model
+260,2014,10.1007/s10955-014-1015-x,"oa,s2",0,other,Spatially Extended Networks with Singular Multi-scale Connectivity Patterns
+261,2014,10.1137/140976339,"oa,s2,citedSym",1,broader,Spatiotemporal Dynamics of Neural Fields on Product Spaces
+262,2014,10.1007/978-3-642-54593-1_4,"oa,s2",0,title,Spatiotemporal Pattern Formation in Neural Fields with Linear Adaptation
+263,2014,10.1016/j.jtbi.2014.05.025,"oa,s2",0,other,Spatiotemporally varying visual hallucinations: I. Corticothalamic theory
+264,2014,10.1007/s00285-014-0807-6,"oa,s2,ep",1,other,Stochastic neural field equations: a rigorous footing
+265,2014,,"oa,s2",1,other,The Consumption of Psychoactive Plants During Religious Rituals: The Roots of Common Symbols and Figure s in Religions and Myths
+266,2014,10.1007/978-3-642-54593-1_1,"oa,s2",0,other,Tutorial on Neural Field Theory
+267,2014,10.1007/978-1-4614-7320-6_515-1,"oa,s2",0,other,Visual Hallucinations and Migraine Auras
+268,2014,,s2,0,other,ecent advances in the neuropsychopharmacology of serotonergic allucinogens
+269,2015,10.1007/978-1-4614-6675-8_51,oa,0,other,Amari Model
+270,2015,10.48550/arxiv.1507.06617,s2,0,other,An application of a semidiscrete version of the Petitot model of the human primary visual cortex to invariant object recognition in SVM context
+271,2015,10.1109/tnnls.2014.2387439,"oa,s2,ep",1,other,Deep and Shallow Architecture of Multilayer Neural Networks
+272,2015,10.20378/irb-21679,"oa,s2",1,other,Die Architektur des Psychischen : eine begrifflich-konzeptuelle Grundlegung der Psychologie und ihres Gegenstandes
+273,2015,,s2,0,other,Dynamic square patterns in two dimensional neural fields
+274,2015,10.1007/978-3-319-25040-3_67,"oa,s2",0,other,Image Processing in the Semidiscrete Group of Rototranslations
+275,2015,10.1371/journal.pcbi.1004545,"oa,s2,citedSym,ep",1,other,Laminar Neural Field Model of Laterally Propagating Waves of Orientation Selectivity
+276,2015,,s2,0,other,Large deviations for spatially extended random neural networks
+277,2015,10.1007/978-1-4614-7320-6_506-1,"oa,s2",0,other,Large-Scale Neural Networks: Vision
+278,2015,10.70675/8a6350e5z737bz4884zb95ezf476dc2deefc,"oa,s2",1,other,Multiscale Computational Modeling of Epileptic Seizures : from macro to microscopic dynamics
+279,2015,,"oa,s2",1,other,New Discoveries Should Reopen the Discussion of Signs
+280,2015,10.1137/140972664,"oa,s2",1,other,Non-Local Retinex---A Unifying Framework and Beyond
+281,2015,10.1186/s13408-015-0023-8,"oa,s2,ep",1,broader,On the Effects on Cortical Spontaneous Activity of the Symmetries of the Network of Pinwheels in Visual Area V1
+282,2015,10.1186/s13408-015-0024-7,"oa,s2,ep",1,other,Orientation Maps in V1 and Non-Euclidean Geometry
+283,2015,10.5380/rt.v4i1.42258,"oa,s2",1,other,PSYCHELIA AND VISIONARY ART THE WORK OF ART AS THE RESULT OF INTERACTION BETWEEN CULTURE AND NON-ORDINARY STATES OF CONSCIOUSNESS
+284,2015,10.1186/s13408-014-0016-z,"oa,s2,ep",1,other,Path-Integral Methods for Analyzing the Effects of Fluctuations in Stochastic Hybrid Neural Networks
+285,2015,10.69978/rar.v32i1.134,"oa,s2",1,other,"Psilocybin-containing mushrooms, upper palaeolithic rock art and the neuropsychological model"
+286,2015,10.1063/1.4918595,"oa,s2,ep",1,other,Recent advances in symmetric and network dynamics
+287,2015,10.1016/j.bica.2015.06.006,"oa,s2",0,other,Self-organization of grid fields under supervision of place cells in a neuron model with associative plasticity
+288,2015,,s2,0,other,Self-organization of grid fields under supervision of place cells in the model of neuron with associative plasticity
+289,2015,,oa,1,other,Sparsity-Inducing Methods in Imaging Sciences and Partial Differential Equations
+290,2015,10.1016/j.cortex.2015.03.023,"oa,ep",0,other,Stimulating the aberrant brain: Evidence for increased cortical hyperexcitability from a transcranial direct current stimulation (tDCS) study of individuals predisposed to anomalous perceptions
+291,2015,10.1007/s00285-015-0900-5,"oa,s2,ep",0,other,Symmetries of a generic utricular projection: neural connectivity and the distribution of utricular information
+292,2015,10.1007/s40863-015-0001-9,"oa,s2",0,other,Symmetry methods in mathematical biology
+293,2015,10.1080/13546805.2015.1040152,s2,0,other,The Cortical Hyperexcitability Index (CHi): a new measure for quantifying correlates of visually driven cortical hyperexcitability
+294,2015,,s2,0,other,University of Birmingham Stimulating the aberrant brain: Evidence for increased cortical hyperexcitability from a transcranial direct current stimulation (tDCS) study of individuals predisposed to anomalous perceptions
+295,2016,,s2,0,other,1 Modeling cortical visual areas 1 . 1 Some properties of the visual cortex
+296,2016,,s2,0,other,An Ecological Account of Visual 'Illusions'
+297,2016,10.1007/978-3-662-49078-5_10,oa,0,other,Conclusions
+298,2016,10.3934/dcdsb.2016020,"oa,s2",1,other,Existence and nonexistence of traveling pulses in a lateral inhibition neural network
+299,2016,10.1142/s0218127416501649,"oa,s2",1,broader,"Formal Derivation of Lotka–Volterra–Haken Amplitude Equations of Task-Related Brain Activity in Multiple, Consecutively Performed Tasks"
+300,2016,10.1007/s10851-016-0669-1,"oa,s2",0,other,Fourier Descriptors Based on the Structure of the Human Primary Visual Cortex with Applications to Object Recognition
+301,2016,10.1103/physreve.94.060401,oa,1,other,Fronts under arrest: Nonlocal boundary dynamics in biology
+302,2016,10.70675/4947ebb7z5fd1z4bafz99ffzbf22d361d6fc,oa,1,other,Large deviations for the dynamics of heterogeneous neural networks
+303,2016,10.1007/s00285-016-1070-9,citedSym,0,title,Macroscopic coherent structures in a stochastic neural network: from interface dynamics to coarse-grained bifurcation analysis
+304,2016,10.14201/gredos.128299,oa,1,other,Narración y materia. Supervivencias de la imagen cinematográfica
+305,2016,10.1007/978-81-322-3622-1_4,"oa,s2",0,other,New Empirical Evidences on Decision Making and Cognition
+306,2016,10.1371/journal.pcbi.1004698,"oa,s2,ep",1,broader,Optimal Information Representation and Criticality in an Adaptive Sensory Recurrent Neuronal Network
+307,2016,10.1137/15m1016758,"oa,s2,citedSym",1,other,Phase Equation for Patterns of Orientation Selectivity in a Neural Field Model of Visual Cortex
+308,2016,,oa,1,other,Représentations de groupes de Lie et fonctionnement géométrique du cerveau
+309,2016,10.1007/7854_2016_461,"oa,s2,ep",0,other,Serotonergic Hallucinogen-Induced Visual Perceptual Alterations
+310,2016,10.1007/978-3-319-26911-5_4,"oa,s2",0,other,Spatially Structured Neural Systems
+311,2016,10.1007/978-3-319-47373-4_51,"oa,s2",0,other,Spirals of the Mind
+312,2016,10.1142/s0129065716500453,"oa,s2,ep",1,other,Statistical Performance Analysis of Data-Driven Neural Models
+313,2016,10.1186/s13408-016-0036-y,"oa,s2,citedSym,ep",1,other,Stochastic Network Models in Neuroscience: A Festschrift for Jack Cowan. Introduction to the Special Issue
+314,2016,10.14279/depositonce-5019,"oa,s2",1,other,Traveling waves in stochastic neural fields
+315,2017,10.1038/s41598-017-16316-2,"oa,s2,ep",1,other,A Deep-Dream Virtual Reality Platform for Studying Altered Perceptual Phenomenology
+316,2017,10.1146/annurev-neuro-072116-031418,"oa,s2,ep",1,other,Circuits and Mechanisms for Surround Modulation in Visual Cortex
+317,2017,10.1007/978-3-319-59387-6_17,"oa,s2",0,other,Collocation Methods for Solving Two-Dimensional Neural Field Models on Complex Triangulated Domains
+318,2017,10.1146/annurev-statistics-041715-033733,"oa,s2,ep",1,other,Computational Neuroscience: Mathematical and Statistical Perspectives
+319,2017,,s2,0,other,"Continuation of localised coherent structures in nonlocal neural field equations. SIAM Journal on Scientific Computing, 36 (1)"
+320,2017,10.70675/2e52be40z6685z4311zb893z57523bd1b045,oa,1,other,Descripteurs de Fourier inspirés de la structure du cortex visuel primaire humain : Application à la reconnaissance de navires dans le cadre de la surveillance maritime
+321,2017,10.1371/journal.pcbi.1005881,"oa,s2,ep",1,other,Firing rate equations require a spike synchrony mechanism to correctly describe fast oscillations in inhibitory networks
+322,2017,10.53846/goediss-6458,"oa,s2",1,other,Genetic determination and layout rules of visual cortical architecture
+323,2017,,"s2,citedSym",0,other,Heather Zinn Brooks- Research Statement
+324,2017,10.3389/fninf.2017.00034,"oa,s2",1,other,Integration of Continuous-Time Dynamics in a Spiking Neural Network Simulator
+325,2017,10.18154/rwth-2017-07568,oa,1,other,Korrelierte Fluktuationen in neuronalen Netzwerken auf mikroskopischer und mesoskopischer Ebene
+326,2017,10.1007/s11097-017-9537-8,"oa,s2",0,other,Making sense of the chronology of Paleolithic cave painting from the perspective of material engagement theory
+327,2017,10.1007/s00422-017-0721-2,"oa,s2,ep",1,other,Morphology and the gradient of a symmetric potential predict gait transitions of dogs
+328,2017,10.1016/b978-0-12-804066-9.00016-x,"oa,s2",0,other,Neocortical/Thalamic In Silico Models of Seizures and Epilepsy
+329,2017,10.1371/journal.pcbi.1005821,"oa,s2,ep",1,other,Neural field model to reconcile structure with function in primary visual cortex
+330,2017,,oa,1,other,Next generation neural activity models : bridging the gap between mesoscopic and microscopic brain scales
+331,2017,,s2,0,other,PHASE : from art to neuroplasticity The case of embodied symbols
+332,2017,,"oa,s2",1,other,Perception is in the details: A predictive coding account of the psychedelic phenomenon
+333,2017,10.1016/j.physd.2017.02.017,"oa,s2,ep",1,other,Standing and travelling waves in a spherical brain model: The Nunez model revisited
+334,2017,10.1007/978-3-319-29674-6_6,"oa,s2",0,other,Symmetry and Noether Theorem for Brain Microcircuits
+335,2017,10.1186/s13408-017-0054-4,"oa,s2,ep",1,other,The Dynamics of Neural Fields on Bounded Domains: An Interface Approach for Dirichlet Boundary Conditions
+336,2017,10.1101/213751,"s2,ep",0,other,The Hallucination Machine: A Deep-Dream VR platform for Studying the Phenomenology of Visual Hallucinations
+337,2018,10.1007/s10851-018-0803-3,"oa,s2",0,other,A Geometric Model of Multi-scale Orientation Preference Maps via Gabor Functions
+338,2018,10.1134/s0006350918030119,"oa,s2",1,broader,A Model of Temporal Encoding of Stimulus Orientation by Neuronal Responses in the Primary Visual Cortex
+339,2018,10.1371/journal.pone.0196566,"oa,s2,ep",1,other,Adaptive scales of integration and response latencies in a critically-balanced model of the primary visual cortex
+340,2018,10.1007/978-3-319-89788-2_6,"oa,s2",0,other,Blake as Shaman: The Neuroscience of Hallucinations and Milton’s Lark
+341,2018,10.1051/proc/201864037,"oa,s2",1,other,Cortical-inspired image reconstruction via sub-Riemannian geometry and hypoelliptic diffusion
+342,2018,10.48550/arxiv.1807.04520,"oa,s2",1,other,"Elements of Consciousness and Cognition. Biology, Mathematic, Physics and Panpsychism: an Information Topology Perspective"
+343,2018,10.1007/978-1-4614-7320-6_511-3,"oa,s2",0,other,Flicker-Induced Phosphenes
+344,2018,10.1093/oso/9780190671181.001.0001,"oa,s2",1,other,Inner Sound: Altered States of Consciousness in Electronic Music and Audio-Visual Media
+345,2018,10.1017/apr.2018.42,"oa,s2",1,other,Large deviations for randomly connected neural networks: I. Spatially extended systems
+346,2018,10.70675/a116d41cz77a8z4ea7z95acz23859f58d380,oa,1,title,Lateral connectivity : propagation of network belief and hallucinatory-like states in the primary visual cortex
+347,2018,10.6092/unibo/amsdottorato/8661,oa,1,other,Minimal Surfaces in Sub-Riemannian Structures and Functional Geometry of the Visual Cortex
+348,2018,10.1007/s12591-018-0443-5,"oa,s2",0,other,On Inclusions Arising in Neural Field Modeling
+349,2018,,oa,1,other,Patterns of spike synchrony in neural field models
+350,2018,10.1137/16m1076125,"oa,s2,citedSym",1,title,Symmetric Bifurcations in a Neural Field Model for Encoding the Direction of Spatial Contrast Gradients
+351,2018,10.1007/s10827-018-0685-9,"oa,s2,ep",0,other,The effect of inhibition on the existence of traveling wave solutions for a neural field model of human seizure termination
+352,2018,10.1137/18m1165797,"oa,s2",1,other,Threshold of Front Propagation in Neural Fields: An Interface Dynamics Approach
+353,2018,,s2,0,other,"Visser, Sid and Nicks, Rachel and Faugeras, Olivier and Coombes, Stephen (2017) Standing and travelling waves in a spherical brain model: the Nunez model"
+354,2018,,s2,0,other,of Statistics and Its Application Computational Neuroscience : Mathematical and Statistical Perspectives
+355,2019,10.1007/978-3-030-22368-7_36,"oa,s2",0,other,A Connection Between Image Processing and Artificial Neural Networks Layers Through a Geometric Model of Visual Perception
+356,2019,10.48550/arxiv.1812.07425,"oa,s2",0,other,A Cortical-Inspired Model for Orientation-Dependent Contrast Perception: A Link with Wilson-Cowan Equations
+357,2019,10.1017/9781108632829.001,"oa,s2",0,other,A Go-Between
+358,2019,10.1017/9781108632829.007,"oa,s2",0,other,A State of!aia
+359,2019,10.1371/journal.pcbi.1007050,"oa,s2,ep",1,broader,A neural field model for color perception unifying assimilation and contrast
+360,2019,10.1017/9781108632829.002,"oa,s2",0,other,An Invisible Network
+361,2019,10.1007/978-3-030-28821-1_10,"oa,s2",0,other,Applications in Clinical Psychology
+362,2019,10.1093/oxfordhb/9780190460242.013.24,oa,1,other,Augmented Unreality: Synesthetic Artworks and Audiovisual Hallucinations
+363,2019,10.1016/j.physd.2019.132274,"oa,s2,citedSym",0,title,Bifurcation analysis of pattern formation in a two-dimensional hybrid reaction–transport model
+364,2019,,s2,0,other,Construction and analysis of a spatially organized cortical network model
+365,2019,,s2,0,other,Direct Animation in Context
+366,2019,10.3390/e21050500,"oa,s2,ep",1,other,Dynamic Computation in Visual Thalamocortical Networks
+367,2019,10.1017/9781108632829.009,"oa,s2",0,other,Epilogue: San Imagery Today
+368,2019,,oa,1,other,Evoked Patterns of Oscillatory Activity in Mean-Field Neuronal Networks
+369,2019,10.1007/978-1-4419-7296-5_16,citedSym,0,other,Flower Patterns on Honeycomb Structures
+370,2019,10.25560/74573,oa,1,other,Functional imaging investigation of psychedelic visual imagery
+371,2019,10.3389/fphys.2019.00509,"oa,s2",1,other,Gauging Functional Brain Activity: From Distinguishability to Accessibility
+372,2019,10.1007/978-3-030-28821-1_5,oa,0,other,Human Reactions
+373,2019,10.1017/9781108632829,"oa,s2",1,other,Image-Makers: The Social Context of a Hunter-Gatherer Ritual
+374,2019,10.1017/9781108632829.008,"oa,s2",0,other,"Images, Image-Makers and Changing Society"
+375,2019,10.1101/511766,"oa,s2,ep",1,other,Increased spontaneous EEG signal diversity during stroboscopically-induced altered states of consciousness
+376,2019,10.1017/9781108632829.010,s2,0,other,Index
+377,2019,10.1017/9781108632829.005,"oa,s2",0,other,Integrated Idiosyncrasy
+378,2019,10.1017/9781108632829.011,"oa,s2",0,other,Introduction
+379,2019,10.1007/s00422-019-00809-6,"oa,s2",0,other,Investigating the role of gap junctions in seizure wave propagation
+380,2019,10.1007/978-3-030-28821-1_11,"oa,s2",0,title,Life Trajectories and Pattern Formation Sequences
+381,2019,10.1371/journal.pcbi.1007442,"oa,s2,ep",1,other,Neural field models for latent state inference: Application to large-scale neuronal recordings
+382,2019,10.1103/physreve.99.012313,"oa,s2,ep",1,other,Next-generation neural field model: The evolution of synchrony within patterns and waves
+383,2019,10.1152/jn.00406.2019,"oa,s2,ep",1,other,Next-generation neural mass and field modeling
+384,2019,10.1007/978-3-030-28821-1_7,"oa,s2",0,title,Pattern Formation of Grand States
+385,2019,10.1007/978-3-030-28821-1_6,"oa,s2",0,title,Pattern Formation of Ordinary States
+386,2019,10.1017/9781108632829.004,"oa,s2",0,other,Patterns of Participation
+387,2019,10.1016/j.neubiorev.2019.01.014,"oa,s2",0,other,Perceptual phenomena in destructured sensory fields: Probing the brain’s intrinsic functional architectures
+388,2019,10.1103/physreve.100.012402,"oa,s2,ep",1,other,Stochastic neural fields as gradient dynamical systems
+389,2019,10.3390/sym11060799,"oa,s2",1,other,Symmetric Networks with Geometric Constraints as Models of Visual Illusions
+390,2019,10.1017/9781108632829.003,"oa,s2",0,other,The Narrative Problem
+391,2019,10.1016/b978-0-12-813894-6.00008-9,"oa,s2",0,other,"The biological basis of vision: LGN, visual cortex and L+NL models"
+392,2019,10.1017/9781108632829.006,"oa,s2",0,other,Threads of Light
+393,2020,,s2,0,other,"1 Origin of Space and Neurogeometry 2 . 1 . 1 Geometric , Physical , and Sensorimotor Conceptions"
+394,2020,10.15476/elte.2020.017,oa,1,other,"A cyberpunk toposzai: A gépesített ember, a lelkesített gép és a hálózatra kötött társadalom"
+395,2020,10.1186/s13408-020-00089-6,"oa,s2,ep",1,other,A sub-Riemannian model of the visual cortex with frequency and phase
+396,2020,10.1007/s10851-020-00960-x,"oa,s2",0,other,Cortical-Inspired Wilson–Cowan-Type Equations for Orientation-Dependent Contrast Perception Modelling
+397,2020,,s2,0,other,Des illusions visuelles aux hallucinations: une porte sur la perception
+398,2020,10.1007/978-1-0716-0421-2_695,"oa,s2",0,other,Determinisms of Behavior and Synergetics
+399,2020,10.1371/journal.pcbi.1008164,"oa,s2,ep",1,other,Direction-selective motion discrimination by traveling waves in visual cortex
+400,2020,,oa,1,other,Etude de modèles macroscopiques de réseaux de neurones spatialement organisés
+401,2020,10.1016/j.plrev.2020.08.003,"oa,s2",0,other,"From computer vision to epilepsy, a comment on “The growth of cognition: Free energy minimization and the embryogenesis of cortical computation”"
+402,2020,10.29057/icbi.v8i15.5776,"oa,s2",1,other,Modelo de campo neural con acci´on dual neuronal glutamat´ergica-GABA´ergica
+403,2020,10.1093/nc/niaa024,"oa,s2,ep",1,title,Neural network models for DMT-induced visual hallucinations
+404,2020,10.1103/physrevresearch.2.013234,"oa,s2",1,title,Quasicrystal patterns in a neural field model
+405,2020,10.1186/s13408-020-0079-y,"oa,s2,citedSym,ep",1,other,The hyperbolic model for edge and texture detection in the primary visual cortex
+406,2021,10.1186/s13408-020-00099-4,"oa,s2,ep",1,other,A bio-inspired geometric model for sound reconstruction
+407,2021,10.1371/journal.pcbi.1009718,"oa,s2,ep",1,other,A data-informed mean-field approach to mapping of cortical parameter landscapes
+408,2021,10.1101/2021.12.14.472584,"s2,ep",0,other,A mean-field toolbox for spiking neuronal network model analysis
+409,2021,10.1007/978-3-030-80209-7_7,"oa,s2",0,other,An Auditory Cortex Model for Sound Processing
+410,2021,10.1016/j.enganabound.2021.11.017,"oa,s2",0,other,An accurate and efficient numerical method for neural field models with transmission delays
+411,2021,10.1186/s13408-021-00106-2,"oa,s2,ep",1,other,Auditory streaming emerges from fast excitation and slow delayed inhibition
+412,2021,10.3390/vision5040052,"oa,s2,ep",1,other,Aura Mapping: Where Vision and Somatosensation Meet
+413,2021,10.1007/s10548-021-00828-2,"oa,s2,ep",1,other,Computational Models in Electroencephalography
+414,2021,10.48550/arxiv.2402.01557,"oa,s2",1,other,Deep Continuous Networks
+415,2021,10.1007/s11084-021-09608-1,"oa,s2,ep",1,other,Emergent Bioanalogous Properties of Blockchain-based Distributed Systems
+416,2021,10.1007/s00422-021-00912-7,"oa,s2,ep",0,other,Evolution of the Wilson–Cowan equations
+417,2021,10.1007/s10548-021-00842-4,"oa,s2,ep",1,other,Mean-Field Models for EEG/MEG: From Oscillations to Waves
+418,2021,10.1098/rspa.2020.0829,"oa,s2",1,other,Multi-spike solutions of a hybrid reaction–transport model
+419,2021,10.1101/2021.06.26.450044,"oa,s2,ep",1,other,Neural dynamics of stroboscopic stimulation at different stimulation frequencies
+420,2021,10.1038/s41586-021-03375-9,"oa,s2,ep",0,other,Non-reciprocal phase transitions
+421,2021,10.1142/s1793048021500041,oa,1,title,On the Search for Brain Bifurcation Parameters: Lessons From FMRI Studies on Visual Illusions
+422,2021,10.1186/s13408-021-00107-1,"oa,s2,citedSym,ep",1,title,Pattern formation in a 2-population homogenized neuronal network model
+423,2021,10.1007/s10827-021-00780-x,"oa,s2,ep",0,other,Predictive coding models for pain perception
+424,2021,,"s2,citedSym",0,other,Testing Equivariant Dynamics in a Network of Reaction-Diffusion Oscillators
+425,2021,10.1016/j.cortex.2021.05.007,"oa,s2,ep",1,other,The Ganzflicker experience: High probability of seeing vivid and complex pseudo-hallucinations with imagery but not aphantasia
+426,2021,,oa,1,other,The neuropharmacological basis of psychedelic-induced visual hallucinations
+427,2021,10.1137/20m1366885,"oa,s2",1,title,Understanding Sensory Induced Hallucinations: From Neural Fields to Amplitude Equations
+428,2022,,oa,1,other,A gaze on luminance flicker stimulation
+429,2022,10.3990/1.9789036554824,oa,1,other,Analysis of dynamics of neural fields and neural networks
+430,2022,10.47749/t/unicamp.2022.1251112,oa,1,other,Andando pelo Caminho Vermelho: por uma contracolonização do corpo
+431,2022,,s2,0,title,Bifurcations of Neural Fields on the Sphere
+432,2022,10.1140/epjs/s11734-022-00530-9,"oa,s2,ep",0,other,Characterizing stages of COVID-19 epidemics: a nonlinear physics perspective based on amplitude equations
+433,2022,,s2,0,other,Comptes Rendus Mathématique
+434,2022,10.1007/s41060-022-00319-y,"oa,s2,ep",0,other,Eigenvalue analysis of SARS-CoV-2 viral load data: illustration for eight COVID-19 patients
+435,2022,10.3389/fncom.2022.788924,"oa,s2,ep",1,other,Fractional-Order Traveling Wave Approximations for a Fractional-Order Neural Field Model
+436,2022,,s2,0,other,From THE IMAGE OF LANGUAGE (chapter from the book dealing with a philosophical discussion of the signs of language)
+437,2022,10.1103/physrevx.12.031024,"oa,s2",1,other,Mechanisms for Spontaneous Symmetry Breaking in Developing Visual Cortex
+438,2022,10.3389/fninf.2022.835657,"oa,s2,ep",1,other,NNMT: Mean-Field Based Analysis Tools for Neuronal Network Models
+439,2022,10.1016/j.chaos.2022.112638,"oa,s2",0,other,Non-reciprocal interactions enhance heterogeneity
+440,2022,10.1103/physreve.105.024310,oa,1,title,Pattern formation in a four-ring reaction-diffusion network with heterogeneity
+441,2022,10.1038/s41598-022-11999-8,"oa,s2,ep",1,other,"Phenomenology and content of the inhaled N, N-dimethyltryptamine (N, N-DMT) experience"
+442,2022,10.1109/icip46576.2022.9898022,"oa,s2",1,title,Reproducing Sensory Induced Hallucinations via Neural Fields
+443,2022,10.3390/jimaging8010014,"oa,s2,ep",1,other,Retinal Processing: Insights from Mathematical Modelling
+444,2022,10.1007/s00429-022-02455-4,"oa,s2,ep",1,other,Revisiting horizontal connectivity rules in V1: from like-to-like towards like-to-all
+445,2022,10.1088/1478-3975/ac5155,"oa,s2,ep",1,other,SARS-coronavirus-2 infections: biological instabilities characterized by order parameters
+446,2022,10.21146/2413-9084-2022-27-2-136-149,oa,1,other,Some aspects of artificial personality architecture
+447,2022,10.5802/crmath.289,"oa,s2",1,title,Spatial and color hallucinations in a mathematical model of primary visual cortex
+448,2022,10.1142/s0218127422300336,"oa,s2",1,other,Symmetry and Network Topology in Neuronal Circuits: Complicity of Form and Function
+449,2022,10.3389/fnhum.2022.875829,"oa,s2,ep",1,other,The Nature of Illusions: A New Synthesis Based on Verifiability
+450,2023,10.1007/978-3-031-41512-8_19,oa,0,other,Complex Methodological Individualism
+451,2023,10.70675/ed0ae1d5zf301z4ab6zbf79z1270e7653462,oa,1,other,"Computational neuroscience models at different levels of abstraction for synaptic plasticity, astrocyte modulation of synchronization and systems memory consolidation"
+452,2023,10.70675/c281bc59zb124z40ddza805za3df5c5f2370,oa,1,other,"Controllability, Visual Illusions and Perception"
+453,2023,10.1016/j.ifacol.2023.10.1613,"oa,s2",1,other,Cortical origins of MacKay-type visual illusions: A case for the non-linearity
+454,2023,10.1016/j.plrev.2023.12.006,"oa,s2,ep",0,other,Does the brain behave like a (complex) network? I. Dynamics
+455,2023,10.1101/2023.08.08.552408,s2,0,other,Flicker and Ganzfeld induced visual hallucinations differ in frequency and content
+456,2023,10.3389/fpls.2023.1257707,"oa,s2,ep",1,other,Form and contour: breeding and genetics of organ shape from wild relatives to modern vegetable crops
+457,2023,,s2,0,other,Investigating Psychedelic Imagery through Convolutional Neural Networks’ Feature Visualization
+458,2023,10.1007/978-3-031-38299-4_52,oa,0,other,MacKay-Type Visual Illusions via Neural Fields
+459,2023,10.1103/physreve.107.064401,"oa,s2",1,abstract,Mutual consistency of multiple visual feature maps constrains combined map topology
+460,2023,10.31234/osf.io/dex5v,oa,1,title,Neural correlates of stroboscopic stimulation to test a model of psychedelic hallucination
+461,2023,10.1016/j.concog.2023.103610,"oa,s2,ep",1,other,Optimised Multi-Channel Transcranial Direct Current Stimulation (MtDCS) Reveals Differential Involvement of the Right-Ventrolateral Prefrontal Cortex (rVLPFC) and Insular Complex in those Predisposed to Aberrant Experiences
+462,2023,10.1162/netn_a_00294,"oa,s2,ep",1,other,Pattern forming mechanisms of color vision
+463,2023,10.3390/philosophies9010007,"oa,s2",1,other,"Pharmaco-Analysis of Psychedelics—Philo-Fictions about New Materialism, Quantum Mechanics, Information Science, and the Philosophy of Immanence"
+464,2023,10.1007/978-3-031-41508-1,s2,0,other,The Palgrave Handbook of Methodological Individualism
+465,2023,10.2139/ssrn.4540451,"oa,s2",0,other,Unveiling the Complexity of Neural Populations: Evaluating the Validity and Limitations of the Wilson-Cowan Model
+466,2024,10.1137/23m1616686,"oa,s2",1,other,A Mathematical Model of the Visual MacKay Effect
+467,2024,10.1016/j.crneur.2024.100140,"oa,s2,ep",1,other,A psychophysically-tuned computational model of human primary visual cortex produces geometric optical illusions
+468,2024,10.1007/978-3-031-75705-1_7,oa,0,other,Coding and Representation
+469,2024,10.1016/j.chaos.2024.114687,"oa,s2",0,other,Emergent dynamics in fractional-order Wilson–Cowan neural network systems
+470,2024,,s2,0,other,Fractal scaling and the aesthetics of trees
+471,2024,10.1137/23m1554011,"oa,s2",1,title,Hopf Bifurcations of Two Population Neural Fields on the Sphere with Diffusion and Distributed Delays
+472,2024,10.48550/arxiv.2406.16453,s2,0,other,Learning in Wilson-Cowan model for metapopulation
+473,2024,10.3389/fnhum.2023.1159821,"oa,s2,ep",1,title,Modelling phenomenological differences in aetiologically distinct visual hallucinations using deep neural networks
+474,2024,10.1137/24m1631274,"oa,s2",1,title,Pattern Formation in a Spiking Neural-Field of Renewal Neurons
+475,2024,10.70675/804796fazec70z4788z8efbz32bfa24263a4,oa,1,other,"Processus de répétition et changement clinique ; économie de la pulsion, réseaux et fractales : recherche interdisciplinaire en psychanalyse et sciences de la complexité"
+476,2024,10.3934/dcdsb.2024135,"oa,s2",1,other,Reproducibility via neural fields of visual illusions induced by localized stimuli
+477,2024,10.1101/2023.07.31.551212,s2,0,other,Spatiotemporal resonance in mouse primary visual cortex
+478,2024,10.31234/osf.io/ypr7w,oa,1,other,Therapeutic dissociation: From non-ordinary states to psychological transformation
+479,2024,10.1038/s41598-024-52372-1,"oa,s2,ep",1,other,"Visual hallucinations induced by Ganzflicker and Ganzfeld differ in frequency, complexity, and content"
+480,2025,10.1145/3775002.3775010,"oa,s2",1,other,Biologically-Plausible Classification via a Dynamic Neural Field Self-Organising Map
+481,2025,10.1007/s10827-025-00903-8,"oa,s2,ep",1,other,Cortical dynamics of neural-connectivity fields
+482,2025,10.1080/17513472.2025.2457917,"oa,s2",1,other,Floating mandalas
+483,2025,10.1007/978-3-032-03924-8_19,oa,0,other,Geometric Neural Fields for Cortical Activity
+484,2025,10.1007/s10851-025-01257-7,"oa,s2",1,other,Neural Field Equations with Time-Periodic External Inputs and Some Applications to Visual Processing
+485,2025,10.1016/j.neuropsychologia.2025.109238,"oa,s2",1,other,Neuroaesthetics of the psychedelic state
+486,2025,10.1016/j.physrep.2025.10.003,"oa,s2",1,other,Nonequilibrium physics of brain dynamics
+487,2025,10.1007/s10867-025-09676-8,"oa,s2,ep",0,other,Nonlinear physics perspective and essential disease dynamics of EBV infections and the dynamics of EBV-associated diseases
+488,2025,10.1101/2025.05.27.656359,"oa,s2,ep",1,other,Reduced susceptibility to experimentally-induced complex visual hallucinations with age
+489,2025,10.48550/arxiv.2503.21605,"oa,s2",1,other,Renormalization group analysis of noisy neural field
+490,2025,10.1093/pnasnexus/pgaf003,oa,1,other,Scaling in branch thickness and the fractal aesthetic of trees
+491,2025,,oa,1,other,Semiotica delle sostanze psichedeliche. Dai contesti tradizionali alle pratiche contemporanee
+492,2025,,s2,0,other,Shaping manifolds in equivariant recurrent neural networks
+493,2025,10.64898/2025.12.29.696812,"oa,s2",1,other,Symmetry and nonlinear-readout criteria for orientation-tuning dynamics in a cortical neural field
+494,2025,10.1101/2024.09.27.615483,"s2,ep",0,title,The oneirogen hypothesis: modeling the hallucinatory effects of classical psychedelics in terms of replay-dependent plasticity mechanisms
+495,2025,10.1093/schbul/sbaf068,oa,1,other,Visual Hallucinations in Serotonergic Psychedelics and Lewy Body Diseases
+496,2026,10.1007/978-3-032-38398-3_5,oa,0,other,A Dynamic Neural Field Model of Chronotopic Map Formation
+497,2026,10.64898/2026.02.18.705710,"oa,s2,ep",1,other,A Large-Scale Computer-Vision Mapping of the Geometric Structures of Stroboscopically-Induced Visual Hallucinations
+498,2026,10.1007/s00332-026-10345-w,"oa,s2",0,other,A Review of Age-Structured Equations in Neuroscience
+499,2026,,oa,1,other,"A Thought Experiment on Mystical Experience in a Human Deprived of All Knowledge from Birth, Transcendental Clues to Reality as a Whole, and Testing the Simulation Hypothesis"
+500,2026,10.3389/fpsyg.2026.1819038,"oa,s2,ep",1,other,Beyond the reducing valve: towards a computational neurophenomenology of altered states via deep neural networks
+501,2026,10.48550/arxiv.2612.22750,oa,1,other,Complex systems approaches to brain dynamics: from synchronisation to population models
+502,2026,10.1140/epjp/s13360-026-08576-7,"oa,s2",0,other,Computational modeling and mechanistic analysis of fractional-order cortical neural populations from a neuropsychological perspective using bio-inspired spiking neural networks
+503,2026,10.3389/fnins.2026.1788255,"oa,s2,ep",1,other,Continuous attractor dynamics in spatial navigation: from population geometry to flexible computation
+504,2026,10.1137/24m1719979,"oa,s2",1,other,Control of Neural Field Equations with Step-Function Inputs
+505,2026,,oa,1,other,"Critique of Qabbala 101: The Non-Equivalence of Independence from Human Meaning and Independence from Human Forms of Discrimination, the Subtractive Examination of Numerical Operational Shapes, Nonhuman Exteriority, and Testing Alien Sensor Realism"
+506,2026,10.1016/j.cnsns.2026.110385,"oa,s2",0,other,Efficient numerical simulation of next-generation neural field models with periodic solutions
+507,2026,10.1093/nc/niag016,"oa,s2,ep",1,other,From dots to faces: individual differences in visual imagery capacity predict the content of Ganzflicker-induced hallucinations
+508,2026,10.1098/rsos.260647,"oa,s2",1,other,Measuring the contents of hallucinations from psychedelics and stroboscopic light: the Six-Dimensional Visual Hallucination Questionnaire
+509,2026,10.48550/arxiv.2605.02365,"oa,s2",1,other,Modeling sequential cognitive states via population level cortical dynamics
+510,2026,10.7554/elife.105968,"oa,s2,ep",1,title,Modeling the hallucinatory effects of classical psychedelics in terms of replay-dependent plasticity mechanisms
+511,2026,10.1162/neco.a.1577,"oa,ep",1,other,Shaping Slow Manifolds in Equivariant Recurrent Neural Networks
+512,2026,10.1007/s00422-026-01053-5,"oa,s2,ep",0,other,Spatial spectral narrowing in the corticothalamic neural field model across consciousness states
+513,2026,10.1016/j.matcom.2026.07.009,"oa,s2",0,other,Spectral methods for neural field models with synaptic depression and spike frequency adaptation
+514,2026,10.3389/fphar.2026.1852799,"oa,s2,ep",1,other,Stroboscopic light stimulation as a controllable probe of the psilocybin state: a mechanistic framework and a falsifiable prediction
+515,2026,,oa,1,other,Structure and Information Parsimony: Emergence of Symmetries from Generalised Information Bottlenecks
+516,2026,,oa,1,other,The Woven Sensorium : An Examination of Aberrant Cross-Sensory Experiences in Hyperexcitable Cortex
+517,2026,10.1016/j.neuroimage.2026.121784,"oa,s2,ep",1,other,The neurophenomenology of a self-induced transcendental visionary state: A case study
+518,2026,,oa,1,other,"Transcendental Clues: Absolute Knowledge Deprivation, Psychedelic Experience, DMT-Associated Vibrations, the Simulation Hypothesis, and Transcendental Philosophy after Sellars"
+519,2026,10.66977/xsci.2610.002a,oa,1,other,Understanding through Perturbation: lowering classifier-free guidance as a dose-response assay for two text-to-image latent models

@@ -56,7 +56,8 @@ check of the roll calculation.
 
 - [x] Recheck the typeset even overlap and the following sign inference across both editions. See the [edition note](novelty-review.md#edition-check).
 - [x] Rerun the main numerical reports from the pinned archive and verify the figure measurements separately. See the [replay details](README.md#review-on-17-december-2026).
-
+- [x] Attribute the regular hexagon thresholds to [Matthews](https://arxiv.org/pdf/patt-sol/9703002) and distinguish the sign regimes for the two contoured kernels and the scalar control.
+- [x] Check [bibliography metadata and indexed citations](citations/README.md) and compare [candidate journals](journal-options.md).
 - [ ] Have a second reader derive the transverse block from the source with explicit eigenvector, sign and gain conventions, then check the correspondence between editions. Resolve or disclose remaining [questions for the authors](novelty-review.md#questions-for-a-future-letter).
 - [ ] Record the selected model, alternative interpretations of kernel widths and ray weights, parity gap, response expansion, and regime where each claim applies. Keep continuum, discretization and solver errors separate.
 - [ ] Repeat the documented replay in a clean environment on a second machine and review any platform-dependent differences.

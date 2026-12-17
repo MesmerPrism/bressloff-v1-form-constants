@@ -1,12 +1,38 @@
 # Figure 38 and the sign of the roll stability gap
 
-Literature and algebra review, 13 December 2026. Working note for the first paper.
+Literature and algebra review, 17 December 2026. Working note for the first paper.
 
 ## The claim worth testing
 
 [Bressloff, Cowan, Golubitsky, Thomas and Wiener (2001), *Geometric visual hallucinations, Euclidean symmetry and the functional architecture of striate cortex*](https://doi.org/10.1098/rstb.2000.0769) discuss an exchange of stability on a hexagonal lattice. Does the even contoured roll gain stability in the cubic equations used to motivate Figure 38? The overlap printed in their paper gives the opposite sign from the inference in §6(c) for the illustrated positive third harmonic, to first order in positive lateral strength. That difference changes **which** transverse eigenvalue crosses zero. A reproducible test in a specified field model adds information beyond the algebra, as does a control that actually gains stability.
 
-The most defensible contribution combines this conditional sign result, a comparison of both transverse rates, and a numerical continuation of the associated equilibria. The value of the continuation is in separating the existence of a solution, its connection to other solutions and its stability to other wavelengths. Each requires distinct evidence. See the [claim checklist](claim-evidence-checklist.md).
+The proposed contribution pairs the coefficient calculation with the measured direction of crossing in two angular kernels and a scalar control. The global continuation and the response to other wavelengths are separate problems. See the [claim checklist](claim-evidence-checklist.md) and [journal comparison](journal-options.md).
+
+## What survives comparison with prior work?
+
+**Working assessment on 17 December 2026.** A short computational paper is plausible. The evidence supports a conditional discrepancy and a measurable consequence in a particular model. We have no basis for a priority claim, a formal correction or a general revision of the theory of form constants. Paper I should stand even if Figure 38 was intended only as a schematic.
+
+| Proposed contribution | Closest evidence | Decision for Paper I |
+|---|---|---|
+| Hexagons, rolls and a connecting mixed branch | [Buzano and Golubitsky (1983)](https://doi.org/10.1098/rsta.1983.0018), [Matthews (1998), §3.1 and Fig. 2](https://arxiv.org/pdf/patt-sol/9703002), [Bressloff et al. (2001), §5 and Fig. 6](https://case.edu/artsci/math/thomas/BressloffCowanGolubitskyThomas2001Nonlinearity.pdf) | Established background. The cortical symmetry paper already discusses the even hexagonal case and the role of truncation. |
+| Ratio of thresholds and the two-equal-amplitude branch | [Matthews, Eq. 16](https://doi.org/10.1016/S0167-2789(97)00248-0) and [Peña and Pérez-García (2001), Eq. 20](https://doi.org/10.1103/PhysRevE.64.056213) | Attribute the ratio to the regular hexagon calculation. A constant single amplitude on a mixed branch is familiar even outside neuroscience. Use the sign of the triad product as a diagnostic in our convention. |
+| Choice of sign in the cortical overlap | [Original §6(c)](https://doi.org/10.1098/rstb.2000.0769), [second rendering of the derivation](https://www.asc.ohio-state.edu/golubitsky.4/reprintweb-0.5/output/papers/final.pdf) and [2012 review, §5.4.4, Eq. 5.82 and Fig. 31(a)](https://doi.org/10.1088/1751-8113/45/3/033001) | Best analytical candidate. The later review discusses higher-order unfolding. Repetition of the scenario gives no independent measurement of the coefficient. Limit the discrepancy to the displayed order and stated sign of the harmonic. |
+| Identity and direction of the zero in the field | [Two-rate calculation](../docs/BRESSLOFF_EXCHANGE.md), [bias sequence](../docs/BRESSLOFF_SCALING.md) and [separate implementation](../tools/bressloff_roll_replication.py) | Strongest empirical distinction within the computations. Both contoured variants gain a growing direction where the scalar control loses one. The gap between predicted and observed thresholds shrinks at small bias. The second program shares the input wavelengths, libraries and host. |
+| Schematic marker spacing and global connection | [Diagram measurements](../docs/BRESSLOFF_FIGURE38.md) and [connection evidence](../docs/BRESSLOFF_CONNECTION.md) | Supporting interpretation only. The drawing supplies no calibrated gain axis. The cubic phase diagnostic cannot exclude a change of phase, passage through zero amplitude or additional bifurcations in a larger system. |
+
+### Why the generic threshold argument is already known
+
+For real amplitudes with positive a and η, write Zⱼ = (η/a) Aⱼ and τ = (η²/a)t. In Matthews' notation the common linear coefficient is λ = ae/η² and the cross coefficient is β_M = 1 + d/a. His β_M is unrelated to the original lateral strength β. The regular hexagon calculation assumes β_M > 1. Its roll and hexagon thresholds are 1/(β_M − 1)² and (β_M + 2)/(β_M − 1)². Their ratio is immediately 3 + d/a. We should cite this result whenever using the ratio, including any supplementary comparison with the drawing.
+
+At b = 0.01 the printed coefficients give β_M ≈ 1.9981 for the scalar control, 0.9810 for the finite contoured field and 0.9838 for the wrapped field. Only the scalar control satisfies that inequality. Squaring the threshold denominator hides this distinction. At the zero, the companion rate −2dR² still distinguishes the cases. The negative-gap calculation follows directly from the same equations. The interesting question is which regime the specified cortical field occupies and whether the field calculation follows the prediction.
+
+### Nearby neural-field results
+
+The following distinctions are based on the stated models and, where indicated, abstracts. They cannot exclude a relevant calculation elsewhere in a paper.
+
+- The [nonlocal Ginzburg–Landau reduction](https://doi.org/10.1103/PhysRevE.78.041916) and [phase reduction for orientation tuning](https://epubs.siam.org/doi/10.1137/15M1016758) make an originality claim about using reduced equations in cortical fields untenable. In the latter the phase tracks an orientation tuning peak. Our phase is the argument of a product of spatial Fourier coefficients.
+- The [product-space study](https://epubs.siam.org/doi/10.1137/140976339) analyzes orientation bumps and fronts with one spatial axis. The [contrast-gradient study](https://epubs.siam.org/doi/10.1137/16M1076125) uses directed edges over a full circle. These abstract-level distinctions matter for the resonant triad and angular parity.
+- [Henke et al. (2009)](https://pubmed.ncbi.nlm.nih.gov/19504122/) emphasize temporal oscillations, propagation and synaptic dynamics. [Nicks et al. (2021)](https://doi.org/10.1137/20M1366885) study sensory drive. Neither motivates equating an unforced roll eigenvalue with the frequency of a flicker hallucination. Keep driven models and perceptual claims separate.
 
 ## Short derivation for review
 
@@ -65,7 +91,7 @@ coefficient calculation.
 
 ## Correction search and questions for the authors
 
-I searched the title and DOI with *erratum* and *corrigendum*, checked the [indexed record](https://pubmed.ncbi.nlm.nih.gov/11316482/), the author manuscript and [Bressloff's publication list](https://bressloff.github.io/publications.html), and searched combinations of *V1*, *hexagonal*, *rolls*, *anisotropic*, *hallucinations* and *numerical continuation*. I found no verified correction or published recalculation of this specific even gap in the records checked. This targeted search leaves priority open. Before submission, check the journal's linked updates and forward citations, then search mathematical review indexes and any available theses. Keep an evidence log of any earlier observation, including its normalization.
+The [search record](citations/README.md) documents forward citations, correction checks, title and abstract screening, coverage limits and the remaining high-priority readings. No correction or independent recalculation of this specific sign was verified in the material checked. The journal's live update panel still needs a direct human check. Earlier work could change the framing from a new observation to a replication and numerical extension.
 
 ### Questions for a future letter
 
